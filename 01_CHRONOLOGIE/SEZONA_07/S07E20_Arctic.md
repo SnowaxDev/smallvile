@@ -15,7 +15,7 @@ dulezitost: 5
 ---
 # S07E20 – Arctic
 
-**Logline:** Lex se v Pevnosti samoty dozví, že Poutníkem je Clark, a použije kouli, která kolem nich Pevnost zboří.
+**Logline:** Lex se v Pevnosti dozví, že Poutníkem je Clark, a použije kouli, která kolem nich Pevnost zboří.
 
 ## Výchozí situace
 - Lex má kouli a souřadnice v Arktidě (S07E19), ale neví, kdo je Poutník.

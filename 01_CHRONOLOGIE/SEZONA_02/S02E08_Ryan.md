@@ -65,7 +65,7 @@ Poprvé se objevuje Summerholt Institute v Metropolis. Hub City patří v komiks
 - Ryanova telepatie; Garner i Ryan ji spojují s poškozením mozku, ne s meteority.
 - Clark dosáhne maxima rychlosti a poprvé se při námaze zadýchá a zpotí.
 - *Warrior Angel* č. 66: přítelství hrdiny s Devilicem předjímá vztah Clarka a Lexe.
-- Aerodrom připomíná komiksovou Pevnost samoty.
+- Aerodrom připomíná komiksovou Pevnost.
 
 ## Důsledky a návaznosti
 - **S02E09:** Lana už bydlí u Chloe.

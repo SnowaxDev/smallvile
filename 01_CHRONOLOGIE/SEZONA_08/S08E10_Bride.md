@@ -37,7 +37,7 @@ dulezitost: 5
 11. V loftu Laně přijde zpráva s otázkou, zda jí Green Arrow uvěřil. Není tedy sama a něco tají. Clarkovi řekne, že si dobrého samaritána všimla v novinách a je na něj pyšná. V téhle stodole si kdysi představovala vlastní svatbu. Clark přizná, že Chloe odebral vzpomínky na své tajemství. Lana to odsoudí: jí by takový zásah nikdy neodpustil, protože právě ty vzpomínky z ní udělaly, kým je. Dodá, že spolu možná být neměli.
 12. Zatímco novomanželé krájejí dort, v míse s punčem se zčeří hladina. Doomsday prorazí do stodoly a hledá Chloe. Lana je v panice zraněna. Clarkovu ránu Doomsday zachytí do dlaně a mrští jím do loftu, kde ho oslabí kryptonit, který vypadl z krabičky. Jimmy se mu postaví do cesty a tvor mu jedním úderem rozerve hruď. Doomsday zavrčí Chloeino jméno, ona omdlí a tvor ji odnese. Lana kryptonit uklidí, Oliver oznámí, že útočník unikl.
 13. V nemocnici Clark sleduje zraněné. Lana mu řekne, ať jde hledat Chloe s Oliverem. Lois, která je viděla spolu, chce odejít. Oznámí mu, že Jimmyho převážejí k chirurgovi do Star City a že pojede s ním. Rozpláče se, Clark ji obejme a slíbí, že Chloe najdou. Při odchodu se po něm smutně ohlédne.
-14. Doomsday položí Chloe do Pevnosti samoty. Její oči zestříbrní a ona se usměje: Brainiac ji znovu ovládl.
+14. Doomsday položí Chloe do Pevnosti. Její oči zestříbrní a ona se usměje: Brainiac ji znovu ovládl.
 15. V poslední scéně sleduje svatební video v potemnělé místnosti Lex, obklopený hadicemi a přístroji.
 
 ## Vyvrcholení

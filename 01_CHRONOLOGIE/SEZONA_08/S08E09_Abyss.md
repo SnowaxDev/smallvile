@@ -15,7 +15,7 @@ dulezitost: 5
 ---
 # S08E09 – Abyss
 
-**Logline:** Brainiac maže Chloe vzpomínky, až jí zbude jediný člověk, Davis. Clark kvůli ní obnoví Pevnost samoty, nechá jí odebrat i vědomí o svém tajemství a netuší, že tím Brainiaca pustil dovnitř.
+**Logline:** Brainiac maže Chloe vzpomínky, až jí zbude jediný člověk, Davis. Clark kvůli ní obnoví Pevnost, nechá jí odebrat i vědomí o svém tajemství a netuší, že tím Brainiaca pustil dovnitř.
 
 ## Výchozí situace
 - Brainiac Chloe napadl v S07E20. Od té doby její výkon roste, v S08E08 při použití krystalu ale krvácela a neovládala se.
@@ -55,7 +55,7 @@ Hlavní vrchol se odehraje v Chloeině hlavě: běží z jedné vzpomínky do dr
 - **Davis** překročí hranici mezi oporou a nátlakem.
 
 ## Prostředí
-Chloeino nitro tvoří skutečná místa seriálu, která se rozpadají a mizí. Proti nim stojí Pevnost samoty, tentokrát jako místo léčby i zdroj příští hrozby. Místnost v Isis polepená lístky je jejím vlastním náhradním mozkem.
+Chloeino nitro tvoří skutečná místa seriálu, která se rozpadají a mizí. Proti nim stojí Pevnost, tentokrát jako místo léčby i zdroj příští hrozby. Místnost v Isis polepená lístky je jejím vlastním náhradním mozkem.
 
 ## Mytologie, schopnosti, předměty
 - **Crystal of Knowledge:** dokáže Pevnost znovu postavit.
