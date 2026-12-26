@@ -55,7 +55,7 @@ dulezitost: 5
 ## Závazná terminologie
 | Používat | Nepoužívat |
 |---|---|
-| Fortress of Solitude (zkráceně Fortress) | Pevnost, Pevnost samoty |
+| Fortress of Solitude (zkráceně Pevnost, kvůli skloňování) | Pevnost samoty |
 | Crystal of Knowledge | Krystal vědění |
 | Phantom Zone | Zóna přízraků, Fantomová zóna |
 | Earth-2 | Země-2 |

@@ -21,7 +21,7 @@ dulezitost: 4
 Clark má od začátku sezony jeden kámen, Crystal of Fire, uložený v jeskyních Kawatche. Další, Crystal of Water, vlastnil Lionel, ale v S04E06 ho převzala Swannova asistentka Bridgette Crosby. Osmiboký klíč Clark postrádá od S03E17, kdy ho získal Swann. V S04E08 Lanu poprvé posedla Isobel Thoreaux. V S04E14 Lionel předal Jasonovi kopii mapy a Jason se dozvěděl, že jeho předci dali Isobel upálit.
 
 ## Děj
-1. Clark přemýšlí, na kterou školu půjde, když mu kurýr přinese zásilku od doktora Virgila Swanna. Než ji otevře, televize oznámí Swannovu smrt. V balíčku je osmiboký klíč a vzkaz, že Clark musí najít svého otce a dokončit své poslání.
+1. Clark přemýšlí, na kterou školu půjde, když mu kurýr přinese zásilku od doktora Virgila Swanna. Než ji otevře, televize oznámí Swannovu smrt. V balíčku je osmihranný klíč a vzkaz, že Clark musí najít svého otce a dokončit své poslání.
 2. V jeskyni vloží klíč do otvoru a promluví k němu Jor-El. Vysvětlí mu existenci tří kamenů a varuje, že pokud je spojí lidé, může to znamenat zničení světa.
 3. Doma se o to strhne spor. Martha připomíná, že se jim po odvrácení od kryptonského osudu vrátil jejich starý Clark. Clark namítá, že normální není, a začíná věřit, že dřívější zkoušky s Jor-Elem ho na hledání kamenů připravovaly.
 4. Jason volá Laně, že pro Lexe dohlíží na projekt v Metropolis. Lana v pozadí slyší asijský jazyk a zarazí ji, že jí přeje dobrou noc, když je v Kansasu den. Jason zavěsí a vzápětí mu volá Lex, který stojí přímo za ním. Ví, že Lionel dal Jasonovi mapu ke kameni, a sledoval ho.

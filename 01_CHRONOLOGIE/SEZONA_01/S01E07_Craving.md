@@ -67,7 +67,7 @@ Skleník Melvilleových ukazuje, že meteority leží i v půdě, z níž se mí
 
 ## Důsledky a návaznosti
 - **S01E15:** Hamiltonův výzkum pokračuje pokusy s květinou Nicodemus a Lex jeho práci přesune do Cadmus Labs.
-- **S01E20:** Hamilton pro Lexe zkoumá osmiúhelníkový disk nalezený na Miller's Field.
+- **S01E20:** Hamilton pro Lexe zkoumá osmihranný disk nalezený na Miller's Field.
 - **S02E03:** Hamilton je z dlouhého vystavení meteoritům těžce nemocný, trpí záchvaty podobnými těm z S01E08 a na konci dílu umírá.
 - **S03E03:** wiki připomíná, že Lex má znovu zvýšený počet bílých krvinek.
 - **Zpět:** na webu Torche je Petův článek o jízdě limuzínou (S01E05) a Chloein o projevu Laury Lang (S01E04).

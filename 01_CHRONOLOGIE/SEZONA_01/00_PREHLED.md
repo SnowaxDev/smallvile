@@ -86,7 +86,7 @@ Telepat Ryan James najde u Kentových na pár dní domov, pozná Clarkův původ
 
 Sezóna přenáší důraz na trojúhelník Clark, Chloe a Lana. Ve volbách předsedy ročníku podpoří Chloe v novinách soupeře a Clark se musí naučit, že loajalita není slepý souhlas. Lana s Lexovými metodami zachrání Talon (S01E18). Clark zanedbá Chloe a ta se zakouká do telekinetika Justina Gainese. Clarkovo oprávněné varování vypadá jako žárlivost, kterou skutečně také cítí. Justin zabije ředitele Kwana omylem, protože při nehodě řídil jeho syn. Lana je připravena s Whitneym skončit, vtom mu zemře otec a ona zůstává (S01E19).
 
-Policista Gary Watts unese Chloe, aby ji mohl slavně najít. Lana vidí jeho očima a Clark díky ní vyhrabe Chloe zaživa pohřbenou. Šok ho přiměje pozvat ji na jarní ples. Whitney v medailích svého otce najde nový smysl života. A pilot Eddie Cole vypoví, že v roce 1989 viděl nad Miller's Field loď. Lex začne kopat a najde osmiúhelníkový kotouč z neznámé slitiny. Jonathan mu vrátí šek na odškodnění, protože právě na tomto poli Kentovi Clarka našli (S01E20).
+Policista Gary Watts unese Chloe, aby ji mohl slavně najít. Lana vidí jeho očima a Clark díky ní vyhrabe Chloe zaživa pohřbenou. Šok ho přiměje pozvat ji na jarní ples. Whitney v medailích svého otce najde nový smysl života. A pilot Eddie Cole vypoví, že v roce 1989 viděl nad Miller's Field loď. Lex začne kopat a najde osmihranný kotouč z neznámé slitiny. Jonathan mu vrátí šek na odškodnění, protože právě na tomto poli Kentovi Clarka našli (S01E20).
 
 ### 6. Bouře (S01E21)
 
@@ -189,7 +189,7 @@ Většinu protivníků zničí jejich vlastní touha nebo schopnost. Odpovídá 
 - mění lidi přes vodu (S01E05, S01E06), potravu (S01E07), páru (S01E03), krém (S01E10) i tetování (S01E13)
 - jako prach pod kůží zabíjí (S01E08), oživí vymřelou rostlinu (S01E15) i mrtvého (S01E17)
 
-**Předměty a místa:** loď ve sklepě (S01E01), Lanin náhrdelník a olověná krabička (S01E02), Alexandrův pancíř s hadem ve tvaru S (S01E09), osmiúhelníkový klíč (S01E20). Klíč loď v S01E21 poprvé uvede do pohybu.
+**Předměty a místa:** loď ve sklepě (S01E01), Lanin náhrdelník a olověná krabička (S01E02), Alexandrův pancíř s hadem ve tvaru S (S01E09), osmihranný klíč (S01E20). Klíč loď v S01E21 poprvé uvede do pohybu.
 
 **Proroctví:** Clark mezi hroby blízkých a jako zachránce mnohých, Lex v Oválné pracovně a v dešti krve (S01E06).
 

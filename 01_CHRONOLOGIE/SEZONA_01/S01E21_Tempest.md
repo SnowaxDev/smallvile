@@ -18,7 +18,7 @@ dulezitost: 5
 
 ## Výchozí situace
 - Lex vede v exilu továrnu LuthorCorp, na níž závisí živobytí mnoha místních včetně Gaba Sullivana. Lionel by ho raději měl pod dohledem v Metropolis.
-- Lex drží neznámý osmiúhelníkový kotouč vykopaný na Miller's Field (S01E20). Netuší, že je to klíč k Clarkově lodi.
+- Lex drží neznámý osmihranný kotouč vykopaný na Miller's Field (S01E20). Netuší, že je to klíč k Clarkově lodi.
 - Clark pozval Chloe na jarní ples (S01E20).
 - Whitneymu zemřel otec (S01E19). Nález otcových válečných medailí ho utvrdil v tom, že může dokázat něco důležitého i bez fotbalu (S01E20).
 - Nixon pro Lexe v minulosti prověřoval nehodu na mostě. V S01E12 mu Lex zakázal Kentovy dál sledovat.

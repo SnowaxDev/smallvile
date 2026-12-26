@@ -48,7 +48,7 @@ Zod volá Lois jako falešný Blur a žádá od ní informace o Tess (S09E15). C
 17. Zod shromáždí věrné vojáky ve Fortress, řízne se kryptonitovou dýkou a krev nechá stéct do misky. Vyzve je, aby přijali své dědictví, a podá jim ji.
 
 ## Vyvrcholení
-Corbenovo srdce Clarka i Zoda oslabuje. Clark na něj tepelným zrakem shodí strop, úder mu však vyrazí čip a vrátí vlastní vůli. Oba Kryptoňané ho společným dechem zmrazí v krystalu. Srdce se rozhoří a Corben se osvobodí. Zoda odkopne a Clarkovi řekne, že ho sem někdo poslal, aby ho zachránil. Bodne ho úlomkem zeleného kryptonitu, který červený vliv zruší. Pak sebere čip i osmiboký klíč a teleportuje se pryč. Clark se rozhlédne. Zod je pryč.
+Corbenovo srdce Clarka i Zoda oslabuje. Clark na něj tepelným zrakem shodí strop, úder mu však vyrazí čip a vrátí vlastní vůli. Oba Kryptoňané ho společným dechem zmrazí v krystalu. Srdce se rozhoří a Corben se osvobodí. Zoda odkopne a Clarkovi řekne, že ho sem někdo poslal, aby ho zachránil. Bodne ho úlomkem zeleného kryptonitu, který červený vliv zruší. Pak sebere čip i osmihranný klíč a teleportuje se pryč. Clark se rozhlédne. Zod je pryč.
 
 ## Vedlejší linie
 - **Lois a Corben:** Z bývalého únosce (S09E02) je zranitelný muž, jemuž Lois dá druhou šanci.

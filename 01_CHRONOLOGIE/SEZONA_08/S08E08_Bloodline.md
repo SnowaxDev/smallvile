@@ -9,23 +9,23 @@ rezie: "Michael Rohl"
 postavy: [Clark Kent, Lois Lane, Kara Kent, Chloe Sullivan, Davis Bloome, Tess Mercer, Oliver Queen, Faora]
 lokace: [Kent Farm, Phantom Zone, Isis Foundation, Daily Planet, Luthor Mansion, Metropolis General Hospital, tryskáč Olivera Queena]
 temata: [rodina a původ, příroda versus výchova, oběť, tajemství]
-linie: [původ Davise Bloomea, Kařin odchod, Krystal vědění, Brainiac v Chloe, Tess a Lexovo zmizení, Clark a Lois]
+linie: [původ Davise Bloomea, Kařin odchod, Crystal of Knowledge, Brainiac v Chloe, Tess a Lexovo zmizení, Clark a Lois]
 protivnik: "Faora"
 dulezitost: 5
 ---
 # S08E08 – Bloodline
 
-**Logline:** Krystal vědění vtáhne Clarka a Lois do Phantom Zone, kde najdou Karu. Spolu s Lois ale unikne Zodova žena Faora, ovládne její tělo a vydá se hledat syna, kterým je Davis Bloome.
+**Logline:** Crystal of Knowledge vtáhne Clarka a Lois do Phantom Zone, kde najdou Karu. Spolu s Lois ale unikne Zodova žena Faora, ovládne její tělo a vydá se hledat syna, kterým je Davis Bloome.
 
 ## Výchozí situace
-- Krystal vědění ukradl Tess v S08E04 někdo podepsaný „X".
+- Crystal of Knowledge ukradl Tess v S08E04 někdo podepsaný „X".
 - Karu uvěznil ve Phantom Zone Brainiac (S07E18). Clark od pádu Pevnosti v S07E20 neměl jak ji dostat zpět. [I]
 - Davis trpí výpadky paměti, po nichž se probouzí od krve. V S08E06 se z vražd v klubu podezíral, ale za viníka byl označen Randy Klein. Chloe si od Davise od té doby drží odstup.
 - Chloe využívá schopnosti po Brainiacovi a v S08E07 jimi zabila Sebastiana Kanea.
 
 ## Děj
 1. Lois přijde na farmu s krabicí věcí. Přijímá Clarkovu starší nabídku a stěhuje se k němu, protože v bytě nad Talonem je jí s Chloe a Jimmym těsno. Clark váhá, zda nebude příliš společně bydlet i pracovat.
-2. Lois Clarkovi podá balíček bez zpáteční adresy, který našla na prahu. Uvnitř je Krystal vědění. Jakmile ho Clark vezme do ruky, rozzáří se a dům se začne třást. Oba uvězní plochý disk Phantom Zone, prorazí okno a zmizí.
+2. Lois Clarkovi podá balíček bez zpáteční adresy, který našla na prahu. Uvnitř je Crystal of Knowledge. Jakmile ho Clark vezme do ruky, rozzáří se a dům se začne třást. Oba uvězní plochý disk Phantom Zone, prorazí okno a zmizí.
 3. Chloe přiveze zbytek Loisiných věcí a najde rozbité okno a krystal na podlaze. Schová ho do tašky, ale za ní už stojí Tess, která tu zaznamenala výboj energie. Chloe se prořekne o „kameni z NASA", přestože jí Tess nikdy neřekla, že hledaný superpočítač je krystal. Tess ji obviní, že Clarka kryje.
 4. Do Isis Foundation přijde Davis. Výpadky se zhoršují, a proto hledá své biologické rodiče. O prvních třech letech jeho života ale neexistuje žádný záznam. Požádá Chloe o pomoc a nechá jí složku.
 5. Clark a Lois se proberou ve Phantom Zone. Lois je přesvědčená, že je unesli mimozemšťané. Po hodinách chůze zakopne o mrtvolu a zpanikaří. Vzápětí je přepadne zahalená postava a Lois omráčí. Clark ji chytí za zápěstí a podle stříbrného náramku pozná Karu.
@@ -65,7 +65,7 @@ Phantom Zone je pustina plná fantomů, z níž vede portál s oltářem. Kontra
 ## Mytologie, schopnosti, předměty
 - **Davis Bloome:** potomek stvořený Zodem a Faorou, na Zemi se dostal s Kal-Elovou lodí. Po každé smrtelné ráně se vrací odolnější.
 - **Faora:** fantom, který hostitelce propůjčí kryptonské síly.
-- **Krystal vědění:** otevře cestu do Phantom Zone a s generátorem i zpět.
+- **Crystal of Knowledge:** otevře cestu do Phantom Zone a s generátorem i zpět.
 - **Krystal Johna Jonese:** zachytí fantoma a vrátí ho do vězení.
 - **Kandor:** kryptonské město, jehož obyvatelé možná přežili.
 

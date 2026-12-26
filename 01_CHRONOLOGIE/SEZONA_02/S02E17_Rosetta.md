@@ -24,7 +24,7 @@ Clark má po S02E16 znovu v držení klíč k lodi. O původu ví jen to, že p�
 2. Lex ho odveze domů. Rodičům Clark přizná opakující se sny a pocit, že ho jeskyně volají a nabízejí odpovědi. Jonathan to pokládá za nebezpečné, Clark se nechce vzdát.
 3. Lex vyčte Waldenovi, že ho obchází. Památkový úřad protestuje proti jeho záměru vyříznout kus stěny a chce LexCorpu odebrat správu jeskyní. Lex za tím tuší otce. Walden tvrdí, že je blízko průlomu, a dostane tři dny.
 4. Ve škole dostanou všichni za úkol rodokmen. Pete je nadšený, zatímco Clark, Lana i Chloe se brání, protože mají komplikované rodiny. Clarka náhle zasáhne pronikavý tón, který nikdo jiný neslyší, a v bolestech odejde.
-5. Zvuk ho dovede do stodoly ke klíči schovanému v krabici na rybářské náčiní. Clark ho odnese do jeskyně, klíč sám vletí do osmiúhelníkového otvoru, symboly se přeskupí a rozzáří červeně, žlutě a modře. Proud energie zvedne Clarka do vzduchu a pak ho nechá ležet v bezvědomí.
+5. Zvuk ho dovede do stodoly ke klíči schovanému v krabici na rybářské náčiní. Clark ho odnese do jeskyně, klíč sám vletí do osmihranného otvoru, symboly se přeskupí a rozzáří červeně, žlutě a modře. Proud energie zvedne Clarka do vzduchu a pak ho nechá ležet v bezvědomí.
 6. Probudí ho Lex, už podruhé během jediného dne. Walden se diví, jak se dostal přes hlídku, a po jeho odchodu Lexovi řekne, že Clark zjevně ví víc, než přiznává.
 7. Lana si v redakci The Torch půjčí počítač Chloe a otevře soubor „CK“ s fotkami Clarka a Chloe z jarního plesu (S01E21). Chloe ji přistihne a vyhodí ji. Na odchodu jí řekne, že Clarkovi svoje city vyznala, když byl nemocný, a on v horečce vyslovil Lanino jméno.
 8. Clark s otcem nakládají seno a mluví o dítěti. Tón se vrátí a Clarkovi se samovolně spustí tepelný zrak. Po uhašení ohně zůstane ve zdi stodoly vypálený kryptonský symbol. Právě přijede Chloe a vyfotí ho.
@@ -67,7 +67,7 @@ Díl má dva vrcholy, které jdou proti sobě. V planetáriu dostane Clark jmén
 ## Mytologie, schopnosti, předměty
 - **Krypton a jméno Kal-El** zazní v seriálu poprvé.
 - **Klíč** je zároveň zdrojem jazyka v jeskyni a klíčem k lodi. Volá Clarka zvukem.
-- **Srdce lodi:** samostatný díl se symboly, odlišný od osmiúhelníkového klíče. Po vložení spustí uložený vzkaz. Clark si jeho symbolů všímá v S02E10, kde se shodují s malbami v jeskyni. Dřívější výskyt v S01E01 článek o pilotu nezmiňuje `[N]`.
+- **Srdce lodi:** samostatný díl se symboly, odlišný od osmihranného klíče. Po vložení spustí uložený vzkaz. Clark si jeho symbolů všímá v S02E10, kde se shodují s malbami v jeskyni. Dřívější výskyt v S01E01 článek o pilotu nezmiňuje `[N]`.
 - **Znalost kryptonštiny** Clarkovi zůstává.
 - **Kryptonit:** poznámky wiki uvádějí, že se zde Clark dozvídá správný název kamenů. Na obrazovce slovo zazní až v S02E18.
 - **Let:** jen ve snu, probuzení na silnici však naznačuje, že skutečně letěl ve spánku. Wiki to pokládá za pravděpodobné, recap to výslovně nepotvrzuje.

@@ -80,7 +80,7 @@ Clark v S04E13 vidí, kam vede poctivého hráče nepoctivá výhoda. Geoff John
 
 ### Fáze 4: Šanghaj a rozpad spojenectví (S04E15–S04E17)
 
-Smrt Virgila Swanna vrátí Clarkovi osmiboký klíč i Jor-Elův hlas. Jor-El varuje, že když kameny spojí lidé, svět může zaniknout (S04E15). Clark poprvé bere hledání jako svůj úkol a s Lanou odletí do Šanghaje. Lex tam nechá zatknout sebe i Jasona, aby z něj dostal, co ví, jenže někdo neznámý připlatí vojákům za skutečné mučení. Když mučí i Lanu, probudí se Isobel. Clark s ní bojuje o Crystal of Air, kámen však zmizí. Vzal ho Jason a dá ho Laně.
+Smrt Virgila Swanna vrátí Clarkovi osmihranný klíč i Jor-Elův hlas. Jor-El varuje, že když kameny spojí lidé, svět může zaniknout (S04E15). Clark poprvé bere hledání jako svůj úkol a s Lanou odletí do Šanghaje. Lex tam nechá zatknout sebe i Jasona, aby z něj dostal, co ví, jenže někdo neznámý připlatí vojákům za skutečné mučení. Když mučí i Lanu, probudí se Isobel. Clark s ní bojuje o Crystal of Air, kámen však zmizí. Vzal ho Jason a dá ho Laně.
 
 Následuje řetěz lží. V S04E16 Lana krádež kamene předstírá, protože nechce, aby vztah s Jasonem stál na honbě. Jason slíbí, že věc nechá být, a vzápětí fyzicky napadne Lionela. Lionel podezírá Lexe a Lex teprve teď zjistí, že Jason kámen měl. Clark věří, že je ztracený. Hlavní děj epizody opakuje totéž v malém: Lucy Lane zneužije Loisinu lásku a s penězi zmizí. Lex Clarkovi řekne, že ho vnímá jako bratra.
 

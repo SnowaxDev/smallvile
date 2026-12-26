@@ -14,7 +14,7 @@ protivnik: "Gary Watts"
 dulezitost: 4
 ---
 # S01E20 – Obscura
-**Logline:** Lana po výbuchu vidí očima neznámého únosce, který se zmocnil Chloe, a Lex zatím na poli, kde Kentovi našli Clarka, vykope osmiúhelníkový klíč k jeho lodi.
+**Logline:** Lana po výbuchu vidí očima neznámého únosce, který se zmocnil Chloe, a Lex zatím na poli, kde Kentovi našli Clarka, vykope osmihranný klíč k jeho lodi.
 
 ## Výchozí situace
 - Whitneymu zemřel otec (S01E19) a Lana s ním zůstává.
@@ -40,7 +40,7 @@ dulezitost: 4
 15. **Druhý únos.** Birdego přijde Lanu do Talonu vyslechnout. Ta uvidí, jak do podniku vstupuje únosce a sráží ho k zemi. Clark, Chloe a Whitney najdou už jen omráčeného Birdega. Ten jim prozradí, že jeho parťák si přivydělává jako hlídač v zábavním parku.
 16. **Střet s Wattsem.** Viz Vyvrcholení.
 17. **Pozvání.** Chloe oznámí, že stáž získala i bez pohovoru, protože redakci zaujal její článek o únosci v uniformě, otištěný ve Smallville Ledgeru. Clark ji neobratně pozve na ples. Ona nadšeně přijme a on se šťastně usmívá.
-18. **Osmiúhelník.** Hamilton v sídle předloží první výsledky. Nález z Miller's Field je osmiúhelníkový kotouč o průměru asi tři palce (7,5 cm) a tloušťce čtvrt palce ze slitiny, jaká na Zemi neexistuje. Eddie Cole už k dalším otázkám není k dispozici.
+18. **Osmiúhelník.** Hamilton v sídle předloží první výsledky. Nález z Miller's Field je osmihranný kotouč o průměru asi tři palce (7,5 cm) a tloušťce čtvrt palce ze slitiny, jaká na Zemi neexistuje. Eddie Cole už k dalším otázkám není k dispozici.
 
 ## Vyvrcholení
 Lana se probere spoutaná ve stejné místnosti, kde byla předtím Chloe, a volá o pomoc. Watts jí vyloží svůj plán: Chloe unesl, aby si připsal zásluhu za její nalezení. Podle Wikipedie mu jde o povýšení. Chloe ale našel Clark, a tak teď Watts hodlá „vyřešit" Laninu vraždu. Clark dorazí ve chvíli výstřelu a kulku odrazí rukou. Prchající Watts po něm znovu střílí, bez účinku, a Clark ho hodí do pokladní budky. Zmizí dřív, než přijedou posily. Lana v posledním vidění prožije Wattsovu smrt, když ho zastřelí jeho vlastní kolegové.

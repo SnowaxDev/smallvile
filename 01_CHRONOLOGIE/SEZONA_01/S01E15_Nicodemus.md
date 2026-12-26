@@ -65,7 +65,7 @@ Větrný mlýn na Chandler's Field se stává místem Clarka a Lany. Hamiltonova
 
 ## Důsledky a návaznosti
 - S01E05: podle wiki se zde ukazuje reakce banky na další žádost zadlužených Kentových.
-- S01E20: Hamilton pro Lexe analyzuje osmiúhelníkový disk z Miller's Field.
+- S01E20: Hamilton pro Lexe analyzuje osmihranný disk z Miller's Field.
 - S02E03: Hamilton, zničený dlouhodobým kontaktem s meteority, unese Peta.
 - S02E07: Clark se dozví, že Jonathan musel Lionelovi pomoci přesvědčit bratry Rossovy k prodeji továrny.
 - S02E18: květ Nicodemus je mezi předměty v Lexově tajné místnosti.

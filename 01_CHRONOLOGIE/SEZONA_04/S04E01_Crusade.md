@@ -45,7 +45,7 @@ Finále třetí sezony (S03E22) nechalo téměř všechny hlavní postavy na hra
 
 12. **Otec a syn ve vězení.** Lex přijde do věznice přesvědčen, že mu kámen nechal ukrást Lionel. Ten se mu vysmívá, že honí pohádku, ačkoli sám za poslední dva roky zaplatil šest výprav za týmiž kameny. Lex ho obviní, že otrávil vlastního syna a zavraždil Chloe. Lionel její smrt označí za nehodu a těm, kdo ho dostali za mříže, slíbí svůj hněv.
 
-13. **Komora v jeskyni.** Kal-El v Kawatche Caves aktivuje tři symboly kolem osmiúhelníkového otvoru, otevře vnitřní komoru a položí první kámen na oltář.
+13. **Komora v jeskyni.** Kal-El v Kawatche Caves aktivuje tři symboly kolem osmihranného otvoru, otevře vnitřní komoru a položí první kámen na oltář.
 
 14. **Okno v paměti.** Lana se probere ve svém pařížském bytě a neví, jak se tam dostala. Jasonovi řekne, že asi omdlela, a zabouchne mu dveře před nosem. Později (podle sledu scén až po Marthině zásahu v jeskyni) vyjde ze sprchy a v zrcadle najde na spodní části zad znamení shodné se symbolem na hrobce.
 

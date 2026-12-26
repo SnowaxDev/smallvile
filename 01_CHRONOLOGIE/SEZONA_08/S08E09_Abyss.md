@@ -19,7 +19,7 @@ dulezitost: 5
 
 ## Výchozí situace
 - Brainiac Chloe napadl v S07E20. Od té doby její výkon roste, v S08E08 při použití krystalu ale krvácela a neovládala se.
-- Clark má od S08E08 Krystal vědění, z něhož lze postavit novou Pevnost. Nevěří mu však.
+- Clark má od S08E08 Crystal of Knowledge, z něhož lze postavit novou Pevnost. Nevěří mu však.
 - Chloe a Jimmy chystají svatbu. Davis je do Chloe zamilovaný. V S08E08 ho Faora označila za budoucího ničitele Země a on zjistil, že je nezranitelný.
 
 ## Děj
@@ -58,7 +58,7 @@ Hlavní vrchol se odehraje v Chloeině hlavě: běží z jedné vzpomínky do dr
 Chloeino nitro tvoří skutečná místa seriálu, která se rozpadají a mizí. Proti nim stojí Pevnost samoty, tentokrát jako místo léčby i zdroj příští hrozby. Místnost v Isis polepená lístky je jejím vlastním náhradním mozkem.
 
 ## Mytologie, schopnosti, předměty
-- **Krystal vědění:** dokáže Pevnost znovu postavit.
+- **Crystal of Knowledge:** dokáže Pevnost znovu postavit.
 - **Brainiac:** jako tekutá kovová hmota přechází mezi hostitelem a stavbou a přepisuje paměť kódem.
 - **Znak zkázy a Doomsday:** poprvé v seriálu zazní jeho jméno.
 - **Jor-El:** umí paměť vrátit i část vyjmout.

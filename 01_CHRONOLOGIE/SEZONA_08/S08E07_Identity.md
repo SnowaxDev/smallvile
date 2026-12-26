@@ -19,7 +19,7 @@ dulezitost: 4
 
 ## Výchozí situace
 - Clark pracuje v Daily Planet a tajně zachraňuje lidi v Metropolis. Jimmy po „dobrém samaritánovi" pátrá od S08E06, kde ho k hledání pevných důkazů povzbudil i John Jones.
-- Krystal vědění, ze kterého lze obnovit Pevnost, byl Tess ukraden v S08E04. Tess podezírá Lois, která jí v S08E01 odnesla z Luthor Mansion flash disk.
+- Crystal of Knowledge, ze kterého lze obnovit Pevnost, byl Tess ukraden v S08E04. Tess podezírá Lois, která jí v S08E01 odnesla z Luthor Mansion flash disk.
 - Chloe má po útoku Brainiaca (S07E20) mimořádnou inteligenci a schopnost ovládat počítače.
 - Oliver od S08E03 ví, že jeho rodiče dal zabít Lionel Luthor a že mu to Clark zatajil. Utápí se ve večírcích.
 
