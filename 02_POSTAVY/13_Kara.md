@@ -197,7 +197,7 @@ V S10E20 ji Oliver najde v podzemní pasti u Orionova luku; Watchtower o ní nes
 
 - **Clark:** od pěstního souboje (S07E02) přes poučování a hádky (S07E03, S07E04) k důvěře po společné vzpomínce (S07E06). Jeho lži ji dvakrát poškodí, nejdřív o krystalu (S07E08), pak o její totožnosti (S07E13). Vzkaz, že ho Jor-El už nepokládá za syna, mu musí vyřídit ona (S10E03). Role se postupně obrátí: on ji učil sluch (S07E02), ona jeho let (S07E15, S10E03). Naposledy ho vidí jen zvenčí a tajně (S10E20).
 - **Zor-El:** milovaný otec (S07E06), potom muž, který ji málem uškrtí (S07E08). Jeho pověst nese i ona (S07E04).
-- **Jor-El:** nejdřív před ní varuje (S07E02), pak jí na Chloinu prosbu vrátí síly (S07E14), povolá ji místo syna (S10E03) a zase ji odvolá (S10E20). Nedůvěra se změní v uznání, vztah však zůstává služební. `[I]`
+- **Jor-El:** nejdřív před ní varuje (S07E02), pak jí na Chloeinu prosbu vrátí síly (S07E14), povolá ji místo syna (S10E03) a zase ji odvolá (S10E20). Nedůvěra se změní v uznání, vztah však zůstává služební. `[I]`
 - **Jimmy Olsen:** přitažlivost, při níž se jí poprvé rozhoří tepelný zrak (S07E03). Jeho pomoc zpočátku využívá (S07E04), po omluvě ho políbí (S07E06). Jdou spolu surfovat (S07E08) a na koncert (S07E13), pak se Jimmy vrací k Chloe (S07E13).
 - **Chloe:** na začátku pro Karu patří k „hloupým lidem“ (S07E02) a kvůli Jimmymu žárlí (S07E06). Přesto za ni prosí v Pevnosti (S07E14) a vytáhne ji z Phantom Zone (S08E08).
 - **Lana:** radí Clarkovi, aby jí dal šanci (S07E03), později jí pravdu zamlčí (S07E13). Kara za ni přesto dá svobodu (S07E15).

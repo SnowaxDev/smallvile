@@ -1,6 +1,6 @@
 # Stavba seriálu
 
-Smallville zůstává deset sezón příběhem jednoho chlapce, ale způsob vyprávění se během nich několikrát změnil. `[I]` Začíná jako školní horor s novým protivníkem každý týden, pokračuje jako rodinné a milostné drama se sezónní záhadou a končí jako týmový superhrdinský seriál. Tenhle dokument rozebírá, z čeho se skládá epizoda, sezóna i jednotlivá scéna, a co si z toho vzít pro další psaní.
+Smallville zůstává deset sezon příběhem jednoho chlapce, ale způsob vyprávění se během nich několikrát změnil. `[I]` Začíná jako školní horor s novým protivníkem každý týden, pokračuje jako rodinné a milostné drama se sezonní záhadou a končí jako týmový superhrdinský seriál. Tenhle dokument rozebírá, z čeho se skládá epizoda, sezona i jednotlivá scéna, a co si z toho vzít pro další psaní.
 
 **Jak dokument číst.** Obsah epizod je doložen kódem. Rozdělení do stavebních fází, pojmenování vzorců a hodnocení jsou interpretace a nesou značku `[I]`. Použité zdroje jsou textové, neudávají stopáž scén ani místa reklamních předělů `[N]`. Mluví se tu proto o fázích epizody, ne o aktech s minutáží.
 
@@ -32,13 +32,13 @@ Pořadí fází bývá pevné, délka ne. `[I]` Dohra je překvapivě důležit�
 
 ### 1.3 Otázka, z níž díl vzniká
 
-Alfred Gough a Miles Millar první sezónu podle Wikipedie stavěli na otázkách „co kdyby“. Co kdyby Clarkovo tajemství někdo odhalil? Odpovědí je vydírající detektiv (S01E09). Co kdyby jeho schopnosti dostal někdo jiný? Vznikne Eric Summers (S01E12). Co kdyby ho vychovali špatní lidé? Tuto možnost předvede Ryan u zločineckých nevlastních rodičů (S01E16).
+Alfred Gough a Miles Millar první sezonu podle Wikipedie stavěli na otázkách „co kdyby“. Co kdyby Clarkovo tajemství někdo odhalil? Odpovědí je vydírající detektiv (S01E09). Co kdyby jeho schopnosti dostal někdo jiný? Vznikne Eric Summers (S01E12). Co kdyby ho vychovali špatní lidé? Tuto možnost předvede Ryan u zločineckých nevlastních rodičů (S01E16).
 
-Metoda přežila odchod svých autorů. `[I]` Desátá sezóna se vrátí k poslední otázce a místo hosta v ní postaví samotného Clarka: na Earth-2 ho našel Lionel Luthor a vyrostl z něj vrah (S10E10). V druhém díle si oba Clarkové vymění svět a Clark Kent na Earth-2 potká zatrpklého Jonathana, který ho nikdy nevychoval (S10E17). `[I]` Dobrá otázka tedy nemusí být použita jen jednou. Musí se však posunout od cizího člověka k hrdinovi.
+Metoda přežila odchod svých autorů. `[I]` Desátá sezona se vrátí k poslední otázce a místo hosta v ní postaví samotného Clarka: na Earth-2 ho našel Lionel Luthor a vyrostl z něj vrah (S10E10). V druhém díle si oba Clarkové vymění svět a Clark Kent na Earth-2 potká zatrpklého Jonathana, který ho nikdy nevychoval (S10E17). `[I]` Dobrá otázka tedy nemusí být použita jen jednou. Musí se však posunout od cizího člověka k hrdinovi.
 
 ### 1.4 Dvě pravidla, která tvar vynutila
 
-- **Bez létání a bez obleku.** Zásada „no flights, no tights“ nutí vyprávět o schopnostech jako o dospívání. Clark se je učí po jedné: rentgenový zrak (S01E04), tepelný zrak (S02E02), supersluch (S03E10), superdech (S06E02). Let zůstane až na poslední epizodu, kdy ho poprvé vědomě ovládne (S10E22). Do té doby létá jen jako Kal-El bez vlastní paměti (S04E01) a na okamžik se vznese při lekci s Karou (S10E03).
+- **Bez létání a bez obleku.** Zásada „no flights, no tights“ nutí vyprávět o schopnostech jako o dospívání. Clark se je učí po jedné: rentgenový zrak (S01E04), tepelný zrak (S02E02), supersluch (S03E10), superdech (S06E02). Let zůstane až na poslední epizodu, kdy ho poprvé vědomě ovládne (S10E22). Do té doby létá jen jako Kal-El bez vlastní paměti (S04E01), na okamžik při lekci s Karou (S10E03) a ve virtuálním světě (S10E12). Nevědomky se vznáší ve spánku (S01E02) a při tanci s Lois (S10E04).
 - **Clark nesmí nikoho přímo zabít.** Tvůrci tak potřebovali místo, kam poražené odkládat, a v pozdějších dílech zavedli ústav Belle Reve. Z odkladiště se potom stal zdroj příběhů: tři staří protivníci tu zdrží Clarka, když chce zachránit Lexe (S03E09).
 
 Druhé pravidlo mění i vyvrcholení. `[I]` Když hrdina nesmí dát smrtící ránu, musí scénář najít slabinu, nehodu, spojence nebo rozhodnutí samotného protivníka. V [katalogu protivníků](../02_POSTAVY/26_Katalog_protivniku_po_epizodach.md) rozhoduje Clark sám jen v 82 z 214 epizod, které protivníka mají. V dalších 78 vítězí společně s někým.
@@ -80,7 +80,7 @@ Vybrané díly nejsou nejslavnější. Mají ukázat běžný tvar tří období
 
 **Proč drží pohromadě.** `[I]` Tématem je, komu patří pravda o druhém člověku. Linda pravdu krade, Lex jí manipuluje, Chloe ji chrání, Lois ji hledá a Clark ji zadrží. Případ přitom netvoří hlavní sázku. Kdo prohrál, se rozhodne až ve dvou tichých rozhovorech po souboji.
 
-**Řemeslný detail.** Clark u finálního střetu vůbec není. Protivnici zastaví dvě ženy, z nichž jedna jeho tajemství zná a druhá právě zjistila, že nějaké existuje. `[I]` V první sezóně by díl skončil záchranou, tady skončí zásnubami. Komická linie s převlekem plní stejný úkol jako vážná: ukazuje, že i lež s dobrým úmyslem bere druhému volbu. Účet přijde v S07E11, kdy Lois zjistí, že měla pravdu.
+**Řemeslný detail.** Clark u finálního střetu vůbec není. Protivnici zastaví dvě ženy, z nichž jedna jeho tajemství zná a druhá právě zjistila, že nějaké existuje. `[I]` V první sezoně by díl skončil záchranou, tady skončí zásnubami. Komická linie s převlekem plní stejný úkol jako vážná: ukazuje, že i lež s dobrým úmyslem bere druhému volbu. Účet přijde v S07E11, kdy Lois zjistí, že měla pravdu.
 
 ### 2.3 S09E16 Checkmate: thriller, v němž je ohrožený tým
 
@@ -108,16 +108,16 @@ Vybrané díly nejsou nejslavnější. Mají ukázat běžný tvar tří období
 
 ### 3.1 Co říkají čísla
 
-Pověst seriálu o padouchovi týdne odpovídá hlavně první sezóně. Meteoritem nakažený stojí v čele hrozby ve 14 z 21 epizod. Od druhé do šesté sezóny jsou takové díly tři až čtyři ročně a v deváté a desáté žádný. Nejčastějším protivníkem celého seriálu je obyčejný člověk, a to v 93 epizodách. Podrobné počty jsou v [katalogu](../02_POSTAVY/26_Katalog_protivniku_po_epizodach.md).
+Pověst seriálu o padouchovi týdne odpovídá hlavně první sezoně. Meteoritem nakažený stojí v čele hrozby ve 14 z 21 epizod. Od druhé do šesté sezony jsou takové díly tři až čtyři ročně a v deváté a desáté žádný. Nejčastějším protivníkem celého seriálu je obyčejný člověk, a to v 93 epizodách. Podrobné počty jsou v [katalogu](../02_POSTAVY/26_Katalog_protivniku_po_epizodach.md).
 
 Druhý pohled nabízí stupnice důležitosti, kterou tato složka přiděluje epizodám. Je to redakční odhad, ne údaj zdrojů. `[I]`
 
-| Sezóna | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Sezona | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Epizody se stupněm 5 (klíčové) | 3 | 8 | 8 | 4 | 6 | 5 | 9 | 8 | 9 | 8 |
 | Epizody se stupněm 2–3 (spíš samostatné) | 12 | 9 | 5 | 12 | 6 | 7 | 5 | 5 | 4 | 3 |
 
-Vývoj není rovnoměrný. Čtvrtá sezóna se po sevřené třetí vrací k samostatným případům, přestože má jasnou hlavní záhadu: Kameny moci mezi S04E08 a S04E15 ustoupí do pozadí. `[I]`
+Vývoj není rovnoměrný. Čtvrtá sezona se po sevřené třetí vrací k samostatným případům, přestože má jasnou hlavní záhadu: Kameny moci mezi S04E08 a S04E15 ustoupí do pozadí. `[I]`
 
 ### 3.2 Čtyři způsoby, jak případ slouží oblouku `[I]`
 
@@ -150,10 +150,10 @@ Hranice jsou pomůcka, ne oznámené rozhodnutí tvůrců. `[I]`
 
 ### 4.2 Co změny způsobilo
 
-- **Únava ze vzorce.** Už S01E09 vznikla jako záměrná odchylka: jejím protivníkem je zkorumpovaný detektiv bez schopností. U druhé sezóny Gough podle Wikipedie připisoval úspěch rodinnému jádru a ústupu od „podivína týdne“.
-- **Věk postav.** Škola končí v S04E22, univerzita je motorem jen krátce v páté sezóně. `[I]` Prací se stává redakce, kam Clark definitivně nastoupí v S08E01.
-- **Odchody.** Smrt Jonathana (S05E12) bere epizodě půlku rodičovské rady, Marthin odchod do Washingtonu (S06E22) i tu druhou. Po sedmé sezóně odejdou tvůrci a mezi stálými postavami skončí i Lex, Lana, Lionel a Kara. Nové vedení podle Wikipedie pojalo osmou řadu kolem dvojí identity.
-- **Výroba.** Stávka scenáristů zkrátila sedmou sezónu na 20 dílů. Vražda Lionela (S07E16), svět bez Clarka (S07E18) a pád Pevnosti (S07E20) se pak řadí těsně za sebe; vydechnout dovolí jen špionážní komedie S07E17. `[I]`
+- **Únava ze vzorce.** Už S01E09 vznikla jako záměrná odchylka: jejím protivníkem je zkorumpovaný detektiv bez schopností. U druhé sezony Gough podle Wikipedie připisoval úspěch rodinnému jádru a ústupu od „podivína týdne“.
+- **Věk postav.** Škola končí v S04E22, univerzita je motorem jen krátce v páté sezoně. `[I]` Prací se stává redakce, kam Clark definitivně nastoupí v S08E01.
+- **Odchody.** Smrt Jonathana (S05E12) bere epizodě půlku rodičovské rady, Marthin odchod do Washingtonu (S06E22) i tu druhou. Po sedmé sezoně odejdou tvůrci a mezi stálými postavami skončí i Lex, Lana, Lionel a Kara. Nové vedení podle Wikipedie pojalo osmou řadu kolem dvojí identity.
+- **Výroba.** Stávka scenáristů zkrátila sedmou sezonu na 20 dílů. Vražda Lionela (S07E16), svět bez Clarka (S07E18) a pád Pevnosti (S07E20) se pak řadí těsně za sebe; vydechnout dovolí jen špionážní komedie S07E17. `[I]`
 
 ### 4.3 Prostor jako záznam změny
 
@@ -170,29 +170,29 @@ Kolik epizod uvádí dané místo v hlavičce souboru. Jde o přibližný ukazat
 
 Tabulka ukazuje, že seriál vždy potřebuje tři typy místa: domov, místo pátrání a doupě moci. `[I]` Torch nahradí Daily Planet a Watchtower. Sídlo oslabí, když ztratí Lexe. Farma vydrží všechny proměny nejlépe, jen se z domova rodiny mění v místo loučení a rozhodnutí.
 
-## 5. Stavba sezóny
+## 5. Stavba sezony
 
 ### 5.1 Opakovaný půdorys
 
-1. **Úklid po finále** (první jeden až tři díly). Vyřeší se visící životy a stanoví nová podmínka. Třetí sezóna potřebuje dva díly, aby vrátila Clarka domů (S03E01, S03E02), pátá tři, aby mu vrátila schopnosti a zároveň účet za ně (S05E01–S05E03).
-2. **Rozjezd.** Samostatnější případy, v nichž se usazují nové postavy. V osmé sezóně sem patří výbuch autobusu (S08E02) i Oliverova minulost na ostrově (S08E03).
-3. **První průlom.** Odhalení, které změní otázku sezóny: jeskyně kmene Kawatche (S02E10), Lionelův útok na Lexův rozum (S03E08, S03E09), Zod a klon Jor-Ela (S09E07).
+1. **Úklid po finále** (první jeden až tři díly). Vyřeší se visící životy a stanoví nová podmínka. Třetí sezona potřebuje dva díly, aby vrátila Clarka domů (S03E01, S03E02), pátá tři, aby mu vrátila schopnosti a zároveň účet za ně (S05E01–S05E03).
+2. **Rozjezd.** Samostatnější případy, v nichž se usazují nové postavy. V osmé sezoně sem patří výbuch autobusu (S08E02) i Oliverova minulost na ostrově (S08E03).
+3. **První průlom.** Odhalení, které změní otázku sezony: jeskyně kmene Kawatche (S02E10), Lionelův útok na Lexův rozum (S03E08, S03E09), Zod a klon Jor-Ela (S09E07).
 4. **Středový zlom.** Ztráta nebo nevratné rozhodnutí: Aliciina smrt (S04E12), Jonathanova smrt (S05E12), Lanin souhlas se sňatkem s Lexem (S06E10), přepadená svatba (S08E10), smrt Cartera Halla (S10E11).
-5. **Následky a zúžení.** Vedlejší příběhy se uzavírají a spojenci odcházejí nebo mění stranu. Šestá sezóna sem umístí svatbu (S06E16) a odhalený podvod s těhotenstvím (S06E18).
+5. **Následky a zúžení.** Vedlejší příběhy se uzavírají a spojenci odcházejí nebo mění stranu. Šestá sezona sem umístí svatbu (S06E16) a odhalený podvod s těhotenstvím (S06E18).
 6. **Předfinále.** Rozestaví figury. V S03E21 během jednoho dílu odejde Pete, Clark propásne chvíli, kdy chtěl Laně před odletem říct pravdu, a Lionel skončí v poutech.
 7. **Finále.** Několik ohnisek naráz a otevřený konec.
 
-`[I]` Půdorys je výrazný ve třetí, páté a šesté sezóně. Ve čtvrté se průlom i zlom týkají jiných linií než hlavní záhada, a proto působí rozptýleně. V desáté je hrozba přítomná od začátku, ale osobní otázka, zda Clark přijme sám sebe, má silnější stupňování než Darkseid.
+`[I]` Půdorys je výrazný ve třetí, páté a šesté sezoně. Ve čtvrté se průlom i zlom týkají jiných linií než hlavní záhada, a proto působí rozptýleně. V desáté je hrozba přítomná od začátku, ale osobní otázka, zda Clark přijme sám sebe, má silnější stupňování než Darkseid.
 
-### 5.2 Sezóna potřebuje dvě otázky
+### 5.2 Sezona potřebuje dvě otázky
 
-Vnější otázka zní „co se blíží“, vnitřní „čím se kvůli tomu stanu“. Kde obě vedou k témuž rozhodnutí, sezóna drží. `[I]` V páté se blíží Zod, ale celá řada je o tom, zda Clark dokáže přijmout cenu své moci, a finále ho postaví před dýku a přítele (S05E22). V deváté se ptáme, zda lze Zoda zachránit, a Clark vítězí až tím, že se nechá probodnout, aby portál odnesl i Zoda (S09E21). V osmé se obě otázky rozejdou: zápas s bestií Clark vyhraje pohřbením, zatímco nejhorší ránu zasadí člověk Davis (S08E22).
+Vnější otázka zní „co se blíží“, vnitřní „čím se kvůli tomu stanu“. Kde obě vedou k témuž rozhodnutí, sezona drží. `[I]` V páté se blíží Zod, ale celá řada je o tom, zda Clark dokáže přijmout cenu své moci, a finále ho postaví před dýku a přítele (S05E22). V deváté se ptáme, zda lze Zoda zachránit, a Clark vítězí až tím, že se nechá probodnout, aby portál odnesl i Zoda (S09E21). V osmé se obě otázky rozejdou: zápas s bestií Clark vyhraje pohřbením, zatímco nejhorší ránu zasadí člověk Davis (S08E22).
 
-### 5.3 Deset sezón v kostce
+### 5.3 Deset sezon v kostce
 
 Výběr zlomů a formulace otázek jsou `[I]`, události nesou kód epizody.
 
-| Sezóna | Vnější otázka | Vnitřní otázka | Zlom | Závěr finále |
+| Sezona | Vnější otázka | Vnitřní otázka | Zlom | Závěr finále |
 |---|---|---|---|---|
 | 1 | Kdo odhalí Clarkovo tajemství? | Lze žít mezi lidmi a lhát jim? | Clark získá obyčejný život a vrátí ho (S01E12) | Clark vběhne do tornáda za Lanou (S01E21) |
 | 2 | Odkud Clark je? | Musí být tím, k čemu byl poslán? | jméno Krypton a příkaz vládnout (S02E17) | útěk ze Smallville s červeným kryptonitem (S02E23) |
@@ -222,15 +222,15 @@ I S05E22 a S07E20 nechají otevřených osudů několik: v prvním zůstane Lois
 | Ohrožený život | Lionel s pistolí v ústech (S03E16) | nutí čekat na řešení; to přijde hned v S03E17, kdy zazvoní telefon |
 | Divák ví víc | profesor Fine vstřebá stříbrný povrch kamene, nákazu způsobil sám (S05E07) | mění smysl celého dílu |
 | Záměna | „Clarkova“ tvář se zdeformuje, je to Bizarro (S07E09) | znejistí scény zpětně |
-| Příchod | Zod uvnitř vypáleného znaku (S08E22) | ohlásí příští sezónu |
+| Příchod | Zod uvnitř vypáleného znaku (S08E22) | ohlásí příští sezonu |
 | Nový hráč | rudá dáma (S09E16) | přidá další patro konfliktu |
 | Špatná volba | Lana přijme Lexe (S06E10), Lana mu vrátí polibek (S05E18) | napětí bez fyzického nebezpečí |
 | Mlčení | Clark na střeše čeká na odpověď Lois (S09E18) | nechá otázku mezi dvěma lidmi |
-| Hromadná past | hrdinové omráčení u Carterova hrobu (S10E11) | přeruší sezónu ve chvíli, kdy jsou bezmocní všichni |
+| Hromadná past | hrdinové omráčení u Carterova hrobu (S10E11) | přeruší sezonu ve chvíli, kdy jsou bezmocní všichni |
 
 ### 6.3 Splatit, neobejít
 
-Dobré navázání dá odpověď a zároveň novou cenu. `[I]` Clark se z Phantom Zone dostane, ale vypustí s sebou vězně, čímž vznikne náplň šesté sezóny (S06E01). Slabší je konec, který se zruší bez následků. Prsten Legie Clark zničí v S08E15 a v S08E22 dostane jiný. Falešných smrtí je tolik, že divák přestává věřit i pravým: Chloe (S03E22, vrací se v S04E02), Lana (S06E22, žije v S07E01), Lex (S08E14, ožije v S10E22). `[I]`
+Dobré navázání dá odpověď a zároveň novou cenu. `[I]` Clark se z Phantom Zone dostane, ale vypustí s sebou vězně, čímž vznikne náplň šesté sezony (S06E01). Slabší je konec, který se zruší bez následků. Prsten Legie Clark zničí v S08E15 a v S08E22 dostane jiný. Falešných smrtí je tolik, že divák přestává věřit i pravým: Chloe (S03E22, vrací se v S04E02), Lana (S06E22, žije v S07E01), Lex (S08E14, ožije v S10E22). `[I]`
 
 ## 7. Opakované scény a jejich místa
 
@@ -268,7 +268,7 @@ Pravidlo přechodu bývá jednoduché: humor smí být před ranou a po ní, ne 
 
 ### 8.2 Protivník s důvodem
 
-Už první řada přidávala zlým postavám soucit. Úvod S01E08, v němž chce Earl pochovat syna, doplnili tvůrci proto, aby nepůsobil jako šílenec. Tyler Randall (S01E17) měl být uprchlý vězeň a stal se z něj vlídný mladík, který zabíjí z milosrdenství. Podobně Davis vraždí, aby v sobě udržel něco horšího (S08E16). Ztráta tohoto patra je poznat: Darkseid v desáté sezóně mluví o lidech obecně, a proto osobně straší méně než jeho služebníci, kteří znají konkrétní viny (S10E14). `[I]`
+Už první řada přidávala zlým postavám soucit. Úvod S01E08, v němž chce Earl pochovat syna, doplnili tvůrci proto, aby nepůsobil jako šílenec. Tyler Randall (S01E17) měl být uprchlý vězeň a stal se z něj vlídný mladík, který zabíjí z milosrdenství. Podobně Davis vraždí, aby v sobě udržel něco horšího (S08E16). Ztráta tohoto patra je poznat: Darkseid v desáté sezoně mluví o lidech obecně, a proto osobně straší méně než jeho služebníci, kteří znají konkrétní viny (S10E14). `[I]`
 
 ## 9. Dialog
 
@@ -280,9 +280,9 @@ Už první řada přidávala zlým postavám soucit. Úvod S01E08, v němž chce
 4. **Rada jako zrcadlo.** Rodiče mluví o sobě, ale odpovídají na Clarkův problém. Martha v S06E16 vypráví, jak riskovala kvůli vlastní svatbě, a Clark se odhodlá jít za Lanou.
 5. **Přezdívka a slovní přestřelka.** Chloe a Lois brání zranitelnost rychlostí. Lois Clarkovi říká „Smallville“; ve chvíli, kdy pozná jeho sílu, sama usoudí, že by mu tak už asi říkat neměla (S08E15).
 6. **Zopakovaná replika.** Tess s Oliverem si odhalí totožnost tím, že na večírku zopakují vtip o černé na černé (S09E16). Klon Alexander před Tess připomene Lexovu starou větu o legendárním přátelství (S10E06, původně S01E11).
-7. **Příkaz.** Jor-El se neptá a nevysvětluje. Druhá sezóna končí jeho větou „You will obey me, Kal-El.“ (S02E23). Lidští otcové vedou rozhovor, kryptonský vydává rozkaz, dokud v posledním díle neprohlásí, že je na syna hrdý (S10E22).
+7. **Příkaz.** Jor-El se neptá a nevysvětluje. Druhá sezona končí jeho větou „You will obey me, Kal-El.“ (S02E23). Lidští otcové vedou rozhovor, kryptonský vydává rozkaz, dokud v posledním díle neprohlásí, že je na syna hrdý (S10E22).
 
-**Slabina.** Věta „mám tajemství, ale nemůžu ti ho říct“ se vrací příliš často. Přehled třetí sezóny ji jen mezi Clarkem a Lanou nachází v pěti dílech (S03E02, S03E07, S03E10, S03E17, S03E21). Variace začne fungovat, až když se změní rozložení znalostí: v S06E16 už Lana pravdu zná a mlčí ona, protože jí Lionel vyhrožuje.
+**Slabina.** Věta „mám tajemství, ale nemůžu ti ho říct“ se vrací příliš často. Přehled třetí sezony ji jen mezi Clarkem a Lanou nachází v pěti dílech (S03E02, S03E07, S03E10, S03E17, S03E21). Variace začne fungovat, až když se změní rozložení znalostí: v S06E16 už Lana pravdu zná a mlčí ona, protože jí Lionel vyhrožuje.
 
 ## 10. Žánrové epizody
 
@@ -316,6 +316,8 @@ Opakovanou formou je i **Clark bez zábran**. Červený kryptonit umožní vyslo
 
 ## 11. Praktické lekce pro další tvorbu `[I]`
 
+Před psaním nové epizody ověřte čtyři věci: kdo v daném roce [zná Clarkovo tajemství](05_Tajemstvi_kdo_co_vi.md), co Clark už [umí a co ho omezuje](../03_SVET/06_Schopnosti_a_pravidla.md), kam děj spadá na [časové ose](../03_SVET/08_Casova_osa.md) a v jakém stavu je místo, kde se hraje ([karty míst](../03_SVET/00_RYCHLE_KARTY_MIST.md)). Jak kdo mluví a co by neudělal, říkají oddíly „Zásady pro další psaní“ v profilech hlavních postav, přehledně dostupné přes [rychlé karty](../02_POSTAVY/00_RYCHLE_KARTY.md).
+
 ### 11.1 Epizoda
 
 1. **Jedno téma do tří pater.** Dopsat větu „Tenhle díl je o tom, že…“ a ověřit, že platí pro případ, vztah i protipól. Vzor: S01E04.
@@ -326,10 +328,10 @@ Opakovanou formou je i **Clark bez zábran**. Červený kryptonit umožní vyslo
 6. **Clark nemá být vždy ten, kdo vyřeší střet.** Čím starší Clark, tím důležitější je, komu svěří rozhodnutí.
 7. **Dohra má mít vlastní obrat.** Nestačí shrnutí; někdo něco zatají, odejde nebo přijme špatnou nabídku.
 
-### 11.2 Sezóna
+### 11.2 Sezona
 
 1. **Stanovit vnější i vnitřní otázku** a dovést je ke společnému rozhodnutí.
-2. **Hlavní záhadu připomínat nejméně každou třetí epizodu.** Čtvrtá sezóna ukazuje, co udělá dlouhé ticho.
+2. **Hlavní záhadu připomínat nejméně každou třetí epizodu.** Čtvrtá sezona ukazuje, co udělá dlouhé ticho.
 3. **Doprostřed umístit nevratnou věc.** Po S05E12 už nelze psát stejný seriál, a právě to druhou polovinu nese.
 4. **Finálový problém zasít v první třetině** a osobní dluh ještě dřív. Vzorem je dohoda z S03E01, která se vybere v S03E22.
 5. **Při odchodu postavy nahradit její funkci, ne tvář.** Po Jonathanovi potřebuje Clark nový zdroj nesouhlasu, ne náhradního otce.
@@ -361,7 +363,7 @@ Seriál nejlépe funguje, když odpověď na poslední řádek není nové monst
 
 ## Zdroje
 
-- Ověřené soubory epizod a přehledy sezón ve složce `01_CHRONOLOGIE`, zejména [S01E04](../01_CHRONOLOGIE/SEZONA_01/S01E04_X_Ray.md), [S06E10](../01_CHRONOLOGIE/SEZONA_06/S06E10_Hydro.md), [S09E16](../01_CHRONOLOGIE/SEZONA_09/S09E16_Checkmate.md), [S05E12](../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md) a [S08E15](../01_CHRONOLOGIE/SEZONA_08/S08E15_Infamous.md)
+- Ověřené soubory epizod a přehledy sezon ve složce `01_CHRONOLOGIE`, zejména [S01E04](../01_CHRONOLOGIE/SEZONA_01/S01E04_X_Ray.md), [S06E10](../01_CHRONOLOGIE/SEZONA_06/S06E10_Hydro.md), [S09E16](../01_CHRONOLOGIE/SEZONA_09/S09E16_Checkmate.md), [S05E12](../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md) a [S08E15](../01_CHRONOLOGIE/SEZONA_08/S08E15_Infamous.md)
 - [Katalog protivníků po epizodách](../02_POSTAVY/26_Katalog_protivniku_po_epizodach.md) (počty typů a rozhodujících činitelů)
 - Soubory míst ve složce `03_SVET/MISTA`
 - Vlastní součet hlaviček `lokace` a `dulezitost` ze souborů epizod

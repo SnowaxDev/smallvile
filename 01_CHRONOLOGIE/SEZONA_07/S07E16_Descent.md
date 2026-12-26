@@ -24,7 +24,7 @@ dulezitost: 5
 - V Lexově mysli dosud žil „Alexander“, jeho dětská dobrá stránka. Clark si od něj v S07E12 vyžádal slib, že se ještě uvidí a že nepřestane bojovat.
 
 ## Děj
-1. **Vražda.** Lex čeká na otce v jeho kanceláři a ptá se na Poutníka. Lionel tvrdí, že si to Patricia vymyslela. Lex ale už ví, že do Smallville v den meteorického deště nejeli náhodou. Ten den mu navždy změnil život a on chce vědět, kvůli komu. Lionel zkusí únikovou lež: Poutníkem je sám Lex. Lex mu neuvěří, vytáhne pistoli, žádá druhý klíč a prostřelí okno za jeho zády. Pochopil, že klíč otec nesvěří nikomu než sobě. Prohlásí, že sám vyrůstal v jeho stínu a teď otec zemře ve stínu syna a nikdo si jeho jméno nebude pamatovat. Pak ho vystrčí ven.
+1. **Vražda.** Lex čeká na otce v jeho kanceláři a ptá se na Poutníka. Lionel tvrdí, že si to Patricia vymyslela. Lex ale už ví, že do Smallville v den meteorického roje nejeli náhodou. Ten den mu navždy změnil život a on chce vědět, kvůli komu. Lionel zkusí únikovou lež: Poutníkem je sám Lex. Lex mu neuvěří, vytáhne pistoli, žádá druhý klíč a prostřelí okno za jeho zády. Pochopil, že klíč otec nesvěří nikomu než sobě. Prohlásí, že sám vyrůstal v jeho stínu a teď otec zemře ve stínu syna a nikdo si jeho jméno nebude pamatovat. Pak ho vystrčí ven.
 2. **Na ulici.** Clark a Chloe v redakci hledají Brainiaca podle výkyvů energie, když Lois přiběhne se zprávou, že Lionel vyskočil z okna. U těla žádá Maggie Sawyer Lexe o identifikaci. Lexovi se zjeví jeho mladší já a řekne mu, že zabil tátu. Lex zachytí Clarkův obviňující pohled a rychle odejde. Chloe Clarkovi popíše Lionelovo zoufalé chování z toho večera a Clark přizná, že mu Lionel nabízel medailon a on ho odbyl.
 3. **Prázdný medailon.** V sídle Lex vypráví Gině, jak ho otec vzal do leteckého muzea ve Washingtonu. Gina ho ujistí, že Lionel byl krutý a o vraždě se nikdo nedozví. Medailon je ale prázdný. Gina byla viděna v suterénu Daily Planet, kam mohl klíč putovat, a Lex jí to vyčte. Když osamí, chlapec ho znovu obviňuje. Lex křičí, že neměl na vybranou, a hodí po něm do krbu láhev.
 4. **Lionelův odkaz.** Clark v trezoru zavražděného najde schránku s kryptonskými znaky určenou Kal-Elovi pro případ Lionelovy smrti. Rozsvítí se mu pod rukou a promluví Lionelovým hlasem: už ho nemůže chránit, existují dva medailony a způsob, jak Clarka ovládat, a zachránit se musí sám.
@@ -33,7 +33,7 @@ dulezitost: 5
 7. **Mrazicí box.** Na schůzku místo Chloe přijde Gina s pistolí. Odvede Lois a Jimmyho do kuchyní a chce vědět, kam snímek poslali. Lois na ni zaútočí a Gina ji postřelí. Jimmy pod tímto tlakem místo prozradí a Gina oba zamkne do mrazicího boxu.
 8. **Střet v sídle.** Clark Chloe vysvětlí Lionelův vzkaz a dojde mu, že Lex vraždil kvůli klíči. V sídle ho Lex přistihne u prázdného medailonu. Alexander Lexe nabádá, aby se přiznal; Lex ho ignoruje. Říká, že oba otcové, Lionel i Jonathan, viděli dokonalého syna v Clarkovi. Clark ho prý kdysi inspiroval a pak se k němu otočil zády. Clark odpoví, že za to může Lexova touha po moci. Podle Lexe ji převzít musel, když se ve Smallville dějí věci spojené s mimozemskými symboly. Ptá se, proč by se Lionel obracel k prostému farmáři, a Clarka viní z Jonathanovy smrti. Clark mu oznámí, že má důkaz.
 9. **Zničený důkaz.** Chloe na zvětšeném snímku rozezná Lexe. Gina ji zezadu omráčí a snímek smaže virem. Ukrytá pak vyslechne, že kdo má oba klíče, může ovládat Clarka, a uvidí ho odběhnout nadlidskou rychlostí.
-10. **Záchrana.** Jimmy udržuje postřelenou Lois při vědomí, nakonec však omdlí sám. Clark je najde sluchem, zahřeje tepelným pohledem a zmizí, než se Jimmy probere.
+10. **Záchrana.** Jimmy udržuje postřelenou Lois při vědomí, nakonec však omdlí sám. Clark je najde sluchem, zahřeje tepelným zrakem a zmizí, než se Jimmy probere.
 11. **Smrt Giny.** Gina nechává Lexovi vzkaz, že ví, kdo je Poutník. Dřív než to dořekne, otráví ji neznámý muž, posadí ji do auta a nastartuje motor.
 12. **Smrt Alexandra.** Lex chystá let do Curychu hned po pohřbu. Chlapec mu říká, že dobro v něm stále je a že tam nemá jezdit. Lex odpoví, že mu nic jiného nezbylo. Obviní ho, že ho oslabuje, vleče ho ke krbu a hodí do ohně.
 13. **Clarkovi otcové.** Clark si na půdě připomíná Jor-Ela, Jonathana a Lionela: všichni tři podle něj zemřeli kvůli němu. Ptá se, jak může syn zabít otce. Chloe to vysvětluje naprostou absencí lásky a naléhá, aby Lexovi klíče vzal. Clark slíbí, že už nikoho dalšího zabít nenechá.
@@ -60,7 +60,7 @@ Díl má dva vrcholy. Prvním je pád Lionela hned v úvodu. Druhým spálení A
 ## Mytologie, schopnosti, předměty
 - **Druhý klíč:** cesta Robert Queen – Lionel – Chloe – Lex. Lex má nyní oba.
 - **Lionelova schránka:** kryptonský záznam reagující na Clarkův dotek.
-- **Clark:** superrychlost, supersluch, tepelný pohled.
+- **Clark:** superrychlost, supersluch, tepelný zrak.
 - **Skutečný důvod cesty z roku 1989:** koupě továrny Ross Creamed Corn, kterou Lionel vysvětloval svou přítomnost ve Smallville (S01E01), byla jen zástěrka. Přijel přivítat Poutníka.
 - **V trezoru** leží také náhrdelník pro Marthu z S06E04 a výtisk Nietzscheho Beyond Good and Evil.
 

@@ -19,7 +19,7 @@ Dokument sleduje příbuzné a partnerky, kteří stojí ve stínu [Lexe](02_Lex
 | Victoria Hardwick | milenka a spojenkyně | Kelly Brook | S01E09–S01E12 | z děje zmizí |
 | Desirée Atkins | první manželka | Krista Allen | S02E02 | ve vazbě |
 | Helen Bryce | druhá manželka | Emmanuelle Vaugier | S02E09, S02E11, S02E16, S02E18, S02E19, S02E22, S02E23, S03E01, S03E02 | seskočila s padákem, osud neznámý |
-| Lana Lang | třetí manželka | Kristin Kreuk | [samostatný soubor](03_Lana_Lang.md) | naživu |
+| Lana Lang | třetí manželka | Kristin Kreuk | [samostatná kapitola](03_Lana_Lang.md) | naživu |
 | Alexander / Conner Kent | klon s Lexovou a Clarkovou DNA | Jakob Davies, Connor Stanhope, Lucas Grabeel | S10E01, S10E05, S10E06, S10E13, S10E16 | žije u Marthy ve Washingtonu (S10E17) |
 | Clark Luthor | adoptivní bratr z Earth-2 | Tom Welling | S10E10, S10E17 | vrácen na Earth-2 k Jor-Elovi (S10E17) |
 | Regan Matthews | podřízený, ne příbuzný | Ari Cohen | S07E17–S08E22 | naživu (S08E22) |
@@ -219,9 +219,9 @@ V desáté řadě dostane setkání nový význam. Tess najde rodný list, na n�
 
 ## Lutessa Lena: Tess Mercer jako Luthorová
 
-Celý životopis má [samostatný soubor](10_Tess_Mercer.md), tady jde jen o její místo v rodině.
+Celý životopis má [samostatnou kapitolu](10_Tess_Mercer.md), tady jde jen o její místo v rodině.
 
-**Portrét v kostce.** Štíhlá, sportovní žena po dvacítce, světlá pleť, zelené oči, dlouhé zrzavé kudrny po matce. Obléká se do černé a fialové a nosí šedý kabát na knoflíky; tmavé barvy sdílí s Lexem. Tři rysy má vyloženě rodové `[I]`. Lže s dobrým úmyslem, když tají Alexandera (S10E10). Lásku zajišťuje zámkem (S10E06). A oddanost umí během vteřiny proměnit ve válku: Lexovi v jednom proslovu uzavře účty a řekne mu, že ho milovala (S08E12). Mluví úsečně a ironicky. Lois jí říká pitbul v Pradě (S08E02). Chce vykoupení a slabinu má v zachráncích, kteří ji využijí. `[I]` V rodině je její funkcí být výjimkou, která potvrdí pravidlo: narodila se jako Luthor a zemřela jako někdo jiný. Podrobný portrét je v [jejím souboru](10_Tess_Mercer.md).
+**Portrét v kostce.** Štíhlá, sportovní žena po dvacítce, světlá pleť, zelené oči, dlouhé zrzavé kudrny po matce. Obléká se do černé a fialové a nosí šedý kabát na knoflíky; tmavé barvy sdílí s Lexem. Tři rysy má vyloženě rodové `[I]`. Lže s dobrým úmyslem, když tají Alexandera (S10E10). Lásku zajišťuje zámkem (S10E06). A oddanost umí během vteřiny proměnit ve válku: Lexovi v jednom proslovu uzavře účty a řekne mu, že ho milovala (S08E12). Mluví úsečně a ironicky. Lois jí říká pitbul v Pradě (S08E02). Chce vykoupení a slabinu má v zachráncích, kteří ji využijí. `[I]` V rodině je její funkcí být výjimkou, která potvrdí pravidlo: narodila se jako Luthor a zemřela jako někdo jiný. Podrobný portrét je v [její kapitole](10_Tess_Mercer.md).
 
 **Původ.** Lionel odvedl dceru do sirotčince St. Louise's v Metropolis, který vede Granny Goodness. Ta tvrdí, že dívku vychovávala prvních pět let, než ji vlivní rodiče dali do jiné rodiny; bránit se nemohla, protože by jí ústav zavřeli (S10E08). Podle fan-wiki dívce vymazala vzpomínky a nové jméno jí dali manželé Mercerovi z Louisiany. `[R]` Wikipedie naopak píše, že ji v pěti letech teprve zanechali v ústavu.
 
@@ -367,11 +367,11 @@ Podle Wikipedie měla původně zemřít v den svatby. Herečka však tvůrce p�
 
 ## Lana Lang jako paní Luthorová
 
-Třetí Lexova manželka má [vlastní soubor](03_Lana_Lang.md), do řady ale patří. Victoria a Desirée vstoupily do [sídla](../03_SVET/MISTA/02_Luthor_Mansion.md) s plánem. U Lany měl plán Lex: její těhotenství zfalšoval hormony (S06E18) a lékaře, který ho vydíral, ubil v den svatby. Lana chtěla od oltáře odejít, provdala se jen proto, že jí Lionel pohrozil Clarkovou smrtí (S06E16). Potom se od Luthorů učí `[I]`: předstírá vlastní smrt (S06E22, S07E03), sleduje Lexe kamerami za deset milionů, které mu podle něj ukradla (S07E04), a nechá věznit Lionela (S07E05). Její funkce v rodině je `[I]` opačná než u Desirée nebo Helen: nepřichází jako predátor, ale odchází skoro jako Luthor.
+Třetí Lexova manželka má [vlastní kapitolu](03_Lana_Lang.md), do řady ale patří. Victoria a Desirée vstoupily do [sídla](../03_SVET/MISTA/02_Luthor_Mansion.md) s plánem. U Lany měl plán Lex: její těhotenství zfalšoval hormony (S06E18) a lékaře, který ho vydíral, ubil v den svatby. Lana chtěla od oltáře odejít, provdala se jen proto, že jí Lionel pohrozil Clarkovou smrtí (S06E16). Potom se od Luthorů učí `[I]`: předstírá vlastní smrt (S06E22, S07E03), sleduje Lexe kamerami za deset milionů, které mu podle něj ukradla (S07E04), a nechá věznit Lionela (S07E05). Její funkce v rodině je `[I]` opačná než u Desirée nebo Helen: nepřichází jako predátor, ale odchází skoro jako Luthor.
 
 ## Rodina z klonu a ze zrcadla
 
-Obě postavy popisuje [soubor o dvojnících](20_Dvojnici_a_klony.md), zde jen jejich místo mezi Luthory.
+Obě postavy popisuje [kapitola o dvojnících](20_Dvojnici_a_klony.md), zde jen jejich místo mezi Luthory.
 
 ### Alexander, později Conner Kent
 **Herci:** Jakob Davies, Connor Stanhope, Lucas Grabeel. **Výskyt:** S10E01, S10E05, S10E06, S10E13, S10E16.

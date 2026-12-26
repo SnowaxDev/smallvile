@@ -30,7 +30,7 @@ dulezitost: 5
 5. **Loď je pryč.** U hráze je policejní páska, dva mrtví strážci parku a po lodi ani stopy. Clark podezírá neznámou dívku. Chloe mu poví o hlášeních, že nějaká žena děsí děti ve školkách. Předtím Chloe odbyla Lexe, který se jí ptal na Lanu.
 6. **„Já jsem Kal-El.“** Dívka ve školce zvedá děti a ptá se jich na jména. Clark ji odtáhne na prázdnou silnici a obviní ji z vražd. Ona je popírá a chce odletět, on ji strhne k zemi. Na jejím náramku pozná znak rodu El. Když řekne, že hledá chlapečka Kal-Ela, Clark jí oznámí, že je to on.
 7. **Nový šéfredaktor.** Lois přinese do Daily Planet článek o lodi. Chloe ho nechce pustit dál, chrání Clarkovo tajemství i sestřenčinu pověst. Čerstvý šéfredaktor Grant Gabriel, který přišel ze Star City Post, se ale chytí právě Lois. Chloe odbude.
-8. **Konec Kryptonu.** Na farmě Kara vysvětluje, že její loď odstartovala hned za Clarkovou. Podle Clarka spadla při meteorickém dešti roku 1989 do nádrže a Kara osmnáct let přečkala v umělém spánku. Jejich otcové Jor-El a Zor-El jsou bratři. Clark jí musí říct, že zelené kameny jsou zbytky jejich zničené planety. Kara se zhroutí, ale na loď nezapomene. Kdo se do ní dostane násilím, spustí autodestrukci silou podobnou jaderné bombě a zastavit ji umí jen Kara.
+8. **Konec Kryptonu.** Na farmě Kara vysvětluje, že její loď odstartovala hned za Clarkovou. Podle Clarka spadla při meteorickém roji roku 1989 do nádrže a Kara osmnáct let přečkala v umělém spánku. Jejich otcové Jor-El a Zor-El jsou bratři. Clark jí musí říct, že zelené kameny jsou zbytky jejich zničené planety. Kara se zhroutí, ale na loď nezapomene. Kdo se do ní dostane násilím, spustí autodestrukci silou podobnou jaderné bombě a zastavit ji umí jen Kara.
 9. **Loď se brání.** Ve vládní laboratoři nechá velitel techniky loď otevřít. Pokus se zvrtne a on nařídí evakuaci.
 10. **Grant pokouší Lois.** Lois mu řekne, že článek má napsat talentovanější Chloe. Grant odvětí, že Chloe ztratila jiskru. Lois práci odmítne, přesto mu ukáže satelitní snímky konvoje, který vezl něco od přehrady do Granville. Grant ji nechá vybrat: velká reportérka, nebo ta, která bude litovat.
 11. **Stopa do Šanghaje.** Lexovi lidé najdou Lanu podle hlasu v telefonním provozu. Lex si nechá připravit letadlo.
@@ -64,7 +64,7 @@ Děj propojuje Smallville, vládní pracoviště v Granville, Šanghaj a Washing
 - **Loď** se při násilném otevření sama ničí a oslabuje ji kryptonit.
 - **Modrý krystal:** odolný, rozbít ho dokáže jen Kryptoňan. Obsah zatím neznáme.
 - **Náramek** se znakem rodu El.
-- **Doomsday:** Kara zmíní zvěsti o „Doomsday scénáři“. Tvora toho jména Clark potká až v osmé sezóně (S08E22).
+- **Doomsday:** Kara zmíní zvěsti o „Doomsday scénáři“. Tvora toho jména Clark potká až v osmé sezoně (S08E22).
 - **Klon 503:** neoživená kopie Lany z Project Ares.
 
 ## Důsledky a návaznosti

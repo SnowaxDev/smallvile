@@ -25,7 +25,7 @@ dulezitost: 5
 
 ## Děj
 1. **Uzavření továrny.** Lex čeká na heliportu na otce, který mu účel návštěvy neprozradil, a svolal pro něj všechny zaměstnance. Lionel mu slíbil povzbudivý projev, místo toho oznámí zavření závodu a svede je na chyby ve vedení. Lex pochopí, že ho otec veřejně obětoval, aby ho dostal ze Smallville zpět do Metropolis.
-2. **Zpráva se šíří.** Clark řeší s Petem motýlka a šerpu ke smokingu a chce si od Lexe půjčit limuzínu. Chloe přinese novinu o továrně. Doma už ji Kentovi znají z mimořádného vydání Smallville Ledgeru, prvního od meteorického deště v roce 1989, a přou se o to, kdo za zavření může.
+2. **Zpráva se šíří.** Clark řeší s Petem motýlka a šerpu ke smokingu a chce si od Lexe půjčit limuzínu. Chloe přinese novinu o továrně. Doma už ji Kentovi znají z mimořádného vydání Smallville Ledgeru, prvního od meteorického roje v roce 1989, a přou se o to, kdo za zavření může.
 3. **Whitneyho rozhodnutí.** Whitney připraví pro Lanu piknik a oznámí jí, že narukoval k námořní pěchotě. Ve Smallville mu prý bude chybět jen ona. Zeptá se, zda na něj počká. Lana neumí odpovědět.
 4. **Kotouč na stole.** Clark v Lexově pracovně zahlédne chybějící díl své lodi. Lex je pohlcený tím, že na něj Lionel hodil vinu, a tak Clark odejde bez prosby o limuzínu. Lex předmět uloží do krabičky.
 5. **Hrozící odchody.** Chloe Clarkovi řekne, že její otec uvažuje o návratu do Metropolis. Oba to trápí. V Talonu se Clark od Lany dozví o Whitneyho odchodu. Oba přemýšlejí, jaké to bude, až jim z života zmizí Chloe i Whitney.
@@ -39,7 +39,7 @@ dulezitost: 5
 13. **Tanec v prázdné tělocvičně.** Whitney s Lanou zajdou před začátkem mezi hotové dekorace. Whitney pustí hudbu a chce mluvit o jejich vztahu. Lana ne, a tak spolu jen tančí.
 14. **Rozloučení.** Chloe vyzvedne Clarka a vymění si květiny. Vítr sílí. U školy potkají Lanu s Whitneym, kteří míří na autobus. Whitney se Clarkovi omluví za to, že ho uvázal v kukuřičném poli (S01E01), a požádá ho, aby na Lanu dohlédl. Na nádraží mu Lana dá pro štěstí svůj náhrdelník s meteoritem. On slíbí, že ho tentokrát neztratí a že ji bude milovat, až se znovu uvidí.
 15. **Sklep.** Nixon vnikne do sklepa Kentových. Klíč mu vyklouzne z ruky, přeletí k lodi a sám do ní zapadne. Jonathan a Martha se přijdou schovat před bouří a najdou ho tam. Jonathan se na něj chystá vrhnout, Martha ho zadržuje, vtom se loď vznese a rozzáří. Nixon využije zmatku a uteče do vichřice. Jonathan běží za ním.
-16. **Ples.** Remy Zero hrají „Save Me". Při pomalé písni, kterou Clark pro Chloe objednal, spolu tančí. Chloe žasne, že tentokrát opravdu přišel, protože ho od každé schůzky odvolala něčí záchrana. Málem se políbí, přeruší je však zástupce ředitele: jižně od města se objevily tři trychtýře a nikdo nesmí ven. Clark ví, že tam leží autobusové nádraží. Požádá Chloe, aby Laně zavolala, a jakmile se otočí, zmizí.
+16. **Ples.** Remy Zero hrají „Save Me“. Při pomalé písni, kterou Clark pro Chloe objednal, spolu tančí. Chloe žasne, že tentokrát opravdu přišel, protože ho od každé schůzky odvolala něčí záchrana. Málem se políbí, přeruší je však zástupce ředitele: jižně od města se objevily tři trychtýře a nikdo nesmí ven. Clark ví, že tam leží autobusové nádraží. Požádá Chloe, aby Laně zavolala, a jakmile se otočí, zmizí.
 17. **Zúčtování v sídle, Lana v bouři.** Viz Vyvrcholení.
 
 ## Vyvrcholení
@@ -47,7 +47,7 @@ Dvě krize běží souběžně a obě zůstanou otevřené.
 
 **Lex a Lionel.** Lex zjistí, že klíč chybí, a správně podezírá Nixona. Lionel dorazí s tím, že odhalil zdroj peněz na odkup: akcie po Lexově matce. Přesvědčuje syna, že prohraje. Lex se chce od otce osvobodit za každou cenu a Lionel přísahá, že zničí jeho i každého, kdo se k němu přidá. Bouře vyrazí okno a oba smete. Na Lexe spadne knihovna a poraní ho u oka, Lionela přimáčkne k zemi sloup. Lex se vyprostí. Otec ho volá na pomoc a Lex stojí. Zřetelně zvažuje, že ho nechá zemřít, a vzápětí se za své váhání jako by zastyděl. Díl neukáže, jak se rozhodne.
 
-**Lana a Clark.** Laně při návratu z nádraží narazí do čelního skla velký kus trosek a její auto skončí v příkopu. Tři tornáda se před ní spojí v jedno obří. Schová se do kabiny a marně zkouší telefon. Ještě zahlédne přibíhat Clarka, vtom vír auto zvedne. Clark vběhne přímo do něj a zmizí. Následuje titulek „To be continued".
+**Lana a Clark.** Laně při návratu z nádraží narazí do čelního skla velký kus trosek a její auto skončí v příkopu. Tři tornáda se před ní spojí v jedno obří. Schová se do kabiny a marně zkouší telefon. Ještě zahlédne přibíhat Clarka, vtom vír auto zvedne. Clark vběhne přímo do něj a zmizí. Následuje titulek „To be continued“.
 
 ## Vedlejší linie
 - **Továrna:** Lexův odkup je první otevřená vzpoura proti otci vedená ve jménu města, ale zároveň boj o vlastní svobodu.
@@ -64,14 +64,14 @@ Dvě krize běží souběžně a obě zůstanou otevřené.
 - **Jonathan** je pro ochranu Clarkova tajemství připraven k násilí.
 
 ## Prostředí
-Vyzdobená tělocvična, Lexovo sídlo a bouřkový sklep jsou tři úkryty, jejichž bezpečí bouře naráz zpochybní. `[I]` Tornádo opakuje katastrofu z roku 1989, kdy s meteority přiletěl Clark. Továrna se podle wiki objevuje v seriálu naposledy.
+Vyzdobená tělocvična, Lexovo sídlo a bouřkový sklep jsou tři úkryty, jejichž bezpečí bouře naráz zpochybní. `[I]` Tornádo opakuje katastrofu z roku 1989, kdy s meteority přiletěl Clark. Wiki tu továrnu hlásí naposledy, v soupisech míst S03E18 a S07E04 ji však uvádí znovu `[R]`.
 
 ## Mytologie, schopnosti, předměty
 - **Klíč** se k lodi připojí sám a uvede ji do pohybu.
 - **Loď** se poprvé v ději aktivuje, vznáší se a září. `[I]`
 - **Lanin náhrdelník** s meteoritem odjíždí s Whitneym.
 - **Clark** použije sílu, superrychlost a nezranitelnost. Přežije výbuch téměř bez pocitu žáru.
-- **Název:** „tempest" je prudká bouře, zde doslovná i citová a rodinná.
+- **Název:** „tempest“ je prudká bouře, zde doslovná i citová a rodinná.
 
 ## Důsledky a návaznosti
 - Přímé pokračování je S02E01: Clark ochrání Lanu uvnitř víru, Lex otce po váhání vyprostí a Jonathan s Nixonem uvíznou v kryptě. Nixon se pokusí Jonathana zabít a Lex ho zastřelí.
@@ -84,10 +84,10 @@ Vyzdobená tělocvična, Lexovo sídlo a bouřkový sklep jsou tři úkryty, jej
 - V S08E10 Clark Chloe ukáže květinu do klopy, kterou mu dala tento večer.
 
 ## Problémy a nelogičnosti
-- `[R]` Výklad zavření závodu: podle Wikipedie Lionel viní Lexe z nedostatečného zisku. Wiki uvádí jen „management problems" a za skutečný důvod pokládá snahu dostat syna do Metropolis.
+- `[R]` Výklad zavření závodu: podle Wikipedie Lionel viní Lexe z nedostatečného zisku. Wiki uvádí jen „management problems“ a za skutečný důvod pokládá snahu dostat syna do Metropolis.
 - V S08E10 Clark spojuje květinu s plesem Homecoming, ve skutečnosti pochází z jarního plesu.
 - Podle poznámek na wiki je Chloe a Laně patnáct, přesto řídí bez dospělého doprovodu.
-- Titulek Ledgeru obsahuje chybu „Sited" místo „cited".
+- Titulek Ledgeru obsahuje chybu „Sited“ místo „cited“.
 - `[I]` Kentovi vědí, že je Nixon sleduje, a přesto o úkrytu lodi mluví doma nahlas. Odposlech je nenapadne.
 - V S02E16 Martha zpětně tvrdí, že jí za tornáda projela energie z lodi. Článek k tomuto dílu žádný takový zásah nepopisuje, loď se podle něj jen vznášela a zářila.
 - **Zákulisí:** wiki s odkazem na podcasty uvádí zamýšlený jiný závěr, v němž by Clark v bouři volil mezi Lanou a Whitneym a Pete by zahlédl jeho superrychlost.

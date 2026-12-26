@@ -1,6 +1,6 @@
 # Časová osa světa Smallville
 
-Hlavní chronologie seriálu od legend Kawatchů po epilog v roce 2018. Řadí události podle toho, kdy se staly ve světě postav, ne podle toho, kdy se o nich divák dozvěděl. Minulost a budoucnost Kryptonu, Phantom Zone a Earth-2 podrobněji vysvětluje soubor [Krypton a další světy](03_Krypton_a_dalsi_svety.md), místa v městečku soubor [Smallville: město a jeho místa](01_Smallville_mesto.md).
+Hlavní chronologie seriálu od legend Kawatchů po epilog v roce 2018. Řadí události podle toho, kdy se staly ve světě postav, ne podle toho, kdy se o nich divák dozvěděl. Minulost a budoucnost Kryptonu, Phantom Zone a Earth-2 podrobněji vysvětluje kapitola [Krypton a další světy](03_Krypton_a_dalsi_svety.md), místa v městečku kapitola [Smallville: město a jeho místa](01_Smallville_mesto.md).
 
 Značky: bez značky = doloženo, `[N]` = neověřeno, `[R]` = zdroje si odporují, `[I]` = interpretace.
 
@@ -13,10 +13,10 @@ Seriál se zpravidla tváří, že se odehrává v době premiéry. Data však n
 | Zápis | Co znamená |
 |---|---|
 | **tučné datum** | den nebo rok uvádí epizoda (nápis, noviny, dialog, dokument) nebo ho z ní přímo čtou poznámky k epizodě |
-| běžné datum | odvozeno z jiné události, například ze svátku, školního roku nebo údaje „před třemi týdny" |
-| „podle wiki" | datum zná jen fanouškovská encyklopedie, epizoda ho neříká |
+| běžné datum | odvozeno z jiné události, například ze svátku, školního roku nebo údaje „před třemi týdny“ |
+| „podle wiki“ | datum zná jen fanouškovská encyklopedie, epizoda ho neříká |
 
-Měsíce u jednotlivých sezón, které nejsou tučné, berte jako odhad. Fanouškovská časová osa je často odvozuje právě z vysílání `[I]`.
+Měsíce u jednotlivých sezon, které nejsou tučné, berte jako odhad. Fanouškovská časová osa je často odvozuje právě z vysílání `[I]`.
 
 ### Pevné body
 
@@ -43,7 +43,7 @@ Některé shody jsou zjevně záměrné. Budoucnost v S10E04 leží na den přes
 | Kdy | Událost | Kód |
 |---|---|---|
 | neurčeno | Tři kryptonské kameny s věděním, později zvané Kameny moci, leží na Zemi ukryté ve starých předmětech. Kdy se sem dostaly, epizody spolehlivě neřeknou; viz rozpor *Kameny a koule* níže. `[R]` | S04E05, S04E15, S04E22 |
-| před 400 až 500 lety `[R]` | Z nebe přichází „muž z hvězd", zamiluje se do ženy, od níž kmen Kawatche odvozuje svůj původ, a slíbí návrat. Vzniká legenda o Namanovi a malby v jeskyních. Poznámky k epizodě mluví o čtyřech stech letech ústního podání, encyklopedická hesla o pěti stech a její časová osa o roku 1502. | S02E10 |
+| před 400 až 500 lety `[R]` | Z nebe přichází „muž z hvězd“, zamiluje se do ženy, od níž kmen Kawatche odvozuje svůj původ, a slíbí návrat. Vzniká legenda o Namanovi a malby v jeskyních. Poznámky k epizodě mluví o čtyřech stech letech ústního podání, encyklopedická hesla o pěti stech a její časová osa o roku 1502. | S02E10 |
 | **1604** | Ve Francii upálí hraběnku Isobel Thoreaux, Madelyn Hibbins a Briannu Withridge za čarodějnictví. Isobel předtím kouzlem zajistí svůj návrat a její znamení se po čtyřech stech letech objeví na zádech Lany Lang. | S04E08, S04E01 |
 | nejméně **1675** | Nejstarší doklad o nesmrtelném lékaři Curtisu Knoxovi. Po staletí vídá své lásky stárnout a umírat; v roce 2007 proto vraždí lidi nakažené meteority a z jejich orgánů chce udělat nesmrtelnou i současnou ženu. | S07E04 |
 | 1831 `[R]` | Ezra Small zakládá Smallville. Heslo o městě uvádí rok 1831, fanouškovská časová osa dobu kolem roku 1840. V roce 2007 se přitom slaví *stý* ročník Harvest Festivalu; ten může být mladší než samo město `[I]`. | S02E07, S07E03 |
@@ -52,7 +52,7 @@ Některé shody jsou zjevně záměrné. Budoucnost v S10E04 leží na den přes
 | asi před sto lety | Kryptonský vědec Dax-Ur, tvůrce Brainiaca, odchází na Zemi a žije tu jako člověk. Z pohledu roku 2008 jde o začátek 20. století. | S07E10 |
 | 20. léta | Chrissy Parker už střídá střední školy a krade spolužákům mládí. Její schopnost je tedy o desítky let starší než meteority. | S02E06 |
 | **1938** | Od tohoto roku sahají znalosti místního pamětníka Harryho o rodině Langových; bere se to jako rok jejich příchodu do Smallville `[I]`. | S01E06 |
-| kolem **1945** `[R]` | Mladý klavírista Harry Volk zavraždí syna svého učitele. Epizoda říká zároveň „před šedesáti lety", což by z roku 2001 vedlo k roku 1941, a zároveň rok 1945. | S01E06 |
+| kolem **1945** `[R]` | Mladý klavírista Harry Volk zavraždí syna svého učitele. Epizoda říká zároveň „před šedesáti lety“, což by z roku 2001 vedlo k roku 1941, a zároveň rok 1945. | S01E06 |
 
 ### Jor-El ve Smallville a rodiče hlavních hrdinů
 
@@ -63,7 +63,7 @@ Některé shody jsou zjevně záměrné. Budoucnost v S10E04 leží na den přes
 | 60. léta | Lionel Luthor nechá Morgana Edge zapálit činžák, v němž zahynou jeho rodiče, a z pojistky financuje vlastní vzestup. Wiki klade vraždu do roku 1963. | S03E08, S03E18 |
 | **1972** | Marianne Lewis se zaplete do bombového útoku radikální skupiny, zemře při něm strážný a ona si změní jméno na Taylor. | S03E18 |
 | **1977** | Laura Lang, Lanina matka, pronese při vyřazení řeč, kterou školní noviny pro její kontroverznost neotisknou. | S01E04 |
-| 70. léta | Působí Justice Society of America. Tajná vládní složka ji chce zapřáhnout, a když odmítne, zničí její členy vykonstruovanými obviněními. Desetiletí uvádí wiki, epizoda říká jen „před desítkami let". | S09E11 |
+| 70. léta | Působí Justice Society of America. Tajná vládní složka ji chce zapřáhnout, a když odmítne, zničí její členy vykonstruovanými obviněními. Desetiletí uvádí wiki, epizoda říká jen „před desítkami let“. | S09E11 |
 | 1980 | Podle wiki dokončí Jonathan školu a 22. prosince zemře jeho otec Hiram, s nímž se nestihl usmířit. Epizoda ukazuje jen hrob a Jonathanovu lítost. | S03E17 |
 
 ### Kdy se narodily hlavní postavy
@@ -92,9 +92,9 @@ Seriál data narození spíš naznačuje. Následující tabulka je kombinací e
 | týž den, z budoucnosti | Brainiac z roku 2008 se pokusí kojence zabít. Kara ho probodne a dospělý Clark uloží sám sebe do lodi. S Clarkem se však do přítomnosti vrací Brainiac v Kařině podobě; skutečná Kara skončí ve Phantom Zone. | S07E18, S07E20 |
 | 80. léta | Virgil Swann, Lionel Luthor, Queenovi a Teagueovi se v tajné společnosti Veritas připravují na příchod Poutníka. Scházejí se každé léto. Vznik společnosti klade wiki k roku 1987. | S07E14, S07E15 |
 
-`[R]` **Zánik Kryptonu: 1986, nebo 1989.** Vzpomínka v S07E06 je zařazena do roku 1986. V S07E17 a S07E18 však Clark s Chloe mluví o „Kryptonu 1989". Nejjednodušší smír nabízí Kara: cesta na Zemi trvá tři roky (S07E06). Planeta tedy vybuchla v roce 1986 a lodě i poslední vysílání dorazily o tři roky později. Dialogy pak zaměňují rok příjmu za rok odeslání `[I]`.
+`[R]` **Zánik Kryptonu: 1986, nebo 1989.** Vzpomínka v S07E06 je zařazena do roku 1986. V S07E17 a S07E18 však Clark s Chloe mluví o „Kryptonu 1989“. Nejjednodušší smír nabízí Kara: cesta na Zemi trvá tři roky (S07E06). Planeta tedy vybuchla v roce 1986 a lodě i poslední vysílání dorazily o tři roky později. Dialogy pak zaměňují rok příjmu za rok odeslání `[I]`.
 
-`[R]` **Kameny a koule.** V S09E07 je Jor-El drží u sebe na Kryptonu kolem roku 1966, zatímco čtvrtá sezóna je na Zemi hledá jako staleté relikvie (S04E08). Encyklopedické heslo o kamenech to vysvětluje tak, že je Jor-El poslal portálem do minulosti Země. Poznámky k S09E07 ale označují dobu a způsob příchodu za nejasné, takže jde o výklad wiki.
+`[R]` **Kameny a koule.** V S09E07 je Jor-El drží u sebe na Kryptonu kolem roku 1966, zatímco čtvrtá sezona je na Zemi hledá jako staleté relikvie (S04E08). Encyklopedické heslo o kamenech to vysvětluje tak, že je Jor-El poslal portálem do minulosti Země. Poznámky k S09E07 ale označují dobu a způsob příchodu za nejasné, takže jde o výklad wiki.
 
 ## 1989: den, od kterého se počítá všechno ostatní
 
@@ -111,7 +111,7 @@ Seriál data narození spíš naznačuje. Následující tabulka je kombinací e
 | **1989** | Virgil Swann zachytí poslední vysílání z Kryptonu. | S07E17, S02E17 |
 | po třetích narozeninách | Tina Greer se po roji nečekaně uzdraví z nemoci kostí a získá schopnost měnit podobu. | S01E04 |
 
-`[R]` **Který říjnový den.** Pilot říká jen „říjen 1989". Webový doplněk Chloe Chronicles uvádí 16. říjen, tedy den premiéry pilotu, a stejné datum předpokládá i poznámka wiki o Davisových narozeninách. Teprve S07E13 stanoví 7. říjen, a protože jde o údaj přímo ze seriálu, má přednost. Drobný háček zůstává: výročí v roce 2001 vychází v kalendáři na neděli, ale školní ples se v pilotu koná v sobotu (S01E01).
+`[R]` **Který říjnový den.** Pilot říká jen „říjen 1989“. Webový doplněk Chloe Chronicles uvádí 16. říjen, tedy den premiéry pilotu, a stejné datum předpokládá i poznámka wiki o Davisových narozeninách. Teprve S07E13 stanoví 7. říjen, a protože jde o údaj přímo ze seriálu, má přednost. Drobný háček zůstává: výročí v roce 2001 vychází v kalendáři na neděli, ale školní ples se v pilotu koná v sobotu (S01E01).
 
 ## 1990–2001: dětství ve stínu meteoritů
 
@@ -120,14 +120,14 @@ Seriál data narození spíš naznačuje. Následující tabulka je kombinací e
 | kolem 1991 a **1992** `[R]` | Lex slaví dvanácté narozeniny, na které nikdo nepřijde. Narodí se mu bratr Julian. Lillian dítě udusí, Lex vezme vinu na sebe a pravdu vytěsní. Rok není jistý: hesla wiki uvádějí 1991 i 1992. | S03E19 |
 | **1993** | Umírá Lillian Luthor. Rok plyne z toho, že Lex si na jaře 2002 připomíná deváté výročí. | S01E19 |
 | **29. března 1995** | Moira Sullivan se rozloučí s osmiletou Chloe a nechá se odvézt muži v oblecích. Bojí se, že by svou schopností dceru dál ovládala. `[R]` V S02E07 přitom Chloe říká, že matka odešla, když jí bylo pět, a v S05E14 mluví o dvanácti letech. | [S06E18](../01_CHRONOLOGIE/SEZONA_06/S06E18_Progeny.md), S02E07, S05E14 |
-| kolem 1996 `[R]` | Emily Dinsmore utone a nahradí ji klon z Lionelova projektu. Epizoda z jara 2003 mluví o „šesti letech", což ukazuje spíš na rok 1997. | S02E21 |
+| kolem 1996 `[R]` | Emily Dinsmore utone a nahradí ji klon z Lionelova projektu. Epizoda z jara 2003 mluví o „šesti letech“, což ukazuje spíš na rok 1997. | S02E21 |
 | **1996** | Oliver šikanuje Lexe a Duncana Allenmeyera. Lex Duncana zbije, chlapec vběhne pod auto a všichni ho mají za mrtvého. Lionel ho tajně udržuje naživu. | [S06E05](../01_CHRONOLOGIE/SEZONA_06/S06E05_Reunion.md) |
 | asi 1999 | Střelba v Club Zero. Lex kryje Amandu Rothman a detektiv Phelan zahladí stopy. | S01E14, S01E09 |
 | neurčeno, po škole | Oliver ztroskotá na ostrově, naučí se střílet z luku a pozná Tess. | S08E03 |
-| osmá třída, podle wiki 2000 | Chloe se stěhuje z Metropolis do Smallville a při prohlídce farmy Clarka znenadání políbí. Clark o tom vypráví už v první sezóně, obrazem se scéna vrátí při Brainiacově útoku na Chloinu paměť. | S01E20, S08E09 |
-| jaro 2001 | V utajeném patře Level Three vybuchne pokusné hnojivo a Earl Jenkins má v těle úlomky meteoritu. Epizoda říká „před šesti měsíci". | S01E08 |
+| osmá třída, podle wiki 2000 | Chloe se stěhuje z Metropolis do Smallville a při prohlídce farmy Clarka znenadání políbí. Clark o tom vypráví už v první sezoně, obrazem se scéna vrátí při Brainiacově útoku na Chloeinu paměť. | S01E20, S08E09 |
+| jaro 2001 | V utajeném patře Level Three vybuchne pokusné hnojivo a Earl Jenkins má v těle úlomky meteoritu. Epizoda říká „před šesti měsíci“. | S01E08 |
 
-## První sezóna: školní rok 2001/2002
+## První sezona: školní rok 2001/2002
 
 Clark, Lana, Chloe a Pete jsou v prvním ročníku Smallville High.
 
@@ -145,7 +145,7 @@ Clark, Lana, Chloe a Pete jsou v prvním ročníku Smallville High.
 | jaro | Lex najde v poli osmihranný klíč od lodi. | S01E20 |
 | květen či červen 2002 `[I]` | Lionel zavře továrnu. Whitney odjíždí k námořní pěchotě. V noci jarního plesu udeří tornáda a Clark opustí Chloe, aby zachránil Lanu. | S01E21 |
 
-## Druhá sezóna: školní rok 2002/2003
+## Druhá sezona: školní rok 2002/2003
 
 | Kdy | Událost | Kód |
 |---|---|---|
@@ -153,7 +153,7 @@ Clark, Lana, Chloe a Pete jsou v prvním ročníku Smallville High.
 | léto 2002 | Chloe je na stáži v Daily Planet. | S02E02 |
 | první den druhého ročníku | Objeví se tepelný zrak. Lex se ožení s Desirée Atkins, která ho chce zabít. | S02E02 |
 | podzim | Pete se dozví o lodi. | S02E03 |
-| **20. června 2002** `[R]` | Datum, které poznámky přisuzují úvodu dílu o Chrissy Parker. Pořadím přitom díl patří do podzimu a školní rok už dávno běží. Wiki zároveň připomíná, že se točil jako první z celé sezóny. | S02E06 |
+| **20. června 2002** `[R]` | Datum, které poznámky přisuzují úvodu dílu o Chrissy Parker. Pořadím přitom díl patří do podzimu a školní rok už dávno běží. Wiki zároveň připomíná, že se točil jako první z celé sezony. | S02E06 |
 | podzim | Clark se dozví pravdu o své adopci. Lana najde svého biologického otce Henryho Smalla. | S02E07, S02E10 |
 | podzim | Ryan umírá na nádor. Nell odchází z města a Lana se stěhuje ke Chloe. | S02E08 |
 | podzim | Clark se propadne do Kawatche Caves a slyší legendu o Namanovi. | S02E10 |
@@ -161,11 +161,11 @@ Clark, Lana, Chloe a Pete jsou v prvním ročníku Smallville High.
 | zima | Šerif Ethan Miller postřelí Lionela a vinu nechá na Jonathanovi. Později se k Luthorům vrací syn Lucas. | S02E13, S02E15 |
 | začátek 2003 | Martha onemocní kryptonitovými sporami a vyjde najevo, že je těhotná. | S02E16 |
 | začátek 2003 | Klíč naučí Clarka kryptonsky. Virgil Swann mu v New Yorku řekne jméno Kal-El a osud planety. | S02E17 |
-| jaro 2003 | Lionel převezme správu jeskyní a nabídne Chloe sloupek v Daily Planet za profil Clarka. Zatím ho odmítne. | S02E21, S02E22 |
+| jaro 2003 | Lionel převezme správu jeskyní a nabídne Chloe sloupek v Daily Planet (S02E20), za který pak chce profil Clarka (S02E22). Chloe zatím odmítne. | S02E20, S02E21, S02E22 |
 | květen 2003, podle wiki 3. května | Clarkovy narozeniny. Clark a Lana jsou konečně pár a ve sklepě se ozve Jor-El. | S02E22 |
 | konec května či června 2003 `[I]` | V den Lexovy svatby s Helen Clark zničí loď a výbuch připraví Marthu o dítě. Clark si nasadí prsten s červeným kryptonitem a uteče. Lex se probudí v padajícím letadle. Chloe přijme Lionelovu nabídku. | S02E23 |
 
-## Třetí sezóna: léto 2003 až jaro 2004
+## Třetí sezona: léto 2003 až jaro 2004
 
 | Kdy | Událost | Kód |
 |---|---|---|
@@ -185,7 +185,7 @@ Clark, Lana, Chloe a Pete jsou v prvním ročníku Smallville High.
 | konec školního roku | Pete po výslechu agentem odchází ze Smallville a Lionel je zatčen. | S03E21 |
 | devět měsíců po Jonathanově dohodě, tedy kolem května či června 2004 | Dívka vydávající se za Karu si přijde pro Clarka. Lana odlétá do Paříže. Jonathan upadne do kómatu, úkryt Sullivanových vybuchne a Lex vypije otrávené pití. | S03E22 |
 
-## Čtvrtá sezóna: školní rok 2004/2005
+## Čtvrtá sezona: školní rok 2004/2005
 
 Maturitní ročník. Závěr má mimořádně pevné datum.
 
@@ -199,7 +199,7 @@ Maturitní ročník. Závěr má mimořádně pevné datum.
 | podzim | Lionel si vymění tělo s Clarkem a zpočátku z toho vyjde uzdravený. | S04E06 |
 | podzim | Smallville vyhraje fotbalové finále. | S04E07 |
 | podzim | Do města přijíždí Genevieve Teague, matka Jasona a tajná hledačka kamenů. Lionel vyjde z vězení díky neznámému dobrodinci; že to byla ona, se ukáže až na jaře. | S04E09, S04E10, S04E20 |
-| zima, snad začátek 2005 `[R]` | Na oslavě Chloiných osmnáctin posednou tři čarodějnice Lanu, Chloe a Lois. Premiéra byla v listopadu 2004, ale rok 1987 na jejím náhrobku lépe sedí k počátku roku 2005. | S04E08, S04E01 |
+| zima, snad začátek 2005 `[R]` | Na oslavě Chloeiných osmnáctin posednou tři čarodějnice Lanu, Chloe a Lois. Premiéra byla v listopadu 2004, ale rok 1987 na jejím náhrobku lépe sedí k počátku roku 2005. | S04E08, S04E01 |
 | začátek 2005 | Alicia podstrčí Clarkovi červený kryptonit a vezme si ho v Las Vegas. Krátce nato je zavražděna. Chloe díky ní zná Clarkovo tajemství. | S04E11, S04E12 |
 | jaro 2005 | Umírá Virgil Swann. V Šanghaji se o další kámen střetne Clark s Isobel v Lanině těle. | S04E15 |
 | jaro | Černý kryptonit rozdělí Lexe na dobrého a zlého. | S04E17 |
@@ -207,7 +207,7 @@ Maturitní ročník. Závěr má mimořádně pevné datum.
 | krátce před vyřazením | Brendan Nash vězní spolužáky v kopii školy. Wiki dílu přisuzuje 17. květen. | S04E21 |
 | **18. května 2005** | Slavnostní vyřazení a druhý meteorický roj. Isobel zabije Genevieve Teague, Lionel upadne do katatonie a Clark spojí kameny. Datum potvrzuje pozdější heslo Lexova trezoru, 51805. | [S04E22](../01_CHRONOLOGIE/SEZONA_04/S04E22_Commencement.md), S07E07 |
 
-## Pátá sezóna: květen 2005 až květen 2006
+## Pátá sezona: květen 2005 až květen 2006
 
 | Kdy | Událost | Kód |
 |---|---|---|
@@ -226,9 +226,9 @@ Maturitní ročník. Závěr má mimořádně pevné datum.
 | květen 2006, podle wiki 3. května | Clarkovy devatenáctiny. Fine v podobě mrtvého otce žádá vraždu Lionela. | S05E21 |
 | květen, nebo konec září 2006 `[R]` | Dark Thursday: Fineův virus vyřadí svět, Zod vstoupí do Lexe a Clark uvízne ve Phantom Zone. | S05E22 |
 
-`[R]` **Kdy byl Dark Thursday.** Závěr páté sezóny na sebe těsně navazuje a začíná Clarkovými narozeninami, takže ukazuje na květen. Šestá sezóna však potřebuje podzim: pozvánka na benefici nese datum **11. října** (S06E03), a katastrofa se tedy podle wiki nejlépe hodí na čtvrtek 28. září, kdy měl S06E01 premiéru. V S06E06 uplynulo od Clarkova návratu šest týdnů a S06E07 se odehrává na Den díkůvzdání. Podzimní verze vychází téměř přesně; platí za ni ale tím, že z děje zmizí celé léto `[I]`.
+`[R]` **Kdy byl Dark Thursday.** Závěr páté sezony na sebe těsně navazuje a začíná Clarkovými narozeninami, takže ukazuje na květen. Šestá sezona však potřebuje podzim: pozvánka na benefici nese datum **11. října** (S06E03), a katastrofa se tedy podle wiki nejlépe hodí na čtvrtek 28. září, kdy měl S06E01 premiéru. V S06E06 uplynulo od Clarkova návratu šest týdnů a S06E07 se odehrává na Den díkůvzdání. Podzimní verze vychází téměř přesně; platí za ni ale tím, že z děje zmizí celé léto `[I]`.
 
-## Šestá sezóna: září 2006 až květen 2007
+## Šestá sezona: září 2006 až květen 2007
 
 | Kdy | Událost | Kód |
 |---|---|---|
@@ -248,7 +248,7 @@ Maturitní ročník. Závěr má mimořádně pevné datum.
 | jaro 2007 | Lexův upravený voják Wes Keenan zavraždí senátora a sám zahyne. Lex pro armádu supervojáků hledá další mimozemskou DNA. | S06E21 |
 | květen 2007 | Martha odchází do Washingtonu. Lana předstírá smrt výbuchem auta. Fantom převezme Clarkovu podobu a souboj prorazí Reeves Dam. | S06E22, S07E01 |
 
-## Sedmá sezóna: 2007 až jaro 2008
+## Sedmá sezona: 2007 až jaro 2008
 
 | Kdy | Událost | Kód |
 |---|---|---|
@@ -259,7 +259,7 @@ Maturitní ročník. Závěr má mimořádně pevné datum.
 | podzim | Lana dočasně získá schopnosti a pokusí se zničit Lexe. | S07E07 |
 | podzim | Lara a Zor-El vystoupí z krystalu a zaniknou. Clark uvízne v Pevnosti. | S07E08 |
 | dva týdny poté, před Vánocemi 2007 | Umírající klon vyhrožuje Chloe bombou. Clark, který se vrací, je Bizarro. | S07E09 |
-| dohromady přes měsíc | Bizarro žije s Lanou. Skutečný Clark ho zničí modrým kryptonitem a Brainiac zabije Dax-Ura. | S07E10, S07E11 |
+| dohromady přes měsíc | Bizarro žije s Lanou. Po návratu skutečného Clarka ho Lana zničí modrým kryptonitem a Brainiac vysaje Dax-Urovi mysl; zda to přežil, není jasné `[N]`. | S07E10, S07E11 |
 | začátek 2008 | Clark vstoupí do Lexovy mysli a potká jeho dětské já. | S07E12 |
 | začátek 2008 | Pete se vrátí. Hvězdy stojí stejně jako v den prvního roje. | S07E13 |
 | jaro 2008 | Patricia Swann odhalí Veritas a je zavražděna. Clark dočasně sedí v Lionelově kleci. | S07E14 |
@@ -269,7 +269,7 @@ Maturitní ročník. Závěr má mimořádně pevné datum.
 | jaro | Edward Teague chce Clarka obětovat, aby ho Lex nemohl ovládnout. Lex mezitím zjistí, že koule k ovládnutí Poutníka je celou dobu ukrytá v krbu jeho sídla. Teaguea krátce nato zabije Brainiac v Kařině podobě. | S07E19, S07E20 |
 | květen 2008 `[I]` | Clark zničí Brainiaca a Lana, probraná z katatonie, odejde. Jimmy požádá Chloe o ruku a ozbrojenci ji zatknou. Lex použije kouli a Pevnost se zřítí na něj i na Clarka. | [S07E20](../01_CHRONOLOGIE/SEZONA_07/S07E20_Arctic.md) |
 
-## Osmá sezóna: léto 2008 až 2009
+## Osmá sezona: léto 2008 až 2009
 
 | Kdy | Událost | Kód |
 |---|---|---|
@@ -287,14 +287,14 @@ Maturitní ročník. Závěr má mimořádně pevné datum.
 | zima, podle wiki prosinec 2008 | Lana pohltí kryptonit z bomby a musí od Clarka navždy odejít. Oliver zabije Lexe. | S08E14 |
 | zima | Clark se nechá odhalit, pronásledují ho a on prstenem den vrátí. | S08E15 |
 | pět týdnů po svatbě, tedy přelom roku `[R]` | Jimmy se vrací z léčení a vidí Davise vraždit. Údaj se tlačí na události S08E12–S08E15, které mu předcházejí. | S08E16 |
-| kolem Chloiných narozenin, začátek 2009 | Zatanna plní Chloe a Clarkovi přání. | S08E17 |
+| kolem Chloeiných narozenin, začátek 2009 | Zatanna plní Chloe a Clarkovi přání. | S08E17 |
 | 2009 | Tess řekne Davisovi, kdo je. Chloe ho skrývá a pak s ním uprchne, aby ochránila Clarka. | S08E18, S08E19, S08E20 |
 | krátce nato | Tess nasadí bývalé vězně z Black Creek, aby Clarka donutila Davise zabít, a zničí krystal otevírající Phantom Zone. | S08E21 |
 | začátek září 2009 `[R]` | Clark pohřbí Doomsdaye pod městem. Davis zabije Jimmyho a zahyne. Clark odvrhne identitu Clarka Kenta. Lois zmizí s prstenem Legie a z koule vystoupí Zod. | [S08E22](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md) |
 
-`[R]` **Kdy zemřel Jimmy.** V S09E01 najde Lois noviny z 25. září 2009 a zjistí, že jí chybějí tři týdny. Smrt tedy patří na začátek září. Heslo k Watchtower v S09E19 zní ale 051409, což je den premiéry finále, 14. května 2009. Přednost má datum ukázané na novinách. Důsledkem je, že mezi zimou a zářím 2009 zůstává prázdný úsek, který osmá sezóna nijak nevysvětluje `[I]`.
+`[R]` **Kdy zemřel Jimmy.** V S09E01 najde Lois noviny z 25. září 2009 a zjistí, že jí chybějí tři týdny. Smrt tedy patří na začátek září. Heslo k Watchtower v S09E19 zní ale 051409, což je den premiéry finále, 14. května 2009. Přednost má datum ukázané na novinách. Důsledkem je, že mezi zimou a zářím 2009 zůstává prázdný úsek, který osmá sezona nijak nevysvětluje `[I]`.
 
-## Devátá sezóna: září 2009 až 2010
+## Devátá sezona: září 2009 až 2010
 
 | Kdy | Událost | Kód |
 |---|---|---|
@@ -318,9 +318,9 @@ Maturitní ročník. Závěr má mimořádně pevné datum.
 | krátce nato | Martha se vrací s Perrym Whitem a odhalí se jako Red Queen. | S09E20 |
 | květen, nebo léto 2010 `[R]` | Zodova armáda zaútočí. Book of Rao odvede Kandořany a Clark se nechá bodnout modrým kryptonitem. Lois pozná Blura. Na obálce od Perryho wiki přečetla 13. května 2010, její vlastní časová osa však děj klade na konec léta. | S09E21 |
 
-Pro podzim mluví začátek desáté sezóny. Navazuje bez pauzy, Darkseid podle S10E03 přišel tři týdny před Godfreyho tiskovou konferencí a v S10E04 už se koná Homecoming.
+Pro podzim mluví začátek desáté sezony. Navazuje bez pauzy, Darkseid podle S10E03 přišel tři týdny před Godfreyho tiskovou konferencí a v S10E04 už se koná Homecoming.
 
-## Desátá sezóna: 2010 až květen 2011
+## Desátá sezona: 2010 až květen 2011
 
 | Kdy | Událost | Kód |
 |---|---|---|
@@ -331,13 +331,13 @@ Pro podzim mluví začátek desáté sezóny. Navazuje bez pauzy, Darkseid podle
 | podzim | Clark řekne Lois pravdu. | S10E05 |
 | podzim | Alexander za dva týdny povyroste o čtyři roky a začíná se měnit v Lexe. | S10E06 |
 | Den díkůvzdání 2010 | Zákon o registraci vigilantů (VRA) projde. Flag se pokusí zabít Sama Lanea. | S10E07 |
-| konec roku | Oliver se jako první zaregistruje a skončí v tajném vězení Sladea Wilsona. Clark ho s Aquamanem, Merou a Lois osvobodí a Lois poprvé vstoupí do Watchtower. | S10E09 |
 | listopad `[R]` | Tess se dozví, že je Lutessa Luthor. Její narozeniny klade wiki na 12. listopadu, tedy před Díkůvzdání, i když díl v pořadí následuje. Právě 12. listopadu 2010 měl i premiéru. | S10E08 |
+| konec roku | Oliver se jako první zaregistruje a skončí v tajném vězení Sladea Wilsona. Clark ho s Aquamanem, Merou a Lois osvobodí a Lois poprvé vstoupí do Watchtower. | S10E09 |
 | konec roku | Clark přejde na Earth-2. S ním se do jeho světa dostane tamní Lionel. | S10E10 |
 | prosinec 2010 podle wiki | Clark požádá Lois o ruku. Carter Hall zahyne a hrdiny na pohřbu omráčí VRA. | S10E11 |
 | leden 2011 podle wiki | Chloe vysvobodí přátele z virtuálního vězení. Kolik času v něm strávili, zprávy o epizodě neuvádějí; časová osa wiki mluví o čtyřech týdnech `[N]`. | S10E12 |
 | začátek 2011 | Alexander postřelí Marthu a zapálí sídlo. Lidové hlasování zruší VRA. | S10E13 |
-| rok po S09E12, tedy zima 2011 | Chloe a Oliver mají výročí. Clark si poprvé vezme brýle. Desaad označí Olivera. | S10E14 |
+| rok po S09E12, tedy zima 2011 | Chloe a Oliver mají výročí. Clark si poprvé nasadí brýle jako trvalou masku. Desaad označí Olivera. | S10E14 |
 | jaro 2011 | Rozlučka se svobodou, z níž si nikdo nic nepamatuje. Chloe a Oliver jsou manželé. | S10E15 |
 | jaro | Z Alexandera je Conner Kent. Lionel z Earth-2 přijde o LuthorCorp a narazí na Darkseida. | S10E16 |
 | jaro | Clark Luthor si s Clarkem vymění místo. Kentovi se rozhodují o prodeji farmy. | S10E17 |
@@ -348,11 +348,11 @@ Pro podzim mluví začátek desáté sezóny. Navazuje bez pauzy, Darkseid podle
 
 ## Po roce 2011
 
-Mezi finále a epilogem leží sedm let, o nichž televizní seriál neříká téměř nic. Jediný pevný bod před epilogem je návštěva z desáté sezóny.
+Mezi finále a epilogem leží sedm let, o nichž televizní seriál neříká téměř nic. Jediný pevný bod před epilogem je návštěva z desáté sezony.
 
 | Kdy | Událost | Kód |
 |---|---|---|
-| **2013**, sen či vidina `[R]` | Metropolis hostí světovou výstavu. Clark je Superman a Lois jeho zasnoubená kolegyně. Podle scenáristy jde o budoucnost, kterou zahlédl Doctor Fate. Detaily však nesedí: budova stále nese jméno LuthorCorp a noviny píší o „nedávné" smrti Teagueových, kteří zemřeli v roce 2005. | S09E21 |
+| **2013**, sen či vidina `[R]` | Metropolis hostí světovou výstavu. Clark je Superman a Lois jeho zasnoubená kolegyně. Podle scenáristy jde o budoucnost, kterou zahlédl Doctor Fate. Detaily však nesedí: budova stále nese jméno LuthorCorp a noviny píší o „nedávné“ smrti Teagueových, kteří zemřeli v roce 2005. | S09E21 |
 | **15. října 2017** | Clark se setká se svým starším já. To pracuje v Daily Planet, sdílí s Lois kancelář v osmém patře, nosí brýle a schopnosti skrývá za nešikovností. Požádá ho, aby zachránil Lois, zatímco sám odvrací jinou katastrofu. | S10E04 |
 | **2018** | Chloe čte synovi komiks o Smallville. Lois a Clark se chystají na svatbu, kterou před sedmi lety nedokončili. Daily Planet vede Perry White a fotí pro něj mladší bratr Jimmyho Olsena. | S10E21, S10E22 |
 | týž den | Lex Luthor je zvolen prezidentem. Clark vybíhá na střechu a rozevírá košili nad znakem. Tím seriál končí. | S10E22 |
@@ -391,15 +391,15 @@ Jedna smyčka je naopak uzavřená. Clark v S07E18 musí v roce 1986 položit ko
 | pád Kandoru | kolem 1966 (S09E07), ale Kara na město vzpomíná z vlastního života (S07E06) | obě tvrzení zůstávají vedle sebe |
 | Jonathanovo narození | 1954 na náhrobku, asi 1961 podle S03E06 | bez rozhodnutí |
 | Oliver jako sirotek | v pěti letech (S09E04), v devíti podle Lexova věku (S06E05, S07E15) | devět let |
-| Chloino narození | 1987 na náhrobku, osmnáctiny v S04E08 | začátek 1987 |
+| Chloeino narození | 1987 na náhrobku, osmnáctiny v S04E08 | začátek 1987 |
 | Moiřin odchod od Chloe | v pěti letech (S02E07), ve dvanácti (S05E14), v osmi (S06E18) | 29. března 1995 podle S06E18 |
 | Lanino narození | tři roky už při roji (S01E01, S01E07), nebo až v listopadu 1989 | podzim 1986 |
-| Dark Thursday | květen, nebo 28. září 2006 | rozpor uveden, děj šesté sezóny řazen od září |
+| Dark Thursday | květen, nebo 28. září 2006 | rozpor uveden, děj šesté sezony řazen od září |
 | smrt Jimmyho Olsena | 14. května, nebo začátek září 2009 | září podle novin v S09E01 |
 | Zodova porážka | květen, nebo pozdní léto 2010 | spíš konec léta |
 | pořadí Tessiných narozenin a Díkůvzdání | S10E08 následuje po S10E07 | pořadí vysílání |
 
-Rozpory mají dva opakující se zdroje. Prvním jsou letní přestávky: finále končí v květnu, nová sezóna naváže za pár dní či týdnů, a přitom je najednou září (S05E22 a S06E01, S08E22 a S09E01, S09E21 a S10E01). Druhým jsou pozdější doplňky dne 7. října 1989, do něhož seriál postupně vložil Doomsdaye, Karu, Veritas i smrt Queenových, takže se kdysi jednoduchá scéna z pilotu zaplnila lidmi, o kterých tehdy nebyla řeč `[I]`.
+Rozpory mají dva opakující se zdroje. Prvním jsou letní přestávky: finále končí v květnu, nová sezona naváže za pár dní či týdnů, a přitom je najednou září (S05E22 a S06E01, S08E22 a S09E01, S09E21 a S10E01). Druhým jsou pozdější doplňky dne 7. října 1989, do něhož seriál postupně vložil Doomsdaye, Karu, Veritas i smrt Queenových, takže se kdysi jednoduchá scéna z pilotu zaplnila lidmi, o kterých tehdy nebyla řeč `[I]`.
 
 ## Co je mimo seriál
 
@@ -407,7 +407,7 @@ Komiksové pokračování *Smallville: Season Eleven* a román k pilotu přidáv
 
 ## Zdroje
 
-- Soubory epizod a přehledy sezón v `01_CHRONOLOGIE` (díly uvedené v tabulkách) a `data/epizody.csv` pro data vysílání
+- Soubory epizod a přehledy sezon v `01_CHRONOLOGIE` (díly uvedené v tabulkách) a `data/epizody.csv` pro data vysílání
 - https://smallville.fandom.com/wiki/Timeline
 - https://smallville.fandom.com/wiki/Meteor_Shower
 - https://smallville.fandom.com/wiki/Krypton

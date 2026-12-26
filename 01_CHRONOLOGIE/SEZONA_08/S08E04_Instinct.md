@@ -47,9 +47,9 @@ Tess má od S08E01 Crystal of Knowledge, pozůstatek zřícené Fortress of Soli
 
 13. **V Isis Foundation.** Clark tu místo Chloe najde Tess, která se vloupala dovnitř. Clark předstírá, že chystá článek. Tess se zmíní, že cizinka hledala majitele krystalu z Arktidy, a zkouší, co o něm Clark ví. Ten zapírá. Supersluchem zachytí hovor s ochrankou a zmizí.
 
-14. **Návrat na Almerac.** Maxima mezitím ochranku zneškodnila. Clark ji odnese do uličky, kde přistála. Tvrdí mu, že je jediná dokonalá partnerka, jakou kdy najde. Clark jakoby váhá, a pak aktivuje její náramek a pošle ji domů.
+14. **Návrat na Almerac.** Maxima mezitím ochranku zneškodnila. Clark ji odnese do uličky, kde přistála. Tvrdí mu, že je jediná dokonalá partnerka, jakou kdy najde. Clark jako by zaváhal, pak ale aktivuje její náramek a pošle ji domů.
 
-15. **Chloe a Clark.** Chloe ví o polibku a Jimmymu odpouští. Clarkovi ukáže dopis: četla mu ho, když byl vážně nemocný, a on tehdy řekl Lanino jméno. Svých citů nelituje, připravily ji na Jimmyho. Požádá Clarka, aby ji vedl k oltáři, a on rád přijme. Zároveň navrhne léčbu: pevnost lze obnovit krystalem a Jor-El by mohl Brainiaca odstranit. Chloe si uvědomí, že právě krystal chtěla Tess prozkoumat.
+15. **Chloe a Clark.** Chloe ví o polibku a Jimmymu odpouští. Clarkovi ukáže dopis: četla mu ho, když byl vážně nemocný, a on tehdy řekl Lanino jméno. Svých citů nelituje, připravily ji na Jimmyho. Požádá Clarka, aby ji vedl k oltáři, a on rád přijme. Zároveň navrhne léčbu: Pevnost lze obnovit krystalem a Jor-El by mohl Brainiaca odstranit. Chloe si uvědomí, že právě krystal chtěla Tess prozkoumat.
 
 16. **Pozdě.** Chloe u Tess vytkne vloupání a obratem nabídne, že se na superpočítač podívá. Tess oznámí, že jí ho ukradli.
 
@@ -77,15 +77,15 @@ Noční Metropolis s klubem Ace of Clubs ladí s tématem svádění. Prázdná 
 ## Mytologie, schopnosti, předměty
 - **Maxima a Almerac:** seriálová verze postavy z DC Comics. Má velkou sílu, rychlost a polibek vyvolávající smrtelný nával hormonů.
 - **Náramek:** umožňuje teleportaci mezi planetami.
-- **Crystal of Knowledge:** vysílá kryptonský maják a dokáže obnovit pevnost.
+- **Crystal of Knowledge:** vysílá kryptonský maják a dokáže obnovit Pevnost.
 - **Lanin náhrdelník:** jeho kryptonit je už neutralizovaný.
 - **Chloein dopis:** pochází z S02E16.
 
 ## Důsledky a návaznosti
 - S08E05: Jimmy musí pod hrozbou bolesti přiznat polibek s Maximou; Tess se dál snaží vypátrat X.
 - S08E07: Tess podezírá z krádeže Lois.
-- S08E08: krystal dorazí ke Clarkovi a uvězní ho s Lois v Phantom Zone.
-- S08E09: Clark pevnost skutečně obnoví, aby Chloe zachránil; Brainiac toho využije.
+- S08E08: krystal dorazí ke Clarkovi a uvězní ho s Lois ve Phantom Zone.
+- S08E09: Clark Pevnost skutečně obnoví, aby Chloe zachránil; Brainiac toho využije.
 - S08E10: svatba, na kterou se tu připravují.
 - S08E13: Dr. Groll se vrací s projektem Prometheus.
 - S09E12: Clark znovu odolá cizímu kouzlu díky citům k Lois. V S10E14 Desaad prohlásí, že má Clark v srdci víc lásky než dřív, což wiki spojuje s Maximiným postřehem o jeho poutu k Lois.

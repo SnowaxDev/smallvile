@@ -60,7 +60,7 @@ Farma se změní ve filmovou kulisu a Clarkův skutečný domov dostane podobu k
 
 ## Mytologie, schopnosti, předměty
 - **Warrior Angel:** létající hrdina s pláštěm a zrádným přítelem slouží jako předobraz Supermana.
-- **Červený plášť:** první díl budoucího kostýmu. Podle wiki ho Martha na konci deváté sezóny použije na Clarkův oblek (S09E21).
+- **Červený plášť:** první díl budoucího kostýmu. Podle wiki ho Martha na konci deváté sezony použije na Clarkův oblek (S09E21).
 - **Schopnosti:** rychlost, síla, rentgenový a teleskopický zrak. Wiki uvádí i let, zde jde o skok za Lanou.
 
 ## Důsledky a návaznosti

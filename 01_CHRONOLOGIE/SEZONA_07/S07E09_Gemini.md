@@ -18,7 +18,7 @@ dulezitost: 4
 **Logline:** Umírající klon před Vánocemi vydírá Lois bombou připevněnou u Chloe, aby z Lexe dostala přiznání, zatímco po dvou týdnech navrátivší se Clark není tím, za koho se vydává.
 
 ## Výchozí situace
-Clark je od návštěvy Fortress (S07E08) nezvěstný dva týdny a Chloe ho kryje historkou o pobytu v Minnesotě. Kara zmizela. Lois tajně chodí s Grantem, o němž Lex tvrdí, že je jeho ztracený bratr Julian. Brainiacova tekutina unikla do laborantky Casey Brock (S07E07). Bizarra Clark v S07E01 vymrštil k obloze, kde ho zachytil a odnesl John Jones. Podle Chloiny poznámky ze stejné epizody skončil na Marsu.
+Clark je od návštěvy Fortress (S07E08) nezvěstný dva týdny a Chloe ho kryje historkou o pobytu v Minnesotě. Kara zmizela. Lois tajně chodí s Grantem, o němž Lex tvrdí, že je jeho ztracený bratr Julian. Brainiacova tekutina unikla do laborantky Casey Brock (S07E07). Bizarra Clark v S07E01 vymrštil k obloze, kde ho zachytil a odnesl John Jones. Podle Chloeiny poznámky ze stejné epizody skončil na Marsu.
 
 ## Děj
 1. **Nechtěný úkol.** Lois a Grant se líbají ve skladu Daily Planet. Lois nechce psát velký článek o Lexovi, aby na jejich vztah nepadlo podezření. Grant jí prozradí, že si ji Lex vyžádal osobně. Chloe jí předá své materiály o LuthorCorpu.
@@ -37,7 +37,7 @@ Clark je od návštěvy Fortress (S07E08) nezvěstný dva týdny a Chloe ho kryj
 
 8. **Uvěznění ve výtahu.** Chloe a Jimmy se rozpačitě potkají ve výtahu a vzpomínají na loňský vánoční večírek. Chloe obrátí obálku, přečte si varování a výtah v tu chvíli zastaví.
 
-9. **Adrianova minulost.** Lois zahlédne na výtahu ceduli „mimo provoz" a zamíří k němu. Cestu jí zastoupí Adrian s odpalovačem v ruce. Lois mu nabídne, že jeho příběh otiskne. Vypráví jí o rodině a Vánocích, jenže ty vzpomínky mu někdo nahrál do hlavy. Článek mu nestačí, chce, aby se přiznal sám Lex. Chloe zatím najde bombu v dárku od „tajného Santy". Volá nejprve Clarkovi, což Jimmyho rozčílí, a telefon jí upadne a rozbije se.
+9. **Adrianova minulost.** Lois zahlédne na výtahu ceduli „mimo provoz“ a zamíří k němu. Cestu jí zastoupí Adrian s odpalovačem v ruce. Lois mu nabídne, že jeho příběh otiskne. Vypráví jí o rodině a Vánocích, jenže ty vzpomínky mu někdo nahrál do hlavy. Článek mu nestačí, chce, aby se přiznal sám Lex. Chloe zatím najde bombu v dárku od „tajného Santy“. Volá nejprve Clarkovi, což Jimmyho rozčílí, a telefon jí upadne a rozbije se.
 
 10. **Rozhovor pod nátlakem.** Lois jde za Lexem se skrytou kamerou a sluchátkem. Hned na úvod se zeptá na Project Gemini. Lex klonování i jakéhokoli Adriana popírá. Na Adrianův příkaz Lois namíří pistoli na Granta. Lex ji omráčí a kameru najde.
 
@@ -51,10 +51,10 @@ Clark je od návštěvy Fortress (S07E08) nezvěstný dva týdny a Chloe ho kryj
 
 15. **Grant se vzbouří.** Grant Lexovi vyčte, že je pro něj jen experiment pod dozorem. Lex tvrdí, že chtěl pouze rodinu. Grant se chce z jeho moci vymanit. Později se v Talonu rozejde s Lois, protože jejich vztah je příliš složitý. Dozví se od něj, že o místo nepřišla, Lex si naopak přál, aby zůstala.
 
-16. **Odhalení.** Chloe a „Clark" na farmě rozebírají kryptonský zápis: je to chybové hlášení systému, který se nedaří spustit a s každým opakováním se učí. Brainiac se tedy blíží k návratu a „Clark" varuje, že se z tekutiny stala technologie ochotná zabíjet. Po jejím odchodu se Clark s Lanou obejmou a jeho tvář se zableskne a zdeformuje. Celou dobu to byl Bizarro. Skutečný Clark je zmrazený ve Fortress of Solitude.
+16. **Odhalení.** Chloe a „Clark“ na farmě rozebírají kryptonský zápis: je to chybové hlášení systému, který se nedaří spustit a s každým opakováním se učí. Brainiac se tedy blíží k návratu a „Clark“ varuje, že se z tekutiny stala technologie ochotná zabíjet. Po jejím odchodu se Clark s Lanou obejmou a jeho tvář se zableskne a zdeformuje. Celou dobu to byl Bizarro. Skutečný Clark je zmrazený ve Fortress of Solitude.
 
 ## Vyvrcholení
-Bomba odpočítává poslední vteřiny a na bušení do dveří nikdo nereaguje. Chloe Jimmymu přizná, že je zasažená meteority, a naposledy ho políbí. V suterénu mezitím Lana najde neodeslaný e-mail od Lois. „Clark" vystopuje bombu supersluchem, vyletí schodištěm, otevře výtah a odhodí ji ze střechy, kde neškodně vybuchne. Dvojice se od sebe odtrhne před zraky mnoha přihlížejících. Zachránil je tedy Bizarro, který si Clarkovu roli musí udržet věrohodnou. [I]
+Bomba odpočítává poslední vteřiny a na bušení do dveří nikdo nereaguje. Chloe Jimmymu přizná, že je zasažená meteority, a naposledy ho políbí. V suterénu mezitím Lana najde neodeslaný e-mail od Lois. „Clark“ vystopuje bombu supersluchem, vyletí schodištěm, otevře výtah a odhodí ji ze střechy, kde neškodně vybuchne. Dvojice se od sebe odtrhne před zraky mnoha přihlížejících. Zachránil je tedy Bizarro, který si Clarkovu roli musí udržet věrohodnou. [I]
 
 ## Vedlejší linie
 - **Chloe a Jimmy:** její největší tajemství je venku a vede k usmíření, nikoli k odmítnutí.
@@ -63,7 +63,7 @@ Bomba odpočítává poslední vteřiny a na bušení do dveří nikdo nereaguje
 ## Vývoj postav a vztahů
 - **Lois Lane** nese hlavní dějovou linii, podle wiki má poprvé v seriálu nejvíce prostoru. Volí bezpečí Chloe před vlastní pověstí i kariérou.
 - **Grant Gabriel** se dozví, že jeho identita je umělá, a začne se osamostatňovat.
-- **Lex Luthor** chce bratra, ale „nepovedeného" bez váhání zastřelí. Tím sám popře, že by mu šlo o rodinu. [I]
+- **Lex Luthor** chce bratra, ale „nepovedeného“ bez váhání zastřelí. Tím sám popře, že by mu šlo o rodinu. [I]
 - **Lana Lang** přehlíží varovná znamení, protože Clark konečně sdílí její boj.
 
 ## Prostředí
@@ -87,7 +87,7 @@ Většina děje se odehrává v Daily Planet během vánočního shonu. Zaseknut
 - Lana věří, že lahvičku zničila sama. V S07E07 ji rozbil Clark.
 - Bizarro převzal Clarkovy vzpomínky dřív, než Clark Karu poznal, přesto o ní mluví. Podle wiki se možná jen přizpůsobuje tomu, co řekne Lana.
 - Lex touží po rodině, ale nevzpomene si na nevlastního bratra Lucase z S02E15.
-- [R] Wikipedia označuje Adriana za Lexova pokusného pacienta a zároveň za nepovedený klon Juliana, wiki ho uvádí od začátku jako klon.
+- [R] Wikipedie označuje Adriana za Lexova pokusného pacienta a zároveň za nepovedený klon Juliana, wiki ho uvádí od začátku jako klon.
 - Vražda doručovatele a Lexův výstřel na Adriana zůstávají v popisech bez policejní dohry. [I]
 - Epizoda neukáže, jak Bizarro unikl ze zajetí Johna Jonese. V S07E10 podá jen své vlastní vysvětlení. Wiki se domnívá, že sílu mu vrátilo zatmění z S07E08.
 

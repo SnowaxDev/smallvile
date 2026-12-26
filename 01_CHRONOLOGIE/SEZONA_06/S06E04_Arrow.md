@@ -31,7 +31,7 @@ Oliver Queen v S06E02 tajně zkoumal Lexe a pátral po tom, kdo ho zachránil. V
 
 5. **Lionel pokouší Lanu.** Lionel jí připomene, že nedávno byla ochotná Lexe zabít. Lana tvrdí, že ho chrání před posedlostí. Lionel nevěří, že Lex přestane, a naléhá, aby artefakt společně zničili.
 
-6. **Oliver odrazuje Lois.** Lois chystá článek o „Green Arrow Bandit", i když jí důkaz zmizel. Oliver varuje, že se z ní stane terč, a láká ji na romantickou cestu. Lois dá přednost příběhu.
+6. **Oliver odrazuje Lois.** Lois chystá článek o „Green Arrow Bandit“, i když jí důkaz zmizel. Oliver varuje, že se z ní stane terč, a láká ji na romantickou cestu. Lois dá přednost příběhu.
 
 7. **Stopa přes Safetex.** Na staveništi LuthorCorpu se Clark ptá Lionela, proč loupež nenahlásil. Lionel se vymluví na špatnou publicitu. Clark mu ukáže seznam ukradených věcí klientů Safetexu. Lionel poradí, aby zjistil, kterého klienta zloděj zatím vynechal.
 
@@ -91,7 +91,7 @@ Milo poručí, aby Lois zabili, protože totožnost lučištníka opravdu nezná
 - **S07E11:** Lois se dozví, že Oliver je Green Arrow.
 
 ## Problémy a nelogičnosti
-- `[R]` Původ věcí: wiki uvádí černý trh, Wikipedie „dark web", což působí jako nepřesná parafráze.
+- `[R]` Původ věcí: wiki uvádí černý trh, Wikipedie „dark web“, což působí jako nepřesná parafráze.
 - `[R]` Lois podle Wikipedie unesl klient, který chtěl znát lučištníkovu totožnost. Podle wiki je to Milo, šéf bezpečnostní firmy.
 - `[R]` Podle Wikipedie se Lana teprve zde dozví, že Lex zkoumá úlomek. Wiki ji ukazuje, jak je u Grollovy zprávy rovnou přítomna.
 - `[I]` Lois drží útočníkovu kuši a stojí mu zblízka, přesto Olivera nepozná.

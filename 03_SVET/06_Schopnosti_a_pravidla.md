@@ -1,6 +1,6 @@
 # Schopnosti a pravidla světa
 
-Co postavy ve Smallvillu dokážou, odkud to berou a co je zastaví. Seriál svá pravidla nikdy nevyloží najednou: skládá je po epizodách, některá opraví a jiná poruší, když se to hodí ději. Tento soubor je sepisuje tak, jak platí na obrazovce. Dějiny Kryptonu, Kandoru, Phantom Zone a Earth-2 jsou v souboru [Krypton a další světy](03_Krypton_a_dalsi_svety.md), podrobnosti o kryptonitu a předmětech v [samostatném přehledu](05_Kryptonit_a_predmety.md).
+Co postavy ve Smallville dokážou, odkud to berou a co je zastaví. Seriál svá pravidla nikdy nevyloží najednou: skládá je po epizodách, některá opraví a jiná poruší, když se to hodí ději. Tato kapitola je sepisuje tak, jak platí na obrazovce. Dějiny Kryptonu, Kandoru, Phantom Zone a Earth-2 jsou v kapitole [Krypton a další světy](03_Krypton_a_dalsi_svety.md), podrobnosti o kryptonitu a předmětech v [samostatném přehledu](05_Kryptonit_a_predmety.md).
 
 Značky: bez značky = doloženo ve zdrojích, `[N]` = neověřeno, `[R]` = zdroje si odporují, `[I]` = interpretace.
 
@@ -121,11 +121,11 @@ Další cesty:
 - **Krev.** Lana v upířím stavu získá Clarkovou krví tepelný zrak (S05E05). Zoda Clarkova krev oživí a vrátí mu schopnosti (S09E14), Zod je pak svou krví rozdá vojákům ([S09E17](../01_CHRONOLOGIE/SEZONA_09/S09E17_Upgrade.md)).
 - **Posednutí.** Zod v Lexově těle potřebuje předem upravenou nádobu (S05E22), Faora v těle Lois nic takového ne (S08E08).
 - **Kopie.** Bizarro opíše podobu i sílu, zdroje má však obrácené: kryptonit ho posiluje, slunce ničí (S06E22, S07E01). Conner Kent je klon z DNA Clarka a Lexe (S10E16).
-- **Technika.** Oblek Prometheus dá Laně srovnatelnou sílu bez kryptonského původu. Jakmile však pohltí kryptonit, stane se z ní pro Clarka trvalý jed (S08E13, [S08E14](../01_CHRONOLOGIE/SEZONA_08/S08E14_Requiem.md)).
+- **Technika.** Oblek Prometheus dá Laně nadlidské schopnosti bez kryptonského původu. Jakmile však pohltí kryptonit, stane se z ní pro Clarka trvalý jed (S08E13, [S08E14](../01_CHRONOLOGIE/SEZONA_08/S08E14_Requiem.md)).
 
 ## Jak funguje nákaza meteoritem
 
-Zelený kryptonit, který na Clarka působí jako jed, mění lidské tělo. K proměně nestačí, že člověk žije ve Smallvillu, většině obyvatel se nestane nic. Chloe má přesto v archivu 327 případů (S08E06).
+Zelený kryptonit, který na Clarka působí jako jed, mění lidské tělo. K proměně nestačí, že člověk žije ve Smallville, většině obyvatel se nestane nic. Chloe má přesto v archivu 327 případů (S08E06).
 
 **Cesty nákazy**
 
@@ -250,7 +250,7 @@ Většina porušení má stejnou příčinu: protivník musí být chvíli siln�
 
 ## Mimo seriál
 
-Komiksové pokračování Season 11 do pravidel výše není započítáno. Jediná poznámka: podle wiki teprve ono potvrzuje Bartův žert z S04E05, že přišel z budoucnosti.
+Komiksové pokračování Season Eleven do pravidel výše není započítáno. Jediná poznámka: podle wiki teprve ono potvrzuje Bartův žert z S04E05, že přišel z budoucnosti.
 
 ## Zdroje
 

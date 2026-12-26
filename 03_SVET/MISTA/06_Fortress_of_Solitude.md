@@ -8,7 +8,7 @@ Fortress of Solitude (dále Pevnost) je krystalová stavba v Arktidě, která vy
 |---|---|
 | Poloha | Arktida, podle wiki za polárním kruhem; přesné souřadnice zdroje neuvádějí. Mapa polohy: holografický glóbus Orbu (S07E19) |
 | Druh | kryptonská stavba, archiv vědění, výcvikové místo, sídlo umělé inteligence Jor-Ela |
-| Vznik | S05E01 z Crystal of Knowledge, který vznikl spojením tří kamenů moci v Kawatche Caves (S04E22) |
+| Vznik | S05E01 z Crystal of Knowledge, který vznikl spojením tří Kamenů moci v Kawatche Caves (S04E22) |
 | Pán místa | Clark, jemuž je Pevnost podle wiki přidělena; její vůlí a hlasem je Jor-El (mluví Terence Stamp) |
 | Dočasní uchvatitelé | Zor-El (S07E08), Brainiac (S08E09–S08E11), Zod (S09E17–S09E21) |
 | První výskyt | S05E01; místo budoucí stavby už S04E22 |
@@ -21,7 +21,7 @@ Název je starší než stavba. Jako „Fortress of Solitude“ označil Jonatha
 
 ## Vnější podoba
 
-Pevnost stojí v zasněžené pustině. Tvoří ji mohutné ledově krystalové věže a sloupy, které se navzájem kříží a stavbu nesou. Z dálky je vidět celá. Podle Jor-Ela napodobuje krajinu Kryptonu (S05E01), podle wiki vychází přímo z domu, v němž tam Jor-El žil. V celkových záběrech ji obklopují hory, ačkoli Chloe mluví o severním pólu (S05E01). Záběr, jak k ní Lex přichází v polární výstroji, vznikl pro závěr S07E15, ale do sedmé sezóny se nedostal; podle wiki se mihne až mezi vzpomínkami, o které Lex přichází (S10E22).
+Pevnost stojí v zasněžené pustině. Tvoří ji mohutné ledově krystalové věže a sloupy, které se navzájem kříží a stavbu nesou. Z dálky je vidět celá. Podle Jor-Ela napodobuje krajinu Kryptonu (S05E01), podle wiki vychází přímo z domu, v němž tam Jor-El žil. V celkových záběrech ji obklopují hory, ačkoli Chloe mluví o severním pólu (S05E01). Záběr, jak k ní Lex přichází v polární výstroji, vznikl pro závěr S07E15, ale do sedmé sezony se nedostal; podle wiki se mihne až mezi vzpomínkami, o které Lex přichází (S10E22).
 
 Vstup zdroje nepopisují jako dveře. Dá se do ní prostě vejít pěšky: tak se dovnitř dostane Chloe (S05E01) i Martha, která do ní od havarovaného letadla dovleče bezvládnou Lois (S06E01). Rozměry, počet věží ani vzdálenost od nejbližšího osídlení zdroje neuvádějí `[N]`.
 
@@ -121,7 +121,7 @@ Oliver je podle wiki jedinou hlavní postavou, která dovnitř nikdy nevkročí,
 | [S05E12](../../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md) | Clark tu Laně odhalí tajemství a požádá ji o ruku. Po její smrti dostane od Jor-Ela krystal, který vrátí den. | Lana žije, zemře Jonathan. Ve vystřižené scéně sem Clark přinese jeho tělo a Jor-El neodpoví. |
 | S05E22 | Jor-El varuje před Zodem a dá Clarkovi dýku na jeho nádobu, Lexe. Clark ji vrhne po Fineovi. | Světla v Pevnosti zrudnou, do nebe vyšlehne energie a Zod vstoupí do Lexe. |
 | [S06E01](../../01_CHRONOLOGIE/SEZONA_06/S06E01_Zod.md) | Martha poprvé mluví s Jor-Elem; ten ji i Lois pošle domů. | Pevnost podle wiki přenosem vyčerpá zbytek sil. Když se sem Clark vrátí s krystalem rodu El, nikdo neodpoví. Také Lionel hlásí ztrátu spojení. |
-| S06E06 | Raya odsud vyšle signál a vyláká Baerna. Zakryje Clarka vlastním tělem a zemře. | Baern je zpět v Phantom Zone; jeho energie zachycená v krystalu rodu El (Crystal of El) Pevnost znovu rozsvítí. |
+| S06E06 | Raya odsud vyšle signál a vyláká Baerna. Zakryje Clarka vlastním tělem a zemře. | Baern je zpět ve Phantom Zone; jeho energie zachycená v krystalu rodu El (Crystal of El) Pevnost znovu rozsvítí. |
 | S07E02 | Jor-El Clarka varuje před Karou a dohled nad ní označí za začátek výcviku. | Clark se vrací na farmu. |
 | [S07E08](../../01_CHRONOLOGIE/SEZONA_07/S07E08_Blue.md) | Clark přes zákaz vloží modrý krystal. Zor-El konzolí vyvolá zatmění, aby vyhubil lidstvo. Clark krystal roztříští o konzoli. | Zor-El a Lara zmizí, Kara se ocitne bez paměti v Detroitu. Jor-El Clarka zmrazí. |
 | S07E09–S07E10 | Clark je v ledu, na farmě žije Bizarro. Ten sem přijde hledat Dax-Urův štít a Jor-El ho označí za nevítaného. | Jor-El Clarka propustí, aby Bizarra zastavil. Ve vystřižené scéně ho chtěl držet, dokud nezemřou všichni jeho blízcí. |
@@ -146,14 +146,14 @@ Oliver je podle wiki jedinou hlavní postavou, která dovnitř nikdy nevkročí,
 | [S10E20](../../01_CHRONOLOGIE/SEZONA_10/S10E20_Prophecy.md) | Jor-El na den přenese Clarkovy schopnosti na Lois. Karu nechá zvolit, zda odejde. | Clark prohlásí, že vedení už nepotřebuje, vyjme krystal a Pevnost zhasne. |
 | [S10E22](../../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md) | Jor-El uzavře výcvik a uvolní oblek, Jonathan ho Clarkovi podá. | Clark odtud vyletí jako Superman. Že předtím vrátil hlavní krystal do konzole, plyne ze souvislostí; na farmě si pro něj šel `[I]`. |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
-- **5. sezóna: vznik.** Čerstvá, bílá, s mohutnými pilíři. Vzhledem i způsobem vzniku podle wiki téměř kopíruje film *Superman: The Movie*.
-- **6. sezóna: hrob a oživení.** Temná od S06E01, rozsvícená v S06E06.
-- **7. sezóna: nová kulisa.** Výprava stavbu upravila, aby se víc podobala Kryptonu ve vzpomínkových scénách. V ději změnu nikdo nekomentuje. Sezóna končí zřícením.
-- **8. sezóna: opakované zrození a nákaza.** Záběry růstu jsou znovu použité ze S05E01, tentokrát s Clarkem v popředí. Po Brainiacovi zůstává poškozená. Kulisa hrála i portálovou místnost v Phantom Zone (S08E08).
-- **9. sezóna: škola, potom velitelství.** Doznívají černé krystaly. Na konci je konzole roztříštěná.
-- **10. sezóna: usmíření.** Pevnost je opět celá, bez ostrých černých krystalů. Podle wiki jsou nové krystaly větší a hustší a pilíře méně strnulé. Kulisu tvůrci použili také pro Zodovo panství (S10E19).
+- **5. sezona: vznik.** Čerstvá, bílá, s mohutnými pilíři. Vzhledem i způsobem vzniku podle wiki téměř kopíruje film *Superman: The Movie*.
+- **6. sezona: hrob a oživení.** Temná od S06E01, rozsvícená v S06E06.
+- **7. sezona: nová kulisa.** Výprava stavbu upravila, aby se víc podobala Kryptonu ve vzpomínkových scénách. V ději změnu nikdo nekomentuje. Sezona končí zřícením.
+- **8. sezona: opakované zrození a nákaza.** Záběry růstu jsou znovu použité ze S05E01, tentokrát s Clarkem v popředí. Po Brainiacovi zůstává poškozená. Kulisa hrála i portálovou místnost ve Phantom Zone (S08E08).
+- **9. sezona: škola, potom velitelství.** Doznívají černé krystaly. Na konci je konzole roztříštěná.
+- **10. sezona: usmíření.** Pevnost je opět celá, bez ostrých černých krystalů. Podle wiki jsou nové krystaly větší a hustší a pilíře méně strnulé. Kulisu tvůrci použili také pro Zodovo panství (S10E19).
 
 ## Tajemství a skryté prostory
 
@@ -188,11 +188,11 @@ Oliver je podle wiki jedinou hlavní postavou, která dovnitř nikdy nevkročí,
 8. Vnitřní prostory, které zdroje nepopisují, označit jako vlastní doplněk.
 9. Po S10E22 už Jor-El nemá být soudcem: výcvik prohlásil za dokončený. Co se s jeho programem stane dál, seriál neukazuje `[N]`.
 
-**Mimo seriál (komiksová Season 11):** Jor-Elův program po dokončení zkoušek skončil a Clark Pevnost používá samostatně, mimo jiné jako štít před Lexovým satelitem a pro večer s Lois. Pro kánon seriálu nezávazné.
+**Mimo seriál (komiksová Season Eleven):** Jor-Elův program po dokončení zkoušek skončil a Clark Pevnost používá samostatně, mimo jiné jako štít před Lexovým satelitem a pro večer s Lois. Pro kánon seriálu nezávazné.
 
 ## Zdroje
 
 - Soubory epizod v [01_CHRONOLOGIE](../../01_CHRONOLOGIE/), kódy uvedeny v textu.
 - Smallville Wiki (Fandom): články Fortress of Solitude, Arctic Circle, Altar, Jor-El, Brainiac, Clark and Lois, Krypton, Stones of Power a články jednotlivých epizod.
-- Wikipedia: přehledy 5. až 10. sezóny.
+- Wikipedie: přehledy 5. až 10. sezony.
 - Související: [Kawatche Caves](05_Kawatche_Caves.md), [Krypton a další světy](../03_Krypton_a_dalsi_svety.md), [Kryptonit a předměty](../05_Kryptonit_a_predmety.md).

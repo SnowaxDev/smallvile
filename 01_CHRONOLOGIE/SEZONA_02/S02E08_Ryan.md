@@ -27,7 +27,7 @@ Ryan James, chlapec bez rodičů, který umí číst myšlenky, u Kentových kr�
 4. Chloe přes svůj kontakt u telefonní společnosti hovor vystopuje: ústav stojí v Metropolis a je známý spornými výzkumy mozku.
 5. Lex jedná se starostou Williamem Tatem o povolení rozšířit továrnu na hnojiva. Tate naznačí, že to bez úplatku nepůjde, a pochválí štědrost Lionela Luthora. Lex platit odmítne a starosta mu připomene, kolik by ho zastavení stavby stálo.
 6. Nell oznámí Laně, že se s Deanem stěhují do Metropolis. Rozhodla sama a Lana, která nechce opustit školu ani přátele, se rozzlobí.
-7. Ústav popírá, že by tam Ryan byl. Rodiče Clarka krotí, on přesto do Metropolis odejde. Na recepci ho Garner odbude, Clark si však rentgenovým viděním přečte spisy a všimne si pokoje označeného jako nepřístupný. Vyrve dveře, chlapce odváže a odnese.
+7. Ústav popírá, že by tam Ryan byl. Rodiče Clarka krotí, on přesto do Metropolis odejde. Na recepci ho Garner odbude, Clark si však rentgenovým zrakem přečte spisy a všimne si pokoje označeného jako nepřístupný. Vyrve dveře, chlapce odváže a odnese.
 8. Ryana ukryje v Lexově sídle, protože se bojí reakce rodičů. Chlapec vysvětlí, že před pár měsíci začaly migrény a krvácení a teta nezvládla stres ani účty, takže přijala Garnerovu nabídku léčby. Lex Clarkovi řekne, že únos nebyl chytrý, ale na noc chlapce nechá.
 9. Doma už čekají Garner a šerif Ethan Miller. Clark si vyžádá čas do deváté ráno. Garner pohrozí prohledáním farmy a prověřením Clarkova života, což by Kentovým mohlo prozradit tajemství `[I]`.
 10. Na farmě Ryan zopakuje Garnerův výklad, že telepatie pochází z poruchy v mozku. Jonathan smutně konstatuje, že ho budou muset vydat. Garner se šerifem přijedou a Garner hrozí Clarkovi obviněním z únosu, vtom ale Lex přiveze předběžné opatření, podle něhož smí Ryan u Kentových zůstat. Garner odjíždí s tím, že to neskončilo.
@@ -77,7 +77,7 @@ Poprvé se objevuje Summerholt Institute v Metropolis. Hub City patří v komiks
 
 ## Problémy a nelogičnosti
 - `[R]` Proč teta Ryana opustila: podle fan-wiki kvůli stresu a účtům za léčbu, podle Wikipedie proto, že neunesla jeho tajemství.
-- Fan-wiki v seznamu použitých schopností neuvádí rentgenové vidění, její vlastní děj ho však u recepce popisuje.
+- Fan-wiki v seznamu použitých schopností neuvádí rentgenový zrak, její vlastní děj ho však u recepce popisuje.
 - `[I]` Clark vyrval dveře v ústavu bez zjevných následků; Garner ho obviňuje jen z únosu.
 - `[I]` Opatření pro Kentovy podepsala matka Clarkova nejlepšího přítele, což je střet zájmů, který nikdo nezmíní.
 

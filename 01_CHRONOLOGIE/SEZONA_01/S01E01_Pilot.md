@@ -90,7 +90,7 @@ Zlatá kukuřičná pole, farma, hlavní ulice a škola skládají idealizované
 - S01E21: Whitney se Clarkovi za Strašáka omluví a Lana mu náhrdelník půjčí znovu.
 - S02E01: Martha Laně připomene přání z květinářství.
 - S02E07: návrat do dne roje ukáže, že Kentovi pomohli Lionelovi se zraněným Lexem, a vysvětlí Jonathanovu nenávist k Luthorům a okolnosti Clarkovy adopce.
-- S07E15 a S07E16: ukáže se, že Lionel do Smallville v den roje nepřijel jen kvůli továrně, ale kvůli „Travelerovi“. Titulek o zmizelém šéfovi Queen Industries se stane součástí téhož příběhu.
+- S07E15 a S07E16: ukáže se, že Lionel do Smallville v den roje nepřijel jen kvůli továrně, ale kvůli „Poutníkovi“. Titulek o zmizelém šéfovi Queen Industries se stane součástí téhož příběhu.
 - S07E18: alternativní svět bez Clarka. Wiki upozorňuje, že v něm nesedí přežití Lexe, Lany a Chloe, které v pilotu zachránil právě Clark.
 - S08E08 a S08E18: ukáže se, že s rojem přiletěl i Davis.
 - S10E01: Clark se ocitne na místě, kde visel jako Strašák, a Lexův klon tam ve stejné póze přiváže Lois.

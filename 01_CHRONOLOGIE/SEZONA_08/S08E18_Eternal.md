@@ -18,7 +18,7 @@ dulezitost: 5
 **Logline:** Tess Davisovi odhalí, že přiletěl na Zemi spolu s Clarkem a že jsou předurčeni zničit jeden druhého. Davis požádá Chloe, aby ho zabila, ale smrt ho jen zocelí proti kryptonitu.
 
 ## Výchozí situace
-Davis Bloome je Doomsday. V S08E08 mu Faora prozradila, že ho stvořila se Zodem, a zabila ho se slovy, že co ho zabije, to ho posílí. V S08E11 mu Brainiac řekl, že byl stvořen k zabití „druhého Kryptoňana". Od S08E15 ví, že proměnu zastaví zabitím, a v S08E16 ji zastavil i dotek Chloe. Jimmy na něj upozornil Tess složkou s fotografiemi (S08E16). Clark ani Chloe to dosud nevědí, Chloe je po rozchodu s Jimmym sama a Davisovi důvěřuje. Tess se dostala k Lionelovu deníku a k Lexovým materiálům o Traveleru, mimozemském dítěti, po kterém Lionel pátral.
+Davis Bloome je Doomsday. V S08E08 mu Faora prozradila, že ho stvořila se Zodem, a zabila ho se slovy, že co ho zabije, to ho posílí. V S08E11 mu Brainiac řekl, že byl stvořen k zabití „druhého Kryptoňana“. Od S08E15 ví, že proměnu zastaví zabitím, a v S08E16 ji zastavil i dotek Chloe. Jimmy na něj upozornil Tess složkou s fotografiemi (S08E16). Clark ani Chloe to dosud nevědí, Chloe je po rozchodu s Jimmym sama a Davisovi důvěřuje. Tess se dostala k Lionelovu deníku a k Lexovým materiálům o Poutníkovi, mimozemském dítěti, po kterém Lionel pátral.
 
 ## Děj
 1. **Druhý chlapec.** Tess v sídle zkoumá kresbu kosmické lodi. Retrospektiva vrací do roku 1989: Jonathan a Martha se vyhýbají meteoritu, Lionel hledá v poli Lexe a najde ho bez vlasů, Kentovi objeví malého Kal-Ela a jeho loď. Opodál leží útvar podobný vejci, z něhož vytéká tekutina a tvoří se z ní další chlapec. Tess pochopí, že ten den nepřiletěl jen jeden.
@@ -32,11 +32,11 @@ Davis Bloome je Doomsday. V S08E08 mu Faora prozradila, že ho stvořila se Zode
 9. **Drak a svatý Jiří.** Uzdravený Davis bloudí sídlem a vybavuje si hru na meče. Lex mu tehdy ukázal krabičku z brnění svatého Jiří: on je svatý Jiří, Davis drak, který chce zničit svět. V krabičce byly meteority a chlapec se začal svíjet bolestí. Lex příčinu nepochopil, krabičku zavřel a utěšoval ho.
 10. **Tess jako prorok.** Tess Davisovi v biblických obrazech vysvětlí, že bez Jidáše by nebylo vzkříšení, a naznačí, že on a Clark se mají navzájem zničit. Davisovi zrudnou oči a odhodí ji přes celou místnost. Tess skončí v nemocnici.
 11. **Přiznání omylu.** Chloe v redakci uznává, že byla slepá a Jimmy měl pravdu. S Clarkem si všimnou, že oběti byli zločinci, a Clark usoudí, že auto nenechal na místě Davis sám. Stopy vedou k Tess.
-12. **Tessin výklad.** Zraněná Tess na nemocničním lůžku Clarkovi řekne o Lionelově deníku a obrátí výklad kreseb z jeskyní Kawatche. Dvouhlavý tvor nejsou Naman a Lex či Lionel, ale Naman a Sageeth: dvě děti z jednoho přistání, z nichž jedno je ničitel. Lionel nechal Davise testovat, výsledky však neodpovídaly tomu, co od Travelera čekal. Když mu po pěti dnech zavolala Martha s prosbou o pomoc s adopcí, nechal chlapce vyhodit na ulici. Podle Tess za to tedy nepřímo může Clark. Ten předstírá, že jí nevěří.
+12. **Tessin výklad.** Zraněná Tess na nemocničním lůžku Clarkovi řekne o Lionelově deníku a obrátí výklad kreseb z jeskyní Kawatche. Dvouhlavý tvor nejsou Naman a Lex či Lionel, ale Naman a Sageeth: dvě děti z jednoho přistání, z nichž jedno je ničitel. Lionel nechal Davise testovat, výsledky však neodpovídaly tomu, co od Poutníka čekal. Když mu po pěti dnech zavolala Martha s prosbou o pomoc s adopcí, nechal chlapce vyhodit na ulici. Podle Tess za to tedy nepřímo může Clark. Ten předstírá, že jí nevěří.
 13. **Prosba.** Davis překvapí Chloe v Isis Foundation. Vyzná jí lásku a požádá ji o pomoc. Chloe odmítá, dokud nepochopí, že chce, aby mu pomohla zemřít.
 14. **Nádrž.** Clark najde na jejím počítači plán Grollovy laboratoře a spěchá tam. Davis stojí v cele pod nádrží s tekutým kryptonitem a prosí Chloe, ať zatáhne za páku. Ona nemůže. Clark mu nabízí druhou šanci, cítí vinu za jeho minulost a mluví o tom, že mohli být bratři. Davis odpovídá, že se každý vrátí ke své pravé povaze a že byl poslán, aby Clarka zabil.
 15. **Páka.** Davisovi zrudnou oči a vrhne se na Clarka. Chloe stroj spustí. Kryptonit ho zalije a on si vybaví, jak ho Lionelův zaměstnanec odvezl a jak ho v hněvu zabil. Chloe přiloží dlaň na sklo, Davis dá svou proti ní, a přestane dýchat. Clark pozná, že mezi nimi bylo víc, než tušil.
-16. **Ohlédnutí.** Clark večer Chloe sdělí, že Oliver nechal tělo zmizet a stará se o krytí. Chloe se cítí vinna, ale věří, že chránila jeho poslání. Clark hodí do ohně obrázek dvouhlavého tvora: „konečného ničitele" nakonec porazil snadno. Vyzná se, že se vždycky bál, že by si ho nikdo neosvojil. Pro Davise to byla skutečnost.
+16. **Ohlédnutí.** Clark večer Chloe sdělí, že Oliver nechal tělo zmizet a stará se o krytí. Chloe se cítí vinna, ale věří, že chránila jeho poslání. Clark hodí do ohně obrázek dvouhlavého tvora: „konečného ničitele“ nakonec porazil snadno. Vyzná se, že se vždycky bál, že by si ho nikdo neosvojil. Pro Davise to byla skutečnost.
 17. **Kal-El.** Tess navštíví Clarka ve stodole, naznačí, že ví, kým je, a řekne, že svůj osud naplní až v boji s největším nepřítelem. Clark namítne, že převzala luthorovskou posedlost a že mužem, za kterého ho má, nikdy nebude. Tess slíbí počkat, až za ní přijde sám, a na rozloučenou ho osloví Kal-El.
 18. **Orb.** V sídle Tess odemkne skříň a vytáhne kufřík, v němž leží Orb.
 19. **Návrat.** Chloe uslyší ve sklepě Talonu hluk a najde Davise živého. Co ho zabije, dělá ho silnějším, a kryptonit mu už neublíží. Clark je tedy v nebezpečí. Davis ale tvrdí, že v ní je něco, co jeho bestii tiší, a ptá se, jestli s ním zůstane. Chloe po chvíli vystoupá po schodech ke dveřím a zastrčí závoru.
@@ -46,7 +46,7 @@ Vrcholem je laboratoř. Clark zkouší Davise zachránit slovy, Davis prosí o s
 
 ## Vedlejší linie
 - **Tess a Lionelův deník:** z ženy, která pátrala po Lexovi, se stává vykladačka proroctví `[I]`.
-- **Clark a „druhé dítě":** soucit s tím, kým mohl být, kdyby ho Kentovi nenašli.
+- **Clark a „druhé dítě“:** soucit s tím, kým mohl být, kdyby ho Kentovi nenašli.
 
 ## Vývoj postav a vztahů
 - **Davis Bloome** přechází od obrany vražd k ochotě zemřít. Osud mu to nedovolí.

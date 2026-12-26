@@ -1,8 +1,8 @@
 # Smallville: město a jeho místa
 
-Smallville je zemědělské město ve fiktivním okrese Lowell County v Kansasu, na dohled od Metropolis. Seriál se v něm odehrává skoro celých sedm sezón, od osmé se těžiště přesouvá do velkoměsta. Město má tři vrstvy: farmářskou (Kentovi), průmyslovou (Luthorovi) a kryptonskou (meteority, jeskyně, lodě). Většina zápletek vzniká tam, kde se dvě z nich dotknou `[I]`.
+Smallville je zemědělské město ve fiktivním okrese Lowell County v Kansasu, na dohled od Metropolis. Seriál se v něm odehrává skoro celých sedm sezon, od osmé se těžiště přesouvá do velkoměsta. Město má tři vrstvy: farmářskou (Kentovi), průmyslovou (Luthorovi) a kryptonskou (meteority, jeskyně, lodě). Většina zápletek vzniká tam, kde se dvě z nich dotknou `[I]`.
 
-Tento soubor je přehled. Podrobný rozbor jednotlivých kulis je v samostatných heslech: [Kent Farm](MISTA/01_Kent_Farm.md), [Luthor Mansion](MISTA/02_Luthor_Mansion.md), [Talon](MISTA/03_Talon.md), [Smallville High a Torch](MISTA/04_Smallville_High_a_Torch.md), [Kawatche Caves](MISTA/05_Kawatche_Caves.md) a [menší místa ve městě](MISTA/10_Mesto_Smallville_mensi_mista.md).
+Tato kapitola je přehled. Podrobný rozbor jednotlivých kulis je v samostatných heslech: [Kent Farm](MISTA/01_Kent_Farm.md), [Luthor Mansion](MISTA/02_Luthor_Mansion.md), [Talon](MISTA/03_Talon.md), [Smallville High a Torch](MISTA/04_Smallville_High_a_Torch.md), [Kawatche Caves](MISTA/05_Kawatche_Caves.md) a [menší místa ve městě](MISTA/10_Mesto_Smallville_mensi_mista.md).
 
 ## Základní údaje
 
@@ -15,7 +15,7 @@ Tento soubor je přehled. Podrobný rozbor jednotlivých kulis je v samostatnýc
 | Největší zaměstnavatel | továrna LuthorCorpu na hnojiva; podle wiki 2 500 místních zaměstnanců |
 | Místní noviny | Smallville Ledger (S01E18, S01E21), školní Torch |
 | Školní barvy a tým | karmínová a zlatá, Smallville Crows |
-| Šerif | Ethan Miller, dokud ho Clark neusvědčí ze střelby na Lionela (S02E13); od S02E19 Nancy Adams (zemře v S05E11); Carson uvedený v obsazení S06E19 |
+| Šerif | Ethan Miller, dokud ho Clark neusvědčí ze střelby na Lionela (S02E13); od S02E19 Nancy Adams (zemře v S05E11); po ní Carson, uvedený v obsazení S06E19 a S07E03 |
 
 ## Historie
 
@@ -27,21 +27,21 @@ V roce 1961 projde městem mladý Jor-El, vydávající se za tuláka. Zamiluje 
 
 ### Říjen 1989: první meteorický roj
 
-V den fotbalového Homecomingu Lionel Luthor přijíždí kvůli továrně bratří Rossových na krémovou kukuřici. Pak začnou padat kameny. Na hlavní ulici zabijí Laniny rodiče, v kukuřici připraví malého Lexe o vlasy a Kentovým přivedou do cesty chlapce z lodi (S01E01). Pozdější sezóny den doplňují: Lionel čekal na příchod Travelera, o němž věděla tajná společnost Veritas (S07E15, S07E16, S08E18), se stejným rojem přišel i zárodek Doomsdaye (S08E18) a do vodní nádrže dopadla Kařina loď (S07E02).
+V den fotbalového Homecomingu Lionel Luthor přijíždí kvůli továrně bratří Rossových na krémovou kukuřici. Pak začnou padat kameny. Na hlavní ulici zabijí Laniny rodiče, v kukuřici připraví malého Lexe o vlasy a Kentovým přivedou do cesty chlapce z lodi (S01E01). Pozdější sezony den doplňují: Lionel čekal na příchod Poutníka, o němž věděla tajná společnost Veritas (S07E15, S07E16, S08E18), se stejným rojem přišel i zárodek Doomsdaye (S08E18) a do vodní nádrže dopadla Kařina loď (S07E02).
 
 Z katastrofy vzejde nový pořádek. Lionel vydírá Jonathana falešnými adopčními papíry a přes něj přiměje Rossovy k prodeji (S02E07). Místo konzervárny vyroste chemický závod. Hnojivo s příměsí meteoritu se zkouší na utajené úrovni Level Three (S01E08). Pete Ross vyrůstá s vědomím, že jeho rodinu Luthorovi obrali (S01E15).
 
 ### 2001–2005: město divných případů
 
-Meteority rozeseté v polích, jezerech a základech domů mění lidi. Chloe Sullivan případy sbírá na nástěnce Wall of Weird (S01E01). Na konci první sezóny Lionel zavře továrnu, Lex svolá vedení k zaměstnaneckému odkupu a v noci jarního plesu udeří tornáda (S01E21). Nemocnice pracuje v nouzovém režimu a Talon slouží jako středisko pomoci (S02E01).
+Meteority rozeseté v polích, jezerech a základech domů mění lidi. Chloe Sullivan případy sbírá na nástěnce Wall of Weird (S01E01). Na konci první sezony Lionel zavře továrnu, Lex svolá vedení k zaměstnaneckému odkupu a v noci jarního plesu udeří tornáda (S01E21). Nemocnice pracuje v nouzovém režimu a Talon slouží jako středisko pomoci (S02E01).
 
 ### Druhý roj a jeho následky
 
-Osmnáctého května 2005, v den maturit, padají meteority znovu. Armáda vyklízí město, kolona aut stojí a Lois z kopce sleduje, jak se Smallville hroutí ([S04E22](../01_CHRONOLOGIE/SEZONA_04/S04E22_Commencement.md); datum potvrzuje S07E07). Farmář Jed později řekne, že mu roj pomohl, protože kameny pole zúrodnily (S06E09). S kameny dorazí i Zodovi vyznavači Aethyr a Nam-Ek ([S05E01](../01_CHRONOLOGIE/SEZONA_05/S05E01_Arrival.md)). Sousedé pak společně postaví Kentovým novou stodolu (S05E02). Obyčejná pomoc je tu nejsilnější odpovědí na pohromu `[I]`. Krátce nato míří na město jaderná střela. Clark na ni vyskočí, nechá se vynést do výšky a tam ji zneškodní (S05E03).
+Osmnáctého května 2005, v den maturit, padají meteority znovu. Armáda vyklízí město, kolona aut stojí a Lois z kopce sleduje, jak se Smallville hroutí ([S04E22](../01_CHRONOLOGIE/SEZONA_04/S04E22_Commencement.md); datum potvrzuje S07E07). Farmář Jed později řekne, že mu roj pomohl, protože kameny pole zúrodnily (S06E09). S kameny dorazí i Zodovi vyznavači Aethyr a Nam-Ek ([S05E01](../01_CHRONOLOGIE/SEZONA_05/S05E01_Arrival.md)). Obyvatelé pak společně zvedají novou stodolu a Kentovi jim pomáhají (S05E02); komu patří, zdroje neříkají `[N]`, stodola Kentových totiž stojí. Obyčejná pomoc je tu nejsilnější odpovědí na pohromu `[I]`. Krátce nato míří na město jaderná střela. Clark na ni vyskočí, nechá se vynést do výšky a tam ji zneškodní (S05E03).
 
 ### Od protržené přehrady k soumraku
 
-V S07E01 se protrhne Reeves Dam. O dva díly později už Smallville slaví stoletý Harvest Festival s korunovací Miss Sweet Corn a časovou schránkou (S07E03). Od osmé sezóny pracují Clark, Lois i Chloe v Metropolis a z města zbývá farma, Talon a sídlo. Bez jediné scény ve Smallville se podle wiki obejdou S08E06 (jako první), S09E11, S10E19 a S10E20. Desátá sezóna místa jedno po druhém uzavírá: Talon zničí raketa (S10E07), sídlo shoří (S10E13) a farma má jít na prodej (S10E17).
+V S07E01 se protrhne Reeves Dam. O dva díly později už Smallville slaví stoletý Harvest Festival s korunovací Miss Sweet Corn a časovou schránkou (S07E03). Od osmé sezony pracují Clark, Lois i Chloe v Metropolis a z města zbývá farma, Talon a sídlo. Bez jediné scény ve Smallville se podle wiki obejdou S08E06 (jako první), S09E11, S10E19 a S10E20. Desátá sezona místa jedno po druhém uzavírá: Talon zničí raketa (S10E07), sídlo shoří (S10E13) a farma má jít na prodej (S10E17).
 
 ## Atmosféra
 
@@ -79,9 +79,9 @@ Seriál několikrát zkouší, čím by město bylo bez Clarka, jakého známe `
 
 ## Luthor Mansion
 
-**Vzhled.** Kamenný hrad, který Lionel nechal po kamenech převézt ze Skotska (S01E01, S07E19). Podle wiki stojí na Beresford Road 2116. Srdcem domu je pracovna s knihovnou, barevnými okny, krbem a kulečníkem. K domu patří trezor, vinný sklep, bezpečnostní místnost a tajné chodby.
+**Vzhled.** Kamenný hrad, který Lionel nechal po kamenech převézt ze Skotska (S01E01, S07E19). Podle wiki stojí na Beresford Road 2116, pozvánka na ples však uvádí 100 Sayour Road (S06E03) `[R]`. Srdcem domu je pracovna s knihovnou, barevnými okny, krbem a kulečníkem. K domu patří trezor, vinný sklep, bezpečnostní místnost a tajné chodby.
 
-**Funkce.** Protějšek kentovské kuchyně: velký, studený dům, kde se členové rodiny navzájem odposlouchávají `[I]`. Clark sem v prvních sezónách chodí jako přítel a dveře se před ním nezavírají. Později přes ně přichází vyčítat.
+**Funkce.** Protějšek kentovské kuchyně: velký, studený dům, kde se členové rodiny navzájem odposlouchávají `[I]`. Clark sem v prvních sezonách chodí jako přítel a dveře se před ním nezavírají. Později přes ně přichází vyčítat.
 
 **Klíčové události:**
 
@@ -95,7 +95,7 @@ Seriál několikrát zkouší, čím by město bylo bez Clarka, jakého známe `
 - Lana zjistí, že skryté kamery sledují i její ložnici (S06E02).
 - Lex hodí do krbu chlapce, který představuje jeho dobré já (S07E16). V témže krbu pak najde zařízení ukazující cestu k Pevnosti, když už jeho lidé dům rozebírají ([S07E19](../01_CHRONOLOGIE/SEZONA_07/S07E19_Quest.md)).
 
-**Po Lexovi.** Dům přebírá [Tess Mercer](../02_POSTAVY/10_Tess_Mercer.md) (S08E01). Vězní tu Davise (S08E18), hlídá Orb (S08E21) a hostí Zodovy vojáky (S09E01). Maxwell Lord ji na příkaz Red Queen, tedy Marthy, vyslýchá v iluzi téhož sídla (S09E20). V desáté sezóně tu Tess vychovává Lexův klon Alexandera (S10E01) a najde rodný list, podle něhož je sama Luthorová (S10E08).
+**Po Lexovi.** Dům přebírá [Tess Mercer](../02_POSTAVY/10_Tess_Mercer.md) (S08E01). Vězní tu Davise (S08E18), hlídá Orb (S08E21) a hostí Zodovy vojáky (S09E01). Maxwell Lord ji na příkaz Red Queen, tedy Marthy, vyslýchá v iluzi téhož sídla (S09E20). V desáté sezoně tu Tess vychovává Lexův klon Alexandera (S10E01) a najde rodný list, podle něhož je sama Luthorová (S10E08).
 
 **Osud.** Alexander sídlo zapálí. Clark vynese Marthu a po zaváhání i Lionela ([S10E13](../01_CHRONOLOGIE/SEZONA_10/S10E13_Beacon.md)). Tess se u ruin ptá na cenu demolice (S10E17), pak si prohlíží plány obnovy (S10E21). Mezi zdmi spáleniště spolu Clark a obnovený Lex mluví naposledy (S10E22).
 
@@ -107,11 +107,11 @@ Seriál několikrát zkouší, čím by město bylo bez Clarka, jakého známe `
 
 **Funkce.** Obývák celé party. Na rozdíl od školy sem smějí i dospělí, takže se tu přirozeně potkávají Kentovi, Luthorovi a případ týdne `[I]`. Clark tu při prvním výbuchu tepelného zraku zapálí sál (S02E02) a jednou se tu neúspěšně pokusí pracovat (S02E15). Martha kavárnu od S04E03 vede, Lois tu obsluhuje (S04E16) a Kara se tu stane servírkou (S07E03).
 
-**Ztráta a návrat.** Lex Talon prodá, protože ho držel jen kvůli Laně (S03E20). Nového majitele Kernse zabije Emily Dinsmore a kavárnu vrátí do původní podoby, aby Lanu udržela ve městě (S03E21). Ve čtvrté sezóně se znovu otevře (S04E02).
+**Ztráta a návrat.** Lex Talon prodá, protože ho držel jen kvůli Laně (S03E20). Nového majitele Kernse zabije Emily Dinsmore a kavárnu vrátí do původní podoby, aby Lanu udržela ve městě (S03E21). Ve čtvrté sezoně se znovu otevře (S04E02).
 
 **Byt nahoře** má vlastní historii. Kentovi ho mají dostat po ztrátě farmy (S03E01), Lana ho nabídne Adamu Knightovi (S03E11), který v něm bydlí od S03E12, později tu žije sama Lana (S04E02), Lois (S05E06) a Chloe (S06E03). Za zdí koupelny leží kostra zavražděné Gretchen Winters (S05E14).
 
-**Proměna.** V osmé sezóně z útulného podniku zbude úkryt: Chloe drží ve sklepě Davise Blooma (S08E18–S08E20). S08E20 také naposledy ukáže kavárnu. V deváté sezóně obývají byt Chloe a Lois, poslední nájemnicí je Lois.
+**Proměna.** V osmé sezoně z útulného podniku zbude úkryt: Chloe drží ve sklepě Davise Blooma (S08E18–S08E20). S08E20 také naposledy ukáže kavárnu. V deváté sezoně obývají byt Chloe a Lois, poslední nájemnicí je Lois.
 
 **Osud.** Rick Flag naváže raketu na sledovač v peru generála Lanea. Ten pero zapomene na pultu a střela byt zničí (S10E07). Talon se pak objeví už jen ve vzpomínce (S10E11).
 
@@ -119,7 +119,7 @@ Seriál několikrát zkouší, čím by město bylo bez Clarka, jakého známe `
 
 **Vzhled.** Chodby se skříňkami, tělocvična, bazén, redakce Torche a fotbalový stadion pojmenovaný po trenéru Arnoldovi. Školní barvy jsou karmínová a zlatá, ve znaku je vrána. Průčelí zdroje podrobně nepopisují `[N]`.
 
-**Funkce.** V prvních čtyřech sezónách stroj na případy: nakažený spolužák, žárlivý sportovec, učitel s tajemstvím. Tlak dospívání a mutace tu mluví jedním jazykem `[I]`.
+**Funkce.** V prvních čtyřech sezonách stroj na případy: nakažený spolužák, žárlivý sportovec, učitel s tajemstvím. Tlak dospívání a mutace tu mluví jedním jazykem `[I]`.
 
 **Klíčové události:**
 
@@ -145,7 +145,7 @@ Epizody mimo školu jsou zpočátku výjimka; první je S01E13. Po maturitě šk
 - Lionel, s nímž se Chloe zapletla, nechá odvézt počítače (S03E11).
 - Chloe Zeď strhne, když chce být raději Clarkovou dívkou než novinářkou (S04E04). Lois v Torchi začíná proti své vůli (S04E03, S04E04).
 
-Se čtvrtou sezónou redakce končí (S04E21). Archiv ale dál působí: Lois si staré články přečte s vědomím, kdo je Blur, a pochopí Clarkovo dospívání (S10E01). Na srazu najde nové redaktory Zoe a Claytona, kteří Zeď přenesli na internet. Chloe jim tajně poděkuje (S10E04).
+Se čtvrtou sezonou redakce končí (S04E21). Archiv ale dál působí: Lois si staré články přečte s vědomím, kdo je Blur, a pochopí Clarkovo dospívání (S10E01). Na srazu najde nové redaktory Zoe a Claytona, kteří Zeď přenesli na internet. Chloe jim tajně poděkuje (S10E04).
 
 ## Smallville Medical Center
 
@@ -160,7 +160,7 @@ Městská nemocnice s čekárnou, chodbami a prosklenými pokoji. Její úloha j
 - Lana se dozví, že její těhotenství skončilo; ve skutečnosti ho Lex předstíral (S06E17, S06E18).
 - Chloe se probudí v márnici (S07E01).
 
-Od osmé sezóny její roli z velké části přebírá nemocnice v Metropolis. Budova sama nezanikne.
+Od osmé sezony její roli z velké části přebírá nemocnice v Metropolis. Budova sama nezanikne.
 
 ## Kawatche Caves
 
@@ -182,13 +182,13 @@ Od osmé sezóny její roli z velké části přebírá nemocnice v Metropolis. 
 
 ## Přehrady
 
-**Smallville Dam** patří prvním sezónám. Blesk tu přenese Clarkovy schopnosti na Erica Summerse a na stejném místě je Clark získá zpět (S01E12). Rozdvojený Ian Randall odtud hodí Chloe a Lanu zároveň (S02E09).
+**Smallville Dam** patří prvním sezonám. Blesk tu přenese Clarkovy schopnosti na Erica Summerse a na stejném místě je Clark získá zpět (S01E12). Rozdvojený Ian Randall odtud hodí Chloe a Lanu zároveň (S02E09).
 
-**Reeves Dam** je Lexovo dílo. Lana prozradí plány tunelů, které k ní vedou (S06E19). Uvnitř vznikají vojáci se schopnostmi a Lois tu pozná starého přítele Wese (S06E21). Ve finále šesté sezóny do ní Lois a Chloe proniknou, Lois je pobodána, Chloe ji vyléčí a Clark se utká s Bizarrem ([S06E22](../01_CHRONOLOGIE/SEZONA_06/S06E22_Phantom.md)). Hráz povolí, Lexe v policejním autě smete voda ([S07E01](../01_CHRONOLOGIE/SEZONA_07/S07E01_Bizarro.md)) a na dně se objeví Kařina loď (S07E02). Jméno je podle wiki nejspíš poctou Christopheru Reeveovi a Georgi Reevesovi.
+**Reeves Dam** je Lexovo dílo. Lana prozradí plány tunelů, které k ní vedou (S06E19). Uvnitř vznikají vojáci se schopnostmi a Lois tu pozná starého přítele Wese (S06E21). Ve finále šesté sezony do ní Lois a Chloe proniknou, Lois je pobodána, Chloe ji vyléčí a Clark se utká s Bizarrem ([S06E22](../01_CHRONOLOGIE/SEZONA_06/S06E22_Phantom.md)). Hráz povolí, Lexe v policejním autě smete voda ([S07E01](../01_CHRONOLOGIE/SEZONA_07/S07E01_Bizarro.md)) a na dně se objeví Kařina loď (S07E02). Jméno je podle wiki nejspíš poctou Christopheru Reeveovi a Georgi Reevesovi.
 
 ## Loeb Bridge
 
-Most, kde seriál doopravdy začíná. Lex tu ve svém Porsche narazí do Clarka, prorazí zábradlí a Clark ho vytáhne z řeky ([S01E01](../01_CHRONOLOGIE/SEZONA_01/S01E01_Pilot.md)). Oba tu nehodu nesou dál: pro Clarka je začátkem přátelství, pro Lexe hádankou, kterou nechá vyšetřovat (S01E12). Vrak auta skončí v jeho tajné místnosti (S02E18). Klon LX-13 Clarkovi záchranu na mostě předhodí ještě v desáté sezóně: od ní prý pochází jeho samolibost, a přitom je v něm stejná temnota jako v Lexovi ([S10E01](../01_CHRONOLOGIE/SEZONA_10/S10E01_Lazarus.md)). Pojmenován je podle wiki pravděpodobně po Jephu Loebovi, komiksovém autorovi, který napsal i několik epizod seriálu.
+Most, kde seriál doopravdy začíná. Lex tu ve svém Porsche narazí do Clarka, prorazí zábradlí a Clark ho vytáhne z řeky ([S01E01](../01_CHRONOLOGIE/SEZONA_01/S01E01_Pilot.md)). Oba tu nehodu nesou dál: pro Clarka je začátkem přátelství, pro Lexe hádankou, kterou nechá vyšetřovat (S01E12). Vrak auta skončí v jeho tajné místnosti (S02E18). Klon LX-13 Clarkovi záchranu na mostě předhodí ještě v desáté sezoně: od ní prý pochází jeho samolibost, a přitom je v něm stejná temnota jako v Lexovi ([S10E01](../01_CHRONOLOGIE/SEZONA_10/S10E01_Lazarus.md)). Pojmenován je podle wiki pravděpodobně po Jephu Loebovi, komiksovém autorovi, který napsal i několik epizod seriálu.
 
 ## Pole kolem města
 
@@ -206,7 +206,7 @@ Most, kde seriál doopravdy začíná. Lex tu ve svém Porsche narazí do Clarka
 - Lionel sem zavře Lexe. Eric Summers a Ian Randall tu Clarkovi vezmou síly, a než Clark doběhne, elektrošok Lexovi smaže sedm týdnů vzpomínek, včetně Clarkova tajemství ([S03E09](../01_CHRONOLOGIE/SEZONA_03/S03E09_Asylum.md)).
 - Emily Dinsmore odejde zdí okamžitě (S03E21), Alicia Baker je propuštěna jako vyléčená (S04E11).
 - Po druhém roji uteče skupina pacientů (S05E02), krátce nato Lionel (S05E03).
-- V šesté sezóně se z ústavu stává zásobárna: ředitel Maddox posílá pacienty do arény (S06E17).
+- V šesté sezoně se z ústavu stává zásobárna: ředitel Maddox posílá pacienty do arény (S06E17).
 - Tess tu nechá tajně číst vzpomínky Lois z budoucnosti (S09E09). Pak pacienti mizí ke Checkmate (S09E16).
 
 Zánik ústavu seriál neukáže.
@@ -221,7 +221,7 @@ Zánik ústavu seriál neukáže.
 | Fordman's | obchodní dům Whitneyho rodiny (S01E13); podle wiki jsou v téže budově v S07E03 Smallville Furnishings |
 | Smallville Lanes | bowling: Clark tu zachrání Ryana (S01E16), Lana tu slaví konec svobody (S06E15) |
 | Šerifská stanice | výslechy a cely; sedí tu i Kara po krádeži mapy (S07E03) |
-| Dům Nell Potter | Lanin domov vedle farmy; ve třetí sezóně patří Nicholasi Conroyovi, jehož neteř Sarah vstupuje Clarkovi do snů (S03E04) |
+| Dům Nell Potter | Lanin domov vedle farmy; ve třetí sezoně patří Nicholasi Conroyovi, jehož neteř Sarah vstupuje Clarkovi do snů (S03E04) |
 | Hob's Pond | naleziště červených meteoritů, z nichž firma vyrobí školní prsteny (S02E04); viz Rozpory |
 | Beanery | první kavárna party, kde Lana neúspěšně obsluhuje (S01E03); poražena Talonem (S01E18) |
 | Wild Coyote | bar, kde se nalévá i nezletilým (S02E04); barman svědčí proti Jonathanovi a skončí mrtvý v mrazáku (S02E13); vysedává tu Perry White (S03E05) |
@@ -260,6 +260,6 @@ Zánik ústavu seriál neukáže.
 
 ## Zdroje
 
-- České soubory epizod 1. až 10. sezóny v `01_CHRONOLOGIE`, především ty, jejichž kódy jsou uvedeny v textu, a přehledy sezón.
+- České soubory epizod 1. až 10. sezony v `01_CHRONOLOGIE`, především ty, jejichž kódy jsou uvedeny v textu, a přehledy sezon.
 - Fanouškovská wiki: články Smallville, Kent Farm, Luthor Mansion, Talon, Smallville High School, Smallville Torch, Smallville Medical Center, Kawatche Caves, Reeves Dam, Loeb Bridge, Riley Field, Belle Reve Sanitarium, Wild Coyote, Smallville Savings and Loan, Smallville Lanes a články jednotlivých epizod.
-- Wikipedie: stránky sezón, zejména 1., 3., 6. a 7. (rozpory v popisu míst).
+- Wikipedie: stránky sezon, zejména 1., 3., 6. a 7. (rozpory v popisu míst).

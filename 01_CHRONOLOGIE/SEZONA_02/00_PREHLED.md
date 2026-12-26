@@ -1,4 +1,4 @@
-# Sezóna 2 – přehled
+# Sezona 2 – přehled
 
 ## Základní údaje
 
@@ -18,7 +18,7 @@
 
 Pořadí natáčení se od vysílání liší. S02E06 vznikl hned po finále první řady a S02E12 se točil až po S02E11 a S02E13. Některé drobné rozpory mezi díly pocházejí odtud.
 
-## O čem sezóna je
+## O čem sezona je
 
 **Dramatická otázka:** Když Clark konečně zjistí, odkud pochází a co se od něj čeká, může se sám rozhodnout, kým bude, a neublížit přitom lidem, kvůli nimž chce zůstat?
 
@@ -26,11 +26,11 @@ První řada se ptala, čím se Clark liší. Druhá se ptá, k čemu byl poslá
 
 Druhou osou jsou otcové a synové. Jonathan a Jor-El si činí nárok na Clarka, Lionel deptá Lexe, Henry Small nečekaně získá dceru. Otázka, zda člověka určuje krev, nebo výchova, prochází oběma domácnostmi `[I]`.
 
-Třetí osou je cena tajemství. Sezóna ho poprvé svěří vrstevníkovi (S02E03) a pak ukazuje, co udělá s Petem, s Lanou, s Chloe i s rodinou Marthina otce (S02E06). Tvůrci mají pro finále vlastní formulaci: první řada skončila vrcholem hrdinství, když Clark běžel do tornáda, druhá měla ukázat opak, tedy Clarka, který utíká před problémy.
+Třetí osou je cena tajemství. Sezona ho poprvé svěří vrstevníkovi (S02E03) a pak ukazuje, co udělá s Petem, s Lanou, s Chloe i s rodinou Marthina otce (S02E06). Tvůrci mají pro finále vlastní formulaci: první řada skončila vrcholem hrdinství, když Clark běžel do tornáda, druhá měla ukázat opak, tedy Clarka, který utíká před problémy.
 
 ## Výchozí stav postav
 
-- **Clark Kent** vběhl do tornáda za Lanou (S01E21, S02E01). O svém původu ví jen to, že přiletěl v lodi s meteorickým deštěm. Pravdu znají rodiče.
+- **Clark Kent** vběhl do tornáda za Lanou (S01E21, S02E01). O svém původu ví jen to, že přiletěl v lodi s meteorickým rojem. Pravdu znají rodiče.
 - **Jonathan a Martha Kentovi:** otec je v bouři pohřbený s novinářem Nixonem, který má důkaz o Clarkovi. Farma je zadlužená (S02E06).
 - **Lana Lang** se právě rozloučila s Whitneym, který odešel k námořní pěchotě. Žije s tetou Nell.
 - **Chloe Sullivan** zůstala sama na jarním plese, když Clark utekl za Lanou.
@@ -39,11 +39,11 @@ Třetí osou je cena tajemství. Sezóna ho poprvé svěří vrstevníkovi (S02E
 - **Lionel Luthor** leží těžce zraněný a operace ho připraví o zrak (S02E01).
 - **Loď a klíč** jsou od sebe oddělené a obojí je nezvěstné.
 
-## Příběh sezóny po fázích
+## Příběh sezony po fázích
 
 ### 1. Trosky po bouři a první zasvěcený (S02E01–S02E04)
 
-Clark přinese Lanu z tornáda a hned zjistí, že chybí otec. Jonathan uvázl v kryptě s Nixonem. Clark ho hledá s Lexem, který zapře, že novináře zná. Lež praskne, když Clark zaslechne telefonát. Nakonec ale právě Lex Nixona zastřelí a zachrání Jonathanovi život (S02E01). Tím vzniká podivný základ celé sezóny: Kentovi Lexovi dluží život a zároveň vědí, že si najal člověka, který je ohrozil. Lionel přijde o zrak a Lexova vina mu poslouží jako páka, díky níž se usadí v jeho sídle (S02E03, S02E04).
+Clark přinese Lanu z tornáda a hned zjistí, že chybí otec. Jonathan uvázl v kryptě s Nixonem. Clark ho hledá s Lexem, který zapře, že novináře zná. Lež praskne, když Clark zaslechne telefonát. Nakonec ale právě Lex Nixona zastřelí a zachrání Jonathanovi život (S02E01). Tím vzniká podivný základ celé sezony: Kentovi Lexovi dluží život a zároveň vědí, že si najal člověka, který je ohrozil. Lionel přijde o zrak a Lexova vina mu poslouží jako páka, díky níž se usadí v jeho sídle (S02E03, S02E04).
 
 Clarkovo dospívání se projeví doslova. S touhou se objeví tepelný zrak, který ho Jonathan naučí ovládat. Lex se bleskově ožení s Desirée Atkins, jež ovládá muže feromony a pošle na něj Jonathana s brokovnicí. Clark ho zachrání, manželství zaniká a Lana se videodopisem rozejde s Whitneym (S02E02).
 
@@ -85,7 +85,7 @@ Klíč si Clarka zavolá zvukem. V jeskyni mu předá celý kryptonský jazyk a 
 
 Současně klíč ve stěně použije i Walden a skončí v katatonii. Lex říká Clarkovi do očí, že jazyk pokládá za mimozemský, a Clark znovu lže. Přátelství teď stojí na tom, že oba vědí o lži toho druhého `[I]`.
 
-Clark se pokusí samotě uniknout. Uvěří, že Cyrus Krupp je také z Kryptonu. Cyrus umí léčit dotykem, ale zdá se, že je člověkem, jehož rodiče zmizeli v den meteorického deště. Obětuje svou vysněnou cestu domů, aby zachránil tyrana, a psychicky se zhroutí (S02E18). V epizodě poprvé zazní slovo kryptonit. Lex pustí Helen do zamčené místnosti plné důkazů o Kentových.
+Clark se pokusí samotě uniknout. Uvěří, že Cyrus Krupp je také z Kryptonu. Cyrus umí léčit dotykem, ale zdá se, že je člověkem, jehož rodiče zmizeli v den meteorického roje. Obětuje svou vysněnou cestu domů, aby zachránil tyrana, a psychicky se zhroutí (S02E18). V epizodě poprvé zazní slovo kryptonit. Lex pustí Helen do zamčené místnosti plné důkazů o Kentových.
 
 ### 6. Síla, která nestačí (S02E19–S02E21)
 
@@ -139,7 +139,7 @@ Loď žádá, aby Clark opustil rodinu a přátele. Když odmítne, pohrozí, ž
 
 ## Vztahy
 
-- **Clark a Lex:** každý z nich toho druhého zachrání a každý mu lže. Sezóna začíná Lexovou lží o Nixonovi (S02E01) a končí svatbou, na niž Clark jako svědek nepřijde (S02E23). Lexova místnost dokazuje, že vedle náklonnosti stojí posedlost (S02E18).
+- **Clark a Lex:** každý z nich toho druhého zachrání a každý mu lže. Sezona začíná Lexovou lží o Nixonovi (S02E01) a končí svatbou, na niž Clark jako svědek nepřijde (S02E23). Lexova místnost dokazuje, že vedle náklonnosti stojí posedlost (S02E18).
 - **Clark a Lana:** opakuje se stejný vzorec: sblížení, nevysvětlitelné chování, otázka, mlčení (S02E04, S02E14). Zlomí ho teprve Clarkova důvěra v S02E21.
 - **Clark a Pete:** svěřené tajemství přátelství prohloubí, ale Pete za něj platí únosem (S02E03), zraněními (S02E05, S02E11) a tlakem, který vyčte Ryan (S02E08).
 - **Lana a Chloe:** od spojenectví (S02E02) přes společné bydlení (S02E08) k hádce a k označení za sestry (S02E17). V S02E23 si navzájem lžou.
@@ -196,7 +196,7 @@ Po potratu Jonathan nechá Clarka stát na chodbě. Clark si z toho odnese, že 
 
 Řada končí třemi otevřenými nebezpečími: Lex je sám v letadle, které padá do oceánu, Chloe se upsala Lionelovi a Jor-Elův hlas oznamuje, že Clark ho poslechne.
 
-## Co přechází do další sezóny
+## Co přechází do další sezony
 
 - **Kal v Metropolis:** útěk a znamení na hrudi řeší S03E01 a S03E02.
 - **Lexovo přežití a Helenina role:** S03E01, S03E02.
@@ -211,7 +211,7 @@ Po potratu Jonathan nechá Clarka stát na chodbě. Clark si z toho odnese, že 
 - **Lexova místnost:** Clark ji uvidí v S03E22 a přátelství se tím láme.
 - **Petovo břemeno:** kvůli tajemství odchází ze Smallville v S03E21.
 
-## Problémy sezóny
+## Problémy sezony
 
 - **Krátká paměť světa.** Smrti, výbuchy a klony zůstávají bez vyšetřování: Hamilton a Ray Wallace (S02E03), loupež u DCA (S02E16), Emilina laboratoř (S02E21) `[I]`.
 - **Nedotažené linie.** Henry Small po S02E20 zmizí bez zmínky. Lucas, představený jako zásadní figura, se po S02E15 v ději neobjeví.

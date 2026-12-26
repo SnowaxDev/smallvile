@@ -29,16 +29,16 @@ Maturitní ročník se blíží ke konci. Jason přišel o místo asistenta tren
 6. V Talonu se Dawnin přítel Billy Durden nechce nechat sekýrovat a rozejde se s ní. Dawn prohlásí, že si najde jiného krále. Za volantem místo na cestu hledí do ročenky, vybere si Clarka a s autem prorazí svodidla do Carlton Gorge, plné meteorických kamenů.
 7. V noci se probere, vypotácí se na silnici a mává na auto Marthy Kent. Martha ji nevidí a projede skrz ni. Teprve teď je zřejmé, že Dawn je jen duch; při průjezdu přejde do Marthy.
 8. Clark doma najde matku tančit s krabicí zmrzliny. Vyzve ho, ať ji vezme na ples, a obviní ho, že chce jít s Lois. Lois si myslí, že je opilá.
-9. „Martha" se v Talonu pustí do Lany a při doteku do ní přeskočí. „Lana" pozve Clarka na ples; ten je nejdřív nedůvěřivý, ale rychle souhlasí. Zmatená Martha neví, kde se tu vzala.
-10. Ve škole „Lana" úkoluje dobrovolníky a slyší Billyho, že je rád, že je Dawn pryč. Nejdřív s ním flirtuje, pak přiloží obnažený kabel ke skříňkám, u nichž stojí mokrý po sprše.
+9. „Martha“ se v Talonu pustí do Lany a při doteku do ní přeskočí. „Lana“ pozve Clarka na ples; ten je nejdřív nedůvěřivý, ale rychle souhlasí. Zmatená Martha neví, kde se tu vzala.
+10. Ve škole „Lana“ úkoluje dobrovolníky a slyší Billyho, že je rád, že je Dawn pryč. Nejdřív s ním flirtuje, pak přiloží obnažený kabel ke skříňkám, u nichž stojí mokrý po sprše.
 11. Clark Billyho vyrazí ze zásahu proudu. Dawn uniká skoky přes studenty až do své kamarádky Harmony. Lana si nic nepamatuje.
 12. Chloe s Lanou poskládají stopy: rozchod, Marthina poslední vzpomínka u Carlton Gorge a Dawn v hlubokém kómatu. Pochopí, že její duch přeskakuje mezi lidmi.
-13. V nemocnici se Clark a Lana shodnou, že pozvání nebylo myšleno vážně, protože nebyla sama sebou. „Harmony" vklouzne do Dawnina pokoje. Tam ji přistihne sestra, na kterou duch přejde a zabije vlastní tělo. Zpráva o smrti znamená, že Dawn už nemá kam se vrátit. Sestra se pak nabídne Lois, která shání lék na alergii ze psa.
-14. Kentovi se chystají dohlížet na ples. Martha uhodne, že Clark nejde, protože nemůže jít s Lanou, a půjčí mu pro jistotu smoking. Přijde „Lois" v odvážných růžových šatech a oznámí, že ho Clark bere na ples.
+13. V nemocnici se Clark a Lana shodnou, že pozvání nebylo myšleno vážně, protože nebyla sama sebou. „Harmony“ vklouzne do Dawnina pokoje. Tam ji přistihne sestra, na kterou duch přejde a zabije vlastní tělo. Zpráva o smrti znamená, že Dawn už nemá kam se vrátit. Sestra se pak nabídne Lois, která shání lék na alergii ze psa.
+14. Kentovi se chystají dohlížet na ples. Martha uhodne, že Clark nejde, protože nemůže jít s Lanou, a půjčí mu pro jistotu smoking. Přijde „Lois“ v odvážných růžových šatech a oznámí, že ho Clark bere na ples.
 15. Jason se nabourá do Lexovy pošty a najde důkaz o schůzce s Crosby v den nálezu jejího těla i zmínku o jakémsi artefaktu. Lex ho přistihne, na otázky neodpoví a pohrůžkou policií se nenechá vyděsit. Když Jason přivede šerifku Adams, na místě stojí altán a podle šerifky žádná databáze osobu toho jména nezná. Jason po jejím odjezdu volá matce: vše šlo podle plánu, Lex se těla zbavil a artefakt od Crosby má Jason.
-16. Na plese se Clark svěří Chloe, že přišel vidět, jak vyhraje. Ona opravdu zvítězí. „Lois" ji obejme a duch přeskočí do Chloe. Na pódiu mluví o svém životním snu a prohlásí, že koruna patří Dawn. Dav ji vypíská a volá Chloe.
-17. „Chloe" odejde vzteklá a prolog se doplní: srazí Jonathana ze schodů a v kotelně chystá požár. Clark ji zastaví a osloví jako Dawn. Ta se ho dotkne, vezme si jeho tělo a Chloe odhodí přes místnost.
-18. Jonathan, kterému Clark situaci předem vysvětlil, přiloží k „Clarkovi" kus meteorické horniny a ducha vyžene. Chloe předstírá bezvědomí a celou výměnu vidí. Clark jí pomůže vstát a vrátí jí korunku.
+16. Na plese se Clark svěří Chloe, že přišel vidět, jak vyhraje. Ona opravdu zvítězí. „Lois“ ji obejme a duch přeskočí do Chloe. Na pódiu mluví o svém životním snu a prohlásí, že koruna patří Dawn. Dav ji vypíská a volá Chloe.
+17. „Chloe“ odejde vzteklá a prolog se doplní: srazí Jonathana ze schodů a v kotelně chystá požár. Clark ji zastaví a osloví jako Dawn. Ta se ho dotkne, vezme si jeho tělo a Chloe odhodí přes místnost.
+18. Jonathan, kterému Clark situaci předem vysvětlil, přiloží k „Clarkovi“ kus meteorické horniny a ducha vyžene. Chloe předstírá bezvědomí a celou výměnu vidí. Clark jí pomůže vstát a vrátí jí korunku.
 19. Na parketu Clark nabídne tanec Lois. Ta odmítne, protože ví, že chce tančit s Lanou, která dorazila. Clark a Lana tančí. Chloe Lois přizná, že ji stále bolí, jak ji Clark opustil na jarním plese v prvním ročníku. Lois ji ujistí, že ji čeká něco většího. Příchozí Jason tančící dvojici zahlédne a rozzlobeně odejde.
 
 ## Vyvrcholení
@@ -58,7 +58,7 @@ Vedle sebe běží dva konce. Kotelna: Dawn získá Clarkovo tělo i sílu a zas
 Celý děj se točí kolem Smallville High, od redakce Torch přes šatnu až po kotelnu a výzdobu s tématem hvězd. Carlton Gorge, rokle s meteority, ukazuje, že nebezpečí leží hned za svodidly. Díl získal cenu Leo za kameru Barryho Donlevyho.
 
 ## Mytologie, schopnosti, předměty
-- **Dawn Stiles:** bez těla, přeskakuje dotykem a ovládá hostitele, kteří si nic nepamatují. Fan wiki napočítala devět přechodů před vypuzením.
+- **Dawn Stiles:** bez těla, přeskakuje dotykem a ovládá hostitele, kteří si nic nepamatují. Fan-wiki napočítala devět přechodů před vypuzením.
 - **Zelený kryptonit** ducha z Clarkova těla vyžene, protože oslabí hostitele. [I]
 - **Crystal of Water** je v rukou Teagueových.
 - **Clark** použije sílu a rychlost.

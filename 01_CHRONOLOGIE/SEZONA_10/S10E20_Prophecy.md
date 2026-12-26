@@ -22,10 +22,10 @@ Svatba je za dveřmi. Oliver od Zoda ví, že nese znamení Omega, ale Clarkovi 
 
 ## Děj
 1. **Požehnání.** Lois v nové kanceláři v Daily Planet sleduje firmu Marionette Ventures, která skupuje podniky po Metropolis. Clark ji vezme do Pevnosti: podle Kary kryptonský zvyk vyžaduje, aby sňatek schválil ženichův otec.
-2. **Dar, nebo zkouška.** Jor-El se Lois zeptá, zda chce s Clarkem opravdu strávit život, a ona odpoví „ano". Prohlásí, že oba musí něco pochopit, a na Lois se zřítí ledové krystaly. Clark je nedokáže zvednout, protože přišel o schopnosti. Lois se probere a sloup nad sebou sama zdvihne. Clarkovy síly má do západu slunce ona.
+2. **Dar, nebo zkouška.** Jor-El se Lois zeptá, zda chce s Clarkem opravdu strávit život, a ona odpoví „ano“. Prohlásí, že oba musí něco pochopit, a na Lois se zřítí ledové krystaly. Clark je nedokáže zvednout, protože přišel o schopnosti. Lois se probere a sloup nad sebou sama zdvihne. Clarkovy síly má do západu slunce ona.
 3. **Oliver a Kara.** Oliver v podzemí narazí na symboly a na Karu uvězněnou v prstenci energie, který rozloží vše, co se ho dotkne. Past spustila dotykem znaku lovce. Přišla pro luk stejně jako on a Watchtower se už týdny neozvala. Přeloží mu proroctví o konci světa, které napsal sám lovec: světlo a tma musí být v rovnováze. Oliver z toho vyvodí, že ji uvolní znak Omega. Kara mu dovolí ho stisknout, protože mu věří Clark. Vyjde to.
 4. **Super Lois.** Lois rychlostí dohání práci i svatební přípravy a rozbije klávesnici. Clarka znepokojuje, že nezná Jor-Elův záměr, a hlídá čas západu, 18:58. Z mapy na podlaze Lois vyčte vzorec: všechny koupené podniky leží nad podzemní zásobárnou vody. Kdo je získá, ovládne práva na vodu pro město. Zbývá jediný.
-5. **Hlídka u posledního obchodu.** Lois si odskočí pro parmazán a cestou vyřeší braní rukojmích ve Wisconsinu. Vrátí se s dírou po kulce v bundě. Říká si „Burgundy Blur".
+5. **Hlídka u posledního obchodu.** Lois si odskočí pro parmazán a cestou vyřeší braní rukojmích ve Wisconsinu. Vrátí se s dírou po kulce v bundě. Říká si „Burgundy Blur“.
 6. **Lekce sluchu.** Clark ji učí soustředit se na jediný zvuk. Lois slyší požár, nehodu i volání o pomoc a chce běžet ke všemu. Clark jí ukazuje, kde pomoc už jede. Ona se zhrozí, kolik toho musí přehlížet, on to nazve určováním priorit. Vzápětí zachytí přepadení ženy a útočníka omráčí. Pod maskou je Courtney Whitmore.
 7. **Dvojitý výstřel.** Oliver a Kara dojdou ke dveřím bez kliky. Musí stát na dvou znacích v podlaze a současně zasáhnout protější symboly. Oliver Kaře půjčí luk, oba střelí naráz, šípy se odrazí do terče nad dveřmi a vchod se otevře. Karu v tu chvíli zasáhne Jor-Elovo volání. Úkol donést luk Clarkovi svěří Oliverovi a odběhne.
 8. **Kařina volba.** Jor-El jí řekne, že luk i boj patří Kal-Elovi. Když ho do zápasu s temnotou zatáhla dřív, málem jí podlehl. Může zůstat a ohrozit budoucnost Země, nebo odejít za vlastním osudem na jiném místě a v jiném čase. Dodá, že se od něj Kal-El brzy odvrátí, ale nakonec se rozhodne správně. Karu bolí opustit poslední rodinu a chce Clarka aspoň varovat. Jor-El připomene, že největší obětí bývá vzdát se toho nejdražšího.
@@ -51,7 +51,7 @@ Potom se objeví u Toymana a rozdrtí mu telefon. Toyman vyhrožuje, že prozrad
 ## Vývoj postav a vztahů
 - **Lois:** Z radosti ze schopností se stane pochopení jejich ceny. Zkušenost ji nepřivede blíž k oltáři, ale k odmítnutí.
 - **Clark:** Odstřihne se od obou otců v přesvědčení, že dospěl. S10E21 a S10E22 ukážou, že zapomenout na ně byl omyl.
-- **Oliver:** Tajemství, které zamlčel, ho dostane k Granny samotného a bez pomoci.
+- **Oliver:** Tajemství, které zamlčel, ho dostane ke Granny samotného a bez pomoci.
 - **Kara:** Z ochránkyně se stane někdo, kdo ustoupí. S Clarkem si nepromluví, odejde bez rozloučení.
 
 ## Prostředí

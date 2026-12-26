@@ -17,7 +17,7 @@ dulezitost: 4
 **Logline:** Podnikatel Bob Rickman dokáže stiskem ruky přinutit kohokoli k čemukoli. Získá tak farmu Kentových a nakonec pošle Lexe, aby Clarka zabil.
 
 ## Výchozí situace
-- Bob Rickman a Kyle Tippet jsou bývalí obchodní společníci. Meteorický déšť je zastihl uvězněné v autě a oba od té doby umějí dotykem ovládat lidi.
+- Bob Rickman a Kyle Tippet jsou bývalí obchodní společníci. Meteorický roj je zastihl uvězněné v autě a oba od té doby umějí dotykem ovládat lidi.
 - Před devíti lety se dohodli, že Rickman nechá Smallville na pokoji. Kyle tu žije sám v lese jako sochař.
 - Whitney po otcově onemocnění (S01E10) nerad pracuje dlouhé hodiny v rodinném obchodě.
 
@@ -35,7 +35,7 @@ dulezitost: 4
 11. **Tichý lékař.** Clark ho dopraví do Luthor Mansion, kde ho bez otázek ošetří Lexův lékař Dr. Toby. Zmíní přitom bodnou ránu, kterou Lex kdysi utrpěl v Club Zero.
 12. **Půda.** Lana chce urovnat spor, Clark však Kylea dál hájí a neshodnou se.
 13. **Clarkův stisk.** Lex se v Beanery Rickmanově ruce vyhne. Clark ji naopak přijme, nepodlehne a málem mu ji rozdrtí.
-14. **Minulost.** Chloe zjistí, že Rickman s Tippetem uvízli během meteorického deště v autě a pak byli tři roky po sobě prodejci roku. Kyle mezitím ze sídla zmizí a personál přesvědčí, aby na něj zapomněl.
+14. **Minulost.** Chloe zjistí, že Rickman s Tippetem uvízli během meteorického roje v autě a pak byli tři roky po sobě prodejci roku. Kyle mezitím ze sídla zmizí a personál přesvědčí, aby na něj zapomněl.
 15. **Vysvětlení v přívěsu.** Kyle Clarkovi a Chloe řekne, že byli mizerní prodejci, dokud nepřišly meteority. Ovládaný jedná, dokud úkol nesplní, pak si nic nepamatuje. Zastavit ho lze jen násilným vytržením z transu, jako Whitneyho. Chloe chce důkaz. Kyle jí podá ruku a přikáže políbit Clarka. Udělá to a hned nato o tom neví.
 16. **Lex v pasti.** Rickman přijde k Lexovi s tím, že od farmy upouští a chce si jen podat ruku. Clark potom Lexovi zavolá, že Kyle chce s pravdou na veřejnost, a Lex slíbí, že je odveze do Metropolis.
 17. **Hořící auto.** Ovládaný Lex Clarka a Kylea v autě zamkne, polije ho benzínem a zapálí. Clark vyrve dveře a s Kylem uprchne před výbuchem. Rickman předá Lexovi automatickou zbraň.
@@ -72,7 +72,7 @@ Les s Kyleovým přívěsem a sochami je protikladem Rickmanova světa kancelá�
 
 ## Problémy a nelogičnosti
 - **[R] Chloein polibek:** podle Wikipedie tím vyjeví lásku ke Clarkovi, podle wiki jen plní Kyleův příkaz.
-- **[R] Kyleova pomoc:** Wikipedia píše, že Kyle zpočátku pomoc odmítá, a část děje zkracuje. Pořadí je zde podle podrobnější wiki.
+- **[R] Kyleova pomoc:** Wikipedie píše, že Kyle zpočátku pomoc odmítá, a část děje zkracuje. Pořadí je zde podle podrobnější wiki.
 - Clark jako prvák řídí otcovo auto. Wiki zároveň uvádí, že v Kansasu lze řidičák získat od čtrnácti.
 - [I] Po Rickmanově smrti zůstává nevysvětleno, co bude s Kyleovým zatčením, útěkem z cely a postřelením.
 - [I] Lex si nevzpomíná na střelbu, ale díl neřeší, jak si vyloží zničené auto, zbraň a dílnu.

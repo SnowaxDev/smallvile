@@ -1,6 +1,6 @@
 # Dvojníci a klony
 
-Smallville svého hrdinu opakovaně staví proti někomu, kdo má jeho tvář nebo jeho krev. Čtyři hlavní postavy tohoto souboru odpovídají na stejnou otázku z různých stran: co z Clarka Kenta dělá Clarka Kenta? Bizarro má jeho tělo a vzpomínky, ale žádné dětství. Clark Luthor má tentýž původ, ale jiného otce. Conner nese jeho geny napůl s Lexovými a teprve se rozhoduje. Alexander Luthor ze čtvrté sezony klade totéž pod Lexovým jménem. Odpověď seriálu zní pokaždé podobně: rozhoduje výchova a volba, ne krev. `[I]` Za nimi následují menší klony, kopie a převleky a obyvatelé Earth-2. Každá postava má vlastní portrét: vzhled, povahu, mluvu, motiv a úlohu v příběhu.
+Smallville svého hrdinu opakovaně staví proti někomu, kdo má jeho tvář nebo jeho krev. Čtyři hlavní postavy této kapitoly odpovídají na stejnou otázku z různých stran: co z Clarka Kenta dělá Clarka Kenta? Bizarro má jeho tělo a vzpomínky, ale žádné dětství. Clark Luthor má tentýž původ, ale jiného otce. Conner nese jeho geny napůl s Lexovými a teprve se rozhoduje. Alexander Luthor ze čtvrté sezony klade totéž pod Lexovým jménem. Odpověď seriálu zní pokaždé podobně: rozhoduje výchova a volba, ne krev. `[I]` Za nimi následují menší klony, kopie a převleky a obyvatelé Earth-2. Každá postava má vlastní portrét: vzhled, povahu, mluvu, motiv a úlohu v příběhu.
 
 ## Kdo je kdo
 
@@ -146,7 +146,7 @@ Conner uskuteční to, co se Clarkovi s Lexem nepovedlo: chlapec s Lexovými vzp
 
 **Herec:** Michael Rosenbaum. **Výskyt:** S04E17.
 
-**Názvosloví.** `[R]` Podrobný popis na fan-wiki nazývá zlou polovinu Alexander a dobrou Lex. Wikipedie a podle fan-wiki i produkce to mají obráceně. V dialogu jsou oba oslovováni Lex. Tento soubor drží označení fan-wiki.
+**Názvosloví.** `[R]` Podrobný popis na fan-wiki nazývá zlou polovinu Alexander a dobrou Lex. Wikipedie a podle fan-wiki i produkce to mají obráceně. V dialogu jsou oba oslovováni Lex. Zde se drží označení fan-wiki.
 
 **Kdo to je a co chce.** Není to klon ani host odjinud, ale Lex zbavený zábran. Vznikne, když se při pokusu přehřeje zelený kryptonit a změní se v černý. Chce zůstat sám sebou, a proto brání opětovnému spojení. Dál chce Lanu, otce, který se nebude kát, a světovládu po Clarkově boku.
 
@@ -195,7 +195,7 @@ Tentýž Kal-El, vychovaný k tomu, že silný bere. Jako Ultraman zabíjí kaž
 
 ### Portrét
 
-**Vzhled a styl.** Clarkova tvář s uhlazeným účesem. Nosí dobře střižené obleky s vestou a kravatou v černé, modré, fialové nebo šedé. Jako Ultraman má pod černým sakem šedé tričko se svým znakem. Nejspolehlivější znamení je jizva ve tvaru L na pravé paži, kterou Tess nahmatá při polibku (S10E10). Podruhé ho Tess pozná podle dotyku ruky (S10E17). Popis na fan-wiki lze číst tak, že si mne ruku vlastní, soubor epizody uvádí, že hladí její. `[R]`
+**Vzhled a styl.** Clarkova tvář s uhlazeným účesem. Nosí dobře střižené obleky s vestou a kravatou v černé, modré, fialové nebo šedé. Jako Ultraman má pod černým sakem šedé tričko se svým znakem. Nejspolehlivější znamení je jizva ve tvaru L na pravé paži, kterou Tess nahmatá při polibku (S10E10). Podruhé ho Tess pozná podle dotyku ruky (S10E17). Popis na fan-wiki lze číst tak, že si mne ruku vlastní, souhrn uvádí, že hladí její. `[R]`
 
 **Povaha**
 - **Násilný ze zvyku.** Žertuje, že je zvláštní nemít do oběda krev na rukou (S10E10).
@@ -241,7 +241,7 @@ Protějšky známých postav z odbarveného světa. Sdílejí tvář a jádro po
 
 ### Lionel Luthor z Earth-2
 
-**Herec:** John Glover. **Výskyt:** S10E10, S10E13, S10E16, S10E22. Jeho příběh je popsán v souboru [Lionel Luthor](06_Lionel_Luthor.md).
+**Herec:** John Glover. **Výskyt:** S10E10, S10E13, S10E16, S10E22. Jeho příběh je popsán v kapitole [Lionel Luthor](06_Lionel_Luthor.md).
 
 - **Vzhled a styl.** Vypadá natolik jako zemřelý Lionel, že veřejnost uvěří jeho předstírané smrti (S10E13). Odlišují ho jen detaily: užívá pravou ruku, ačkoli herec i původní postava jsou leváci (S10E10), a otisky má zrcadlově obrácené (S10E16).
 - **Povaha.** *Pyšný stvořitel:* syna prý vychoval sám a k obrazu svému (S10E10). *Surový:* když usoudí, že Clark není jeho, bije ho opaskem (S10E10). *Pohrdavý:* Oliverovi vyloží, že lidé jsou hloupí a obrátí se proti němu (S10E13), Tess označí za méněcennou (S10E16). *Troufalý:* Marthě, která mu hrozí zničením, složí poklonu a zkusí ji políbit (S10E13). *Oddaný do krajnosti:* za Lexe dá duši (S10E22). To poslední protiřečí všemu předchozímu.
@@ -325,7 +325,7 @@ Klon Laniny utonulé kamarádky, vytvořený otcem za Lionelovy peníze. Je supe
 
 **Herec:** Michael Cassidy. **Výskyt:** S07E02, S07E03, S07E05, S07E07–S07E10.
 
-Zdařilý klon Lexova mrtvého bratra Juliana z Project Gemini a šéfredaktor Daily Planet. S Adrianem má společné i nahrané dětství. Když se přikloní k Lionelovi, nechá ho Lex zabít a pak křičí v dešti (S07E10). Rodinné souvislosti jsou v souboru [Rodina Luthorů](23_Rodina_Luthoru.md).
+Zdařilý klon Lexova mrtvého bratra Juliana z Project Gemini a šéfredaktor Daily Planet. S Adrianem má společné i nahrané dětství. Když se přikloní k Lionelovi, nechá ho Lex zabít a pak křičí v dešti (S07E10). Rodinné souvislosti jsou v kapitole [Rodina Luthorů](23_Rodina_Luthoru.md).
 
 - **Vzhled a styl.** Podle fan-wiki vypadá na začátek dvacítky, je dost vysoký, má hnědé vlasy a oříškové oči. Nosí modrý nebo černý oblek, bílou košili a kravatu.
 - **Povaha.** *Provokatér:* Lois posadí naproti Chloe, aby je rozeštval k lepším výkonům (S07E02). *S čichem na talent:* vsadí na Loisinu dravost, i když nemá důkazy ani praxi (S07E02). *Dvojaký:* Lois podává květiny a zároveň maže důkazy o Project Scion (S07E07). *Neposlušný:* rozchod Lexovi slíbí a dál se s ní líbá (S07E08). *Hrdý:* po odhalení odmítne být vlastnictvím a jde za Lionelem i přes výhrůžku (S07E10).
@@ -359,7 +359,7 @@ Povahu, hlas ani vlastní vůli nemá: podle fan-wiki je to jen tělesná kopie 
 - **Povaha** (vše S10E22). *Vyrovnaný:* svůj osud Clarkova nepřítele přijímá bez vzteku. *Závistivý, ale už to přizná:* štvalo ho, že Clark o své vyvolení nestál. *Něžně vražedný:* Tess obejme a bodne se slovy lásky.
 - **Mluva a projev.** Zvolna, vtipně a s dvojsmysly o změně srdce. Vstupuje pozdravem „Hello, Clark.“
 - **Motiv a slabina.** Potřebuje velkého protivníka, aby byl sám velký. Paměť mu vezme jed z Tessiny rukavice.
-- **Funkce v příběhu.** Skládanka z vlastních obětí, která konečně zná svou roli, a vzápětí ji zapomene. Celý portrét je v souboru [Lex Luthor](02_Lex_Luthor.md). `[I]`
+- **Funkce v příběhu.** Skládanka z vlastních obětí, která konečně zná svou roli, a vzápětí ji zapomene. Celý portrét je v kapitole [Lex Luthor](02_Lex_Luthor.md). `[I]`
 
 ### Kryptonské kopie
 
@@ -385,7 +385,7 @@ Povahu, hlas ani vlastní vůli nemá: podle fan-wiki je to jen tělesná kopie 
 
 #### Kandořané
 
-Zod, Jor-El, Faora, Alia a další vojáci 9. sezony jsou klony z krve odebrané v Kandoru; Jor-El jim modrým kryptonitem odepřel schopnosti. Jor-Elův klon neví, že má mít syna, a zemře mu v náručí (S09E07). Zodův klon ve Phantom Zone splyne s přízrakem původního generála (S10E19). Jejich portréty jsou v souborech [Zod](17_Zod.md) a [Jor-El](15_Jor-El.md). Společným znakem jsou vojenské oblečení a identifikační známky se Zodovým znakem (S09E01).
+Zod, Jor-El, Faora, Alia a další vojáci 9. sezony jsou klony z krve odebrané v Kandoru; Jor-El jim modrým kryptonitem odepřel schopnosti. Jor-Elův klon neví, že má mít syna, a zemře mu v náručí (S09E07). Zodův klon ve Phantom Zone splyne s přízrakem původního generála (S10E19). Jejich portréty jsou v kapitolách [Zod](17_Zod.md) a [Jor-El](15_Jor-El.md). Společným znakem jsou vojenské oblečení a identifikační známky se Zodovým znakem (S09E01).
 
 **Faora (klon)** (S09E01, S09E07, S09E09, S09E10, S09E13, S09E14, S09E19; Sharon Taylor). Mladší kopie Zodovy ženy, která v S08E08 posedla Lois, a sestra Valy.
 
@@ -429,7 +429,7 @@ Chladná osobnost, kterou Jor-El nasadil Clarkovi. Martha ji oddělí černým k
 - **Povaha** (S04E01). *Cílevědomý:* zajímá ho jen kámen. *Bez vazeb:* Marthě oznámí, že Clark Kent je mrtvý. *Účelný, ne krutý:* z letadla vezme kámen a Lexe si nevšímá.
 - **Mluva a projev.** Minimum slov a bez citu; Lois odbude tím, že moc mluví.
 - **Motiv a slabina.** Naplnit osud určený Jor-Elem. Nepočítá s matkou, která ho nepustí.
-- **Funkce v příběhu.** Clark po odečtení Kentových. Víc v souboru [Clark Kent](01_Clark_Kent.md). `[I]`
+- **Funkce v příběhu.** Clark po odečtení Kentových. Víc v kapitole [Clark Kent](01_Clark_Kent.md). `[I]`
 
 #### Davis Bloome po oddělení od Doomsdaye (S08E22)
 
@@ -483,7 +483,7 @@ Jediná záměna, která nikomu neškodí. Zatanna splní Chloe nevyslovené nar
 
 #### Falešný Blur (S09E15)
 
-Zod bere Clarkovi jen hlas a jméno. Od S09E15 telefonuje Lois jako Blur, vyzvídá na Tess a žádá mlčenlivost. Lois si záměny nevšimne. Portrét je v souboru [Zod](17_Zod.md).
+Zod bere Clarkovi jen hlas a jméno. Od S09E15 telefonuje Lois jako Blur, vyzvídá na Tess a žádá mlčenlivost. Lois si záměny nevšimne. Portrét je v kapitole [Zod](17_Zod.md).
 
 #### Brainiac v cizí tváři
 
@@ -493,7 +493,7 @@ Vydává se za Lionela (S07E10) a za Karu (S07E20).
 - **Povaha.** *Vypočítavý:* jako Lionel poradí Clarkovi modrý kryptonit, protože chce, aby ho dovedl k Dax-Urovi (S07E10). *Posměšný:* Bizarra srovná s měkkýšem (S07E10). *Neosobní:* Teaguea shodí i s letadlem jako vyřízenou položku (S07E20).
 - **Mluva a projev.** Přejímá slovník předlohy. Jako Kara zní chladněji a káže o nutných obětech (S07E20).
 - **Motiv a slabina.** Obnovit se a zničit Kal-Ela cizí rukou. Prozradí ho, že na něj neúčinkuje kryptonitová past (S07E20).
-- **Funkce v příběhu.** Dvojník bez touhy po identitě, tedy opak Bizarra. Víc v souboru [Brainiac](16_Brainiac.md). `[I]`
+- **Funkce v příběhu.** Dvojník bez touhy po identitě, tedy opak Bizarra. Víc v kapitole [Brainiac](16_Brainiac.md). `[I]`
 
 #### Clark Kent z jiné reality (S07E18)
 

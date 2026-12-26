@@ -80,11 +80,11 @@ Střet v zadní místnosti Ace of Clubs obrací obvyklé role. Obyčejná Lois v
 
 ## Problémy a nelogičnosti
 - Chloe z nemocnice v Metropolis slibuje Davisovi návrat do 20 minut. Podle dřívějších údajů seriálu má cesta do Smallville trvat nejméně dvě a půl hodiny.
-- Bruno a A.J. na Jimmyho snímcích poznávají vedle Stiletto také Chloe, přestože recap neukazuje, že by se focení účastnila. Mohlo jít o starší fotografie `[I]`.
+- Bruno a A.J. na Jimmyho snímcích poznávají vedle Stiletto také Chloe, přestože souhrn neukazuje, že by se focení účastnila. Mohlo jít o starší fotografie `[I]`.
 - Lois mluví o Clarkově psovi Shelbym jako o feně.
 - Clark se před Brunem objevil uprostřed superrychlého pohybu a pak za hranicí lidských možností skočil do dráhy kulky. Epizoda neřeší, co si z toho Bruno a Lois vyvodili `[I]`.
 - Ricky označí ve složkách Barta Allena jako Flashe, ačkoli v seriálu vystupuje jako Impulse.
-- Mezi zdroji `[R]` je drobná odchylka: Wikipedia popisuje úvodní útok jako krádež auta, wiki jako loupežné přepadení, při němž Bruno s autem ujede.
+- Mezi zdroji `[R]` je drobná odchylka: Wikipedie popisuje úvodní útok jako krádež auta, wiki jako loupežné přepadení, při němž Bruno s autem ujede.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Stiletto

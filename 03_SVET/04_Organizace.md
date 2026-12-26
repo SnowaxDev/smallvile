@@ -1,6 +1,6 @@
 # Organizace
 
-Moc má ve Smallville zpravidla hlavičkový papír. Lex, Lionel, Zod i Darkseid jednají přes firmy, ústavy, úřady a tajné spolky a hrdinové jim nakonec odpovídají stejně: přestanou zasahovat jednotlivě a založí ligu. Tento soubor popisuje, k čemu která organizace slouží, kdo ji vede, co v seriálu dělá a jak končí. Budovy, v nichž sídlí, rozebírá [Metropolis a svět za ní](./02_Metropolis_a_svet.md), jednotlivé osoby mají vlastní soubory ve složce postav.
+Moc má ve Smallville zpravidla hlavičkový papír. Lex, Lionel, Zod i Darkseid jednají přes firmy, ústavy, úřady a tajné spolky a hrdinové jim nakonec odpovídají stejně: přestanou zasahovat jednotlivě a založí ligu. Tato kapitola popisuje, k čemu která organizace slouží, kdo ji vede, co v seriálu dělá a jak končí. Budovy, v nichž sídlí, rozebírá [Metropolis a svět za ní](./02_Metropolis_a_svet.md), jednotlivé osoby mají vlastní kapitoly mezi postavami.
 
 ## Přehled
 
@@ -32,9 +32,9 @@ Moc má ve Smallville zpravidla hlavičkový papír. Lex, Lionel, Zod i Darkseid
 
 **Účel.** Firma začíná u hnojiv a zemědělství, ale skutečným oborem je moc. Podle okolností vyvíjí zbraně, léky, plyny i vojáky. Majitel ji vždy používá i na soukromé účty.
 
-**Původ.** Lionel nechal s Morganem Edgem zabít své rodiče a z pojistky postavil první kapitál (S03E08, S03E18). V den meteorického roje roku 1989 přebírá v Smallville pozemky Rossových a jejich konzervárnu kukuřice (S01E01). Na jejím místě vyroste továrna na hnojiva, kam v roce 2001 pošle za trest syna.
+**Původ.** Lionel nechal s Morganem Edgem zabít své rodiče a z pojistky postavil první kapitál (S03E08, S03E18). V den meteorického roje roku 1989 přebírá ve Smallville pozemky Rossových a jejich konzervárnu kukuřice (S01E01). Na jejím místě vyroste továrna na hnojiva, kam v roce 2001 pošle za trest syna.
 
-**Smallvillský závod (první a druhá sezona).** Továrnu řídí Lex a provoz vede Gabe Sullivan, otec Chloe. Hned v [S01E08](../01_CHRONOLOGIE/SEZONA_01/S01E08_Jitters.md) vyjde najevo utajené třetí podlaží: Lionel tu zkoušel hnojivo z meteoritů a zaměstnance Earla Jenkinse připravil o zdraví. Jedovatý odpad z firmy pak zabije Kentovým dobytek (S01E14). Lionel závod v [S01E21](../01_CHRONOLOGIE/SEZONA_01/S01E21_Tempest.md) zavře a chce, aby se zaměstnanci hněvali na Lexe. Ten jim nabídne společný odkup a z továrny udělá vlastní LexCorp. Samostatnost vydrží do S02E13, kdy Lionel skoupí podíly a firmu pohltí. Dva díly nato mu ji vrátí jako cenu za mlčení o Lucasovi (S02E15).
+**Závod ve Smallville (první a druhá sezona).** Továrnu řídí Lex a provoz vede Gabe Sullivan, otec Chloe. Hned v [S01E08](../01_CHRONOLOGIE/SEZONA_01/S01E08_Jitters.md) vyjde najevo utajené třetí podlaží: Lionel tu zkoušel hnojivo z meteoritů a zaměstnance Earla Jenkinse připravil o zdraví. Jedovatý odpad z firmy pak zabije Kentovým dobytek (S01E14). Lionel závod v [S01E21](../01_CHRONOLOGIE/SEZONA_01/S01E21_Tempest.md) zavře a chce, aby se zaměstnanci hněvali na Lexe. Ten jim nabídne společný odkup a z továrny udělá vlastní LexCorp. Samostatnost vydrží do S02E13, kdy Lionel skoupí podíly a firmu pohltí. Dva díly nato mu ji vrátí jako cenu za mlčení o Lucasovi (S02E15).
 
 **Lionelovo impérium (třetí a čtvrtá sezona).** Lex se po ostrově vrací k otci do společného vedení (S03E02). Lionel mezitím financuje pokusy s Clarkovou krví: dceřiná Metron Pharmaceuticals drží při životě Adama Knighta a celá linie končí masakrem v laboratoři (S03E13–S03E16). Lex proto otce vydá FBI (S03E21). Chloeino svědectví pošle Lionela do vězení (S04E02) a LuthorCorp zůstane Lexovi. Rozsudek je sice zrušen (S04E10), ale starý Luthor už se do čela trvale nevrátí. Jeho pokus převzít firmu přes Apex Group skončí postem zvláštního konzultanta (S05E13).
 
@@ -85,7 +85,7 @@ Cílem je Project Ares. První hotový voják Wes Keenan, Loisin přítel z dět
 
 Pak jméno na osm let zmizí. V [S10E01](../01_CHRONOLOGIE/SEZONA_10/S10E01_Lazarus.md) se v Cadmusu probudí Tess, kterou sem přenesla Granny Goodness (vysvětlí to S10E08), a najde nádrže s klony, z nichž měl Lex čerpat orgány. Nejstarší klon, LX-13, ostatní zabije a laboratoř zapálí. Tess zachrání jen chlapce Alexandera. V ruinách je i skrytá cela za olověnou zdí, kterou Clark najde až v S10E10.
 
-**Konec.** Laboratoř shoří v S10E01. Lionel z Earth-2 jde v S10E16 po stopě jejího financování a Tess mu předá urnu s tvrzením, že chlapec zemřel. Ve skutečnosti Alexander žije jako Conner Kent. Osudy klonů sleduje [soubor o dvojnících](../02_POSTAVY/20_Dvojnici_a_klony.md).
+**Konec.** Laboratoř shoří v S10E01. Lionel z Earth-2 jde v S10E16 po stopě jejího financování a Tess mu předá urnu s tvrzením, že chlapec zemřel. Ve skutečnosti Alexander žije jako Conner Kent. Osudy klonů sleduje [kapitola o dvojnících](../02_POSTAVY/20_Dvojnici_a_klony.md).
 
 ## Instituce, které zkoumají a zavírají
 
@@ -257,7 +257,7 @@ Department of Domestic Security sleduje po druhém roji hrozby z vesmíru v prog
 
 **Účel.** Krycí společnost, která v jediném díle, [S10E20](../01_CHRONOLOGIE/SEZONA_10/S10E20_Prophecy.md), skupuje podniky v Metropolis. Pozemky leží nad podzemní zásobou vody a kdo získá práva k ní, drží město pod krkem.
 
-**Lidé.** Winslow Schott alias Toyman řídí síť z vězení. Jeho šest společníků dostane každý jeden cíl. Rozdělení uvádí Wikipedia:
+**Lidé.** Winslow Schott alias Toyman řídí síť z vězení. Jeho šest společníků dostane každý jeden cíl. Rozdělení uvádí Wikipedie:
 
 - Roulette: Watchtower
 - Vordigan: Green Arrow
@@ -291,7 +291,7 @@ Darkseid si nestaví firmu, bere si místa, kam lidé chodí sami. Desaad provoz
 - **[R] První zmínka o 33.1.** Wiki ji klade do S03E11, v popsaném ději tam však název nezazní. Výslovně padá v S04E07.
 - **[R] Vstup Olivera do LuthorCorpu.** V S08E12 podle wiki navrhuje Tess fúzi, podle Wikipedie nabízí firmu k odkoupení. S08E14 mluví o rozhodujícím podílu.
 - **[R] Přístroj v S09E09.** Zařízení na čtení vzpomínek je v pramenech označeno třikrát jinak: Project Intercept, Project Starhawk a stroj ze Summerholtu.
-- **[R] Garnerovo zranění.** Recap S03E19 zná jen zranění, Wikipedia kóma; to potvrzuje pozdější odkaz k S06E06.
+- **[R] Garnerovo zranění.** Souhrn S03E19 zná jen zranění, Wikipedie kóma; to potvrzuje pozdější odkaz k S06E06.
 - **Smrt Edwarda Teaguea.** Patricia Swann obviní Lionela z jeho vraždy (S07E14), Teague se však v S07E19 objeví živý. V rámci děje se to dá číst tak, že smrt předstíral `[I]`.
 - **LuthorCorp v budoucnosti.** Vize roku 2013 v S09E21 firmu pod starým jménem ještě ukazuje, ačkoli nápis se v S10E22 mění na „LXCORP“.
 - **Alexanderova smrt.** Wiki v hesle o Cadmusu píše, že chlapec zemřel. Podle S10E16 je to Tessina lež.
@@ -300,10 +300,10 @@ Darkseid si nestaví firmu, bere si místa, kam lidé chodí sami. Desaad provoz
 
 ## Poznámka: mimo seriál
 
-Komiksová Season 11 rozvíjí osudy Lexe, jeho firmy i hrdinských spolků po svém a webový seriál *Vengeance Chronicles* umisťuje do 33.1 Molly Griggs. Hesla na fanouškovské wiki tyto údaje mísí s televizním dějem. Tento soubor z nich nic nepřebírá.
+Komiksová Season Eleven rozvíjí osudy Lexe, jeho firmy i hrdinských spolků po svém a webový seriál *Vengeance Chronicles* umisťuje do 33.1 Molly Griggs. Hesla na fanouškovské wiki tyto údaje mísí s televizním dějem. Tato kapitola z nich nic nepřebírá.
 
 ## Zdroje
 
 - Ověřené soubory epizod a přehledy sezon ve složce `01_CHRONOLOGIE` (první až desátá sezona), zejména díly uvedené v textu.
 - Smallville Wiki (Fandom), hesla LuthorCorp, Level 33.1, Cadmus Labs, Summerholt Institute, Veritas, Queen Industries, Checkmate, Suicide Squad, Justice League, Justice Society of America, Legion of Super-Heroes, Belle Reve, Marionette Ventures, Daily Planet a Vigilante Registration Act: https://smallville.fandom.com/wiki/
-- Wikipedia, stránky jednotlivých sezon seriálu Smallville, první až desátá: https://en.wikipedia.org/wiki/Smallville_season_1 a následující.
+- Wikipedie, stránky jednotlivých sezon seriálu Smallville, první až desátá: https://en.wikipedia.org/wiki/Smallville_season_1 a následující.

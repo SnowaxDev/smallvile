@@ -18,7 +18,7 @@ dulezitost: 5
 **Logline:** Zod v Lexově těle chce Zemi přestavět na nový Krypton a Clark musí bez schopností uniknout z Phantom Zone, jenže cestou domů s sebou vypustí i její vězně.
 
 ## Výchozí situace
-Díl přímo navazuje na S05E22. Clark odmítl zabít Lexe a dýku od Jor-Ela vrazil do Miltona Finea. Tím ale otevřel Zodovi cestu do připravené „nádoby", tedy do Lexova těla. Zod Clarka uvěznil v Phantom Zone.
+Díl přímo navazuje na S05E22. Clark odmítl zabít Lexe a dýku od Jor-Ela vrazil do Miltona Finea. Tím ale otevřel Zodovi cestu do připravené „nádoby“, tedy do Lexova těla. Zod Clarka uvěznil ve Phantom Zone.
 
 Ostatní jsou rozptýlení a v ohrožení:
 - Po světě se šíří Fineův počítačový virus, vypadává proud a v ulicích vypukly nepokoje.
@@ -59,7 +59,7 @@ Ostatní jsou rozptýlení a v ohrožení:
 
 16. **Mlčící Pevnost.** Martha Clarkovi řekne, že Lionel podle svých slov ztratil spojení s Jor-Elem. Clark byl s Rayiným krystalem v Pevnosti, ale nikdo mu neodpověděl. Sčítá ztráty: Jonathan je mrtvý, Jor-El mlčí, z Lexe je nepřítel a Lana s ním nemluví.
 
-17. **Závěrečné scény.** Lionel ve své kanceláři sám užasne, když mu ruka píše kryptonské znaky, a připíše pod ně slovo „POWER". Lex objeví v notebooku poškozený zbytek Zodova zařízení a nechá si ho. V Argentině se z vody zvedne fantom a odletí.
+17. **Závěrečné scény.** Lionel ve své kanceláři sám užasne, když mu ruka píše kryptonské znaky, a připíše pod ně slovo „POWER“. Lex objeví v notebooku poškozený zbytek Zodova zařízení a nechá si ho. V Argentině se z vody zvedne fantom a odletí.
 
 ## Vyvrcholení
 Zod vyletí s Clarkem oknem a boj pokračuje na poli. Je silnější a rozkáže Clarkovi pokleknout. Nabídne mu, že když se k němu přidá, ušetří lidi, na kterých mu záleží. Clark se naoko podvolí a stiskne mu ruku, v níž má ukrytý krystal se znakem rodu El. Ten Zoda vytáhne z Lexova těla a uvězní. Clark tak vyhraje bez zabití, které po něm Jor-El žádal, a Lex přežije.
@@ -91,7 +91,7 @@ Zod vyletí s Clarkem oknem a boj pokračuje na poli. Je silnější a rozkáže
 - **Fantomové** jsou vězni bez těla, kteří mohou posednout hostitele (S06E06).
 
 ## Důsledky a návaznosti
-- **S06E02:** svět se vzpamatovává z „Dark Thursday", Clark onemocní a Lex je unesen kvůli schopnostem, které měl jako Zod.
+- **S06E02:** svět se vzpamatovává z „Dark Thursday“, Clark onemocní a Lex je unesen kvůli schopnostem, které měl jako Zod.
 - **Uprchlí vězni:** Gloria (S06E03), Raya a Baern (S06E06), Aldar (S06E08), Dr. Hudson (S06E12), Titan (S06E17) a Bizarro (S06E22).
 - **Fantom z Argentiny** se znovu objeví na záznamech v S06E19 a S06E21 a v S06E22 vytvoří Clarkova dvojníka.
 - **Černá skříňka:** S06E04 a S06E06, z jejího popela vychází projekt v S07E07.
@@ -102,7 +102,7 @@ Zod vyletí s Clarkem oknem a boj pokračuje na poli. Je silnější a rozkáže
 - Z portálu vyletí viditelně sedm těles, uprchlíků včetně Clarka je však osm. Wiki na to upozorňuje.
 - `[R]` Wikipedie uvádí, že Nam-Ek při potyčce zahynul. Wiki mluví jen o tom, že ho Raya bodla.
 - Titulek umisťuje Iguazú do Patagonie, skutečné vodopády leží tisíce kilometrů odtud na hranici s Brazílií.
-- `[R]` Datum „Dark Thursday": wiki ho podle údajů z S06E03 klade na 28. září, v poznámkách k S06E06 ale tvrdí, že S05E21, S05E22 i tento díl na sebe navazují a odehrávají se v květnu.
+- `[R]` Datum „Dark Thursday“: wiki ho podle údajů z S06E03 klade na 28. září, v poznámkách k S06E06 ale tvrdí, že S05E21, S05E22 i tento díl na sebe navazují a odehrávají se v květnu.
 - `[R]` Lanina ruka: přehled děje mluví o noži, poznámky k S06E02 o kovové tyči.
 - Lana přes Lionelovu radu z S05E01 nezkusí zelený kryptonit. Wiki to vysvětluje dřívějšími neúspěchy.
 - Marthiny stehy na hlavě při úklidu stodoly na chvíli přeskočí na druhou stranu.

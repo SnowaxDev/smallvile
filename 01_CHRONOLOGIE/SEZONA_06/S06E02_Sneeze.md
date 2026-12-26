@@ -51,7 +51,7 @@ Svět se zotavuje ze zkázy, kterou v S06E01 způsobil Zod v Lexově těle. Lid�
 
 15. **Lois má povolání.** Uzdravený Clark plánuje s Chloe den u jezera Crater Lake. Lois jim ukáže svůj první podepsaný článek na titulní straně bulvárního listu Inquisitor a říká, že konečně ví, co chce dělat. K jezeru nechce, protože je zataženo. Clark mraky nenápadně odfoukne.
 
-16. **Závěrečná scéna.** Wagner podává zprávu Oliverovi, který si únos skutečně objednal. Vysvětluje, že se Block vymkl kontrole, a zmíní, že na místě byl ještě někdo se schopnostmi. Oliver mu nařídí, aby ho našel. Potom řekne „Borneo" a šípem z obrovské dálky zasáhne ostrov na glóbu nad Daily Planet.
+16. **Závěrečná scéna.** Wagner podává zprávu Oliverovi, který si únos skutečně objednal. Vysvětluje, že se Block vymkl kontrole, a zmíní, že na místě byl ještě někdo se schopnostmi. Oliver mu nařídí, aby ho našel. Potom řekne „Borneo“ a šípem z obrovské dálky zasáhne ostrov na glóbu nad Daily Planet.
 
 ## Vyvrcholení
 Lana uvolní Lexe a ten Blockovi vpíchne neznámé sérum. Block začne zběsile střílet a vznikne požár. Wagner uteče a oba uvnitř zamkne. Když se k nim plameny blíží, uhasí je prudký náraz vzduchu. Lex s Lanou nechápou, co se stalo, a Clark zmizí dřív, než ho zahlédnou. Nová schopnost, která na začátku působila škody, tak poprvé zachrání život.

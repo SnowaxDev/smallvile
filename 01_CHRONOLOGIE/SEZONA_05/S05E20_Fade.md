@@ -60,7 +60,7 @@ dulezitost: 3
 Lex v nemocnici píše Fineovi, že sloučený virus je připravený. Stráž před pokojem se zhroutí a dveře se otevřou, nikdo v nich však není. Lex sáhne po pistoli a střílí naslepo. Graham ho omráčí, je ale postřelený a znovu viditelný. Vystřelí na Lexe a Lanu. Clark kulku zachytí a Graham zemře na zranění od Lexe. Clark pak musí mlčky sledovat, jak se Lana a Lex objímají.
 
 ## Vedlejší linie
-- **Lex a Fine:** navenek Lex prohlašuje, že Fineova totožnost nesedí, přesto s ním tajně dokončuje sloučený virus. Wikipedia mluví rovnou o biologické zbrani.
+- **Lex a Fine:** navenek Lex prohlašuje, že Fineova totožnost nesedí, přesto s ním tajně dokončuje sloučený virus. Wikipedie mluví rovnou o biologické zbrani.
 - **Lois:** dalšího muže s nadlidskou schopností si vybere nevědomky.
 - **Chloe:** poprvé se dostane na titulní stranu.
 
@@ -86,7 +86,7 @@ Díl střídá Metropolis velkých soudů a luxusních bytů s důvěrnými mís
 - **Zpětně:** vděčnost zachráněného, která se změní v nebezpečí, opakuje začátek Clarkova přátelství s Lexem (S01E01).
 
 ## Problémy a nelogičnosti
-- `[R]` Wiki uvádí produkční kód 2T6420, Wikipedia 2T6421. U S05E21 je to obráceně.
+- `[R]` Wiki uvádí produkční kód 2T6420, Wikipedie 2T6421. U S05E21 je to obráceně.
 - Wiki píše, že Chloe v záznamech o neviditelných lidech nic nemá. Jeff Palmer se ale zneviditelňoval už v S01E10, byť pomocí krému.
 - V článku Chloe je vrah zřejmě uveden jako Christopher Boyer. Jméno Graham Garrett tedy mohlo být falešné, díl to nevysvětluje.
 - Clark proti neviditelnému protivníkovi nezkusí rentgenový zrak.

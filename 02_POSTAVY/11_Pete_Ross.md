@@ -6,7 +6,7 @@ Pete Ross je Clarkův nejlepší kamarád z dětství, vtipný a společenský k
 
 | Údaj | Hodnota |
 |---|---|
-| Herec | Sam Jones III, hlavní obsazení 1. až 3. sezóny (v titulcích i ve finále S03E22, kde nehraje), v 7. sezóně host |
+| Herec | Sam Jones III, hlavní obsazení 1. až 3. sezony (v titulcích i ve finále S03E22, kde nehraje), v 7. sezoně host |
 | První výskyt | S01E01 |
 | Poslední výskyt | S07E13, podle wiki jeho 60. epizoda; v S10E22 už jen v záběrech z minulosti. Wiki ho vede i mezi vzpomínkovými záběry S04E19, scénu ale nepopisuje `[N]` |
 | Status na konci | naživu, mimo Smallville; podle wiki žije v Lincoln Park v New Jersey `[N]` |
@@ -28,7 +28,7 @@ Wiki ho popisuje stručně: Afroameričan střední výšky a podsadité postavy
 - **Modrá:** na začátku S03E03 mají Clark, Chloe a Pete košile v barvách Supermana. Clark červenou, Chloe žlutou, Pete modrou.
 - **Včerejší šaty:** Chloe si všimne, že má na sobě totéž co předchozí den. Vysvětlení dostane, až když ho najde spícího v redakci (S03E20).
 - **Zranění:** zlomená ruka (S02E05), zakrvácený po Danteho výprasku (S03E13), zbitý od Lodera (S03E21), ruka v závěsu (S07E13). Clark z podobných příhod většinou vyjde bez škrábnutí, Pete si je nosí na sobě `[I]`.
-- **Auto místo šatníku `[I]`:** ve 2. sezóně podle wiki jezdí v modrém kabrioletu Ford Falcon z roku 1964, ve třetí závodí v cizím Mustangu (S03E13).
+- **Auto místo šatníku `[I]`:** ve 2. sezoně podle wiki jezdí v modrém kabrioletu Ford Falcon z roku 1964, ve třetí závodí v cizím Mustangu (S03E13).
 
 **Herec.** Sam Jones III je podle wiki první hraný Pete Ross vůbec. Výkon samotný zdroje nehodnotí. Popisují jen natáčení pádu z útesu, při němž seděl s Allison Mack v autě zavěšeném na jeřábu (S02E14), a jeho účast ve druhé řadě doplňkové série *Chloe Chronicles*, kde Pete dělá Chloe kameramana.
 
@@ -94,11 +94,11 @@ O tom, co ho trápí, mlčí, a to i poté, co se ho Clark ptá přímo: přizn�
 
 | Období | Vzhled | Postoj | Co chce | Vztah k okolí |
 |---|---|---|---|---|
-| 1. sezóna | dres, který mu nesedí (S01E01) `[I]`, jinak nepopsán `[N]` | bezstarostný, křivdu spolkne | Chloe a místo v partě | třetí do party, pomocník při pátrání (S01E15, S01E18) |
-| 2. sezóna | zlomená ruka, červená v S02E14 | hrdý na důvěru, pod povrchem ve stresu (S02E08) | být Clarkovi rovný | spolupachatel Kentových (S02E04, S02E16) |
-| 3. sezóna, S03E01 až S03E13 | za volantem, pak zbitý | unavený, vzdorný | něco vlastního | vzdaluje se Clarkovi, hledá obdiv u závodníků |
-| 3. sezóna, S03E14 až S03E21 | včerejší šaty, na konci zbitý | podrážděný, nakonec smířený s odchodem | nezradit | otevře se Chloe, s Clarkem se rozloučí |
-| 7. sezóna, S07E13 | bedňák u kapely, na konci ruka v závěsu | zahořklý, pak pokorný | uznání, potom vlastní cestu | host ve světě, který se změnil bez něj |
+| 1. sezona | dres, který mu nesedí (S01E01) `[I]`, jinak nepopsán `[N]` | bezstarostný, křivdu spolkne | Chloe a místo v partě | třetí do party, pomocník při pátrání (S01E15, S01E18) |
+| 2. sezona | zlomená ruka, červená v S02E14 | hrdý na důvěru, pod povrchem ve stresu (S02E08) | být Clarkovi rovný | spolupachatel Kentových (S02E04, S02E16) |
+| 3. sezona, S03E01 až S03E13 | za volantem, pak zbitý | unavený, vzdorný | něco vlastního | vzdaluje se Clarkovi, hledá obdiv u závodníků |
+| 3. sezona, S03E14 až S03E21 | včerejší šaty, na konci zbitý | podrážděný, nakonec smířený s odchodem | nezradit | otevře se Chloe, s Clarkem se rozloučí |
+| 7. sezona, S07E13 | bedňák u kapely, na konci ruka v závěsu | zahořklý, pak pokorný | uznání, potom vlastní cestu | host ve světě, který se změnil bez něj |
 
 ### Jeho místa
 
@@ -131,7 +131,7 @@ Rossovi podle wiki žijí ve Smallville od roku 1870 a vlastní továrnu na kré
 
 Pete se s Clarkem přátelí od raného dětství. Když je Clarkovi šest, prohodí staršího tyrana dveřmi (S01E14); podle wiki tím bránil právě Peta. Oba se tehdy kamarádí i s Gregem Arkinem a jeho domkem na stromě (S01E02). Chloe se k nim podle wiki přidá v osmé třídě.
 
-### 1. sezóna: společník s jednou starou ranou
+### 1. sezona: společník s jednou starou ranou
 
 Pete je třetí do party, která kolem redakce školních novin Torch vyšetřuje podivnosti. V prvním díle se hlásí do fotbalového týmu, aby se vyhnul roli Strašáka, a Chloe zve na ples „jen jako kamarád“, protože ona svůj zájem o Clarka popírá (S01E01). Trojúhelník, v němž Pete chce Chloe a Chloe Clarka, je tak hotový hned. Ve vystřižené scéně spolu ti dva tančí, zase jen jako kamarádi.
 
@@ -141,7 +141,7 @@ Zlom přijde s květinou Nicodemus. Pete Clarkovi nejdřív při smyslech prozra
 
 Potom se vrací k roli hybatele v pozadí. Bez ptaní přihlásí Clarka do voleb předsedy ročníku (S01E18), získá místo v kampani starosty Siegela a Clarkovi musí vysvětlit, že o něj Chloe stojí (S01E19). Pomáhá tak soupeři k dívce, kterou chce sám `[I]`.
 
-### 2. sezóna: zasvěcený
+### 2. sezona: zasvěcený
 
 Pete najde v kukuřici kosmickou loď a chce objev zveřejnit. Clark ho zdržuje výmluvami a pak se loď z Petovy kůlny ztratí. Ráno ho Pete obviní z krádeže a odjede. Clark ho předběhne a zastaví jeho auto holýma rukama. Peta nezraní, že je kamarád mimozemšťan, ale že mu nevěřil (S02E03).
 
@@ -155,7 +155,7 @@ Pod vlivem parazita z jeskyní se tajemství poprvé změní ve zbraň. Pete př
 
 Ve finále drží při Clarkovi jako jediný vrstevník, který zná celou pravdu. Clarkův plán zničit loď mu rozmlouvá, přesto Lionela v jeskyni zdrží výčitkami kvůli továrně, aby mu Clark mohl vzít klíč. Když si chce zničený Clark nasadit červený kryptonit, zadržet ho nedokáže (S02E23).
 
-### 3. sezóna: únava, závist, odchod
+### 3. sezona: únava, závist, odchod
 
 Během Clarkova útěku nosí Kentovým zprávy o jeho zločinech (S03E01). Po Clarkově návratu se neshodnou na neznámém střelci: když ten zabije útočníka, který topil Lanu, Pete ho má za hrdinu, Clark ne. Přesto arzenál a seznam cílů v lovecké chatě najdou společně (S03E03). Pete dál zaskakuje. Když sluneční erupce rozhodí Clarkovy schopnosti, veze ho k propasti a autem táhne jeho i Perryho Whitea zpět (S03E05). Poprvé se ale také pokusí nahlas vysvětlit, jak těžké je tajemství nosit. Clark mluví o Lexovi (S03E09).
 
@@ -169,11 +169,11 @@ Ještě krátce před zlomem chce zůstat u otce a dokončit školu ve Smallvill
 
 Následek je větší než jeho vlastní děj. Clark se právě chystal říct pravdu Laně. Vzpomene si na Peta a nechá ji odletět bez vysvětlení (S03E21).
 
-### 4. až 6. sezóna: nepřítomný argument
+### 4. až 6. sezona: nepřítomný argument
 
 Pete se neobjeví, ale zůstává důkazem pro obě strany sporu o tajemství. Chloe těžko snáší, že to věděl dřív než ona (S05E02). Martha ho Clarkovi připomene jako toho, kdo pravdu unesl, a radí svěřit se i Laně (S05E11). Wiki uvádí zmínku ještě v S06E14, bez podrobností `[N]`.
 
-### 7. sezóna: hrdina na jeden den
+### 7. sezona: hrdina na jeden den
 
 Pete pracuje v zákulisí koncertu v továrně na žvýkačky Stride. Žvýkačka znečištěná kryptonitem mu dá pružné tělo a on nataženýma rukama zachrání Karu. Na farmě ho šokuje Lionel u Kentových i to, kolik lidí dnes Clarkovo tajemství zná. Vyčte Clarkovi, že kvůli němu opustil svůj život, a pohrozí prozrazením, bude-li mu bránit. Clark soudí, že mu kryptonit mění uvažování (S07E13).
 
@@ -242,6 +242,6 @@ Pete neumírá ani se nestává padouchem. Naposledy žertem ujistí Chloe, že 
 
 ## Zdroje
 
-- České soubory epizod v `01_CHRONOLOGIE`: S01E01 až S01E07, S01E14, S01E15, S01E18 až S01E20, S02E01 až S02E11, S02E13 až S02E18, S02E20, S02E21, S02E23, S03E01, S03E03, S03E05, S03E09, S03E10, S03E12 až S03E16, S03E18, S03E20, S03E21, S05E02, S05E11, S07E13, S08E09, S10E01 a přehledy 1. až 3. sezóny.
+- České soubory epizod v `01_CHRONOLOGIE`: S01E01 až S01E07, S01E14, S01E15, S01E18 až S01E20, S02E01 až S02E11, S02E13 až S02E18, S02E20, S02E21, S02E23, S03E01, S03E03, S03E05, S03E09, S03E10, S03E12 až S03E16, S03E18, S03E20, S03E21, S05E02, S05E11, S07E13, S08E09, S10E01 a přehledy 1. až 3. sezony.
 - Fanouškovská wiki: články Pete Ross, Clark and Pete, Ross house, Smallville Torch; články epizod (včetně citátů) S01E01, S01E15, S01E18, S02E03, S02E13, S02E14, S02E16, S02E17, S02E23, S03E03, S03E09, S03E10, S03E13, S03E18, S03E20, S03E21, S03E22, S04E19, S06E14, S07E13, S08E09, S10E01, S10E22.
-- Wikipedie: stránky 2., 3. a 7. sezóny (natáčení S02E14, obsazení, důvody odchodu, *Chloe Chronicles*, návrat postavy).
+- Wikipedie: stránky 2., 3. a 7. sezony (natáčení S02E14, obsazení, důvody odchodu, *Chloe Chronicles*, návrat postavy).

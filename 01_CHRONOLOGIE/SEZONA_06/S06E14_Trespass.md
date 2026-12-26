@@ -26,9 +26,9 @@ Lana si z potyčky ve stodole odnesla dláto ohnuté o Clarkovo tělo (S06E13) a
 1. Lana si v ložnici prohlíží dláto, když jí na mobil přijde její vlastní snímek pořízený před okamžikem v téže místnosti. Zavolá Lexe a ten pošle ostrahu. Lana mu zatají fotografii i dláto, takže Lex její strach přičítá nezvyku na pozornost bulváru. Musí odjet pracovně pryč, a tak ji pod dohledem strážných ubytuje u Chloe v bytě nad Talonem.
 2. Lana ukáže Chloe snímek, na němž je vidět i dláto. Na dláto se jí ale nezeptá.
 3. Clark ve stodole dělá práci pomalu a ručně, protože má pocit, že ho někdo pozoruje. Chloe mu oznámí, že snímek odešel z čísla podřadného paparazza, a pošle ho pro pomoc za Jimmym. Přizná, že sama jít nemůže, protože se rozešli kvůli jejímu mlčení o Clarkovi. Varuje ho, že Lana je pravdě velmi blízko.
-4. Lana mezitím zkouší v počítači Chloe otevřít složku „CK", ta je však chráněná heslem. Kvůli hluku sejde do Talonu a najde dárkovou krabici s negližé a vzkazem, že si je má obléct, až ji pisatel zabije. Při útěku ji u dveří obklopí houf fotografů. Zpět ji odvede šéf ostrahy Brady; Chloe doprovází strážný Mack.
+4. Lana mezitím zkouší v počítači Chloe otevřít složku „CK“, ta je však chráněná heslem. Kvůli hluku sejde do Talonu a najde dárkovou krabici s negližé a vzkazem, že si je má obléct, až ji pisatel zabije. Při útěku ji u dveří obklopí houf fotografů. Zpět ji odvede šéf ostrahy Brady; Chloe doprovází strážný Mack.
 5. V Daily Planet se Jimmy domnívá, že mu Clark přišel oznámit vztah s Chloe, a velkoryse ustupuje. Clark ho ujistí, že jsou jen přátelé, a požádá ho o pomoc při hledání paparazza, jímž je Louie Esposito.
-6. Lex vidí záběry Lany v tlačenici a seřve Bradyho. Chce ji převézt do LuthorCorp Plaza. Lana namítne, že tam by ji stalker hledal nejdřív, a zvolí místo, kde by ji nečekal nikdo: farmu Kentových.
+6. Lex vidí záběry Lany v tlačenici a seřve Bradyho. Chce ji převézt do LuthorCorp Plaza. Lana namítne, že tam by ji pronásledovatel hledal nejdřív, a zvolí místo, kde by ji nečekal nikdo: farmu Kentových.
 7. Martha jí přenechá Clarkův pokoj a Lana ho začne prohledávat. V zásuvce najde svůj starý náhrdelník, jehož kámen už není zelený. Vyruší ji telefonát se zkresleným hlasem, že se neschová. Pod dveřmi prosakuje krev. Za nimi leží Brady s proříznutým krkem a z posledních sil ji chytne za kotník. Lana leknutím spadne ze schodů.
 8. V nemocnici se probere vedle Marthy. Dr. Langston tvrdí, že ona i dítě jsou v pořádku, souhlasí, aby ji Mack kvůli bezpečí umístil do starého křídla, a podá jí sedativum.
 9. Clark s Jimmym najdou Espositův byt a disk se snímky Lany. Clarka zaskočí, že na desítkách z nich Lana slídí v jeho stodole. Po Marthině telefonátu odběhne do nemocnice a Jimmyho nechá na místě.
@@ -38,7 +38,7 @@ Lana si z potyčky ve stodole odnesla dláto ohnuté o Clarkovo tělo (S06E13) a
 
 ## Vyvrcholení
 
-Clark a Chloe procházejí Espositovy fotografie a narazí na snímek z charitativní akce, na které byla Martha. Esposito tedy v době prvního snímku nemohl být v sídle a stalkerem musí být někdo jiný. Lana se mezitím s Mackem pere na zasněžené střeše. Oba propadnou střešním oknem. Mack se zabije, Lanu zachytí Clark.
+Clark a Chloe procházejí Espositovy fotografie a narazí na snímek z charitativní akce, na které byla Martha. Esposito tedy v době prvního snímku nemohl být v sídle a pronásledovatelem musí být někdo jiný. Lana se mezitím s Mackem pere na zasněžené střeše. Oba propadnou střešním oknem. Mack se zabije, Lanu zachytí Clark.
 
 Lana se ptá, jak to dokázal, a nedostane odpověď. Zeptá se tedy, proč na ni po tom všem stále dává pozor. Clark odpoví, že možná ze stejného důvodu, z jakého ona sleduje jeho. Oba tím přiznávají, že o sobě vědí víc, než dávali najevo [I].
 
@@ -69,7 +69,7 @@ Sídlo Luthorových se z chráněného domova mění v past: prázdné, zasněž
 ## Důsledky a návaznosti
 
 - **S06E13:** původ dláta i důvod rozchodu Chloe a Jimmyho.
-- **S02E17:** Lana už jednou otevřela v počítači Chloe složku „CK"; tehdy v ní byly fotografie z plesu (S01E21).
+- **S02E17:** Lana už jednou otevřela v počítači Chloe složku „CK“; tehdy v ní byly fotografie z plesu (S01E21).
 - **S06E16:** svatba, na kterou Lex Clarka zve, a Lanin úspěšný test Clarkových schopností.
 - **S06E19:** Lex Clarkovi řekne, že o ohnutém dlátu ví.
 - **S06E22:** Clark Laně konečně tajemství sám sdělí.
@@ -79,7 +79,7 @@ Sídlo Luthorových se z chráněného domova mění v past: prázdné, zasněž
 
 - Pozvánka stanoví obřad na 24. února 2007 v 18 hodin v sídle Luthorových. V S06E16 se koná kolem 17. hodiny v kostele.
 - [I] Není vysvětleno, proč Esposito, který Lanu jen fotil, pronikl do nemocnice a hnal ji chodbami, ani jak Mack odeslal první snímek z jeho čísla.
-- Zdroje neuvádějí, zda Brady útok přežil; recap ho opouští těžce zraněného [N].
+- Zdroje neuvádějí, zda Brady útok přežil; souhrn ho opouští těžce zraněného [N].
 - [I] Po útoku na Bradyho hlídá Lanu jediný člověk a nikdo Macka neprověřuje, ačkoli byl na farmě v okamžiku útoku.
 - [I] Lana spadne těhotná ze schodů bez následků; Langstonova zpráva po odhalení v S06E18 vypadá jako součást podvodu.
 

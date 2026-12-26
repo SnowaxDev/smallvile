@@ -74,7 +74,7 @@ Hlavním dějištěm je Luthor Mansion včetně služebních pokojů: díl ukazu
 - **S05E20:** další neviditelný protivník, Graham Garrett. [R] Článek k S01E10 tvrdí, že ho Clark rentgenovým zrakem najít nedokáže, článek k S05E20 jen to, že ho Clark nepoužil.
 
 ## Problémy a nelogičnosti
-- **[R] Hodinky:** wiki uvádí, že je Amy měla na sobě a pak je našli v pokoji, Wikipedia jen že se objevily v její zásuvce.
+- **[R] Hodinky:** wiki uvádí, že je Amy měla na sobě a pak je našli v pokoji, Wikipedie jen že se objevily v její zásuvce.
 - **[R] Závěr:** podle Wikipedie je Jeff zatčen, podle wiki ho odváží sanitka.
 - Chloe získá krevní skupiny z papírů dárcovské akce. Podle wiki se ale skupina určuje až v laboratoři a studenti jsou většinou dárci poprvé.
 - [I] Shodná krevní skupina sama o sobě pachatele neusvědčuje.

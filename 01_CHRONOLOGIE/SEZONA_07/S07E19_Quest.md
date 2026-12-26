@@ -73,8 +73,8 @@ Katedrála kombinuje křesťanskou symboliku s kryptonskými znaky. Sídlo Lutho
 ## Problémy a nelogičnosti
 - Skladba The Birks of Saint Kilda neexistuje; zní v ní The Bonnie Banks o' Loch Lomond. Na skutečném St. Kildě hrad nikdy nestál.
 - Teague tvrdí, že Lionel zabil Queenovy i Swanna. U Swanna to odporuje období jeho smrti (S04E15).
-- [R] Povaha útočníka: Wikipedia ho popisuje jako zaměstnance curyšské banky, wiki jako téhož vraha, který už dříve zabil Ginu. Obojí se nevylučuje.
-- [R] Znaky na hrudi: podle wiki čte Clark nejdřív „Poutník“ a „Spasitel“ a „Svatyně“ vznikne jejich překrytím, Wikipedia uvádí tři vyřezané symboly.
+- [R] Povaha útočníka: Wikipedie ho popisuje jako zaměstnance curyšské banky, wiki jako téhož vraha, který už dříve zabil Ginu. Obojí se nevylučuje.
+- [R] Znaky na hrudi: podle wiki čte Clark nejdřív „Poutník“ a „Spasitel“ a „Svatyně“ vznikne jejich překrytím, Wikipedie uvádí tři vyřezané symboly.
 - [I] Clark ponechá Lexovi klíč, přestože má čas i rychlost mu ho vzít.
 
 ## Zdroje

@@ -1,4 +1,4 @@
-# Sezóna 6 – přehled
+# Sezona 6 – přehled
 
 **Jednou větou:** Clark uteče z Phantom Zone a vypustí s sebou její vězně; zatímco je loví, Lana se přes lest a vydírání stane ženou Lexe Luthora a Lex si z lidí se schopnostmi začne vyrábět armádu.
 
@@ -8,7 +8,7 @@
 |---|---|
 | Počet epizod | 22 (S06E01–S06E22, celkově 111–132) |
 | Vysílání v USA | 28. září 2006 – 17. května 2007 |
-| Stanice | The CW; první sezóna po zániku The WB |
+| Stanice | The CW; první sezona po zániku The WB |
 | Tvůrci seriálu | Alfred Gough, Miles Millar |
 | Hlavní obsazení | Tom Welling (Clark), Kristin Kreuk (Lana), Michael Rosenbaum (Lex), Erica Durance (Lois), Allison Mack (Chloe), John Glover (Lionel), Annette O'Toole (Martha) |
 | Důležití vedlejší | Aaron Ashmore (Jimmy Olsen), Justin Hartley (Oliver Queen), Phil Morris (Martian Manhunter), Pascale Hutton (Raya), Fred Henderson (Dr. Langston), Tahmoh Penikett (Wes Keenan) |
@@ -19,9 +19,9 @@
 
 `[R]` Wikipedie v úvodu uvádí průměr 4,1 milionu diváků, z čísel u jednotlivých epizod v téže stránce ale vychází přibližně 4,5 milionu.
 
-Sezóna nepřidává nikoho do stálého obsazení. Pro Annette O'Toole je v něm naopak poslední.
+Sezona nepřidává nikoho do stálého obsazení. Pro Annette O'Toole je v něm naopak poslední.
 
-## O čem sezóna je
+## O čem sezona je
 
 **Dramatická otázka:** Dokáže Clark napravit škodu, kterou způsobil tím, že odmítl zabít, a co všechno mezitím ztratí?
 
@@ -47,7 +47,7 @@ Druhým tématem je **lež z lásky**. Clark, Chloe, Lana i Lionel tají pravdu 
 | **Lionel** | prostředník Jor-Ela, zná Clarkův původ |
 | **Pevnost** | po Zodově porážce ztichne |
 
-## Příběh sezóny po fázích
+## Příběh sezony po fázích
 
 ### Fáze 1: Popel po Zodovi (S06E01–S06E04)
 
@@ -85,11 +85,11 @@ V den svatby Lana zavře Chloe do vinného sklepa a skrytá sleduje, jak ji Clar
 
 ### Fáze 5: Pravda o Lexovi (S06E17–S06E20)
 
-Clark si zoufalství vybíjí na zločincích. V ilegální aréně Titan, další uprchlík, padne při souboji na vlastní hrot a Clark neví, zda ho zabil nechtěně. Lana ve stejné době „potratí" a Lex spálí její zdravotní záznamy (S06E17).
+Clark si zoufalství vybíjí na zločincích. V ilegální aréně Titan, další uprchlík, padne při souboji na vlastní hrot a Clark neví, zda ho zabil nechtěně. Lana ve stejné době „potratí“ a Lex spálí její zdravotní záznamy (S06E17).
 
 Lex probudí z katatonie Moiru Sullivan, která umí ovládat lidi zasažené meteority, a skrze ni se do jeho moci dostane i Chloe. Matka s dcerou spolu mluví poprvé po letech, lék však po dni přestane působit. Clark, když Chloe pod matčiným příkazem vystřelí na Lexe, na několik vteřin zaváhá, zda ho zachránit. Lana se od lékaře dozví, že těhotná nikdy nebyla a že má v krvi syntetické hormony (S06E18).
 
-Od té chvíle hraje Lana vlastní hru. Když vdova Jodi Keenan uvězní Lexe v zaminovaných tunelech, Lana má celou dobu jejich plány a mlčí. Vydá je až ve chvíli, kdy zjistí, že je uvnitř i Clark. Ten a Lex si dole řeknou, co si roky dlužili, a navzájem si zachrání život. Přátelství to neobnoví, Clark se jen zeptá, zda ho nevzdal příliš brzy. Lionel Laně vysvětlí, že ji u Lexe potřebuje kvůli Clarkově ochraně. Lex přitom Jodi lhal: její muž Wes žije jako „prototyp" (S06E19).
+Od té chvíle hraje Lana vlastní hru. Když vdova Jodi Keenan uvězní Lexe v zaminovaných tunelech, Lana má celou dobu jejich plány a mlčí. Vydá je až ve chvíli, kdy zjistí, že je uvnitř i Clark. Ten a Lex si dole řeknou, co si roky dlužili, a navzájem si zachrání život. Přátelství to neobnoví, Clark se jen zeptá, zda ho nevzdal příliš brzy. Lionel Laně vysvětlí, že ji u Lexe potřebuje kvůli Clarkově ochraně. Lex přitom Jodi lhal: její muž Wes žije jako „prototyp“ (S06E19).
 
 Lana chce důkazy proti oběma Luthorům předat tisku a skončí s kulkou v rameni. Jimmy si případ přehraje jako noirový sen z roku 1940, v němž je Lana osudovou ženou s vlastním plánem. Lois se dostane k disku, který Lexe spojuje se senátorem Burkem a Projectem Ares. Chloe se dozví, proč se Lana vdala, a slíbené mlčení ji rozhádá s Clarkem. Ten však sám uhodne, že nitky drží Lionel (S06E20).
 
@@ -104,7 +104,7 @@ Náhradou má být poslední fantom. Zatímco ho loví Lex i Martian Manhunter J
 | Linie | Začátek | Zvraty | Vyvrcholení | Stav na konci |
 |---|---|---|---|---|
 | **Uprchlíci z Phantom Zone** | portál vypustí vězně (S06E01) | Gloria (S06E03), Baern a smrt Rayi (S06E06), Aldar (S06E08), Hudson (S06E12), Titan (S06E17) | poslední fantom zkopíruje Clarka (S06E22) | krystal zničen, Bizarro na svobodě |
-| **Lana a Lex** | odpuštění a ples (S06E01, S06E03) | těhotenství (S06E07), nabídka (S06E08), souhlas (S06E10), svatba (S06E16), „potrat" (S06E17), odhalení (S06E18) | rozchod a úder (S06E22) | Lana zdánlivě mrtvá, Lex zatčen |
+| **Lana a Lex** | odpuštění a ples (S06E01, S06E03) | těhotenství (S06E07), nabídka (S06E08), souhlas (S06E10), svatba (S06E16), „potrat“ (S06E17), odhalení (S06E18) | rozchod a úder (S06E22) | Lana zdánlivě mrtvá, Lex zatčen |
 | **Clarkovo tajemství a Lana** | Lana mu nevěří (S06E02) | poslední šance (S06E10), dláto (S06E13), pátrání (S06E14), vinný sklep (S06E16) | Clark se přizná (S06E22) | Lana zná schopnosti i původ |
 | **Level 33.1 a Project Ares** | Duncanova data (S06E05) | vyklizená laboratoř (S06E08), Oliverovy útoky (S06E11), Chloe unesena (S06E15), Moira (S06E18), Wes (S06E19) | vražda Burkeho a Wesova smrt (S06E21) | Lexova základna v přehradě se hroutí |
 | **Oliver a tým** | únos Lexe (S06E02) | odhalení (S06E04), Duncan (S06E05), RL65 (S06E07) | společná akce (S06E11) | tým ničí laboratoře po světě |
@@ -115,8 +115,8 @@ Náhradou má být poslední fantom. Zatímco ho loví Lex i Martian Manhunter J
 
 ## Hlavní protivníci
 
-- **Lex Luthor** je hlavním protivníkem celé sezóny. Na rozdíl od uprchlíků s Clarkem většinou nebojuje, ale lže, platí a uklízí. Vlastní rukou zabije Bronsona (S06E08) a Langstona (S06E16), na Burkeho pošle Wese (S06E21) a Jamisona strčí do rány fantomovi (S06E22).
-- **Generál Zod** otevírá sezónu a zanechává po sobě vinu, skříňku a uprchlíky (S06E01).
+- **Lex Luthor** je hlavním protivníkem celé sezony. Na rozdíl od uprchlíků s Clarkem většinou nebojuje, ale lže, platí a uklízí. Vlastní rukou zabije Bronsona (S06E08) a Langstona (S06E16), na Burkeho pošle Wese (S06E21) a Jamisona strčí do rány fantomovi (S06E22).
+- **Generál Zod** otevírá sezonu a zanechává po sobě vinu, skříňku a uprchlíky (S06E01).
 - **Uprchlíci z Phantom Zone:** Gloria, Baern, Aldar, Dr. Hudson, Titan a poslední fantom. Raya unikla s nimi, stojí však na Clarkově straně.
 - **Bizarro** vznikne až v závěru jako Clarkova kopie, kterou zelený kryptonit posiluje (S06E22).
 - **Lionel Luthor** je protivníkem i ochráncem. Laně zničí život výhrůžkou, aby podle svých slov udržel Clarka v bezpečí (S06E16, S06E19).
@@ -141,7 +141,7 @@ Náhradou má být poslední fantom. Zatímco ho loví Lex i Martian Manhunter J
 - **Clark a Lana:** celý rok se míjejí o jednu větu. Když ji Lana chce slyšet, Clark mlčí (S06E10). Když ji chce říct on, zastaví ho Lana (S06E16). Pravda zazní, až když odchází (S06E22).
 - **Clark a Lex:** nepřátelství je otevřené. Clark pod vlivem kryptonitu lituje, že Lexe vytáhl z řeky (S06E13), v tunelech si oba přiznají, co ztratili (S06E19). Podezření z vraždy Lany poslední zbytky smaže (S06E22).
 - **Lana a Lex:** Lex jí dává jistotu, peníze a moc, ale zároveň ji sleduje a zinscenuje jí těhotenství. Zda ji miluje, seriál nepopírá; ukazuje, že lásku neodlišuje od vlastnictví `[I]`.
-- **Clark a Chloe:** nejpevnější vazba sezóny. Ohrozí ji až tajemství, která Chloe musí držet za Lanu (S06E10, S06E20).
+- **Clark a Chloe:** nejpevnější vazba sezony. Ohrozí ji až tajemství, která Chloe musí držet za Lanu (S06E10, S06E20).
 - **Chloe a Lana:** od důvěrnic k podezřívání (S06E10), k příměří (S06E13) a ke společnému mlčení (S06E20).
 - **Clark a Oliver:** spor o to, kdy a komu pomáhat, přeroste ve spojenectví (S06E04, S06E11).
 - **Lois a Oliver:** skončí dřív, než se Lois dozví pravdu (S06E11).
@@ -210,7 +210,7 @@ S06E22 svede všechny linie do Reeves Dam:
 
 **Otevřené otázky na konci:** Je Lana opravdu mrtvá? Vrahem je Lex? Žije Chloe? Dostanou se Lois a Lionel z přehrady? Jak porazit protivníka se stejnou silou, kterému kryptonit svědčí?
 
-## Co přechází do další sezóny
+## Co přechází do další sezony
 
 - **Bizarro** je poražen slunečním světlem hned v S07E01, vrací se v S07E09 a S07E10.
 - **Lana** žije (S07E01). Svou smrt nastrojila pomocí klonu z Projectu Ares, aby Lexe dostala do vězení (S07E02).
@@ -222,10 +222,10 @@ S06E22 svede všechny linie do Reeves Dam:
 - **Lois** se dostane do Daily Planet (S07E02) a pravdu o Oliverovi zjistí v S07E11.
 - **Martha** je v americkém Senátu a na farmu se osobně vrátí až v S09E20.
 
-## Problémy sezóny
+## Problémy sezony
 
 - **Sňatek stojí na náhodách a mlčení.** `[I]` Lionel sám přizná, že jeho výhrůžka měla Clarka chránit. Lana ho přesto celé týdny nevaruje, ačkoli právě on by se mohl bránit nejlépe (S06E16–S06E22).
-- **Falešné těhotenství není technicky vysvětleno.** Známe hormony a ultrazvuk (S06E18), ne to, jak se po Langstonově smrti zařídily bolesti a „potrat" (S06E17). `[I]` Podvod navíc trvá i přes péči nemocnice.
+- **Falešné těhotenství není technicky vysvětleno.** Známe hormony a ultrazvuk (S06E18), ne to, jak se po Langstonově smrti zařídily bolesti a „potrat“ (S06E17). `[I]` Podvod navíc trvá i přes péči nemocnice.
 - **Těhotenství mizí a vrací se.** S06E09 o něm mlčí, protože byl původně zamýšlen jako pátý v pořadí.
 - **Marthina politická dráha skáče.** Už v S05E14 převzala křeslo v kansaském senátu, S06E04 ukazuje sbírání podpory pro Senát Spojených států, S06E09 ji líčí jako úřadující senátorku a do federálního Senátu se dostane až náhradou za Burkeho (S06E21). `[I]` Co se s kandidaturou ze S06E04 stalo, žádný díl v našich podkladech neříká.
 - **Uprchlíků je víc, než kolik jich vyletělo.** V S06E01 je vidět sedm těles včetně Clarka, jmenovitě jich wiki napočítá osm.
@@ -269,7 +269,7 @@ Důležitost: 1 = samostatná výplň, 3 = posouvá vedlejší linie, 5 = klíč
 | [S06E21](S06E21_Prototype.md) | Prototype | Lexův supervoják zabije senátora a Lois ztratí přítele z dětství. | 4 |
 | [S06E22](S06E22_Phantom.md) | Phantom | Clark řekne Laně pravdu, její auto vybuchne a z posledního fantoma vznikne Bizarro. | 5 |
 
-**Nejkratší cesta sezónou:** S06E01, S06E04, S06E06, S06E10, S06E11, S06E13, S06E16, S06E18, S06E19, S06E21, S06E22.
+**Nejkratší cesta sezonou:** S06E01, S06E04, S06E06, S06E10, S06E11, S06E13, S06E16, S06E18, S06E19, S06E21, S06E22.
 
 ## Zdroje
 

@@ -1,6 +1,6 @@
 # Zod (generál Zod a jeho klon, major Zod)
 
-Pod jménem Zod vystupují v seriálu dvě bytosti, které nakonec splynou v jednu. Generál je kryptonský válečník bez těla, uvězněný v Phantom Zone. V S05E22 se vtělí do Lexe Luthora, v S06E01 ho Clark vypudí zpátky. Major je jeho mladší klon ze vzorku krve odebraného dvacet let před zánikem Kryptonu. Na Zemi se objeví v S08E22, bez schopností a bez odpovědí. Celou 9. sezonu hledá, jak svým vojákům vrátit sílu a sobě domov, a pokaždé zvolí ovládání místo důvěry. Moc mu nakonec dá Clarkovo milosrdenství (S09E14), připraví ho o ni vlastní přiznání (S09E21). V Phantom Zone se klon spojí s generálem a vládne jí, dokud ho tam Clark nezavře nadobro (S10E19). Je to Clarkův zlý dvojník: také syn Kryptonu, také zasažený ztrátou, jen vinu vždy předá někomu jinému. `[I]`
+Pod jménem Zod vystupují v seriálu dvě bytosti, které nakonec splynou v jednu. Generál je kryptonský válečník bez těla, uvězněný ve Phantom Zone. V S05E22 se vtělí do Lexe Luthora, v S06E01 ho Clark vypudí zpátky. Major je jeho mladší klon ze vzorku krve odebraného dvacet let před zánikem Kryptonu. Na Zemi se objeví v S08E22, bez schopností a bez odpovědí. Celou 9. sezonu hledá, jak svým vojákům vrátit sílu a sobě domov, a pokaždé zvolí ovládání místo důvěry. Moc mu nakonec dá Clarkovo milosrdenství (S09E14), připraví ho o ni vlastní přiznání (S09E21). Ve Phantom Zone se klon spojí s generálem a vládne jí, dokud ho tam Clark nezavře nadobro (S10E19). Je to Clarkův zlý dvojník: také syn Kryptonu, také zasažený ztrátou, jen vinu vždy předá někomu jinému. `[I]`
 
 ## Základní údaje
 
@@ -9,11 +9,11 @@ Pod jménem Zod vystupují v seriálu dvě bytosti, které nakonec splynou v jed
 | Herec | Michael Rosenbaum (v Lexově těle); tvář v krystalu podle fan-wiki patří Terenci Stampovi | Callum Blue, hlavní obsazení 9. sezony; v posledním záběru S08E22 bez uvedení v titulcích Sam Witwer |
 | První výskyt | S05E08 (jen rozmazaná tvář), jako jednající postava S05E22 | S08E22, s tváří Calluma Bluea S09E01 |
 | Poslední výskyt | S06E01, dál jako část splynulé bytosti v S10E19 | S10E19 |
-| Původ | Krypton; tělo mu bylo zničeno, zbyl fantom | klon z orbu, vzorek krve z doby po pádu Kandoru (S09E07) |
+| Původ | Krypton; tělo mu bylo zničeno, zbyl fantom | klon z Orbu, vzorek krve z doby po pádu Kandoru (S09E07) |
 | Rodina | první žena a syn, zabiti v Kandoru (S09E07); druhá žena Faora; uměle stvořený potomek Davis Bloome / Doomsday (S08E08) | čekal dítě s klonem Faory, oba zabil (S09E19) |
 | Povolání | velitel, vůdce Disciples of Zod | major kandorské armády, později generál; šéf firmy RAO (S09E06) |
 | Krycí identity | Lex Luthor | „pan Ha-Zod“ ve společnosti (S09E06), novinář a agent FBI (S09E14), Blur (od S09E15) |
-| Status na konci | splynul s klonem | naživu, uvězněný v Phantom Zone (S10E19) |
+| Status na konci | splynul s klonem | naživu, uvězněný ve Phantom Zone (S10E19) |
 
 Fan-wiki u S10E19 počítá 17 Zodových výskytů, z toho 13 s Callumem Bluem, ve článku o postavě však uvádí 18. `[R]`
 
@@ -82,7 +82,7 @@ Fan-wiki u S10E19 počítá 17 Zodových výskytů, z toho 13 s Callumem Bluem, 
 
 | Období | Vzhled | Postoj | Co chce | Vztah k okolí |
 |---|---|---|---|---|
-| Krypton, před orbem (S09E07) | uniforma, bez vousů | věrný voják | rodinu, čest | přítel Jor-Ela |
+| Krypton, před Orbem (S09E07) | uniforma, bez vousů | věrný voják | rodinu, čest | přítel Jor-Ela |
 | Generál (S05E22, S06E01) | Lexovo tělo, tmavý kabát | vládce bez pochybností | nový Krypton, dědice | lidé jsou nádoby a nástroje |
 | Major bez moci (S09E01–S09E13) | uniforma, oblek | hrdý a bezradný | schopnosti, věž | vyjednává, protože musí |
 | Major se silou (S09E14–S09E18) | převleky novináře a agenta FBI, jiný oděv zdroje nepopisují | tajnůstkář, žárlí | Clarkovo místo | hraje bratra, milence i Blura |
@@ -126,9 +126,9 @@ Vnitřní potřebu, strach a sebeklam rozebírá oddíl Psychologie výše.
 
 Dvacet let před zánikem Kryptonu velí major Zod vojákům v občanské válce proti klanu Black Zero. Zdravotník vyslaný Vládnoucí radou odebírá na hranici Kandoru krev všem mužům a ženám v poli. Jor-El, Zodův nejlepší přítel, odběr zastaví a Zod se postaví na jeho stranu. Vzápětí Black Zero město zničí. Zodova žena a syn jsou uvnitř a Jor-El ho musí násilím držet, aby se nerozběhl do tlakové vlny (S09E07).
 
-Rada chce Jor-Ela popravit, protože odmítl dokončit orb, archiv krve pro případ zkázy planety. Zod vpadne do jednání a označí ho za největšího hrdinu, jakého zná. Milost má podmínku: orb musí vzniknout a oba přátelé do něj přidají vlastní DNA. Jor-El je od té chvíle Zodovým dlužníkem. Dluh si Zod vybere prosbou, aby mu z pramene vlasů obnovil syna. Jor-El se bojí deformací a odmítne. Zod si nechá vzít krev a prohlásí ho pro sebe za mrtvého (S09E07). Orb tak uchová Zoda v okamžiku, kdy ho rána i křivda bolí nejvíc. `[I]`
+Rada chce Jor-Ela popravit, protože odmítl dokončit Orb, archiv krve pro případ zkázy planety. Zod vpadne do jednání a označí ho za největšího hrdinu, jakého zná. Milost má podmínku: Orb musí vzniknout a oba přátelé do něj přidají vlastní DNA. Jor-El je od té chvíle Zodovým dlužníkem. Dluh si Zod vybere prosbou, aby mu z pramene vlasů obnovil syna. Jor-El se bojí deformací a odmítne. Zod si nechá vzít krev a prohlásí ho pro sebe za mrtvého (S09E07). Orb tak uchová Zoda v okamžiku, kdy ho rána i křivda bolí nejvíc. `[I]`
 
-Z majora se stane generál a z ochránce uchvatitel. S druhou ženou Faorou nemohou mít děti, a tak stvoří bytost, která má jednou ovládnout Zemi, a pošlou ji s lodí malého Kal-Ela (S08E08). Zodova válka proti Radě přispěje k zániku Kryptonu (S09E07). Rebel ztratí tělo i svobodu a skončí v Phantom Zone, vězení, které založil Jor-El (S05E22, S06E01).
+Z majora se stane generál a z ochránce uchvatitel. S druhou ženou Faorou nemohou mít děti, a tak stvoří bytost, která má jednou ovládnout Zemi, a pošlou ji s lodí malého Kal-Ela (S08E08). Zodova válka proti Radě přispěje k zániku Kryptonu (S09E07). Rebel ztratí tělo i svobodu a skončí ve Phantom Zone, vězení, které založil Jor-El (S05E22, S06E01).
 
 Další podrobnosti, například spojenectví se Zor-Elem proti Jor-Elovi, uvádí fan-wiki v souhrnných článcích bez kódů epizod. `[N]`
 
@@ -148,7 +148,7 @@ Zůstanou následky. Den katastrofy dostane jméno Dark Thursday, Lexe unesou li
 
 ### Orb: návrat bez paměti na konec
 
-Tess Mercer poslouchá hlas z orbu, který jí slibuje, že zachrání Kandor (S08E21). Orb pak večer vypálí do země Zodův znak a uprostřed něj stane muž, zatímco hlasy šeptají jeho jméno (S08E22). Není to generál. Netuší, že Krypton zanikl, že měl druhou ženu ani že prohrál válku, kterou ještě nezačal.
+Tess Mercer poslouchá hlas z Orbu, který jí slibuje, že zachrání Kandor (S08E21). Orb pak večer vypálí do země Zodův znak a uprostřed něj stane muž, zatímco hlasy šeptají jeho jméno (S08E22). Není to generál. Netuší, že Krypton zanikl, že měl druhou ženu ani že prohrál válku, kterou ještě nezačal.
 
 ### 9. sezona: major, který chtěl být generálem
 
@@ -158,7 +158,7 @@ Tess Mercer poslouchá hlas z orbu, který jí slibuje, že zachrání Kandor (S
 
 **Podnikatel.** Jako šéf firmy RAO překvapí Tess před jejími hosty, nazve ji spasitelkou a stane se partnerem LuthorCorp při stavbě sluneční věže. Výměnou žádá totožnost Blura. Když Tess odmítne, pustí na ni svého agenta a dostane zpátky jen jeho zkrvavenou známku (S09E06).
 
-**Přítel na mučidlech.** Klon Jor-Ela opravdu existuje. Zodovi lidé ho najdou v Tessině sklepě a Zod mu nejprve zasalutuje. Pak ho mučí. Jor-El přizná, že orb ozářil modrým kryptonitem, aby klony nemohly Zemi vládnout, a řekne mu, že Krypton je mrtvý i Zodovou vinou. Lituje, že mu tehdy nevrátil syna. Zod z jeho soucitu pochopí, že Jor-El sám má syna, a že tím synem je Blur. Dá ho pustit a hledat Kal-Ela. Jor-El umírá Clarkovi v náručí s prosbou, aby Zoda zachránil ([S09E07](../01_CHRONOLOGIE/SEZONA_09/S09E07_Kandor.md)).
+**Přítel na mučidlech.** Klon Jor-Ela opravdu existuje. Zodovi lidé ho najdou v Tessině sklepě a Zod mu nejprve zasalutuje. Pak ho mučí. Jor-El přizná, že Orb ozářil modrým kryptonitem, aby klony nemohly Zemi vládnout, a řekne mu, že Krypton je mrtvý i Zodovou vinou. Lituje, že mu tehdy nevrátil syna. Zod z jeho soucitu pochopí, že Jor-El sám má syna, a že tím synem je Blur. Dá ho pustit a hledat Kal-Ela. Jor-El umírá Clarkovi v náručí s prosbou, aby Zoda zachránil ([S09E07](../01_CHRONOLOGIE/SEZONA_09/S09E07_Kandor.md)).
 
 **Zítřek, který se nestane.** Loisina potlačená paměť ukáže rok pod rudým sluncem: generál Zod v Luthor Mansion, z farmy tábor, Clark bez schopností. Clark žije jen proto, že Zod doufal v jeho spojenectví. Když se ho nedočká, odsoudí ho i s Lois a sám tasí meč. Popravu překazí odboj a Faora Zoda odvleče před kryptonitovými šípy do bezpečí. Vinu za zničenou Metropolis přesto klade Clarkovi: kdyby se přidal, mohli prý mít ráj. Clark z těch vzpomínek pochopí, že Zoda k tyranii dotlačil i jeho boj. V přítomnosti mu tedy přinese pomoc. Zod přikáže vojákům pokleknout před Kal-Elem, sám ale zůstane stát (S09E09).
 
@@ -170,7 +170,7 @@ Tess Mercer poslouchá hlas z orbu, který jí slibuje, že zachrání Kandor (S
 
 **Cizí hlas.** Zod novým sluchem poslouchá, jak lidé mluví o Blurovi, a závidí. Pak Tess vykládá, že ji zradil každý, koho milovala, a nabídne jí útěk na tropický ostrov. Právě tím se prozradí. Tess na něj vystřelí a on kulku chytí: generál prý neopustí válku, pokud neví, že ji vyhrál. Srazí ho kryptonitem a noc skončí v posteli. Pak Zod zavolá Lois jako Blur a začne ji úkolovat proti Tess (S09E15).
 
-**Bratr na jeden den.** Clark pod vlivem červeného kryptonitu najde Chloiny kryptonitové zbraně a cítí se zrazený. Zod mu řekne to, co chce slyšet: lidé ho nepochopí, potřebuje sobě rovného. Spolu pálí sklady a v Seattlu Clark dechem vyvolá vánici. Clark ho vezme do Fortress, která při něm mlčí. Corben Clarka vyléčí, Zod zmizí. Tess pak Zodovi ukáže fotografie, jak Clark dává Faoře a Alie doklady, a nazve to vzpourou. Krátce nato se Zod v Pevnosti řízne kryptonitovou dýkou a podá věrným misku s vlastní krví (S09E17). Opakuje Clarkův dar, jen z něj udělá přísahu. `[I]` Clark vzápětí zjistí, kdo volal Lois, a řeči o bratrství prohlásí za lež (S09E18).
+**Bratr na jeden den.** Clark pod vlivem červeného kryptonitu najde Chloeiny kryptonitové zbraně a cítí se zrazený. Zod mu řekne to, co chce slyšet: lidé ho nepochopí, potřebuje sobě rovného. Spolu pálí sklady a v Seattlu Clark dechem vyvolá vánici. Clark ho vezme do Fortress, která při něm mlčí. Corben Clarka vyléčí, Zod zmizí. Tess pak Zodovi ukáže fotografie, jak Clark dává Faoře a Alie doklady, a nazve to vzpourou. Krátce nato se Zod v Pevnosti řízne kryptonitovou dýkou a podá věrným misku s vlastní krví (S09E17). Opakuje Clarkův dar, jen z něj udělá přísahu. `[I]` Clark vzápětí zjistí, kdo volal Lois, a řeči o bratrství prohlásí za lež (S09E18).
 
 **Faora.** Clark dá Faoře důkazy, že Zod zavinil zkázu Kryptonu a že svou moc tají. Faora čeká jeho dítě a chce s lidmi mír. Zod mezitím přemůže Olivera, který ho zasáhl kryptonitovou šipkou, a vypálí mu na hruď písmeno Z. Pak odhodí ředitelku Checkmate Amandu Waller a zůstane s Faorou sám. Zod jí připomene společné lože a pohrozí, že by kvůli vzpouře ve svých řadách spálil celou planetu. Ona mu vyčte svět obětovaný jeho egu a nepoklekne. Uškrtí ji. Teprve potom si všimne ruky na břiše a slyší, jak srdce dítěte utichá. Pak vypálí hlavní sídlo Checkmate a ve Fortress řekne vojákům, že Faoru zabili lidé. Armáda ho následuje do války ([S09E19](../01_CHRONOLOGIE/SEZONA_09/S09E19_Sacrifice.md)).
 
@@ -190,8 +190,8 @@ Clark přijde a Oliver s ním. Zajmou je Zodovi lidé, podle Wikipedie vedení �
 |---|---|---|
 | S09E07 (minulost) | Kandor padne a Jor-El mu odmítne obnovit syna | konec přátelství, začátek nedůvěry ke všem |
 | S05E22 | vtělí se do Lexe a uvězní Clarka | poprvé jedná na Zemi osobně |
-| S06E01 | Clark ho vytáhne z Lexe krystalem | generál zpět v Phantom Zone, s Clarkem unikli další vězni |
-| S08E22 | orb vypustí mladší klon | na Zemi je Zod bez moci a bez paměti na vlastní pád |
+| S06E01 | Clark ho vytáhne z Lexe krystalem | generál zpět ve Phantom Zone, s Clarkem unikli další vězni |
+| S08E22 | Orb vypustí mladší klon | na Zemi je Zod bez moci a bez paměti na vlastní pád |
 | S09E01 | vojáci před ním dobrovolně pokleknou | z obviněného je velitel |
 | S09E07 | mučí Jor-Ela a odhalí existenci Kal-Ela | nepřítel má jméno, Clark dostane úkol ho zachránit |
 | S09E13 | popraví Alii, Clark zničí věž | plán s rudým sluncem padá |
@@ -218,7 +218,7 @@ Clark přijde a Oliver s ním. Zajmou je Zodovi lidé, podle Wikipedie vedení �
 
 - **Bez schopností:** výcvik, meč, řečnictví, odhad cizích slabin. Vojáky získá slovem (S09E01), Jor-Elovo tajemství uhodne z tónu (S09E07).
 - **Se schopnostmi (od S09E14):** létání, supersluch, superrychlost, supersíla, nezranitelnost, tepelný zrak a ledový dech (S09E15, S09E17, S09E19). Létá hned, zatímco Clark to celou sezonu nedokáže (S09E01, S09E14).
-- **Zelený kryptonit** ho sráží stejně jako Clarka (S09E15, S09E19). **Modrý** bere síly klonům v orbu (S09E07) a v dýce ho udrží na Zemi (S09E21).
+- **Zelený kryptonit** ho sráží stejně jako Clarka (S09E15, S09E19). **Modrý** bere síly klonům v Orbu (S09E07) a v dýce ho udrží na Zemi (S09E21).
 - **Krev:** Clarkova ho oživí a zbaví následků modrého kryptonitu, jeho vlastní přenese moc na vojáky (S09E14, S09E17) a v S10E19 otevře bránu Phantom Zone.
 - **Sluneční věž a satelity LuthorCorp:** měly žluté slunce změnit v rudé (S09E09).
 - **Datové jádro černé lodi:** nástroj přestavby Země. Z jeho zbytku je Lexova černá skříňka (S06E01).

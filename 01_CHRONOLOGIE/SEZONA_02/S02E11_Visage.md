@@ -21,7 +21,7 @@ dulezitost: 4
 Whitney odešel k námořní pěchotě v S01E21. Lana se s ním rozešla nahranou video-zprávou v S02E02 a na konci S02E10 se dozvěděla, že je nezvěstný. Bydlí u Chloe a s Clarkem se sbližují. Tina Greer, dívka schopná vzít na sebe podobu kohokoli, byla v S01E04 posedlá Lanou a Clark ji přemohl; podle této epizody pak skončila v ústavu. Lex chodí s Helen Bryce od S02E09.
 
 ## Děj
-1. Clark pomáhá Laně s protékající trubkou v bytě nad Talonem. Když odběhne pro klíč, zavaří ji tepelným viděním. Lana žasne a nemůže od něj odtrhnout oči. Na otázku po Whitneym přizná strach: déle než měsíc je nezvěstný a armáda poslala jeho věci včetně jejího náhrdelníku z meteoritu. Nosit ho už nechce, což Clarkovi vyhovuje.
+1. Clark pomáhá Laně s protékající trubkou v bytě nad Talonem. Když odběhne pro klíč, zavaří ji tepelným zrakem. Lana žasne a nemůže od něj odtrhnout oči. Na otázku po Whitneym přizná strach: déle než měsíc je nezvěstný a armáda poslala jeho věci včetně jejího náhrdelníku z meteoritu. Nosit ho už nechce, což Clarkovi vyhovuje.
 2. V indonéské provincii Aceh se Whitney s třemi vojáky brodí mokřinou k místu, odkud lze dát o sobě vědět. Pod palbou jeden po druhém padají. Whitney se vrátí pro zraněného druha, ale u břehu je zasáhne dělostřelba.
 3. Ve škole Clark pozve Lanu na zimní slavnost. Nejprve odmítne kvůli práci, pak souhlasí. Vtom do chodby vejde Whitney a Lana mu běží do náruče.
 4. Clark doma přizná, že ho návrat mrzí, protože se s Lanou právě sbližovali. Jonathan ho pokárá: Whitney si zaslouží přivítání hrdiny.
@@ -31,7 +31,7 @@ Whitney odešel k námořní pěchotě v S01E21. Lana se s ním rozešla nahrano
 8. Whitney na toaletě vztekle vytrhne dveře kabiny. Clarka, který za ním přijde, obviní z přebrání dívky a pohrozí mu. Druhý den Lana věří, že řádil Clark, protože jí to tak Whitney řekl.
 9. Poručík Ray McNulty přijde k Fordmanovým oznámit, že našli Whitneyho ostatky, a uvidí ho živého s baseballovou pálkou. Whitney ho před křičící matkou ubije.
 10. Lana už zase nosí náhrdelník. Whitney ji vezme ke koni a navrhne jí společné bydlení. Když váhá, viní z toho Clarka.
-11. Clark se Lexovi zmíní o Whitneyho chování a Lex nabídne odborníka na posttraumatický stres. Whitney mezitím vyslýchá matku o svém dřívějším životě. Clark zazvoní a nabídne pomoc. Whitney ho srazí ze schodů a přes trávník. Clark v něm rentgenovým viděním spatří zeleně zářící kostru a pozná Tinu Greer. V domě se Tina před paní Fordman promění do vlastní podoby.
+11. Clark se Lexovi zmíní o Whitneyho chování a Lex nabídne odborníka na posttraumatický stres. Whitney mezitím vyslýchá matku o svém dřívějším životě. Clark zazvoní a nabídne pomoc. Whitney ho srazí ze schodů a přes trávník. Clark v něm rentgenovým zrakem spatří zeleně zářící kostru a pozná Tinu Greer. V domě se Tina před paní Fordman promění do vlastní podoby.
 12. Chloe namítá, že se Tina před týdnem v ústavu upálila. Clark tomu nevěří. Petovi řekne, že asi zná jeho tajemství, a pošle ho varovat Lanu; ta je ale zaslechne a on jí svou teorii přizná. Nechá ji s Petem a u Fordmanových mu matka potvrdí, že Whitney je Tina. Lana mezitím od Peta odejde, a když ji dohání, mrští jím přes chodbu a omráčí ho. Byla to Tina v její podobě, která tak zároveň zjistila, že ji Clark odhalil `[I]`.
 13. V Talonu Tina jako Whitney požádá Lanu o ruku. Lana přizná rozchod, který mu poslala. Tina to zdánlivě přijme a vyžádá si náhrdelník.
 14. Převezme podobu Jonathana, srazí Clarka kryptonitem v náhrdelníku a hodí ho do bouřkového sklepa. Usoudí, že meteority změnily i jeho. Spoutá ho, vysvětlí mu, že Lanu miluje, a vezme si jeho podobu i s životem, dobrými rodiči a přáteli.
@@ -64,7 +64,7 @@ Válečné scény v Pitt Meadows u Vancouveru nahradily Indonésii. Ve sklepě K
 - První výskyt **čirého (neutralizovaného) kryptonitu**: loď vypálí náhrdelník bez účinku.
 - Loď už podruhé zasáhne v Clarkův prospěch, poprvé při tornádu (S01E21, S02E01).
 - Tinina změna podoby a nadlidská síla; rentgenem je vidět zelená kostra.
-- Schopnosti Clarka: síla, rychlost, rentgenové a tepelné vidění.
+- Schopnosti Clarka: síla, rychlost, rentgenový a tepelný zrak.
 
 ## Důsledky a návaznosti
 - **S02E12:** Pete chybí, jeho zranění se nezmíní.

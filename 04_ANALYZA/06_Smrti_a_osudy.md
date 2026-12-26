@@ -10,7 +10,7 @@ Kdo v seriálu zemřel, kdo smrt jen předstíral, kdo se vrátil a kde ostatní
 
 1. **Tělo je málo.** Úřední smrt neznamená nic: Chloe má náhrobek ([S04E01](../01_CHRONOLOGIE/SEZONA_04/S04E01_Crusade.md)), Lana úmrtní list ([S07E01](../01_CHRONOLOGIE/SEZONA_07/S07E01_Bizarro.md)), Lex titulek v novinách ([S08E12](../01_CHRONOLOGIE/SEZONA_08/S08E12_Bulletproof.md)), a všichni tři se vrátí.
 2. **Návrat něco stojí.** Za Clarkův život zaplatí Jonathan ([S05E03](../01_CHRONOLOGIE/SEZONA_05/S05E03_Hidden.md), [S05E12](../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md)), za jeho uzdravení přijde John Jones o schopnosti ([S08E01](../01_CHRONOLOGIE/SEZONA_08/S08E01_Odyssey.md)). Pravidlo má díry: Zoda vrátí Clarkova krev bez účtu za cizí život ([S09E14](../01_CHRONOLOGIE/SEZONA_09/S09E14_Conspiracy.md)), cenou je moc, kterou tím Zod získá.
-3. **Clark nezabíjí úmyslně.** Protivníci kolem něj většinou umírají vlastní zbraní, vlastní mocí nebo cizí rukou: Tina Greer se nabodne ([S02E11](../01_CHRONOLOGIE/SEZONA_02/S02E11_Visage.md)), Walden uhoří, když jeho paprsek zapálí plyn ([S02E22](../01_CHRONOLOGIE/SEZONA_02/S02E22_Calling.md)), Titan padne na svůj hrot ([S06E17](../01_CHRONOLOGIE/SEZONA_06/S06E17_Combat.md)). Wese Keenana ale srazí přímo tepelným zrakem ([S06E21](../01_CHRONOLOGIE/SEZONA_06/S06E21_Prototype.md)) Finea vrhne na krystalové bodce ([S05E08](../01_CHRONOLOGIE/SEZONA_05/S05E08_Solitude.md)) a Darkseidovo tělo prorazí v letu ([S10E22](../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md)). Brainiaca zkratuje s tím, že je to stroj, ne člověk ([S07E20](../01_CHRONOLOGIE/SEZONA_07/S07E20_Arctic.md)).
+3. **Clark nezabíjí úmyslně.** Protivníci kolem něj většinou umírají vlastní zbraní, vlastní mocí nebo cizí rukou: Tina Greer se nabodne ([S02E11](../01_CHRONOLOGIE/SEZONA_02/S02E11_Visage.md)), Walden uhoří, když jeho paprsek zapálí plyn ([S02E22](../01_CHRONOLOGIE/SEZONA_02/S02E22_Calling.md)), Titan padne na svůj hrot ([S06E17](../01_CHRONOLOGIE/SEZONA_06/S06E17_Combat.md)). Wese Keenana ale srazí přímo tepelným zrakem ([S06E21](../01_CHRONOLOGIE/SEZONA_06/S06E21_Prototype.md)), Finea vrhne na krystalové bodce ([S05E08](../01_CHRONOLOGIE/SEZONA_05/S05E08_Solitude.md)) a Darkseidovo tělo prorazí v letu ([S10E22](../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md)). Brainiaca zkratuje s tím, že je to stroj, ne člověk ([S07E20](../01_CHRONOLOGIE/SEZONA_07/S07E20_Arctic.md)).
 4. **Nejvíc mrtvých v rodině mají Luthorovi.** Lionel nechal zabít své rodiče ([S03E08](../01_CHRONOLOGIE/SEZONA_03/S03E08_Shattered.md)), Lillian udusila syna ([S03E19](../01_CHRONOLOGIE/SEZONA_03/S03E19_Memoria.md)), Lex zabil otce ([S07E16](../01_CHRONOLOGIE/SEZONA_07/S07E16_Descent.md)) i sestru (S10E22).
 
 ## Mrtví před začátkem děje
@@ -28,7 +28,7 @@ Kdo v seriálu zemřel, kdo smrt jen předstíral, kdo se vrátil a kde ostatní
 
 ## Chronologická tabulka významných úmrtí
 
-### Sezóny 1 až 3
+### Sezony 1 až 3
 
 | Kód | Kdo | Příčina | Viník | Následek |
 |---|---|---|---|---|
@@ -48,7 +48,7 @@ Kdo v seriálu zemřel, kdo smrt jen předstíral, kdo se vrátil a kde ostatní
 | [S03E16](../01_CHRONOLOGIE/SEZONA_03/S03E16_Crisis.md) | dr. Lia Teng a sedm techniků | zabiti v laboratoři | Adam Knight | Adam přijde o poslední zdroj séra |
 | S03E16 | Adam Knight | rozpad těla bez séra | Lionel, který sérum odepřel | Lana přežije výstřel, který Clark slyšel v telefonátu z budoucnosti |
 
-### Sezóny 4 až 6
+### Sezony 4 až 6
 
 | Kód | Kdo | Příčina | Viník | Následek |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ Kdo v seriálu zemřel, kdo smrt jen předstíral, kdo se vrátil a kde ostatní
 | S06E21 | senátor Ed Burke | vražda na objednávku | Wes na Lexův rozkaz | Lex se zbaví nepohodlného partnera, Burkeho křeslo v americkém Senátu dostane Martha |
 | S06E21 | Wes Keenan | tepelný zrak | Clark, Lexův program | umírá v náručí Lois, ta jde po Lexovi dál |
 
-### Sezóny 7 až 10
+### Sezony 7 až 10
 
 | Kód | Kdo | Příčina | Viník | Následek |
 |---|---|---|---|---|
@@ -108,7 +108,7 @@ Vedle toho Lex zabíjí i ve své hlavě: chlapce Alexandera, poslední zbytek s
 
 **Lionel (S07E16).** Zemře, protože Clarka neprozradí. Lexovi zalže, že Poutníkem je sám Lex, a mlčí i ve chvíli, kdy by si pravdou možná koupil život. `[I]` Od té chvíle už mezi Lexem a poznáním tajemství nikdo nestojí.
 
-**Jimmy (S08E22).** Clark porazil bestii bez zabití, a přesto prohrál, protože vraždil člověk, kterého chtěl zachránit. Následky nese začátek další sezóny: Clark Kent „zemře“ (S08E22), Chloe zůstane sama ve Watchtower (S09E01) a Oliver pije ([S09E03](../01_CHRONOLOGIE/SEZONA_09/S09E03_Rabid.md)).
+**Jimmy (S08E22).** Clark porazil bestii bez zabití, a přesto prohrál, protože vraždil člověk, kterého chtěl zachránit. Následky nese začátek další sezony: Clark Kent „zemře“ (S08E22), Chloe zůstane sama ve Watchtower (S09E01) a Oliver pije ([S09E03](../01_CHRONOLOGIE/SEZONA_09/S09E03_Rabid.md)).
 
 **Carter (S10E11).** Na rozdíl od ostatních smrt přijímá, protože ho vrátí k Shayeře. Clarkovi předá radu, ať Lois drží pevně. Je to odkaz starší generace hrdinů té nové. `[I]`
 
@@ -269,8 +269,8 @@ Jiná je symbolická smrt po S08E22, kdy se zřekne jména Clark Kent. Vrátí h
 
 ## Zdroje
 
-- Soubory epizod ve složkách [sezóny 1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md), [2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md), [3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md), [4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md), [5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md), [6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md), [7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md), [8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md), [9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md) a [10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md); každý uvádí vlastní prameny
+- Soubory epizod ve složkách [sezony 1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md), [2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md), [3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md), [4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md), [5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md), [6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md), [7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md), [8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md), [9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md) a [10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md); každý uvádí vlastní prameny
 - Postavy: [Rodina Luthorů](../02_POSTAVY/23_Rodina_Luthoru.md), [Vedlejší postavy](../02_POSTAVY/24_Vedlejsi_postavy.md), [Další protivníci](../02_POSTAVY/25_Dalsi_protivnici.md), [Další hrdinové](../02_POSTAVY/22_Dalsi_hrdinove.md), [Justice League](../02_POSTAVY/21_Justice_League.md), [Dvojníci a klony](../02_POSTAVY/20_Dvojnici_a_klony.md), [Whitney, Jason a Teagueovi](../02_POSTAVY/19_Whitney_Jason_Teagueovi.md)
 - Svět: [Schopnosti a pravidla](../03_SVET/06_Schopnosti_a_pravidla.md), oddíl Smrt a návrat
 - https://smallville.fandom.com/wiki/ (články epizod a postav)
-- https://en.wikipedia.org/wiki/Smallville_season_7 a stránky ostatních sezón
+- https://en.wikipedia.org/wiki/Smallville_season_7 a stránky ostatních sezon

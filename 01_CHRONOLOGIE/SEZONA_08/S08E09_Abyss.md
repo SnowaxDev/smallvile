@@ -28,7 +28,7 @@ dulezitost: 5
 3. Chloe jde hledat odborné texty o ztrátě paměti a v nemocnici potká vyčerpaného Davise. Vzpomene si, že mu slíbila pomoc s pátráním po jeho původu, on už o ni ale nestojí. Ujistí ji, že je tu pro ni, a mrzí ho, že s ním nechce mluvit.
 4. V Isis Foundation Clark pozná, že Chloe fakta o Jimmym jen odříkává. Násilím otevře počítačovou místnost a uvidí stěny polepené poznámkami o jejím vlastním životě. Chloe přizná, že o paměť přichází už nějakou dobu a že jí Brainiac postupně obsazuje mysl.
 5. Davis přinese do bytu odpověď na svatební pozvánku, doufá však, že zastihne Chloe. Otevře Jimmy a vypráví mu, jak ji miluje. Davis účast odřekne.
-6. Clark odvede Chloe do stodoly. Vysvětlí mu, že každou vzpomínku, na kterou se soustředí, přepíše kryptonský kód. Nakreslí znak, který se jí stále vrací. Clark ho přeloží jako „zkáza".
+6. Clark odvede Chloe do stodoly. Vysvětlí mu, že každou vzpomínku, na kterou se soustředí, přepíše kryptonský kód. Nakreslí znak, který se jí stále vrací. Clark ho přeloží jako „zkáza“.
 7. Chloe se obnovení Pevnosti bojí, protože krystal je nebezpečný. Clark namítá, že nedovolí, aby jí jeho tajemství zničilo život. Podle ní ho naopak změnilo k lepšímu. Začne vyprávět, jak ho kdysi viděla chytit auto, a vzpomínka jí při tom zmizí. Slova Kal-El, Krypton ani Brainiac už nezná. Clark jí nechá školní ročenku a nadrychlostí zmizí. Chloe zůstane zmatená a v slzách.
 8. V Arktidě Clark nechá z krystalu vyrůst Pevnost. Do stodoly mezitím přijde Jimmy. Chloe předstírá, že ho zná, a chce poslechnout Clarka, Jimmy ji ale pomocí fotografií přesvědčí, aby jela do nemocnice.
 9. Jor-El Clarkovi potvrdí, že Pevnost naprogramoval tak, aby se zničila a zbavila ho schopností, kdyby Zemi začal ohrožovat. Clark tvrdí, že svou roli chápe už lépe a že mu otec může věřit. Jor-El vyléčení Chloe přislíbí, ale varuje, že Brainiac je nevypočitatelný a ohrozí všechny. Clark riziko přijme.
@@ -39,7 +39,7 @@ dulezitost: 5
 14. Clark žádá Jor-Ela, aby si Chloe už nikdy nevybavila Krypton ani jeho schopnosti. Je přesvědčen, že bez jeho tajemství by se jí nic nestalo. Bezvědomé Chloe řekne, že byla jeho nejlepší spojenec, a políbí ji na čelo. Po záblesku z ní vyteče černá hmota, Brainiac, a vsákne se do Pevnosti.
 15. Chloe se vrátí domů uzdravená a plánuje svatbu. V rozhovoru s Clarkem je znát, že jeho tajemství nezná.
 16. Za Talonem ji počká Davis. Přizná, že si pracovní povinnost v den svatby vymyslel, protože se nemůže dívat, jak si bere nesprávného muže. Chloe připustí počáteční přitažlivost, ale svými city k Jimmymu si je jistá. Davis ji políbí, ona ucouvne a on prohlásí, že se jí nechce vzdát.
-17. Clark se v Pevnosti ptá na znak zkázy. Jor-El vysvětlí, že označuje téměř nezastavitelného kryptonského tvora, který už na Zemi je. Clark pochopí, že se s ním Brainiac chtěl přes Chloe spojit, slíbí se mu postavit a poprvé Jor-Ela osloví „Otče". Když odejde, vynoří se z podlahy Brainiac, zčerná celá Pevnost a hlas ohlásí pád rodu El a příchod Doomsdaye.
+17. Clark se v Pevnosti ptá na znak zkázy. Jor-El vysvětlí, že označuje téměř nezastavitelného kryptonského tvora, který už na Zemi je. Clark pochopí, že se s ním Brainiac chtěl přes Chloe spojit, slíbí se mu postavit a poprvé Jor-Ela osloví „Otče“. Když odejde, vynoří se z podlahy Brainiac, zčerná celá Pevnost a hlas ohlásí pád rodu El a příchod Doomsdaye.
 
 ## Vyvrcholení
 Hlavní vrchol se odehraje v Chloeině hlavě: běží z jedné vzpomínky do druhé, aby si udržela Clarka, a přijde o něj. Clark pak ve skutečném světě učiní totéž co Brainiac. Také on jí část paměti odebere, jen s dobrým úmyslem. [I]
@@ -49,9 +49,9 @@ Hlavní vrchol se odehraje v Chloeině hlavě: běží z jedné vzpomínky do dr
 - **Jimmy a Clark** otevřeně mluví o Chloeině nákaze a na chvíli spolupracují.
 
 ## Vývoj postav a vztahů
-- **Clark** rozhodne o cizí paměti bez souhlasu. Chce chránit, opakuje však vzorec tajemství „pro tvoje dobro".
+- **Clark** rozhodne o cizí paměti bez souhlasu. Chce chránit, opakuje však vzorec tajemství „pro tvoje dobro“.
 - **Chloe** přijde o léta spojenectví, na němž si zakládala. Zůstane jí běžný život. [I]
-- **Clark a Jor-El:** po dlouhém nepřátelství se smíří. Jor-El si oslovení „Otče" přál už v S05E03.
+- **Clark a Jor-El:** po dlouhém nepřátelství se smíří. Jor-El si oslovení „Otče“ přál už v S05E03.
 - **Davis** překročí hranici mezi oporou a nátlakem.
 
 ## Prostředí

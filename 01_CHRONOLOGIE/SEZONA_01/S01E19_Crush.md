@@ -23,7 +23,7 @@ dulezitost: 3
 - Lex nemá uzavřenou smrt matky Lillian ani odchod své chůvy Pamely Jenkins.
 
 ## Děj
-1. **Výtah.** Doktor Nathan Wells se před charitativním večerem zastaví za Justinem, kterého čeká návrat do Smallville. Mluví s ním vlídně, chlapec ale jeho „pozoruhodné" zlepšení odmítá a viní ho z chyby, protože lékař čelí pěti žalobám za zanedbání péče. Ve výtahu pak Wells před svou společnicí Renée o pacientovi mluví pohrdavě. Kabina se zřítí ze čtrnáctého patra k pátému a uvízne mezi podlažími. Wells pomůže ženě ven. Justin mezitím na jeho podobizně začmárá ruce, výtah se znovu pohne a lékaři ruce usekne.
+1. **Výtah.** Doktor Nathan Wells se před charitativním večerem zastaví za Justinem, kterého čeká návrat do Smallville. Mluví s ním vlídně, chlapec ale jeho „pozoruhodné“ zlepšení odmítá a viní ho z chyby, protože lékař čelí pěti žalobám za zanedbání péče. Ve výtahu pak Wells před svou společnicí Renée o pacientovi mluví pohrdavě. Kabina se zřítí ze čtrnáctého patra k pátému a uvízne mezi podlažími. Wells pomůže ženě ven. Justin mezitím na jeho podobizně začmárá ruce, výtah se znovu pohne a lékaři ruce usekne.
 2. **Zapomenutá konference.** Na školním dni povolání verbuje Danny Kwan Clarka k letectvu a Pete získá místo v kampani starosty Siegela. Chloe usiluje o jedno ze čtyř středoškolských míst v Daily Planet, na která se hlásí přes pět set lidí. V sobotu měla jet s Clarkem na studentskou novinářskou konferenci, Clark je ale zapomněl přihlásit. Chloe mu vyčte, že kvůli Laně a Lexovi zanedbává ostatní, a odejde skoro v slzách. Pete mu musí vysvětlit, že o něj Chloe stojí, chce ho pozvat na jarní ples a na společný den se těšila.
 3. **Justinův návrat.** Chloe přivítá Justina ve škole. Komiks pro Torch už kreslit nemůže, pozve ji ale na kávu a ona přijme, přestože za ním vidí Clarka.
 4. **Stopa DDI.** V redakci Justin řekne, že si vybavil část značky auta: DDI. Clark mezitím sehnal přes Lexe lístky na konferenci, jenže Chloe oznámí, že pojede s Justinem a nehodu vyšetří bez Clarka. Když Justinovi upadnou desky, Clark v nich zahlédne výstřižek o Wellsově úrazu.
@@ -64,7 +64,7 @@ Děj propojuje nemocnici a hřbitov v Metropolis se Smallville. Stodola Kentový
 - **Telekineze:** objevila se u Justina po nehodě. Zvládá jemnou kresbu i smrtící sílu.
 - **Clark** použije sílu, superrychlost a nezranitelnost.
 - **Cadmus Labs:** Lex s Lionelem je vlastní napůl. Spor navazuje na past na Hardwicka v S01E12.
-- **Komiks „Flaming Crows Feet"**, který Justin kreslil pro Torch, má hrdinu v modrém obleku s pláštěm a rudým „S", tedy narážku na Supermana.
+- **Komiks „Flaming Crows Feet“**, který Justin kreslil pro Torch, má hrdinu v modrém obleku s pláštěm a rudým „S“, tedy narážku na Supermana.
 - **Leaves of Grass** Walta Whitmana: Lionel z ní předčítá Lexovi a ten ji pak nese Pamele.
 
 ## Důsledky a návaznosti
@@ -73,11 +73,11 @@ Děj propojuje nemocnici a hřbitov v Metropolis se Smallville. Stodola Kentový
 - Otcova smrt a jeho vyznamenání z Vietnamu (S01E20) přivedou Whitneyho k námořní pěchotě (S01E21).
 - Uvolněné ředitelské místo zaujme Terrence Reynolds, nový ředitel v S02E06.
 - V S10E08 vyjde najevo, že Pamela a Lionel jsou rodiči Tess Mercer (Lutessa Lena Luthor), Lexovy polorodé sestry.
-- Justina připomínají Lana s Chloe v S03E03 mezi mutanty, kteří se je pokusili zabít.
+- Justina připomínají Lana s Chloe v S03E03 mezi meteoritem nakaženými, kteří se je pokusili zabít.
 - Značka DDI 035 se znovu objeví na dodávce v S03E16.
 
 ## Problémy a nelogičnosti
-- `[R]` Wiki mluví o obou zmrzačených rukou, Wikipedia nejdřív o jedné zničené „kreslicí ruce", o větu dál o rukou.
+- `[R]` Wiki mluví o obou zmrzačených rukou, Wikipedie nejdřív o jedné zničené „kreslicí ruce“, o větu dál o rukou.
 - Délka Justinovy nepřítomnosti kolísá: pět měsíců v nemocnici, ale půl roku e-mailů.
 - `[I]` Původ telekineze díl podle zdrojů nevysvětluje. Wiki ji řadí pod nákazu z meteoritů, Justin ji spojuje jen s nehodou.
 - `[I]` Clark před Justinem naplno ukáže schopnosti. Zdroje neříkají, zda o nich Justin na psychiatrii mluvil.

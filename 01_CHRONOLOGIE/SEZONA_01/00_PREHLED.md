@@ -1,6 +1,6 @@
-# Sezóna 1 – přehled
+# Sezona 1 – přehled
 
-Souhrn celé sezóny. Podrobný děj jednotlivých dílů je v souborech odkázaných v [tabulce epizod](#tabulka-epizod).
+Souhrn celé sezony. Podrobný děj jednotlivých dílů je v rozborech odkázaných v [tabulce epizod](#tabulka-epizod).
 
 ## Základní údaje
 
@@ -12,10 +12,10 @@ Souhrn celé sezóny. Podrobný děj jednotlivých dílů je v souborech odkáza
 | Hlavní obsazení | Tom Welling (Clark Kent), Kristin Kreuk (Lana Lang), Michael Rosenbaum (Lex Luthor), Eric Johnson (Whitney Fordman), Sam Jones III (Pete Ross), Allison Mack (Chloe Sullivan), Annette O'Toole (Martha Kent), John Schneider (Jonathan Kent) |
 | Důležití hosté | John Glover (Lionel Luthor), Sarah-Jane Redmond (Nell Potter), Tom O'Brien (Roger Nixon), Joe Morton (Dr. Steven Hamilton), Kelly Brook (Victoria Hardwick), Hiro Kanagawa (James Kwan) |
 | Čas děje | úvod v říjnu 1989, potom první ročník střední školy od října 2001 po jarní ples 2002 |
-| Sledovanost | pilot 8,35 milionu diváků (tehdy rekordní premiéra seriálu na The WB), průměr sezóny 5,9 milionu |
+| Sledovanost | pilot 8,35 milionu diváků (tehdy rekordní premiéra seriálu na The WB), průměr sezony 5,9 milionu |
 | Pravidla tvůrců | „no flights, no tights“: Clark nenosí oblek a nelétá. Zároveň nesmí nikoho přímo zabít. |
 
-## O čem sezóna je
+## O čem sezona je
 
 **Dramatická otázka:** Dokáže čtrnáctiletý chlapec, který se právě dozvěděl, že není člověk, žít mezi lidmi, chránit je a neztratit přitom ty, kterým nesmí říct pravdu?
 
@@ -23,7 +23,7 @@ Na ni se vážou tři další otázky:
 
 - **Vina.** Meteorický roj, který Clarka přivezl, zabil rodiče dívky, do níž je zamilovaný, a z části města udělal nemocné a nebezpečné lidi (S01E01). Clark se proto cítí odpovědný za každého, koho kameny zasáhly.
 - **Otcové a synové.** Clark se vzpírá Jonathanovi, který ho miluje a bojí se o něj. Lex se vzpírá Lionelovi, který ho chce ovládat. Obě dvojice se zrcadlí téměř v každém důležitém díle. [I]
-- **Přátelství založené na lži.** Clark zachrání Lexe a zapře, jak to udělal. Lex ho má upřímně rád, a přesto ho dává prověřovat. Sezóna ukazuje, že nedůvěra roste z obou stran. [I]
+- **Přátelství založené na lži.** Clark zachrání Lexe a zapře, jak to udělal. Lex ho má upřímně rád, a přesto ho dává prověřovat. Sezona ukazuje, že nedůvěra roste z obou stran. [I]
 
 ## Výchozí stav postav
 
@@ -38,7 +38,7 @@ Na ni se vážou tři další otázky:
 | Jonathan a Martha Kentovi | Dvanáct let skrývají loď ve sklepě i pravdu před synem. Jonathan nenávidí Luthorovy. |
 | Lionel Luthor | Majitel LuthorCorpu, který syna vychovává tlakem a ponižováním. |
 
-## Příběh sezóny po fázích
+## Příběh sezony po fázích
 
 ### 1. Roj a jeho dědictví (S01E01–S01E02)
 
@@ -46,13 +46,13 @@ V říjnu 1989 dopadne na Smallville meteorický roj. Tříletá Lana vidí smrt
 
 O dvanáct let později srazí Lex Clarka autem z mostu. Clark ho vytáhne z řeky a oživí. Zapře však, že ho vůz zasáhl, a tím začíná přátelství i pátrání. Protože Clark přežil něco, co přežít neměl, ukáže mu Jonathan loď ve sklepě. Clark se dozví, že nepochází ze Země, a z obálky časopisu s plačící Lanou si odvodí, že s jeho příletem přišla smrt jejích rodičů. Whitney ho ze žárlivosti nechá jako „Strašáka“ přivázat na kříž v poli a pověsí mu na krk Lanin náhrdelník. Zelený kámen Clarka oslabí. Přesto Clark ještě téže noci zastaví Jeremyho Creeka, dávnou oběť stejného rituálu, který chce zabít studenty na plese (S01E01).
 
-Lex náhrdelník najde a dá ho Clarkovi jako zbraň proti Whitneymu. Clark díky olověné krabičce zjistí, že ho olovo chrání, a poznatek využije proti Gregu Arkinovi, kterého proměnil nakažený hmyz a který unesl Lanu. Zásluhu za záchranu si odnese Whitney a Clark náhrdelník vrátí tajně (S01E02). Vzniká vzorec celé sezóny: Clark zachraňuje, ale Laně nemůže říct, že to byl on.
+Lex náhrdelník najde a dá ho Clarkovi jako zbraň proti Whitneymu. Clark díky olověné krabičce zjistí, že ho olovo chrání, a poznatek využije proti Gregu Arkinovi, kterého proměnil nakažený hmyz a který unesl Lanu. Zásluhu za záchranu si odnese Whitney a Clark náhrdelník vrátí tajně (S01E02). Vzniká vzorec celé sezony: Clark zachraňuje, ale Laně nemůže říct, že to byl on.
 
 ### 2. Nové schopnosti a první cena dvojího života (S01E03–S01E07)
 
 Clark navzdory Jonathanovi vstoupí do fotbalového týmu. Lana opustí roztleskávačky a Lex odmítne na otcův příkaz propouštět. Trenér Arnold, který svým vztekem zapaluje věci, Clarka málem zabije v sauně s meteority a zachrání ho právě Jonathan. Clark tým opouští a s otcem se smíří (S01E03).
 
-Při střetu s měňavkyní Tinou Greer se Clarkovi probudí rentgenové vidění. Naučí se ho ovládat a najde s ním Lanu zavřenou v kryptě. V témže díle Lex obrátí vydírání proti novináři Rogeru Nixonovi a donutí ho vyšetřovat nehodu na mostě (S01E04). Od této chvíle běží pod přátelstvím utajené pátrání, které vyvrcholí až ve finále.
+Při střetu s měňavkyní Tinou Greer se Clarkovi probudí rentgenový zrak. Naučí se ho ovládat a najde s ním Lanu zavřenou v kryptě. V témže díle Lex obrátí vydírání proti novináři Rogeru Nixonovi a donutí ho vyšetřovat nehodu na mostě (S01E04). Od této chvíle běží pod přátelstvím utajené pátrání, které vyvrcholí až ve finále.
 
 Dvojí život si začne vybírat daň. Clark odejde z první schůzky s Lanou, aby zachránil Chloe před Seanem Kelvinem, a skutečný důvod jí nevysvětlí (S01E05). Kvůli hladové Jodi Melville zmešká Laniny narozeniny a vynahradí jí je soukromým autokinem (S01E07).
 
@@ -84,7 +84,7 @@ Telepat Ryan James najde u Kentových na pár dní domov, pozná Clarkův původ
 
 ### 5. Chloe, Lana a cesta k lodi (S01E18–S01E20)
 
-Sezóna přenáší důraz na trojúhelník Clark, Chloe a Lana. Ve volbách předsedy ročníku podpoří Chloe v novinách soupeře a Clark se musí naučit, že loajalita není slepý souhlas. Lana s Lexovými metodami zachrání Talon (S01E18). Clark zanedbá Chloe a ta se zakouká do telekinetika Justina Gainese. Clarkovo oprávněné varování vypadá jako žárlivost, kterou skutečně také cítí. Justin zabije ředitele Kwana omylem, protože při nehodě řídil jeho syn. Lana je připravena s Whitneym skončit, vtom mu zemře otec a ona zůstává (S01E19).
+Sezona přenáší důraz na trojúhelník Clark, Chloe a Lana. Ve volbách předsedy ročníku podpoří Chloe v novinách soupeře a Clark se musí naučit, že loajalita není slepý souhlas. Lana s Lexovými metodami zachrání Talon (S01E18). Clark zanedbá Chloe a ta se zakouká do telekinetika Justina Gainese. Clarkovo oprávněné varování vypadá jako žárlivost, kterou skutečně také cítí. Justin zabije ředitele Kwana omylem, protože při nehodě řídil jeho syn. Lana je připravena s Whitneym skončit, vtom mu zemře otec a ona zůstává (S01E19).
 
 Policista Gary Watts unese Chloe, aby ji mohl slavně najít. Lana vidí jeho očima a Clark díky ní vyhrabe Chloe zaživa pohřbenou. Šok ho přiměje pozvat ji na jarní ples. Whitney v medailích svého otce najde nový smysl života. A pilot Eddie Cole vypoví, že v roce 1989 viděl nad Miller's Field loď. Lex začne kopat a najde osmihranný kotouč z neznámé slitiny. Jonathan mu vrátí šek na odškodnění, protože právě na tomto poli Kentovi Clarka našli (S01E20).
 
@@ -179,10 +179,10 @@ Většinu protivníků zničí jejich vlastní touha nebo schopnost. Odpovídá 
 **Clarkovy schopnosti:**
 - síla, rychlost a nezranitelnost od začátku (S01E01)
 - vznášení ve spánku (S01E02)
-- rentgenové vidění (S01E04)
+- rentgenový zrak (S01E04)
 - vědomí, že přežije střelbu (S01E11)
 - přenos schopností na jiného člověka proudem a meteoritem (S01E12)
-- [R] Teleskopické vidění: přehled sezóny na wiki je přisuzuje S01E10, popis děje ho tam ale nedokládá.
+- [R] Teleskopické vidění: přehled sezony na wiki je přisuzuje S01E10, popis děje ho tam ale nedokládá.
 
 **Zelený meteorit (slovo kryptonit zatím nezazní):**
 - oslabuje Clarka, a olovo ho odstíní (S01E01, S01E02)
@@ -195,7 +195,7 @@ Většinu protivníků zničí jejich vlastní touha nebo schopnost. Odpovídá 
 
 **Organizace a stopy:** Level Three (S01E08), Cadmus Labs (S01E10, S01E12, S01E15), Metropolis United Charities (S01E14).
 
-**Kdo Clarka během sezóny odhalí:** Phelan zemře (S01E09), Lex zapomene (S01E11), Kyle a Ryan slíbí mlčet (S01E11, S01E16), Eric jeho schopnosti sám nosil (S01E12), Justin je v boji vidí (S01E19). Lex má jen rozmazaný záznam (S01E09), Nixon získá první průkazný a chce ho zveřejnit (S01E21).
+**Kdo Clarka během sezony odhalí:** Phelan zemře (S01E09), Lex zapomene (S01E11), Kyle a Ryan slíbí mlčet (S01E11, S01E16), Eric jeho schopnosti sám nosil (S01E12), Justin je v boji vidí (S01E19). Lex má jen rozmazaný záznam (S01E09), Nixon získá první průkazný a chce ho zveřejnit (S01E21).
 
 ## Klíčové zvraty
 
@@ -229,7 +229,7 @@ Lana mezitím odváží Whitneyho na autobus a daruje mu náhrdelník. Cestou zp
 
 **Otevřené otázky:** Přežije Lana a uvidí, co Clark dokáže? Zachrání Lex otce? Co udělá Jonathan s Nixonem? Co loď spustila?
 
-## Co přechází do další sezóny
+## Co přechází do další sezony
 
 - **Přímé rozuzlení v S02E01:** Clark ochrání Lanu uvnitř víru, Lex otce po váhání vyprostí a Nixona zastřelí, když ten ohrožuje Jonathana. Loď ztratí klíč a Lionel po operaci oznámí, že oslepl.
 - **Clark a Chloe** se v S02E01 dohodnou na pouhém přátelství.
@@ -241,19 +241,19 @@ Lana mezitím odváží Whitneyho na autobus a daruje mu náhrdelník. Cestou zp
 - **Laura Lang:** S02E06 a S02E07 otevřou otázku Lanina biologického otce.
 - **Vize Cassandry** dojdou naplnění až v S05E12 (Jonathanova smrt) a S10E22 (Lex prezidentem).
 
-## Problémy sezóny
+## Problémy sezony
 
-- **Příšera týdne.** Většina dílů má stejnou kostru: nákaza, útoky, odhalení, souboj. Kritizoval ji už tehdejší tisk a vedení stanice pro druhou sezónu slíbilo kratší navazující oblouky. Vzorec opouštějí hlavně S01E09, S01E14 a S01E21.
+- **Příšera týdne.** Většina dílů má stejnou kostru: nákaza, útoky, odhalení, souboj. Kritizoval ji už tehdejší tisk a vedení stanice pro druhou sezonu slíbilo kratší navazující oblouky. Vzorec opouštějí hlavně S01E09, S01E14 a S01E21.
 - **[I] Následky mizí s titulky.** Smrt Gregovy matky (S01E02), Jenny Barnum (S01E05) ani údržbáře Willa (S01E08) nemá skutečnou dohru. Kyleovo zatčení, útěk a postřelení zůstávají nevysvětlené (S01E11).
 - **[I] Tajemství drží jen díky tomu, že se nikdo neptá.** Clark proletí výlohou na hlavní ulici (S01E04), Lex vidí proraženou zeď k výtahu (S01E08) a Chloe s Lanou se nepodiví, jak rychle Clark vyzvedl rakev (S01E20).
 - **[I] Lana a Clark přešlapují na místě.** Kdykoli se sblíží, vloží mezi ně děj krizi: záchranu, Whitneyho otce nebo ztrátu paměti (S01E05, S01E10, S01E15, S01E19).
-- **[I] Pete má málo vlastní látky.** Jeho rodinná křivda vyjde najevo až v S01E15 a do konce sezóny s ní děj nepracuje.
+- **[I] Pete má málo vlastní látky.** Jeho rodinná křivda vyjde najevo až v S01E15 a do konce sezony s ní děj nepracuje.
 - **[I] Kryptonit umí cokoli.** Účinek se řídí potřebou dílu, ne pravidly. Jeho síla vůči Clarkovi také kolísá (S01E07, S01E08, S01E10).
 - **[I] Lex kolísá mezi přítelem a hrozbou.** V S01E12 uzná Kentovy za nedotknutelné, v S01E20 a S01E21 si od Nixona znovu nechá nosit stopy. Dá se to číst jako posedlost, díl to však nevysvětlí.
 - **[I] Kentovi jsou neopatrní.** O lodi mluví nahlas, i když vědí o Nixonovi (S01E21), a Ryana vydají cizí ženě (S01E16).
 - **[R] Místo dopadu.** S01E20 uvádí Miller's Field, úvod S01E01 ukazuje zásah Riley Field a wiki v seznamu lokací pilotu Lawson's Field.
 - **Vzhled lodi** se mezi S01E01 a S01E16 změní bez vysvětlení.
-- **Výroba.** S01E08 vznikal jako druhý díl a po mnoha změnách se posunul na osmé místo. Sezóna přetahovala rozpočet, od S01E13 studio výdaje zpřísnilo a část scén vypadla.
+- **Výroba.** S01E08 vznikal jako druhý díl a po mnoha změnách se posunul na osmé místo. Sezona přetahovala rozpočet, od S01E13 studio výdaje zpřísnilo a část scén vypadla.
 
 ## Tabulka epizod
 
@@ -264,7 +264,7 @@ Důležitost: 1 = samostatná výplň, 3 = posouvá vedlejší linie, 5 = klíč
 | [S01E01](S01E01_Pilot.md) | Pilot | Clark se dozví o svém původu, zachrání Lexe a zastaví pomstu bývalého Strašáka. | 5 |
 | [S01E02](S01E02_Metamorphosis.md) | Metamorphosis | Hmyzem proměněný Greg unese Lanu a Clark objeví ochranný účinek olova. | 3 |
 | [S01E03](S01E03_Hothead.md) | Hothead | Clark navzdory otci hraje fotbal pod trenérem, který zapaluje věci vztekem. | 3 |
-| [S01E04](S01E04_X_Ray.md) | X-Ray | Clark získá rentgenové vidění, Tina krade cizí podoby a Lex zaúkoluje Nixona. | 4 |
+| [S01E04](S01E04_X_Ray.md) | X-Ray | Clark získá rentgenový zrak, Tina krade cizí podoby a Lex zaúkoluje Nixona. | 4 |
 | [S01E05](S01E05_Cool.md) | Cool | Clark obětuje schůzku s Lanou, aby zachránil Chloe před mrznoucím Seanem. | 2 |
 | [S01E06](S01E06_Hourglass.md) | Hourglass | Cassandra ukáže budoucnost Clarka i Lexe a omládlý vrah napadne Marthu. | 5 |
 | [S01E07](S01E07_Craving.md) | Craving | Kvůli Jodi zmešká Clark Laniny narozeniny a Lex začne platit výzkum meteoritů. | 3 |

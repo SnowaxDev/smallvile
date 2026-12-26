@@ -9,7 +9,7 @@ rezie: "Michael Rohl"
 postavy: [Clark Kent, Chloe Sullivan, Lois Lane, Tess Mercer, Zod, Oliver Queen, Emil Hamilton, Coats, Randall Brady, George]
 lokace: [Watchtower, Daily Planet, Luthor Mansion, Metropolis General Hospital, LuthorCorp, Kent Farm, ulice Metropolis, opuštěné skladiště]
 temata: [nákaza, vztek, důvěra, sebezničení, hrdinství bez obleku]
-linie: [Lois a Clark, Lois a Blur, Oliverův pád, Zod a Kandořané, Chloina tajemství, Loisina ztracená paměť]
+linie: [Lois a Clark, Lois a Blur, Oliverův pád, Zod a Kandořané, Chloeina tajemství, Loisina ztracená paměť]
 protivnik: "Coats"
 dulezitost: 3
 ---
@@ -57,7 +57,7 @@ V rozbité ulici Clark Lois drží, aby neublížila sobě ani jemu, a opakuje, 
 
 ## Vedlejší linie
 - **Oliver:** Zklame Clarkovu důvěru a spálením obleku se zřekne Green Arrowa.
-- **Chloe a Emil:** Začínající partnerství zatěžuje Chloin tajný dohled nad hrdiny.
+- **Chloe a Emil:** Začínající partnerství zatěžuje Chloein tajný dohled nad hrdiny.
 - **Tess:** Hledá Kryptoňany, a jejich zbraň zasáhne mezi prvními právě ji.
 
 ## Vývoj postav a vztahů

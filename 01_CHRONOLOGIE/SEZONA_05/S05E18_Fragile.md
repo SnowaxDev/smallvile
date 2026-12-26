@@ -41,7 +41,7 @@ Martha působí v Jonathanově senátním úřadu a její vedoucí štábu je Na
 
 10. **Chloe a Lana.** Lana se na Chloe zlobí, že za jejími zády řeší její soukromí a šíří o ní řeči. Popře, že by mezi ní a Lexem něco bylo.
 
-11. **Tylerova minulost.** Chloe zjistí, že Tyler získal moc nad sklem, když ho meteorický déšť zastihl ve vitrážové dílně. Schopností vykrádal klenotnictví, skončil v Belle Reve a nedávno byl jako vyléčený propuštěn. Clark navštíví jeho matku, která o vnučce nevěděla. Z návrhu vitráže pozná dílo, které visí v Talonu.
+11. **Tylerova minulost.** Chloe zjistí, že Tyler získal moc nad sklem, když ho meteorický roj zastihl ve vitrážové dílně. Schopností vykrádal klenotnictví, skončil v Belle Reve a nedávno byl jako vyléčený propuštěn. Clark navštíví jeho matku, která o vnučce nevěděla. Z návrhu vitráže pozná dílo, které visí v Talonu.
 
 12. **Diamanty ve vitráži.** Tyler Maddie přivede k vitráži a vyjme z ní sedm diamantů, které v ní schoval. Clark ho odhodí přes místnost a Maddie mu skočí do náruče.
 
@@ -87,7 +87,7 @@ Clark rozpálí střep tepelným zrakem a Martha uteče. Tyler na něj pošle ob
 - Černou loď a Fineovy kopie viděl divák v S05E16.
 - Polibek Lexe a Lany se v S05E19 stane tématem jejich rozhovoru. V S05E20 Clark dvojici přistihne a Lana mu o vztahu řekne.
 - Místo vedoucí štábu přivede Lois v S05E22 na palubu letadla s Marthou, které řídí kopie Brainiaca.
-- Clarkova slova o „zlém" biologickém otci vycházejí ze zkušeností s Jor-Elem, mimo jiné z S05E03 a S05E12 [I].
+- Clarkova slova o „zlém“ biologickém otci vycházejí ze zkušeností s Jor-Elem, mimo jiné z S05E03 a S05E12 [I].
 - Mladé svěřence chránil Clark i dřív, wiki uvádí Ryana Jamese a Evana Gallaghera.
 - Tylerův případ navazuje na dlouhou řadu lidí změněných meteority a zavřených v Belle Reve.
 

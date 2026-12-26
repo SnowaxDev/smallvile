@@ -15,7 +15,7 @@ dulezitost: 3
 ---
 # S07E11 – Siren
 
-**Logline:** Lex najme hrdinku s ničivým hlasem, aby mu přivedla „teroristu" Green Arrowa. Lois při útoku odhalí Oliverovo tajemství a pochopí, proč s ním nemůže být.
+**Logline:** Lex najme hrdinku s ničivým hlasem, aby mu přivedla „teroristu“ Green Arrowa. Lois při útoku odhalí Oliverovo tajemství a pochopí, proč s ním nemůže být.
 
 ## Výchozí situace
 Oliver Queen ve Smallville nebyl od S06E11. Lois opustil a nikdy jí nepřiznal, že je Green Arrow. Clark a Lana vedle sebe žijí v tichu poté, co Lana přes měsíc sdílela domácnost s Bizarrem (S07E10). Granta Gabriela dal Lex zavraždit a Lionel po důkazech pátrá.
@@ -86,7 +86,7 @@ Daily Planet už patří Lexovi, má zde vlastní kancelář. Prosklený byt v Q
 
 ## Problémy a nelogičnosti
 - Dýka hozená ženou bez nadlidské síly odmrští Lexe až na zeď.
-- [R] Wikipedia píše, že Dinah nabídku přijme. Podle wiki ji jen zvažuje a odchází s Oliverem, poznámka k S08E01 také mluví o zvažování.
+- [R] Wikipedie píše, že Dinah nabídku přijme. Podle wiki ji jen zvažuje a odchází s Oliverem, poznámka k S08E01 také mluví o zvažování.
 - [R] Podle Wikipedie Dinah o pravdě přesvědčí Clark, podle wiki se na něj při setkání vrhne a k Lexovým podvodům dojde sama.
 - [N] Dinah zjistí, že Green Arrow je Oliver Queen. Dostupné popisy neříkají, zda to prozradila i Lexovi.
 

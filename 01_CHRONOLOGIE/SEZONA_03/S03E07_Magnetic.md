@@ -41,7 +41,7 @@ Lex od S03E06 ví, že požár, v němž zahynuli Lionelovi rodiče, nebyl nehod
 ## Vyvrcholení
 Clark Setha odhodí přes místnost. Lana popadne zbraň a namíří ji na Clarka. Seth jí pistoli vezme, pošle ji ven a vystřelí na Clarka sám. Tak zjistí, že ani Clark není obyčejný člověk. Mrští po něm vozíkem horské dráhy a přimáčkne ho ke stěně. Clark nahmátne elektrické vedení a pustí do kovového vozíku proud. Setha jeho vlastní magnetismus k vozíku přitáhne, dostane ránu a upadne do kómatu.
 
-[R] Fanouškovská wiki popisuje, že Lana Clarkovi střelbou jen hrozí a střílí Seth. Wikipedia děj shrnuje tak, že se Lana Clarka pokusí zabít.
+[R] Fanouškovská wiki popisuje, že Lana Clarkovi střelbou jen hrozí a střílí Seth. Wikipedie děj shrnuje tak, že se Lana Clarka pokusí zabít.
 
 **Dozvuk.** Lana dostane za své činy veřejně prospěšné práce a prosí Lexe, aby ji vzal zpět do Talonu. Lex bez váhání souhlasí s tím, že v jejím věku prováděl horší věci. Chloe za Lexem přijde nabídku ochrany přijmout. Přizná dohodu s Lionelem, ale ne její podstatu: místo sledování Clarka tvrdí, že sbírala materiál, jímž by Lionela mohla vydírat. Prozradí také, že Lionel Luthor a Morgan Edge byli v dětství blízcí přátelé. V závěrečné scéně ve stodole se Lana Clarkovi omluví, zároveň ale řekne, že jí na Sethovi byla milá jeho upřímnost a že takový vztah chce znovu najít.
 

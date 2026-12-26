@@ -34,7 +34,7 @@ dulezitost: 3
 8. Danova jednotka zatím chytí muže, který podle nich zabil parťáka a vyvlékl se z trestu. Dan ho v návalu vzteku mlátí. Jeden z kolegů hodí Clarkovi montpáku a pobízí ho, ať se přidá. Zasáhne Green Arrow s omračujícími šípy a Clark šíp mířený na něj chytí. Oliver nevěří, že ho vidí v uniformě. Dan je napůl při vědomí a vše vidí.
 9. Lana odvede Tess do monitorovací místnosti. Tess vysvětlí, že jí Lex po nehodě v jižním Pacifiku zachránil život a vděčí mu za vše. Lana pustí živý přenos: na obrazovkách je právě to, co Tess vidí a slyší. Lex jí do očního nervu nechal zavést nanovysílač. Zachránil ji, ale nikdy jí nevěřil. Tess má slzy v očích.
 10. V nemocnici se Dan ptá Clarka, pro koho pracuje. Clark mu řekne, že Jonese postřelil někdo z jeho lidí, a vyzve ho, aby se vrátil na stranu spravedlnosti. Doma Oliver vytýká Clarkovi, že bití trpěl. Sdělí mu, že zadržený, kterého John předal, do cely nikdy nedorazil a skončil na dně řeky.
-11. Dan nahlásí kolegům, že „Joe" není, za koho se vydává. Clark u Simmonsova domu rentgenovým zrakem najde v kufru auta odstřelovací pušku. Turpin dorazí s jednotkou a zatknou ho za pokus o vraždu Johna. Talbert pak Danovi oznámí, že Green Arrowa má dostat právě on, Dan.
+11. Dan nahlásí kolegům, že „Joe“ není, za koho se vydává. Clark u Simmonsova domu rentgenovým zrakem najde v kufru auta odstřelovací pušku. Turpin dorazí s jednotkou a zatknou ho za pokus o vraždu Johna. Talbert pak Danovi oznámí, že Green Arrowa má dostat právě on, Dan.
 12. Dan začne ve městě bít zloděje z lékárny, aby Green Arrowa přilákal, a Talbert čeká s puškou na střeše. Oliver přijde, Dan na něj zamíří, ale zaváhá. Oliver mu řekne, že se ještě může napravit, a Dan zbraň skloní. Na jeho hrudi se objeví červený bod laseru. Oliver ho strhne do krytu, Dan přesto schytá kulku do ramene.
 13. Clark dorazí a Talberta odzbrojí. Ten vytáhne druhou zbraň a střelí ho, kulka se od Clarka odrazí a zraní samotného Talberta. Clark připomene jeho vlastní radu o neprůstřelné vestě. Dan zatkne svého kolegu a řekne přijíždějící hlídce, ať nestřílí, protože patří k těm dobrým. Podle Wikipedie skončí v poutech Talbert i Simmons a Clark je očištěn.
 14. John se zotavuje. Clark se diví, proč se mu neozval dřív. John to nazve pýchou, která brání i Clarkovi a Oliverovi: kdo míval velkou moc, odvykne si žádat o pomoc. Clark uzná, že na některé věci jeden sám nestačí.
@@ -46,8 +46,8 @@ V policejní linii rozhodne Danovo zaváhání: ze svědka a spolupachatele se s
 
 ## Vedlejší linie
 - **Lana** přichází k Tess pod záminkou poděkování, ve skutečnosti jí krade data. S kým komunikuje, díl neříká. O jejím plánu mluví až S08E13.
-- **Fúze:** Tess podle wiki navrhuje spojení, Wikipedia píše o nabídce koupit LuthorCorp. [R]
-- **Emil Hamilton** se zde objeví poprvé. Recap neuvádí ve které scéně, zřejmě v nemocnici. [N]
+- **Fúze:** Tess podle wiki navrhuje spojení, Wikipedie píše o nabídce koupit LuthorCorp. [R]
+- **Emil Hamilton** se zde objeví poprvé. Zřejmě v nemocnici, scéna není doložená. [N]
 
 ## Vývoj postav a vztahů
 - **Clark** přijme, že občas potřebuje záda někoho jiného. Zároveň se vrací k Laně, přestože ho Chloe kvůli Lois varovala.
@@ -72,10 +72,10 @@ Policejní okrsek funguje jako uzavřené bratrstvo s vlastním pojetím práva.
 - S09E04: Tess vyčítá Oliverovi, že firmu zanedbává. Podle wiki spolu podnikají právě od této epizody.
 
 ## Problémy a nelogičnosti
-- [R] Wikipedia uvádí, že se John po uzdravení podílel na očištění Clarka. Recap wiki o tom nemluví.
+- [R] Wikipedie uvádí, že se John po uzdravení podílel na očištění Clarka. Souhrn na wiki o tom nemluví.
 - Oční nerv přenáší obraz, ne zvuk. Vysílač by k odposlechu potřeboval další součástku.
 - Clark vystupuje pod cizím jménem, ale s vlastní tváří. Nikoho z okrsku nenapadne, že jde o reportéra Daily Planet, který s Jonesem opakovaně spolupracoval. [I]
-- Policisté mluví o hrdinech jako o „pláštích", přestože Clark ani Oliver plášť běžně nenosí. Výjimkou je Oliverův převlek v S08E07.
+- Policisté mluví o hrdinech jako o „pláštích“, přestože Clark ani Oliver plášť běžně nenosí. Výjimkou je Oliverův převlek v S08E07.
 - Titulek o Lexově smrti stojí vedle zjištění, že žije. Epizoda neříká, kdo zprávu nechal vydat. [I]
 
 ## Zdroje

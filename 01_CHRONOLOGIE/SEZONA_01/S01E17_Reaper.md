@@ -33,11 +33,11 @@ Whitney přišel o stipendium (S01E13) a jeho otec George je vážně nemocný s
 10. Lex přijde na farmu a Jonathan se ho na vyšetřování zeptá přímo. Lex se brání, že Clarkovi řekl všechno.
 11. Tyler v Mobile Meals sáhne na Marthinu zeleninu a ta se rozpadne. Martha pochopí, kdo zabil paní Sikes. Vedoucí Hank Tylera chytí a skončí jako prach. Clark se vrhne mezi Tylera a matku; dotyk mu zešedne kůži a působí bolest, ale Tylera odhodí a rychle se zotaví. Tyler zmizí a Clark si uvědomí, že mu nebilo srdce.
 12. Clark varuje Lanu. Lex nabídku lístků stáhne: nechce stát mezi Clarkem a jeho otcem a pošle ho na ryby.
-13. Lana najde Whitneyho na hřbitově u hrobu svých rodičů. Přizná, že sem za celou dobu jejich vztahu nikdy nepřišel, protože se bál představy, že ztratí vlastní. Po jeho odchodu Lanu osloví Tyler. Nechce nikomu ubližovat, chce „pomáhat", a dalším má být Whitneyho otec.
+13. Lana najde Whitneyho na hřbitově u hrobu svých rodičů. Přizná, že sem za celou dobu jejich vztahu nikdy nepřišel, protože se bál představy, že ztratí vlastní. Po jeho odchodu Lanu osloví Tyler. Nechce nikomu ubližovat, chce „pomáhat“, a dalším má být Whitneyho otec.
 14. Chloe zjistí, že Tyler bral velké množství léků proti bolesti a že matku ve skutečnosti nezabil. Uzdravila se a pustili ji domů. Lana přiběhne s varováním.
 15. Whitney se mezitím k otci odhodlal přijít. Tyler ho v pokoji omráčí, Clark ale dorazí včas, vyhodí ho a řekne mu, že jeho matka žije.
 16. V jejím domě ji Tyler vidí klidně spát. Pochopí, že neulevoval druhým, ale sobě. Spojí dlaně a promění se v prach.
-17. Lex téže noci omámí Sanatoriho a ráno ho v kufru auta doveze Lionelovi do Metropolis. Vzkáže, ať na něj ani na Kentovy další „trubce" neposílá. Lionel vypadá, že je na synův postup spíš pyšný.
+17. Lex téže noci omámí Sanatoriho a ráno ho v kufru auta doveze Lionelovi do Metropolis. Vzkáže, ať na něj ani na Kentovy další „trubce“ neposílá. Lionel vypadá, že je na synův postup spíš pyšný.
 18. Na Clarkovu žádost přiveze Lex do Smallville hráče Metropolis Sharks. George Fordman tak vidí Whitneyho v roli quarterbacka, jak si oba přáli.
 
 ## Vyvrcholení
@@ -62,7 +62,7 @@ Příběh se drží míst spojených s nemocí a smrtí: nemocnice, márnice, d�
 - **Dotyk zkázy** ničí lidi, zvířata i zeleninu.
 - **Clark** mu odolá. Kůže mu zešedne, ale zahojí se, když kontakt skončí.
 - Clark používá sílu, rychlost, rentgenový a teleskopický zrak a schopnost hojení.
-- Lex cituje Nietzscheho a jeho pojem nadčlověka, v angličtině „Superman"; spis Vůle k moci prý dostal k desátým narozeninám.
+- Lex cituje Nietzscheho a jeho pojem nadčlověka, v angličtině „Superman“; spis Vůle k moci prý dostal k desátým narozeninám.
 
 ## Důsledky a návaznosti
 - S01E03: Sanatori už tehdy Lexe tlačil k propouštění.

@@ -15,7 +15,7 @@ dulezitost: 5
 ---
 # S05E22 – Vessel
 
-**Logline:** Fine udělá z Lexe nádobu pro generála Zoda. Clark odmítne bývalého přítele zabít, svým útokem na Finea ale Zodovi otevře cestu a skončí uvězněný v Phantom Zone, zatímco se svět propadá do tmy.
+**Logline:** Fine udělá z Lexe nádobu pro generála Zoda. Clark odmítne bývalého přítele zabít, svým útokem na Finea ale Zodovi otevře cestu a skončí uvězněný ve Phantom Zone, zatímco se svět propadá do tmy.
 
 ## Výchozí situace
 - Fine vpíchl Lexovi v S05E21 upravenou látku a Lexovi se od té doby okamžitě hojí rány.
@@ -106,7 +106,7 @@ Finále střídá tmu vesnické noci, ledovou Pevnost a Metropolis v rozkladu. S
 - `[R]` Datování. Podle poznámek wiki (S06E06) jsou S05E21 až S06E01 souvislé a odehrávají se v květnu, poznámky k S06E01 ale kladou Dark Thursday na konec září, kvůli pozvánce na benefici datované 11. října.
 - Jor-El Clarkovi neřekne, že bodnutí Finea vězení otevře. Zatají mu tak zásadní riziko `[I]`.
 - `[R]` Účel počítačového viru: podle Wikipedie jím Fine Clarka vydírá a útok neukončí, dokud Clark nesvolí k osvobození Zoda. Děj na wiki ho popisuje jako odplatu poté, co Clark nabídku odmítl.
-- Osud Chloe a Lionela Wikipedia popisuje jako ponechání na pospas výtržníkům, wiki jen jako vytažení z auta. S06E01 ukazuje, že přežili.
+- Osud Chloe a Lionela Wikipedie popisuje jako ponechání na pospas výtržníkům, wiki jen jako vytažení z auta. S06E01 ukazuje, že přežili.
 - V S08E08 Faora posedne Lois bez jakékoli přípravy, a přesto má v jejím těle nadlidskou sílu. Proč musel Fine Lexe složitě upravovat, je tak zpětně nejasné. Na rozpor upozorňuje i wiki u S08E08.
 
 ## Zdroje

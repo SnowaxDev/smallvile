@@ -24,7 +24,7 @@ Clark a Lois jsou od S09E09 pár. Lois nemá vzpomínky na budoucnost, a tak jí
 
 ### WonderCon
 1. Na komiksovém veletrhu si Alec Abrams chce prohlédnout vzácný výtisk Warrior Angel. Prodavač ho odmítne, protože otevření sníží cenu, sám však skříňku odemkne. Když ho zdrží zákazník, který převrhne regál, Alec sešit popadne a uteče. Vrazí přitom do někoho v kostýmu stormtroopera.
-2. Je to Lois, kterou redakce poslala na veletrh jako reportérku „mezi lidmi". Nikdo se s ní ale nebaví. Chloe jí naznačí, že je to kostýmem. Lois se ptá, jestli se jí kvůli tomu Clark vyhýbá, a radí Chloe, aby na jeden den zapomněla na techniku a bavila se.
+2. Je to Lois, kterou redakce poslala na veletrh jako reportérku „mezi lidmi“. Nikdo se s ní ale nebaví. Chloe jí naznačí, že je to kostýmem. Lois se ptá, jestli se jí kvůli tomu Clark vyhýbá, a radí Chloe, aby na jeden den zapomněla na techniku a bavila se.
 3. V zákulisí Alec otevře komiks a kolem něj začnou létat magické jiskry. V hale zhasne a na Chloe se řítí obří glóbus. Zachytí ho mladý muž v superhrdinském kostýmu a diváci mu tleskají.
 4. Clark mezitím v ulicích zneškodňuje zloděje, telefonuje s Lois a třetího vyřadí plechovkou. Lois ho pošle do bytu pro kostým. Tam najde i její starší převleky, které odmítne vysvětlit.
 5. Chloe vyhledá zachránce, který se představí jako Stephen Swift. Nabídne mu, že jako odbornice na hrdiny mu může pomoci, a pozve ho na kávu.
@@ -38,17 +38,17 @@ Clark a Lois jsou od S09E09 pár. Lois nemá vzpomínky na budoucnost, a tak jí
 ### Nesourodé páry
 10. V Daily Planet zastihne Clark Lois v důvěrné řeči s Oliverem, který ho při odchodu varuje. Lois ironicky prohlásí, že na Zatannu nežárlí a že by jí Clark přece řekl, kdyby se něco stalo. Clark se neodváží přiznat polibek. Oba si vymění, co vědí o Alecovi.
 11. V Talonu Stephen raději hraje na Loisině Xboxu, než aby odpovídal na otázky. Chloe se diví, že se tak dětinsky chová muž, který se jí líbí. Stephen nabídne odpovědi, pokud si zahraje s ním. Přitom se začne vznášet a zjistí, že létá. Vezme ji na noční let nad městem.
-12. Ve Watchtower Clark a Zatanna používají Chloinu techniku k nalezení Aleca. Zatanna své kouzlo hájí jako snahu ukázat Clarkovi, co je radost z fantazie. Chloe přijde, uslyší pravdu a dojde jí, že Stephen je Alec. Spěchá za ním dřív, než Zatanna prokletí zruší. Clark a Zatanna pak dočtou komiks: zrazený Warrior Angel se má proměnit v padoucha Devilica.
+12. Ve Watchtower Clark a Zatanna používají Chloeinu techniku k nalezení Aleca. Zatanna své kouzlo hájí jako snahu ukázat Clarkovi, co je radost z fantazie. Chloe přijde, uslyší pravdu a dojde jí, že Stephen je Alec. Spěchá za ním dřív, než Zatanna prokletí zruší. Clark a Zatanna pak dočtou komiks: zrazený Warrior Angel se má proměnit v padoucha Devilica.
 13. Chloe Stephenovi řekne, že kletbu zruší. On to bere jako zradu, zlověstně se promění a odnese ji na střechu mrakodrapu (viz Vyvrcholení).
 
 ### Po kouzle
-14. Ve stodole Clark Alecovi vysvětlí, že hrdinství neleží v síle, ale v rozhodnutí jednat správně. Alec se stydí, že se sám stal tím, kdo šikanuje. Clark mu řekne, že i takový člověk v sobě může mít dobro. Alec mu ukáže svou kresbu z doby, kdy byl Blur červenomodrý, a shodnou se, že znak „S" je lepší.
+14. Ve stodole Clark Alecovi vysvětlí, že hrdinství neleží v síle, ale v rozhodnutí jednat správně. Alec se stydí, že se sám stal tím, kdo šikanuje. Clark mu řekne, že i takový člověk v sobě může mít dobro. Alec mu ukáže svou kresbu z doby, kdy byl Blur červenomodrý, a shodnou se, že znak „S“ je lepší.
 15. V Daily Planet Zatanna zařídila stažení obvinění proti Alecovi. Clarkovi navrhne, že by mohli být spolu. Clark má jinou představu. Zatanna ho požádá, ať Lois vyřídí, jaké má ona štěstí.
 16. Clark Lois polibek přizná. Lois o něm ví: uhýbal očima a voněl jako vložka v časopise. Vyrovná účet tím, že políbí náhodného kolemjdoucího. Clark ji pozve na ples v kostýmech a ona přijme s tím, že mu převlek vybere sama.
 17. Ve Watchtower Oliver střílí na terč. Chloe přizná, že se neumí bavit. Oliver říká, že to má podobně a že radost někdy stojí přímo před člověkem. Podá jí luk. Na otázku, kdy pustit tětivu, odpoví, že má poslouchat srdce. Chloe se na něj podívá, jako by něco pochopila, a vystřelí.
 
 ## Vyvrcholení
-Na střeše Alec v démonické podobě žádá, aby Chloe prozradila, kde je Zatanna, jinak ji zabije. Zatanna mezitím kouzlo zvrátí. Magická vlna ho sice zbaví moci, ale Chloe srazí dolů. Clark si roztrhne košili, pod níž má znak „S", chytí ji v pádu a vrátí se s ní nahoru. Místo Devilica tam sedí plačící kluk. [I] Rozhodnutí tedy neudělá Alec, ale kouzlo za něj. Morální lekci mu dá až Clark ve stodole.
+Na střeše Alec v démonické podobě žádá, aby Chloe prozradila, kde je Zatanna, jinak ji zabije. Zatanna mezitím kouzlo zvrátí. Magická vlna ho sice zbaví moci, ale Chloe srazí dolů. Clark si roztrhne košili, pod níž má znak „S“, chytí ji v pádu a vrátí se s ní nahoru. Místo Devilica tam sedí plačící kluk. [I] Rozhodnutí tedy neudělá Alec, ale kouzlo za něj. Morální lekci mu dá až Clark ve stodole.
 
 ## Vedlejší linie
 - **Chloe a Oliver:** Závěr s lukem je první výslovný náznak přitažlivosti.
@@ -67,7 +67,7 @@ WonderCon, metropolský veletrh inspirovaný San Diego Comic-Conem, je plný kos
 - **Prokletý komiks:** Otevřením přenese čtenáře do role hrdiny a s ní i do jejího konce.
 - **Zatanna** dokáže najít předměty, ovlivnit touhu a zrušit kletbu. Clarkovu lásku nepřekoná.
 - **Warrior Angel** je komiksový hrdina světa Smallville; natáčení filmu o něm ukázal S07E05.
-- **Clark** poprvé otevírá košili a odhaluje znak „S".
+- **Clark** poprvé otevírá košili a odhaluje znak „S“.
 - **Metahumani:** Chloe odlišuje vrozené schopnosti od zasažení meteoritem.
 
 ## Důsledky a návaznosti

@@ -32,7 +32,7 @@ Začíná druhý ročník a město sužuje rekordní vedro. Whitney slouží v z
 9. **Dohoda Chloe a Lany.** Chloe vymění vzkaz pro Whitneyho za rozhovor o požáru. Přizná, že jít s Clarkem na ples byla chyba a že si letní známost vymyslela. Podle ní Clark stojí o Lanu víc. Dívky se dohodnou, že se budou posuzovat podle svých činů, ne podle toho, s kým chodí.
 10. **Konec Talonu.** Lex Laně oznámí, že podnik do 24 hodin zavře. Clark za tím vidí Desirée a jde za ní. Ona se přizná, že ovládá, koho chce. On neustoupí.
 11. **Zatčení.** Desirée vyhodí do vzduchu vlastní auto a obviní Clarka. Šerif Miller ho odvede přímo z domova, Jonathan slíbí řešení.
-12. **Její minulost.** Lana a Chloe přinesou do cely výsledky pátrání: Desirée byla při meteorickém dešti s přítelem. Pár týdnů poté přítel zabil její rodiče a ona dědila. O pět let později jí student ze žárlivosti zavraždil bohatého manžela. Peníze prodělala na internetových firmách. Clarkovi dojde, že i z něj chtěla udělat Lexova vraha, aby po manželovi zdědila majetek, a že za ní právě míří jeho otec.
+12. **Její minulost.** Lana a Chloe přinesou do cely výsledky pátrání: Desirée byla při meteorickém roji s přítelem. Pár týdnů poté přítel zabil její rodiče a ona dědila. O pět let později jí student ze žárlivosti zavraždil bohatého manžela. Peníze prodělala na internetových firmách. Clarkovi dojde, že i z něj chtěla udělat Lexova vraha, aby po manželovi zdědila majetek, a že za ní právě míří jeho otec.
 13. **Útěk.** Clark v cele založí malý oheň. Když ho šerif pustí ven, zmizí nadlidskou rychlostí.
 14. **Martha a Lex.** Martha hledá v Talonu Nell a narazí na Lexe. Když projeví o Clarka starost, odbude ho a připomene mu, že Clarka zná přes rok, svou ženu týden.
 15. **Jonathan podlehne.** Jonathan najde Desirée, jak plave bez vrchního dílu plavek. Rozhořčeně odchází, ona ho však mlhou zasáhne. Polibek mu dopřeje, až když slíbí, že pro ni něco udělá.
@@ -57,7 +57,7 @@ Vedro sjednocuje školu, Talon i farmu a zesiluje tělesnost příběhu. Farma s
 
 ## Mytologie, schopnosti, předměty
 - **Tepelný zrak** se objevuje poprvé. Spouští ho vzrušení, Clark se ho učí ovládat vůlí. Vizuálně jde o chvějící se horký vzduch, ne o červené paprsky.
-- **Desirée** získala schopnost za meteorického deště: vydechované feromony podřídí muže její vůli. Na Clarka nepůsobí.
+- **Desirée** získala schopnost za meteorického roje: vydechované feromony podřídí muže její vůli. Na Clarka nepůsobí.
 - Clark dále užívá sílu a rychlost.
 
 ## Důsledky a návaznosti

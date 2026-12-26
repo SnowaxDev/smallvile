@@ -69,7 +69,7 @@ Klub Ace of Clubs je maskou vládního střediska. Tón je odlehčená špioná�
 - S08E01: nabourávání do NSA je záminkou pro její věznění v Black Creeku.
 
 ## Problémy a nelogičnosti
-- [R] Dohoda s Lexem: podle recapu wiki Lex zatykač zruší a o protislužbu si řekne až potom. Wikipedia i shrnutí téže wiki ji popisují jako výměnu, na niž Jimmy přistoupil. Shrnutí navíc připisuje zatčení přímo Lexovi, recap agentce Webber.
+- [R] Dohoda s Lexem: podle souhrnu na wiki Lex zatykač zruší a o protislužbu si řekne až potom. Wikipedie i shrnutí téže wiki ji popisují jako výměnu, na niž Jimmy přistoupil. Shrnutí navíc připisuje zatčení přímo Lexovi, souhrn agentce Webber.
 - [R] Rok cesty: v dialogu zazní 1989, zatímco poznámky wiki pracují se zničením Kryptonu v roce 1986. Možné smíření: zpráva putovala na Zemi tři roky.
 - Chloe znovu používá světelný rok jako časový údaj, stejně jako v S07E13.
 - Chloein šrám po úderu se nezahojí, její schopnost tedy zjevně neléčí ji samu na povel.

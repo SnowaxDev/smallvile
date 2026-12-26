@@ -19,7 +19,7 @@ dulezitost: 3
 
 ## Výchozí situace
 - Chloe ví o Clarkových schopnostech od S04E12, kdy ho viděla chytit auto. Clarkovi to neřekla a jen na to naráží. V S04E18 navíc viděla, jak na něj působí meteorit.
-- Lana a Jason se odcizují kvůli kamenům moci a lžím z S04E15 a S04E16. Na plese v S04E18 Jason zahlédl Lanu tančit s Clarkem.
+- Lana a Jason se odcizují kvůli Kamenům moci a lžím z S04E15 a S04E16. Na plese v S04E18 Jason zahlédl Lanu tančit s Clarkem.
 - Lex se dlouhodobě zajímá o jeskyně Kawatche a o Clarkovu roli v nich.
 - Clark zvažuje vysokou školu. Trápí ho, že by rodiče zůstali na farmu sami.
 
@@ -29,7 +29,7 @@ dulezitost: 3
 3. Clark si všimne kývajících se zadních dveří a zastaví Kevinovo auto v uličce. Kevin zábleskem zasáhne i jeho. Clarkovi se před očima prožene celý život, od Kryptonu až po poslední roky. Chloe ho najde zmateného a na oslovení reaguje otázkou, kdo je Clark.
 4. Chloe ho odveze domů. Clark zatáhne za zamčené dveře v domnění, že se jen zasekly, vytrhne je a odhodí přes dvůr. Lois oznámí, že Jonathan a Martha jsou v Metropolis u kardiologa a ten den se nevrátí. Dívkám dojde, že Clarka připravil o paměť zloděj z Talonu. Chloe chce pátrat v redakci Torch, ale uvědomí si, že sám by se Clark prozradil. Vezme ho proto do jeho podkroví ve stodole.
 5. Lana řekne Jasonovi, že s ním na Central Kansas University nenastoupí a na vysokou možná nepůjde vůbec. Dodá, že jejich vztah je od Paříže jiný. Jason ji hrubě chytí za paži a křičí, kolik toho pro její ochranu udělal.
-6. V podkroví stodoly Chloe Clarkovi vysvětlí jeho schopnosti. Vychází ze své teorie, že ho změnil meteorický déšť, o mimozemském původu nic neví. Popíše mu, že zachraňuje lidi včetně jí samé. Clark usoudí, že museli být blízcí přátelé, když jí to svěřil. Chloe neochotně přizná, že jí to nikdy neřekl. Clark přesto cítí, že by ho nezradila.
+6. V podkroví stodoly Chloe Clarkovi vysvětlí jeho schopnosti. Vychází ze své teorie, že ho změnil meteorický roj, o mimozemském původu nic neví. Popíše mu, že zachraňuje lidi včetně jí samé. Clark usoudí, že museli být blízcí přátelé, když jí to svěřil. Chloe neochotně přizná, že jí to nikdy neřekl. Clark přesto cítí, že by ho nezradila.
 7. V Talonu Clark rentgenovým zrakem najde pod rohožkou kartičku. O téhle schopnosti Chloe dosud nevěděla a poněkud ji to znervózní. Clark nechápe, proč by měl všem lhát, a chce s pravdou ven. Chloe ho prosí, aby počkal aspoň na rodiče.
 8. Z bytu vyjde Lana. Clark se do ní na první pohled znovu zamiluje a tepelným zrakem nechtěně zapálí lampu, kterou Chloe rychle uhasí. Na otázku, kdo to je, mu Chloe se smutkem odpoví, že láska jeho života.
 9. Večer si Clark v podkroví prohlíží fotografie Lany a kresby z jeskyní a vztekle jimi mrskne. Přijde za ním Lois a podotkne, že se jindy ovládá líp. Na otázku, jak má poznat, co dělat, mu poradí, ať se řídí instinktem. Sama se ho zeptá, jaký podle něj mají vztah, a Clark správně odhadne, že spolu moc nevycházejí.
@@ -68,7 +68,7 @@ V poslední scéně Clark děkuje Chloe za péči a s obavami se ptá, zda děla
 - **Kawatche Caves:** místo Lexova neúspěšného pokusu o vytěžení informací.
 
 ## Mytologie, schopnosti, předměty
-- **Kevinova schopnost:** zelený záblesk maže nedávné vzpomínky. Lidem zmizí několik minut, Clarkovi celá paměť. Fan wiki z toho vyvozuje, že kryptonský mozek pojme na stejném „místě“ víc informací než lidský `[I]`.
+- **Kevinova schopnost:** zelený záblesk maže nedávné vzpomínky. Lidem zmizí několik minut, Clarkovi celá paměť. Fan-wiki z toho vyvozuje, že kryptonský mozek pojme na stejném „místě“ víc informací než lidský `[I]`.
 - **Clark použije:** sílu, rychlost, rentgenový zrak, tepelný zrak a supersluch.
 - **Chloe se dozvídá** o rentgenovém zraku, tepelném zraku a supersluchu. Dosud znala jen část jeho schopností.
 - **Zelený kryptonit** skladovaný v Summerholtu Clarka dočasně vyřadí.
@@ -85,8 +85,8 @@ V poslední scéně Clark děkuje Chloe za péči a s obavami se ptá, zda děla
 - **S08E17:** Chloe Clarkovi znovu připomíná jeho schopnosti podobným způsobem jako zde.
 
 ## Problémy a nelogičnosti
-- `[R]` **Co se Lex dozvěděl:** Wikipedia uvádí, že Lex Clarka přiměl odhalit tajemství jeskyní. Podle recapu fan wiki Clark o tajné části začal mluvit, ale včas couvl a kresby Lexovi neukázal, takže si Lex jednu musel ukrást.
-- `[R]` **Délka výpadku:** podle Clarkova výroku ve fan wiki 24 hodin, podle Wikipedie „dny“. Děj podle recapu zabere části dvou dnů.
+- `[R]` **Co se Lex dozvěděl:** Wikipedie uvádí, že Lex Clarka přiměl odhalit tajemství jeskyní. Podle souhrnu na fan-wiki Clark o tajné části začal mluvit, ale včas couvl a kresby Lexovi neukázal, takže si Lex jednu musel ukrást.
+- `[R]` **Délka výpadku:** podle Clarkova výroku ve fan-wiki 24 hodin, podle Wikipedie „dny“. Děj podle souhrnu zabere části dvou dnů.
 - **Poloha Summerholtu:** dříve sídlil v Metropolis, zde Gradyho zatýká smallvillská šerifka.
 - **Dr. Grady a vymazaná paměť:** Kevin otci vymaže vzpomínky, ale ten vzápětí návštěvě vypráví celou historii. `[I]` Dá se to vysvětlit tím, že lidé ztrácejí jen poslední minuty.
 - `[I]` Kevin zasáhne i Chloe, ta však zapomene pouze proceduru, ne Clarkovy schopnosti. Je to pohodlné řešení, které zachová její linii.

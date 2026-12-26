@@ -60,7 +60,7 @@ Souboj s Jeremiahem je rychlý, rozhodující je až to, co po něm následuje. 
 - **Jonathan:** otázku osudu řeší svobodnou volbou. Jeho věta, že Clark může být největším hrdinou i nejobyčejnějším občanem, předjímá, že bude obojím.
 
 ## Prostředí
-- **Jeskyně Kawatchů:** archeologické naleziště pod Lionelovou ostrahou, posvátné místo spravované korporací.
+- **Jeskyně Kawatche:** archeologické naleziště pod Lionelovou ostrahou, posvátné místo spravované korporací.
 - **Pohřebiště:** otevřený prostor obřadů smrti, kam ukazuje symbol z Holdsclawovy pracovny. Slouží jako dějiště obou střetů.
 - **Talon:** nemovitost na prodej, ne společné útočiště party.
 
@@ -78,7 +78,7 @@ Souboj s Jeremiahem je rychlý, rozhodující je až to, co po něm následuje. 
 - **S03E21:** nový majitel Talonu zaplatí za přestavbu životem. Pete odjíždí z města.
 - **S03E22:** přátelství Clarka s Lexem skončí a obava z této epizody se zdá naplněná.
 - **S07E19:** legendu o Namanovi a Sageethovi nově vykládá Jimmy, jehož text o ní koupí Lex. Chloe jeho závěry přinese Clarkovi.
-- **S07E16:** Lionel podobně odvádí Lexovu pozornost tvrzením, že Cestovatelem může být sám Lex; wiki to přirovnává ke Clarkovu výroku o Jeremiahovi.
+- **S07E16:** Lionel podobně odvádí Lexovu pozornost tvrzením, že Poutníkem může být sám Lex; wiki to přirovnává ke Clarkovu výroku o Jeremiahovi.
 - **S08E18:** Tess navrhuje jiný výklad: Sageethem není žádný z Luthorů, ale Davis Bloome.
 
 ## Problémy a nelogičnosti

@@ -22,7 +22,7 @@ Lana Clarkovi neodpustila chování pod vlivem červeného kryptonitu (S02E04) a
 
 ## Děj
 1. **Dopis na hrobě.** Lana přijede na koni k hrobu rodičů a najde na náhrobku obálku se svým jménem. Lesem zatím prchá Byron Moore. Otec se psem ho uštve, uspí šipkou, hodí zpátky do sklepa, pohrozí mu smrtí při dalším útěku a namontuje pevnější dveře.
-2. **Ctitel, nebo pronásledovatel.** Lana báseň ukáže Chloe a Petovi, Clarkovi už tak ochotně ne. Podle něj ji napsal spíš stalker.
+2. **Ctitel, nebo pronásledovatel.** Lana báseň ukáže Chloe a Petovi, Clarkovi už tak ochotně ne. Podle něj ji napsal spíš šílený pronásledovatel.
 3. **Dvojí metr.** V Talonu báseň ocení Lex. Clark se Laně omlouvá, zároveň si stěžuje, že se mu nesvěřila. Lana mu vrátí, že nemůže čekat otevřenost, když sám vše tají, a připomene mu, jak ji sleduje dalekohledem.
 4. **Martha a noviny.** Lionel vyhodí čtvrtého asistenta za měsíc. Vztekle odmrští čtecí přístroj právě ve chvíli, kdy si Martha jde pro platbu za zeleninu. Vezme mu noviny a předčítá dál. Její komentář k článku ho zaujme a ocení její obchodní úsudek.
 5. **Setkání v noci.** Byronovi matka přinese knihu a uklidňuje ho, že ve sklepě je mu lépe. Po jejím odchodu odsune plakát, vyndá tvárnice a uteče. Na hřbitově najde Lanu, která na něj čekala a usnula. Chce zmizet, ona ho zastaví. Vtom z křoví vyskočí Clark, Byron se lekne, upadne, udeří se o kámen a omdlí.
@@ -56,7 +56,7 @@ Hřbitov je místem setkání i útoku a Byron tam má vlastní falešný hrob. 
 ## Mytologie, schopnosti, předměty
 - **Byron** není oběť meteoritů, ale farmaceutického pokusu. Slunce spouští nadlidskou sílu a agresi.
 - Clark užívá sílu, rychlost, rentgenový zrak a nezranitelnost. Čerpá přitom ze stejného slunce jako Byron, což vyjde najevo až v S03E05.
-- Lana Clarka nazve „Man of Steel" (muž z oceli). Naráží tím na jeho necitlivost, o odolnosti neví.
+- Lana Clarka nazve „Man of Steel“ (muž z oceli). Naráží tím na jeho necitlivost, o odolnosti neví.
 
 ## Důsledky a návaznosti
 - Marthina práce vede k hádkám s Jonathanem. V S02E12 Martha uvidí obsah Lionelova trezoru: klíč, kryptonit a spisy o Clarkovi. V S02E13 už u Lionela nepracuje.

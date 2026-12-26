@@ -1,6 +1,6 @@
 # Rychlé karty míst
 
-Třicet dějišť na jeden pohled. Karta slouží k rychlému ověření, než někdo začne psát scénu: jak místo vypadá, jakou má náladu, kdo na něm má co dělat, co se tam obvykle hraje a jak skončilo. Podrobnosti, rozpory a prameny jsou v souborech, na které karty odkazují.
+Třicet dějišť na jeden pohled. Karta slouží k rychlému ověření, než někdo začne psát scénu: jak místo vypadá, jakou má náladu, kdo na něm má co dělat, co se tam obvykle hraje a jak skončilo. Podrobnosti, rozpory a prameny jsou v kapitolách, na které karty odkazují.
 
 **Jak karty číst.** Epizody v kartě jsou výběr, ne úplný seznam. Zkratka (wiki) znamená, že údaj stojí jen na fanouškovské wiki. Řádek Atmosféra je výklad `[I]`, pokud u něj není kód epizody nebo zmínka o zdroji. Značky `[N]`, `[R]` a `[I]` vysvětluje [redakční standard](../00_META/STANDARD.md).
 
@@ -118,7 +118,7 @@ flowchart LR
 - **Typické scény:** rodinná porada v kuchyni, práce na plotě místo řečí, přepadení ve stodole.
 - **Klíčové epizody:** S01E01 (Clark uvidí loď), S03E02 (Lex farmu koupí a listinu vrátí), S05E12 (Jonathan umírá na dvoře), S08E10 (Doomsday na svatbě), S10E22 (Clark vzlétne).
 - **Osud:** Stojí. Clark a Lois se rozhodnou prodat (S10E17), dům je sbalený (S10E21); že z prodeje sešlo, tvrdí jen wiki `[N]`.
-- **Celý soubor:** [Kent Farm](MISTA/01_Kent_Farm.md)
+- **Podrobně:** [Kent Farm](MISTA/01_Kent_Farm.md)
 
 ### 2. Loft ve stodole
 
@@ -128,7 +128,7 @@ flowchart LR
 - **Typické scény:** vyznání mezi dvěma lidmi, přistižení u dalekohledu, míček házený o zeď jako tichý smutek (S04E12, S06E03).
 - **Klíčové epizody:** S01E02 (místo dostane jméno), S02E22 (Lanin půlnoční dort), S05E16 (Lana najde Clarka se Simone), S10E21 (Jonathan promluví).
 - **Osud:** Zůstává součástí stodoly. Dalekohled Clark rozebere (S05E20), Lois mu koupí nový (S09E18).
-- **Celý soubor:** [Kent Farm, oddíl Loft](MISTA/01_Kent_Farm.md#loft)
+- **Podrobně:** [Kent Farm, oddíl Loft](MISTA/01_Kent_Farm.md#loft)
 
 ### 3. Luthor Mansion
 
@@ -138,7 +138,7 @@ flowchart LR
 - **Typické scény:** Clark ve dveřích, nejdřív s prosbou, později s obviněním; otec a syn nad sklenkou; kulečník, který zakrývá vinu.
 - **Klíčové epizody:** S03E22 (místnost posedlosti ukončí přátelství), S05E11 (obležení), S07E19 (Orb v římse krbu), S10E13 (požár), S10E22 (poslední rozhovor Clarka s Lexem).
 - **Osud:** Alexander dům zapálí (S10E13). Tess plánuje obnovu (S10E21), její výsledek seriál neukáže.
-- **Celý soubor:** [Luthor Mansion](MISTA/02_Luthor_Mansion.md)
+- **Podrobně:** [Luthor Mansion](MISTA/02_Luthor_Mansion.md)
 
 ### 4. Talon
 
@@ -148,7 +148,7 @@ flowchart LR
 - **Typické scény:** zpověď u stolku, zmařené rande, vykradená pokladna, oslava, která se zvrhne.
 - **Klíčové epizody:** S01E14 (otevření), S03E20 (Lex budovu prodává), S05E14 (kostra ve zdi koupelny), S08E20 (Davis tu vězní Olivera a Jimmyho), S10E07 (zánik).
 - **Osud:** Zničí ho raketa Suicide Squad (S10E07).
-- **Celý soubor:** [The Talon](MISTA/03_Talon.md)
+- **Podrobně:** [The Talon](MISTA/03_Talon.md)
 
 ### 5. Smallville High School
 
@@ -158,7 +158,7 @@ flowchart LR
 - **Typické scény:** rozhovor u skříněk, šikana s následky, ples, z něhož se musí odejít.
 - **Klíčové epizody:** S01E01 (Clark potají zachrání ples), S02E06 (nastupuje Reynolds), S04E07 (státní titul), S04E18 (maturitní ples), S10E04 (sraz po pěti letech).
 - **Osud:** Funguje dál (S10E04).
-- **Celý soubor:** [Smallville High a Torch](MISTA/04_Smallville_High_a_Torch.md)
+- **Podrobně:** [Smallville High a Torch](MISTA/04_Smallville_High_a_Torch.md)
 
 ### 6. Redakce Torch
 
@@ -168,7 +168,7 @@ flowchart LR
 - **Typické scény:** porada nad nálezem, Clarkova výmluva a odběhnutí, dospělý s nabídkou, která něco stojí.
 - **Klíčové epizody:** S01E03 (trenér Arnold redakci zapálí), S02E20 (místnost je zničena), S03E18 (článek zničí učitelku), S04E12 (Alicia odtud Chloe přenese za důkazem Clarkova tajemství), S04E21 (konec novin).
 - **Osud:** Chloe zavře redakci poslední školní den (S04E21). V roce 2010 je prázdná a nástěnka žije na internetu (S10E04).
-- **Celý soubor:** [oddíl Redakce Torch](MISTA/04_Smallville_High_a_Torch.md#redakce-torch)
+- **Podrobně:** [oddíl Redakce Torch](MISTA/04_Smallville_High_a_Torch.md#redakce-torch)
 
 ### 7. Kawatche Caves
 
@@ -178,7 +178,7 @@ flowchart LR
 - **Typické scény:** výklad maleb, dotek zařízení, který něco dá a něco vezme, spor o klíč nebo kámen.
 - **Klíčové epizody:** S02E10 (objev a legenda), S02E17 (Clark se naučí kryptonsky), S03E22 (Jor-El si vynutí poslušnost), S04E22 (spojení kamenů), S05E08 (průchod do Pevnosti).
 - **Osud:** Zničení nic nedokládá, brána slouží ještě v S10E08.
-- **Celý soubor:** [Kawatche Caves](MISTA/05_Kawatche_Caves.md)
+- **Podrobně:** [Kawatche Caves](MISTA/05_Kawatche_Caves.md)
 
 ### 8. Main Street
 
@@ -188,7 +188,7 @@ flowchart LR
 - **Typické scény:** průvod, loupež, veřejný projev síly nebo nákazy.
 - **Klíčové epizody:** S01E01 (meteorit zabije Laniny rodiče), S01E04 (Tina vyloupí banku v Lexově podobě), S01E15 (omámený Jonathan střelí Clarka), S02E14 (Pete na motorce mezi chodci), S03E06 (schránka spustí vizi z roku 1961).
 - **Osud:** Naposledy výrazně v S07E03. Zánik doložen není.
-- **Celý soubor:** [Menší místa, oddíl Main Street](MISTA/10_Mesto_Smallville_mensi_mista.md#main-street)
+- **Podrobně:** [Menší místa, oddíl Main Street](MISTA/10_Mesto_Smallville_mensi_mista.md#main-street)
 
 ### 9. Smallville Medical Center
 
@@ -198,7 +198,7 @@ flowchart LR
 - **Typické scény:** omluva u lůžka, falešná diagnóza, útočník uvnitř nemocnice.
 - **Klíčové epizody:** S02E16 (záblesk lodi uzdraví Marthu i Clarka), S03E15 (muž s kryptonitovou bombou), S05E03 (Clark zemře na postřelení), S06E17 (Lex oznámí smyšlený potrat), S07E01 (Chloe vstane z mrtvých).
 - **Osud:** Stojí. Od 8. sezony roli přebírá Metropolis General.
-- **Celý soubor:** [oddíl Smallville Medical Center](MISTA/10_Mesto_Smallville_mensi_mista.md#smallville-medical-center)
+- **Podrobně:** [oddíl Smallville Medical Center](MISTA/10_Mesto_Smallville_mensi_mista.md#smallville-medical-center)
 
 ### 10. Smallville Cemetery
 
@@ -208,7 +208,7 @@ flowchart LR
 - **Typické scény:** monolog k náhrobku, pohřeb, hrob, který lže.
 - **Klíčové epizody:** S01E01 (první skutečný rozhovor Clarka s Lanou), S04E02 (Lois vykope prázdnou rakev), S05E12 (Jonathanův pohřeb), S10E04 (Clark odloží vinu), S10E21 (Clark otce neslyší).
 - **Osud:** Trvá.
-- **Celý soubor:** [oddíl Smallville Cemetery](MISTA/10_Mesto_Smallville_mensi_mista.md#smallville-cemetery)
+- **Podrobně:** [oddíl Smallville Cemetery](MISTA/10_Mesto_Smallville_mensi_mista.md#smallville-cemetery)
 
 ### 11. Loeb Bridge
 
@@ -218,7 +218,7 @@ flowchart LR
 - **Typické scény:** nehoda a záchrana z vody; později už jen vzpomínka nebo výčitka.
 - **Klíčové epizody:** S01E01 (Clark Lexe vytáhne a oživí), S01E12 (Nixon potvrdí, že auto Clarka zasáhlo), S03E04 (minulá nehoda Conroyových), S10E01 (LX-13 záchranu Clarkovi vyčte).
 - **Osud:** Zánik nic nedokládá.
-- **Celý soubor:** [oddíl Loeb Bridge](MISTA/10_Mesto_Smallville_mensi_mista.md#loeb-bridge)
+- **Podrobně:** [oddíl Loeb Bridge](MISTA/10_Mesto_Smallville_mensi_mista.md#loeb-bridge)
 
 ### 12. Riley Field
 
@@ -228,7 +228,7 @@ flowchart LR
 - **Typické scény:** přivázaný člověk volá o pomoc; někdo projde kolem a někdo ho odváže.
 - **Klíčové epizody:** S01E01 (Lex v roce 1989 najde Jeremyho a přijde o vlasy; v roce 2001 osvobodí Clarka), S10E01 (LX-13 přiváže Lois a pole zapálí).
 - **Osud:** Clark požár uhasí rychlostí (S10E01), další stav pole neznáme.
-- **Celý soubor:** [oddíl Riley Field a Lawson's Field](MISTA/10_Mesto_Smallville_mensi_mista.md#riley-field-a-lawsons-field)
+- **Podrobně:** [oddíl Riley Field a Lawson's Field](MISTA/10_Mesto_Smallville_mensi_mista.md#riley-field-a-lawsons-field)
 
 ### 13. Miller's Field
 
@@ -238,7 +238,7 @@ flowchart LR
 - **Typické scény:** nález v poli, vykopávka, odhalení toho, co leží pod zemí.
 - **Klíčové epizody:** S01E20 (Hamilton tu vykope osmihranný disk), S04E01 (Lois najde Clarka bez paměti), S08E18 (vzpomínka na malého Davise a desítky těl jeho obětí).
 - **Osud:** Tess tu odpálí Davisovo auto, on výbuch přežije (S08E18). Pilot spojuje dopad lodi s jiným jménem pole `[R]`.
-- **Celý soubor:** [oddíl Miller's Field](MISTA/10_Mesto_Smallville_mensi_mista.md#millers-field)
+- **Podrobně:** [oddíl Miller's Field](MISTA/10_Mesto_Smallville_mensi_mista.md#millers-field)
 
 ### 14. Chandler's Field
 
@@ -248,7 +248,7 @@ flowchart LR
 - **Typické scény:** výstup nahoru, pád a zachycení, pokus o let.
 - **Klíčové epizody:** S01E15 (Clark chytí padající Lanu a pak ji vyvede nahoru), S01E20 (Chloe pohřbená zaživa pod mlýnem), S04E20 (smrt Evana), S10E03 (Kara učí Clarka létat).
 - **Osud:** Výboj mlýn zničí (S04E20), v S10E03 přesto bez vysvětlení stojí `[R]`.
-- **Celý soubor:** [oddíl Chandler's Field](MISTA/10_Mesto_Smallville_mensi_mista.md#chandlers-field)
+- **Podrobně:** [oddíl Chandler's Field](MISTA/10_Mesto_Smallville_mensi_mista.md#chandlers-field)
 
 ### 15. Továrna č. 3 a Level Three
 
@@ -258,7 +258,7 @@ flowchart LR
 - **Typické scény:** rukojmí, únik plynu nebo toxinu, vloupání na cizí kartu.
 - **Klíčové epizody:** S01E08 (Lex zjistí, že mu otec lhal), S01E21 (zavření a odkup zaměstnanci), S03E18 (Chloe vdechne plyn Levitas), S04E10 (unikne toxin strachu).
 - **Osud:** Naposledy v S07E04, konec seriál neukáže.
-- **Celý soubor:** [LuthorCorp a laboratoře](MISTA/09_LuthorCorp_a_laboratore.md)
+- **Podrobně:** [LuthorCorp a laboratoře](MISTA/09_LuthorCorp_a_laboratore.md)
 
 ### 16. Reeves Dam
 
@@ -268,7 +268,7 @@ flowchart LR
 - **Typické scény:** proniknutí dovnitř, útěk chodbou, souboj pod zemí.
 - **Klíčové epizody:** S06E19 (Clark s Lexem uvěznění v tunelech), S06E21 (Lex tu zkouší Wese jako zbraň), S06E22 (Bizarro; Chloe oživí Lois), S07E01 (hráz povolí).
 - **Osud:** Protržena. Voda smete auto s Lexem (S07E01) a odkryje Kařinu loď (S07E02).
-- **Celý soubor:** [oddíl Reeves Dam](MISTA/09_LuthorCorp_a_laboratore.md#reeves-dam)
+- **Podrobně:** [oddíl Reeves Dam](MISTA/09_LuthorCorp_a_laboratore.md#reeves-dam)
 
 ### 17. Belle Reve
 
@@ -278,7 +278,7 @@ flowchart LR
 - **Typické scény:** návštěva u zavřeného, stěny popsané kryptonskými znaky, útěk.
 - **Klíčové epizody:** S02E22 (Walden uprchne), S03E09 (elektrošok vezme Lexovi sedm týdnů vzpomínek), S05E02 (Tommy Lee uteče s dvojčaty), S06E17 (pacienti míří do arény), S09E09 (Tess tu dá číst Loisinu paměť).
 - **Osud:** Neukázán. V S10E14 padne jen zmínka, že pod ústavem skončil Desaad.
-- **Celý soubor:** [oddíl Belle Reve](MISTA/09_LuthorCorp_a_laboratore.md#belle-reve)
+- **Podrobně:** [oddíl Belle Reve](MISTA/09_LuthorCorp_a_laboratore.md#belle-reve)
 
 ## Metropolis
 
@@ -290,7 +290,7 @@ flowchart LR
 - **Typické scény:** hádka přes stůl, výtah jako past, schůzka na střeše, výmluva a rychlý odchod.
 - **Klíčové epizody:** S05E22 (nepokoje zpustoší suterén), S07E09 (Lex list koupí), S08E02 (Clarkův první den), S10E01 (Clark chytí padající glóbus), S10E22 (Clark vyběhne na střechu jako Superman).
 - **Osud:** V epilogu roku 2018 stojí a vychází (S10E22).
-- **Celý soubor:** [Daily Planet](MISTA/07_Daily_Planet.md)
+- **Podrobně:** [Daily Planet](MISTA/07_Daily_Planet.md)
 
 ### 19. LuthorCorp Plaza a Level 33.1
 
@@ -300,7 +300,7 @@ flowchart LR
 - **Typické scény:** otec a syn přes stůl, vloupání, člověk u okna.
 - **Klíčové epizody:** S02E12 (přepadení a Clarkův první velký skok), S04E07 (Mikhail míří na 33.1), S06E08 (Lana najde patro prázdné), S07E16 (Lex vystrčí Lionela z okna), S10E22 (Lex zabije Tess a ztratí paměť).
 - **Osud:** Stojí, z nápisu zbude LXCORP (S10E22).
-- **Celý soubor:** [LuthorCorp a laboratoře](MISTA/09_LuthorCorp_a_laboratore.md)
+- **Podrobně:** [LuthorCorp a laboratoře](MISTA/09_LuthorCorp_a_laboratore.md)
 
 ### 20. Watchtower
 
@@ -310,7 +310,7 @@ flowchart LR
 - **Typické scény:** navádění hrdinů na dálku, omluva u okna, porada týmu, vpád.
 - **Klíčové epizody:** S08E22 (Jimmy a Davis tu zemřou), S09E11 (Hawkman prohodí Olivera oknem; oba týmy se tu utkají s Iciclem), S09E19 (Chloe a Tess uvězněny vlastní ochranou), S10E05 (Tess přebírá vedení), S10E13 (tým se vrací).
 - **Osud:** Stojí až do finále (S10E22). Před S08E22 je Watchtower jen Chloeino krycí jméno (S06E11).
-- **Celý soubor:** [Watchtower a území hrdinů](MISTA/08_Watchtower_a_uzemi_hrdinu.md)
+- **Podrobně:** [Watchtower a území hrdinů](MISTA/08_Watchtower_a_uzemi_hrdinu.md)
 
 ### 21. Queen Tower
 
@@ -320,7 +320,7 @@ flowchart LR
 - **Typické scény:** odhalení identity, večer, který se zvrtne, úkryt, který neochrání.
 - **Klíčové epizody:** S06E04 (Clark najde zbrojnici), S06E11 (Chloe poprvé navádí tým), S07E05 (Lana shozena z věže), S07E11 (Lois pozná Green Arrowa).
 - **Osud:** Z děje zmizí po S07E11, v S09E05 ho Clark jen zmíní.
-- **Celý soubor:** [oddíl Queen Tower](MISTA/08_Watchtower_a_uzemi_hrdinu.md#queen-tower)
+- **Podrobně:** [oddíl Queen Tower](MISTA/08_Watchtower_a_uzemi_hrdinu.md#queen-tower)
 
 ### 22. Isis Foundation
 
@@ -330,7 +330,7 @@ flowchart LR
 - **Typické scény:** skupinové sezení, pátrání u obrazovek, spor o soukromí, provizorní ošetřovna.
 - **Klíčové epizody:** S07E07 (Clark objeví sledovací sál), S07E15 (Brainiac uvrhne Lanu do katatonie), S08E06 (hádka kvůli jménům klientů), S08E17 (Chloe se stane Watchtower naplno).
 - **Osud:** Poslední scéna je v S08E21, konec nadace neznáme.
-- **Celý soubor:** [oddíl Isis Foundation](MISTA/08_Watchtower_a_uzemi_hrdinu.md#isis-foundation)
+- **Podrobně:** [oddíl Isis Foundation](MISTA/08_Watchtower_a_uzemi_hrdinu.md#isis-foundation)
 
 ### 23. Ace of Clubs
 
@@ -340,7 +340,7 @@ flowchart LR
 - **Typické scény:** slavnost jako krytí, rozhovor u zábradlí, převlek a cizí jméno.
 - **Klíčové epizody:** S07E17 (vloupání během zahájení), S08E06 (vrah klub zpustoší), S08E19 (Lois jako Stiletto), S09E04 (Toyman vydírá Olivera), S10E14 (večeře pod cizím jménem).
 - **Osud:** Po zpustošení se bez vysvětlení obnoví (S08E07), naposledy je v S10E18.
-- **Celý soubor:** [oddíl Ace of Clubs](MISTA/11_Metropolis_mensi_mista.md#ace-of-clubs)
+- **Podrobně:** [oddíl Ace of Clubs](MISTA/11_Metropolis_mensi_mista.md#ace-of-clubs)
 
 ### 24. Metropolis General Hospital
 
@@ -350,7 +350,7 @@ flowchart LR
 - **Typické scény:** lež personálu, tajné ošetření hrdiny, protivník s květinami.
 - **Klíčové epizody:** S08E06 (Davis se bojí, že vraždí), S08E12 (Emil kryje původ Johna Jonese), S09E03 (karanténa), S09E10 (Zod u Loisina lůžka), S09E21 (za popálenou Tess přijde zahalená žena).
 - **Osud:** V provozu, naposledy v S10E14.
-- **Celý soubor:** [oddíl Metropolis General Hospital](MISTA/11_Metropolis_mensi_mista.md#metropolis-general-hospital)
+- **Podrobně:** [oddíl Metropolis General Hospital](MISTA/11_Metropolis_mensi_mista.md#metropolis-general-hospital)
 
 ### 25. Metropolis University
 
@@ -360,7 +360,7 @@ flowchart LR
 - **Typické scény:** lákavá nabídka s háčkem, odcizení Clarka a Lany, nebezpečný večírek.
 - **Klíčové epizody:** S04E13 (Clark odmítne stipendium), S05E05 (upíří sesterstvo), S05E10 (Clark se Laně vzdaluje), S05E17 (droga, která na chvíli zabíjí).
 - **Osud:** Po Dark Thursday se zotavuje (S06E02) a z děje se vytratí.
-- **Celý soubor:** [oddíl Metropolis University](MISTA/11_Metropolis_mensi_mista.md#metropolis-university)
+- **Podrobně:** [oddíl Metropolis University](MISTA/11_Metropolis_mensi_mista.md#metropolis-university)
 
 ### 26. Suicide Slums
 
@@ -370,7 +370,7 @@ flowchart LR
 - **Typické scény:** přepadení, zásah maskovaného mstitele, hledání úkrytu.
 - **Klíčové epizody:** S04E05 (Bart okrade překupníka), S05E13 (Martha přijde o Jonathanovy hodinky), S07E10 (Brainiac vysává oběti), S10E13 (Lionel z Earth-2 najde Alexandera).
 - **Osud:** Čtvrť trvá beze změny.
-- **Celý soubor:** [oddíl Suicide Slums](MISTA/11_Metropolis_mensi_mista.md#suicide-slums)
+- **Podrobně:** [oddíl Suicide Slums](MISTA/11_Metropolis_mensi_mista.md#suicide-slums)
 
 ### 27. Byt Clarka a Lois
 
@@ -380,7 +380,7 @@ flowchart LR
 - **Typické scény:** vybalování, spor o důvěru, slib před svatbou.
 - **Klíčové epizody:** S10E17 (Lois prokoukne Clarka Luthora), S10E19 (Clarkovi uplynou hodiny, Lois tři týdny), S10E21 (Lois mu podá svůj svatební slib).
 - **Osud:** Naposledy v S10E21 jako společný domov.
-- **Celý soubor:** [oddíl Byt Clarka a Lois](MISTA/11_Metropolis_mensi_mista.md#byt-clarka-a-lois)
+- **Podrobně:** [oddíl Byt Clarka a Lois](MISTA/11_Metropolis_mensi_mista.md#byt-clarka-a-lois)
 
 ## Mimo
 
@@ -392,7 +392,7 @@ flowchart LR
 - **Typické scény:** prosba a její cena, mlčení, výcvik, lest u konzole.
 - **Klíčové epizody:** S05E01 (vznik), S05E12 (Clark řekne Laně pravdu, den se pak vrátí), S07E20 (Lex stavbu zboří), S08E09 (obnova a nákaza), S10E22 (Clark dostane oblek).
 - **Osud:** Stojí a funguje, výcvik je dokončen (S10E22).
-- **Celý soubor:** [Fortress of Solitude](MISTA/06_Fortress_of_Solitude.md)
+- **Podrobně:** [Fortress of Solitude](MISTA/06_Fortress_of_Solitude.md)
 
 ### 29. Phantom Zone
 
@@ -402,7 +402,7 @@ flowchart LR
 - **Typické scény:** chůze pustinou, souboj zranitelného Clarka, brána, kterou může projít i někdo další.
 - **Klíčové epizody:** S05E22 (Zod sem Clarka uvrhne), S06E01 (Clark uteče a s ním další vězni), S08E08 (Clark a Lois najdou Karu, unikne Faora), S10E19 (Clark s Oliverem proti Zodovi).
 - **Osud:** Brána je zničena, Zod zůstává uvnitř (S10E19).
-- **Celý soubor:** [Mimozemská a jiná místa](MISTA/12_Mimozemska_a_jina_mista.md#phantom-zone)
+- **Podrobně:** [Mimozemská a jiná místa](MISTA/12_Mimozemska_a_jina_mista.md#phantom-zone)
 
 ### 30. Krypton a Earth-2
 
@@ -412,15 +412,15 @@ flowchart LR
 - **Typické scény:** vzpomínka jako obžaloba; Clark čte svou pověst z reakcí lidí, kteří se ho bojí.
 - **Klíčové epizody:** S07E06 (Kařiny vzpomínky na válku), S07E18 (Clark uloží své dětské já do lodi), S09E07 (pád Kandoru), S10E10 (výměna s Clarkem Luthorem), S10E17 (Jonathan, který Clarka nevychoval).
 - **Osud:** Krypton zanikl. Rok kolísá mezi 1986 (S07E06) a 1989 (S07E17) `[R]`. Earth-2 v seriálu trvá.
-- **Celý soubor:** [Mimozemská a jiná místa](MISTA/12_Mimozemska_a_jina_mista.md)
+- **Podrobně:** [Mimozemská a jiná místa](MISTA/12_Mimozemska_a_jina_mista.md)
 
 ## Co v kartách není
 
-- **Menší adresy ve městě Smallville:** Beanery, Fordman's, šerifova stanice, Crater Lake, dům Nell Potter, Granville a Wild Coyote má soubor [menších míst Smallville](MISTA/10_Mesto_Smallville_mensi_mista.md).
-- **Menší adresy v Metropolis:** muzeum, Metro Coffee Stop, Stryker's Island a telefonní budku, spolu s Excelsior Academy, jejíž poloha je neznámá, najdete v souboru [menších míst Metropolis](MISTA/11_Metropolis_mensi_mista.md); budku podrobněji rozebírá [Daily Planet](MISTA/07_Daily_Planet.md#telefonní-budka).
+- **Menší adresy ve městě Smallville:** Beanery, Fordman's, šerifova stanice, Crater Lake, dům Nell Potter, Granville a Wild Coyote má kapitola [menších míst Smallville](MISTA/10_Mesto_Smallville_mensi_mista.md).
+- **Menší adresy v Metropolis:** muzeum, Metro Coffee Stop, Stryker's Island a telefonní budku, spolu s Excelsior Academy, jejíž poloha je neznámá, najdete v kapitole [menších míst Metropolis](MISTA/11_Metropolis_mensi_mista.md); budku podrobněji rozebírá [Daily Planet](MISTA/07_Daily_Planet.md#telefonní-budka).
 - **Další laboratoře:** Cadmus Labs, Summerholt Institute a pobočku 33.1 v Black Creeku popisuje [LuthorCorp a laboratoře](MISTA/09_LuthorCorp_a_laboratore.md).
-- **Další adresy hrdinů a protivníků:** JSA Brownstone (S09E11) je v souboru [území hrdinů](MISTA/08_Watchtower_a_uzemi_hrdinu.md#jsa-brownstone), Club Desaad (S10E03, S10E14) mezi [menšími místy Metropolis](MISTA/11_Metropolis_mensi_mista.md).
-- **Další daleká místa:** Paříž, Šanghaj, Egypt, Honduras, Star City, Apokolips a budoucí Metropolis jsou v souboru [vzdálených míst](MISTA/12_Mimozemska_a_jina_mista.md).
+- **Další adresy hrdinů a protivníků:** JSA Brownstone (S09E11) je v kapitole [území hrdinů](MISTA/08_Watchtower_a_uzemi_hrdinu.md#jsa-brownstone), Club Desaad (S10E03, S10E14) mezi [menšími místy Metropolis](MISTA/11_Metropolis_mensi_mista.md).
+- **Další daleká místa:** Paříž, Šanghaj, Egypt, Honduras, Star City, Apokolips a budoucí Metropolis jsou v kapitole [vzdálených míst](MISTA/12_Mimozemska_a_jina_mista.md).
 
 ## Zdroje
 

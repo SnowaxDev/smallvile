@@ -62,8 +62,8 @@ Cyrus musí nad zraněným Kylem volit mezi návratem domů a životem člověka
 
 ## Mytologie, schopnosti, předměty
 - **Název kryptonit** zazní v seriálu poprvé, včetně vtipu o pravopisu s „K“.
-- **Cyrusovy schopnosti:** léčení dotekem je skutečné, ohnivý pohled byl trik. Wiki uvádí mezi druhy v dílu i metahumany, původ Cyrusovy moci však recap nevysvětluje.
-- **Lexova místnost:** rozbité Porsche a simulace nehody od Rogera Nixona, meteority, kresby z jeskyní, obrázky osmiúhelníku, mrtvý parazit (S02E14), květina Nicodemus (S01E15) a Clarkův zmačkaný rodokmen (S02E17).
+- **Cyrusovy schopnosti:** léčení dotekem je skutečné, ohnivý pohled byl trik. Wiki uvádí mezi druhy v dílu i metahumany, původ Cyrusovy moci však souhrn nevysvětluje.
+- **Lexova místnost:** rozbité Porsche a simulace nehody od Rogera Nixona, meteority, kresby z jeskyní, obrázky osmihranného disku, mrtvý parazit (S02E14), květina Nicodemus (S01E15) a Clarkův zmačkaný rodokmen (S02E17).
 - Clark používá sílu, rychlost a tepelný zrak.
 
 ## Důsledky a návaznosti

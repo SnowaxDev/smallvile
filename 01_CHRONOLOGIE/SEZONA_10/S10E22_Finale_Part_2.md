@@ -42,7 +42,7 @@ Apokolips zakryla Slunce. Svatbu přerušil Darkseidův útok, Oliver se z jeho 
 **Záchrana Země.** Apokolips proniká do atmosféry a Air Force One padá. Superman letadlo zachytí a kývnutím dá Lois najevo, že jsou v bezpečí. Ona vezme kameru a začne rozhovor s prezidentem. Oliver v davu sleduje rudomodrou šmouhu na nebi. Superman planetu odtlačí a vrhne do vesmíru. Lidé se zbavují Darkseidova vlivu a Clark s tváří obrácenou k Zemi přijímá, kým je.
 
 **Epilog, rok 2018.**
-- Chloe v Singapuru dočte synovi komiks. Volá jí Lois a děkuje za „něco modrého" na svatbu.
+- Chloe v Singapuru dočte synovi komiks. Volá jí Lois a děkuje za „něco modrého“ na svatbu.
 - Daily Planet vede Perry White, za zavřenými dveřmi zuří kvůli Lexovi. Fotograf James Bartholomew Olsen, mladší bratr zesnulého Jimmyho, ukazuje snímky Supermana a Lois ho pobízí k lepším.
 - Televize oznamuje, že Lex Luthor byl zvolen prezidentem Spojených států. Na sobě má bílý oblek.
 - Clark v brýlích do Lois nešikovně vrazí. Ona mu připomene, že nikdo nekouká a že má mít prsteny. Prohlásí, že připraven je už sedm let. Přijde zpráva o bombě ve výtahu a Lois ho pošle pracovat, oddávajícímu vyřídí zpoždění.

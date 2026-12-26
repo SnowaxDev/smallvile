@@ -69,7 +69,7 @@ Metropolis Museum se objevuje poprvé od S01E09, kdy bylo cílem Clarkovy první
 - Muzejní amulet pochází z S10E02. Nadaci pojmenovanou po Isis vedla Lana a Chloe v S07E07 mýtus vysvětlila.
 
 ## Problémy a nelogičnosti
-- `[R]` Wikipedia uvádí, že se Clark málem stal schránkou pro Osirise. Wiki popisuje obřad, při němž mu má být obětováno srdce.
+- `[R]` Wikipedie uvádí, že se Clark málem stal schránkou pro Osirise. Wiki popisuje obřad, při němž mu má být obětováno srdce.
 - Jak se amulet dostal do Loisiných věcí, díl neukáže, jen konstatuje omyl při balení.
 - Isis našla Osirisovo srdce v Metropolis, tělo je však prach. Proč nejsou ostatky u sebe, díl nevysvětluje `[I]`.
 - Adrianna Tomaz je v komiksech DC civilní jméno samotné Isis `[N]`. Seriál jméno dal kurátorce a bohyní nechal posednout Lois.

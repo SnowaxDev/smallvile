@@ -6,7 +6,7 @@ Davis Bloome je laskavý záchranář z Metropolis, který se po výpadcích pam
 
 | Údaj | Hodnota |
 |---|---|
-| Herec | Sam Witwer, hlavní obsazení 8. sezóny; Doomsdaye hrál podle wiki Dario Delacio |
+| Herec | Sam Witwer, hlavní obsazení 8. sezony; Doomsdaye hrál podle wiki Dario Delacio |
 | První výskyt | S08E02 |
 | První viditelná proměna | S08E10; jméno Doomsday zazní už v S08E09 |
 | Poslední výskyt | S08E22 (Davis i Doomsday) |
@@ -31,7 +31,7 @@ Podle wiki stojí v jeho pěstounských záznamech (S08E08) datum narození 16. 
 
 **Doomsday** je o víc než půl metru vyšší: měří téměř osm stop, asi 240 cm. Má silnou šedou kůži, rudé oči, velké ostré zuby a kostěné výrůstky, nejnápadnější nad očima, na hrudi a na ramenou. Zbývají na něm Davisovy roztrhané tmavé kalhoty, opasek a boty (wiki). `[I]` Právě ty cáry připomínají, kdo pod trny je.
 
-**Herecké ztvárnění.** Tvůrci hledali náhradu za Lexe, padoucha stejného formátu, a obsadili do ní „hodného kluka“ ze sanitky. Witwer předem řekl, že se postava bude během sezóny přibližovat komiksové předloze (Wikipedie). Wiki popisuje výsledek jako okouzlující a uvolněné vystupování, pod nímž je zadumaná osamělost a nejistota.
+**Herecké ztvárnění.** Tvůrci hledali náhradu za Lexe, padoucha stejného formátu, a obsadili do ní „hodného kluka“ ze sanitky. Witwer předem řekl, že se postava bude během sezony přibližovat komiksové předloze (Wikipedie). Wiki popisuje výsledek jako okouzlující a uvolněné vystupování, pod nímž je zadumaná osamělost a nejistota.
 
 ### Povaha
 
@@ -112,7 +112,7 @@ Mluví věcně a s lehkou, trochu suchou ironií. Žertuje o názvu Isis Foundat
 - **Uličky.** Místa návratu do těla (S08E02), násilí (S08E06, S08E16) a vynuceného polibku za [Talonem](../03_SVET/MISTA/03_Talon.md) (S08E09).
 - **[Miller's Field](../03_SVET/MISTA/10_Mesto_Smallville_mensi_mista.md).** Pole, kde našli Clarka, si vybere pro své mrtvé (S08E18). Že ví, co pro něj znamená, zdroje neříkají `[N]`.
 - **[Sídlo Luthorů](../03_SVET/MISTA/02_Luthor_Mansion.md).** Dětské vězení i místo, kde měl na pár dní kamaráda. Dospělý se tu probere v obvazech jako zajatec Tess (S08E18).
-- **Sklep Talonu.** Úkryt se závorou, za níž je zároveň chráněncem i vězněm, a posléze sám věznitelem (S08E18, S08E20). Svíčky, květiny a růže patří do Chloina snu, ne do skutečného sklepa (S08E20).
+- **Sklep Talonu.** Úkryt se závorou, za níž je zároveň chráněncem i vězněm, a posléze sám věznitelem (S08E18, S08E20). Svíčky, květiny a růže patří do Chloeina snu, ne do skutečného sklepa (S08E20).
 - **Isis Foundation.** Sem chodí s pravdou: přizná tu výpadky (S08E06), ve zrušené linii i to, že je Doomsday (S08E15), a požádá o smrt (S08E18). `[I]` Nadace pro lidi, kteří se bojí vlastních schopností, je útočištěm i pro něj.
 - **Grollova laboratoř.** Cela se skleněnou stěnou pod nádrží tekutého kryptonitu, kde umírá podruhé (S08E18).
 - **Silnice a Edge City.** Jediný kousek vysněné normality: leží s Chloe na autě a dívají se na hvězdy (S08E22).
@@ -128,7 +128,7 @@ Doporučení odvozená z výše uvedeného `[I]`.
 - Začínat péčí a nechat ji o krok přerůst v kontrolu.
 - Držet zrcadlo s Clarkem: stejné přistání, stejná tajemství, jiné dveře, které se otevřely.
 - Dávkovat proměnu přes drobnosti: bledost, dech, oči, krev bez rány.
-- V první polovině sezóny ho nechat bát se právem, v druhé být klidný neprávem.
+- V první polovině sezony ho nechat bát se právem, v druhé být klidný neprávem.
 
 **Ne**
 
@@ -151,13 +151,13 @@ Doporučení odvozená z výše uvedeného `[I]`.
 
 Zod a Faora vytvořili syna geneticky, podle Wikipedie proto, že společné dítě mít nemohli. Přidali prý i materiál nejdivočejších kryptonských tvorů (wiki). Zárodek připoutali ke Kal-Elově lodi (S08E08). Při meteorickém roji v roce 1989 dopadne na pole útvar podobný vejci, vyteče z něj tekutina a z ní se složí chlapec (S08E18).
 
-Dítě z porostu pozoruje, jak si Kentovi odnášejí Clarka. Kentovi najdou jednoho, Lionelovi ozbrojenci druhého. Lionel hledá Travelera, mimozemské dítě, a netuší, že přiletěly dvě. V sídle chlapce zavřou a píchají mu jehly. Malý Lex ho objeví za zamčenými dveřmi. Sblíží je komiks Warrior Angel a hra, v níž je Lex svatý Jiří a bezejmenný chlapec drak, který chce zničit svět. Lex otevře krabičku s meteority, chlapec se svíjí bolestí a Lex ji zase zavře, aniž tuší příčinu (S08E18).
+Dítě z porostu pozoruje, jak si Kentovi odnášejí Clarka. Kentovi najdou jednoho, Lionelovi ozbrojenci druhého. Lionel hledá Poutníka, mimozemské dítě, a netuší, že přiletěly dvě. V sídle chlapce zavřou a píchají mu jehly. Malý Lex ho objeví za zamčenými dveřmi. Sblíží je komiks Warrior Angel a hra, v níž je Lex svatý Jiří a bezejmenný chlapec drak, který chce zničit svět. Lex otevře krabičku s meteority, chlapec se svíjí bolestí a Lex ji zase zavře, aniž tuší příčinu (S08E18).
 
-Testy neodpovídají tomu, co Lionel čekal. Po pěti dnech mu zavolá Martha kvůli adopci a Lionel dá nepotřebné dítě vyhodit na ulici. Chlapec v hněvu zabije muže, který ho odvezl (S08E18). Bestie poprvé zabíjí po odmítnutí a stejně sezóna skončí `[I]`.
+Testy neodpovídají tomu, co Lionel čekal. Po pěti dnech mu zavolá Martha kvůli adopci a Lionel dá nepotřebné dítě vyhodit na ulici. Chlapec v hněvu zabije muže, který ho odvezl (S08E18). Bestie poprvé zabíjí po odmítnutí a stejně sezona skončí `[I]`.
 
 Dál Davis střídá pěstounské rodiny (S08E02). Výpadky paměti má celý život (S08E06) a o prvních třech letech nenajde žádný záznam (S08E08).
 
-### 8. sezóna: dobrý člověk s prázdnými místy (S08E02 až S08E06)
+### 8. sezona: dobrý člověk s prázdnými místy (S08E02 až S08E06)
 
 Davis se objeví v dýmu po výbuchu autobusu a ošetří dívku, na kterou ho upozorní Chloe. Té pak vymění žárovku, dozví se o jejím zasnoubení, korektně ustoupí a povzbudí ji, aby lidem se schopnostmi pomáhala. Chloe díky němu znovu otevře Isis Foundation. Ve chvíli, kdy mu nechává děkovný vzkaz, leží nahý v uličce a s křikem procitá (S08E02).
 
@@ -165,7 +165,7 @@ Osvědčí se i u otráveného Olivera. Souhlasí, že ho bude hlídat mimo nemo
 
 Potom ho Clark najde zakrváceného ve zničeném klubu Ace of Clubs. Ve sprše Davis zjistí, že nemá jedinou ránu. Začne tajně sbírat vzorky proti sobě a přizná se Chloe. Ta za něj ručí, Clark má naopak důkaz, že pod nehty obětí byla Davisova kůže. Rozhodne náhoda: v uličce Davise napadne Randy Klein, který se po dopadení přizná ke všem vraždám. Davis dostane rozhřešení, které mu nepatří. Chloe si od něj kvůli rostoucí náklonnosti vezme odstup a na zrcátku jeho sanitky se houpe onyxový krucifix zavražděné jeptišky (S08E06).
 
-### 8. sezóna: původ a svatba (S08E08 až S08E11)
+### 8. sezona: původ a svatba (S08E08 až S08E11)
 
 Výpadky sílí, a tak Davis hledá rodiče. Místo nich ho najde Faora v těle Lois. Je zklamaná, že lidi zachraňuje, řekne mu, že se stane konečným ničitelem Země, a probodne ho tyčí z nemocničního lůžka: co ho zabije, to ho posílí. Uzdravený Davis se pokusí bodnout do hrudi a nůž se roztříští. Ví už tedy, že mluvila pravdu, i to, že si život nevezme (S08E08).
 
@@ -175,7 +175,7 @@ V den svatby Chloe jeho vzkazy maže. Davis přitom stírá krev ze sanitky a v 
 
 V Pevnosti se Davis probere s úlevou, že je Chloe u něj. Mluví s ním však Brainiac: Davis je jen maska a kukla má proměnu učinit trvalou, podle článku wiki o postavě za dvanáct dní. Clark v téže Pevnosti bojuje o Chloe a o Davisovi v ledu neví. Legie Brainiaca z Chloe vytáhne, jenže tvor kuklu rozbije (S08E11).
 
-### 8. sezóna: od léků k vraždě (S08E15 a S08E16)
+### 8. sezona: od léků k vraždě (S08E15 a S08E16)
 
 Davis krade antipsychotika. V časové linii, kterou Clark později zruší, zjistí z novin, že Clark je Kryptoňan, a spojí si to s Brainiacovou předpovědí. Léky přestanou účinkovat, Davis se Chloe přizná, prosí ji, ať Clarka varuje a uteče, promění se a vytrhne jí dveře auta. Clark vrátí čas, aniž zachytí Loisino varování (S08E15).
 
@@ -183,7 +183,7 @@ V nové linii ho Linda Lake z nemocničního lůžka vydírá: buď ji osvobodí
 
 Vraždu si vzápětí ospravedlní. Knězi vypráví, že loví zločince, aby démona udržel na uzdě, a zamlčí, že je zabíjí. Jimmy ho uvidí zavraždit opilého řidiče. Davis po šestihodinovém výslechu všechno svede na Jimmyho léky, a když Jimmy najde v sanitce tělo, píchne mu injekci vyvolávající halucinace. Jimmy ho přepadne a připoutá k plotu, aby se před Chloe přiznal. Davis se začne měnit, Chloe omráčí manžela taserem a její dotek proměnu zastaví. Davisovi zůstane její důvěra, jí se rozpadne manželství a on najde nový „lék“. Na konci stojí v dešti pod jejími okny (S08E16).
 
-### 8. sezóna: smrt, která nepomohla (S08E18 a S08E19)
+### 8. sezona: smrt, která nepomohla (S08E18 a S08E19)
 
 Davis uvaří Chloe večeři jako poděkování za zachráněná data z telefonu. Řízne se do prstu, ona mu setře krev a rána pod ní není. Sotva za ním zapadnou dveře, zkroutí ho bolest (S08E18).
 
@@ -193,7 +193,7 @@ V laboratoři stojí pod nádrží s tekutým kryptonitem. Clark mu nabízí dru
 
 Chloe ho skrývá a brzy se ukáže, že dohoda neplatí beze zbytku: když ji přepadne mafián A.J., Doomsday ho zabije a ona uklízí ostatky (S08E19).
 
-### 8. sezóna: majitel (S08E20 až S08E22)
+### 8. sezona: majitel (S08E20 až S08E22)
 
 Vražda A.J. přivede Clarka na myšlenku, že bestie žije, a Tess v Daily Planet označí Davise za sériového vraha. Davis zatím přestává sám sebe zvládat. Fotografie Chloe ani pramen jejích vlasů nepomáhají, a tak chce mít Chloe u sebe neustále. Ona navrhne útěk. V jejím bytě pak zaskočí Jimmyho a Olivera a sváže je ve sklepě. Řekne jim, že nepřijde-li Chloe včas, ovládne se, jen když jednoho z nich zabije. Jimmymu drtí lebku a přestane až po Oliverově výkřiku, že by mu to Chloe neodpustila. Začne tedy škrtit Olivera. Clark ho odnese do Pevnosti a otevře Phantom Zone. Davis bez Chloe odejít nechce a hodlá strhnout Clarka s sebou. Chloe bránu zavře a uteče s ním. Clarkovi do telefonu řekne, že to dělá kvůli němu, Davis jí mezitím přinese lízátko ve tvaru srdce (S08E20).
 
@@ -249,7 +249,7 @@ Tess ho potřebuje jako Jidáše, bez něhož nebude spasitel. Pokusí se ho zab
 - **Doomsday:** šedá kůže, kostěné trny, drápy, obří skoky; vycítí Kryptoňany (S08E22). Jeden trn najde Emil ve zdi v Granville (S08E21).
 - **Co proměnu brzdí:** krátce léky (S08E15), zabití (S08E15, S08E16) a Chloe (S08E16, S08E18). Všechno časem slábne. Spouštěčem jsou silné city, láska stejně jako nenávist (S08E20).
 - **Černý kryptonit:** jediný prostředek, který ho skutečně změní. Rozdělí ho na smrtelného člověka a samostatnou bestii (S08E22).
-- **Lidské dovednosti:** zdravotnický výcvik, přístup k lékům, sanitka a důvod být u mrtvých první; nejméně u pěti vražd jím byl (S08E06, S08E15, S08E16).
+- **Lidské dovednosti:** zdravotnický výcvik, přístup k lékům, sanitka a důvod být u mrtvých první; z nejméně pěti podobných vražd jím byl nejčastěji ze všech (S08E06, S08E15, S08E16).
 - **Krucifix:** trofej po jeptišce (S08E06), které se dotkne Jimmy v sanitce (S08E16) a kterou Davis u hrobů svých obětí líbá (S08E18).
 
 ## Tajemství
@@ -272,21 +272,21 @@ Doomsday mrtev není. Leží pod zavaleným tunelem a v seriálu se už neobjev�
 
 ## Rozpory a slabiny psaní
 
-- **`[R]` Zemřel v S08E08?** Wikipedie i článek wiki o postavě píšou, že ho Faora zabila, recap wiki mluví jen o těžkém, možná smrtelném zranění. Poznámky wiki k S08E18 i Faořina věta o posilování smrtí počítají s tím, že zemřel.
+- **`[R]` Zemřel v S08E08?** Wikipedie i článek wiki o postavě píšou, že ho Faora zabila, souhrn na wiki mluví jen o těžkém, možná smrtelném zranění. Poznámky wiki k S08E18 i Faořina věta o posilování smrtí počítají s tím, že zemřel.
 - **`[R]` Kdo útočil v klubu (S08E06).** Článek wiki o postavě připisuje masakr v Ace of Clubs Doomsdayovi, k vraždám se ale přizná Randy Klein a díl sám viníka výslovně neurčí.
-- **`[R]` Injekce pro Jimmyho.** Wikipedie a článek o postavě mluví o halucinogenu, recap S08E16 látku neurčí.
+- **`[R]` Injekce pro Jimmyho.** Wikipedie a článek o postavě mluví o halucinogenu, souhrn S08E16 látku neurčí.
 - **Kryptonit a adaptace.** V dětství mu ublížil, a přesto mu odolnost nezůstala. Wiki to vysvětluje tím, že se přizpůsobuje jen tomu, co ho opravdu zabije.
 - **Neplodní rodiče.** Klon Faory v S09E19 čeká se Zodovým klonem dítě, což zpochybňuje důvod, proč Davis vznikl.
-- **„Podoba s otcem“.** Faora Davise označí za Zodův obraz (wiki), v 9. sezóně však Zoda hraje Callum Blue. Podle wiki Witwer návrat v této roli odmítl.
+- **„Podoba s otcem“.** Faora Davise označí za Zodův obraz (wiki), v 9. sezoně však Zoda hraje Callum Blue. Podle wiki Witwer návrat v této roli odmítl.
 - **Věk a záznamy.** Na záběrech z roku 1989 působí starší než Clark, ačkoli podle pěstounských záznamů má být asi o pět měsíců mladší (wiki). Wiki navíc uvádí nástup k pěstounům jednou v srpnu, jednou v září 1990 a mezera po vyhození na ulici zůstává bez vysvětlení.
 - **`[I]` Chloe jako tlumič.** Pravidlo se láme hned v S08E19, a přesto na něm stojí celý útěk (S08E20).
 - **`[I]` Nedbalost hrdinů.** Kůži pod nehty obětí po Kleinově doznání nikdo neřeší (S08E06) a odděleného Davise nikdo nespoutá (S08E22).
-- **`[I]` Krátký souboj.** Předurčený střet, který sezóna chystá od S08E08, zabere jen část finále a trvalá hrozba pod Metropolis se už nikdy nevrátí.
+- **`[I]` Krátký souboj.** Předurčený střet, který sezona chystá od S08E08, zabere jen část finále a trvalá hrozba pod Metropolis se už nikdy nevrátí.
 
 **Poznámka ke komiksům (mimo seriál):** v komiksech je Doomsday výtvorem vědce Bertrona z pravěkého Kryptonu a tvorem, který zabil Supermana; Davis Bloome v nich není. Komiksové pokračování *Season Eleven* nechá Doomsdaye v 31. století vykopat a poslat proti Novému Kryptonu, Clark ho nakonec uvrhne do Slunce.
 
 ## Zdroje
 
-- České soubory epizod v `01_CHRONOLOGIE/SEZONA_08`: [S08E02](../01_CHRONOLOGIE/SEZONA_08/S08E02_Plastique.md), S08E03, [S08E06](../01_CHRONOLOGIE/SEZONA_08/S08E06_Prey.md), [S08E08](../01_CHRONOLOGIE/SEZONA_08/S08E08_Bloodline.md), S08E09, [S08E10](../01_CHRONOLOGIE/SEZONA_08/S08E10_Bride.md), S08E11, S08E12, [S08E15](../01_CHRONOLOGIE/SEZONA_08/S08E15_Infamous.md), [S08E16](../01_CHRONOLOGIE/SEZONA_08/S08E16_Turbulence.md), [S08E18](../01_CHRONOLOGIE/SEZONA_08/S08E18_Eternal.md), S08E19, [S08E20](../01_CHRONOLOGIE/SEZONA_08/S08E20_Beast.md), S08E21, [S08E22](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md) a [přehled 8. sezóny](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md); dále S09E01, S09E03, S09E07, S09E19, S10E06, S10E12.
+- České soubory epizod v `01_CHRONOLOGIE/SEZONA_08`: [S08E02](../01_CHRONOLOGIE/SEZONA_08/S08E02_Plastique.md), S08E03, [S08E06](../01_CHRONOLOGIE/SEZONA_08/S08E06_Prey.md), [S08E08](../01_CHRONOLOGIE/SEZONA_08/S08E08_Bloodline.md), S08E09, [S08E10](../01_CHRONOLOGIE/SEZONA_08/S08E10_Bride.md), S08E11, S08E12, [S08E15](../01_CHRONOLOGIE/SEZONA_08/S08E15_Infamous.md), [S08E16](../01_CHRONOLOGIE/SEZONA_08/S08E16_Turbulence.md), [S08E18](../01_CHRONOLOGIE/SEZONA_08/S08E18_Eternal.md), S08E19, [S08E20](../01_CHRONOLOGIE/SEZONA_08/S08E20_Beast.md), S08E21, [S08E22](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md) a [přehled 8. sezony](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md); dále S09E01, S09E03, S09E07, S09E19, S10E06, S10E12.
 - Fanouškovská wiki: články Davis Bloome, Doomsday, Faora, Linda Lake, Miller's Field, Metropolis General Hospital a Timeline; články epizod S08E02 až S08E22 s jeho účastí včetně oddílů Quotes; článek Isis Foundation.
-- Wikipedie: stránka 8. sezóny.
+- Wikipedie: stránka 8. sezony.

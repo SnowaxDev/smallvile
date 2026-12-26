@@ -9,7 +9,7 @@ rezie: "Michael Rohl"
 postavy: [Clark Kent, Lois Lane, Chloe Sullivan, Tess Mercer, Zod, John Corben / Metallo]
 lokace: [Tessina podzemní laboratoř, Talon, Watchtower, Space Needle v Seattlu, Fortress of Solitude, ulice Metropolis]
 temata: [potřeba sounáležitosti, ztráta zábran, ovládání cizí vůle, druhá šance]
-linie: [Zod jako falešný Blur, Chloin arzenál, červený kryptonit, Zodova armáda, Kniha Rao]
+linie: [Zod jako falešný Blur, Chloein arzenál, červený kryptonit, Zodova armáda, Book of Rao]
 protivnik: "Clark pod vlivem červeného kryptonitu (Kal) a Zod"
 dulezitost: 5
 ---
@@ -29,7 +29,7 @@ Zod volá Lois jako falešný Blur a žádá od ní informace o Tess (S09E15). C
 
 ### Kal
 4. Chloe najde Clarka ve Watchtower u mapy kryptonitových skladů po celé Severní Americe. Je přesvědčen, že patří Tess. Chloe se přizná, že jsou její, pro případ napadení. Clark ji srazí k zemi, na stěnu vypálí obří znak rodu El a odejde.
-5. Corben si v jednom z Chloiných skladů doplní tekutý kryptonit. Vzápětí dorazí Clark, kterého Corbenovo srdce oslabí. Zod nečekaně přiletí, nechá návěs vybuchnout, kývne na Clarka a zmizí. Lois přijde později a nevěří, že by Blur Corbena napadl schválně.
+5. Corben si v jednom z Chloeiných skladů doplní tekutý kryptonit. Vzápětí dorazí Clark, kterého Corbenovo srdce oslabí. Zod nečekaně přiletí, nechá návěs vybuchnout, kývne na Clarka a zmizí. Lois přijde později a nevěří, že by Blur Corbena napadl schválně.
 6. Chloe najde v laboratoři Tess. Ta odhadne, že se Clark kvůli arzenálu obrátil proti Chloe. Podle stop v troskách Chloe pozná červený kryptonit. Tess přizná, že zelený i červený používala k vylepšení svého osobního strážce, tedy Corbena. Chloe ji varuje: vyzradí-li Clark existenci Kandořanů, padnou i její plány.
 7. Zod ve skladišti zkouší dýku v olověném pouzdře a poznává, že mu působí bolest. Přijde Clark a zeptá se na schopnosti. Zod řekne, že je má z jeho krve. Mluví o osamění mezi lidmi, kteří ho nikdy nepochopí, a nabídne mu, aby byli bratři. Clark přijme kryptonským stiskem ruky.
 
@@ -37,7 +37,7 @@ Zod volá Lois jako falešný Blur a žádá od ní informace o Tess (S09E15). C
 8. Lois veze Corbena autobusem na základnu v Jižní Dakotě, kde má její otec připraveného doktora Valea. Tessina agentka mu na krk přiloží zelený disk a Corben poslušně vystoupí. Lois dostane injekci a zůstane v autobuse v bezvědomí.
 9. Clark se Zodem zapálí sklad zeleného kryptonitu. Zod vypráví, jak si vážil Jor-Ela, i když se hádali. Vylezou na Space Needle v Seattlu, kde Clark ledovým dechem vyvolá vánici, jen aby se pobavil. Pak nabídne, že Zoda vezme do Fortress of Solitude.
 10. Chloe vyhledá bouři na satelitních snímcích a z Tessiny reakce pozná, že o Zodových schopnostech věděla. Tess mlčí. Zmatená je jen z toho, že jsou ti dva spolu. Dorazí Corben, teď bez vlastní vůle.
-11. Ve Fortress vysvětluje Clark, že zde působí umělá inteligence Jor-Ela. Krystalový panel nereaguje kvůli Zodově přítomnosti. Clark se rozzuří a hrozí, že pevnost zničí. Zod ho uklidní: s Knihou Rao a zdejší technologií by neměli mezí. Clark souhlasí.
+11. Ve Fortress vysvětluje Clark, že zde působí umělá inteligence Jor-Ela. Krystalový panel nereaguje kvůli Zodově přítomnosti. Clark se rozzuří a hrozí, že Pevnost zničí. Zod ho uklidní: s Book of Rao a zdejší technologií by neměli mezí. Clark souhlasí.
 12. Chloe pošle Corbena do Fortress a před Tess zamlčí, kam jde. Lois vtrhne do laboratoře obvinit Tess ze zacházení s Corbenem. Chloe ji zezadu uspí chloroformem. Domluví se s Tess, že odvede sestřenici a ona zahladí stopy, aby Loisinu příběhu nikdo nevěřil.
 13. Corben projde portálem v jeskyni Kawatche a Clarka se Zodem napadne (viz Vyvrcholení).
 
@@ -55,7 +55,7 @@ Corbenovo srdce Clarka i Zoda oslabuje. Clark na něj tepelným zrakem shodí st
 - **Tess a Chloe:** Neochotné spojenectví proti společnému riziku.
 
 ## Vývoj postav a vztahů
-- **Clark** poprvé pochopí, jak lákavá je pro něj představa bratra. Vina ho nutí přehodnotit Chloinu nedůvěru.
+- **Clark** poprvé pochopí, jak lákavá je pro něj představa bratra. Vina ho nutí přehodnotit Chloeinu nedůvěru.
 - **Chloe** kvůli Clarkovi uspí vlastní sestřenici a zatají Tess, kam Corbena poslala.
 - **Zod** čerpá z upřímné náklonnosti k Jor-Elovi i z vypočítavosti, takže není jasné, kde jedna končí [I].
 
@@ -71,16 +71,16 @@ Ponuré podzemní laboratoře, zasněžený Seattle a krystalová Fortress ukazu
 ## Důsledky a návaznosti
 - S09E18: Clark zjistí, že Lois volá falešný Blur, a Chloe hlídá Fortress kvůli Zodovi.
 - S09E19: Clark o Zodových schopnostech řekne Faoře a armáda se postaví za Zoda.
-- S09E20 a S09E21: Kniha Rao rozhodne střet s vojáky, kteří zde získali moc.
+- S09E20 a S09E21: Book of Rao rozhodne střet s vojáky, kteří zde získali moc.
 - S10E20: Corben se objeví znovu, tentokrát se zeleným srdcem.
 
 ## Problémy a nelogičnosti
-- [R] Podle wiki Lois při výbuchu ztratí vědomí a zachrání ji Corben, podle Wikipedie ji výbuch srazí do výtahové šachty. Lze to spojit, recap ale šachtu neuvádí.
+- [R] Podle wiki Lois při výbuchu ztratí vědomí a zachrání ji Corben, podle Wikipedie ji výbuch srazí do výtahové šachty. Lze to spojit, souhrn ale šachtu neuvádí.
 - [R] Podle Wikipedie arzenál tvoří Chloe i Oliver. Wiki v této epizodě mluví jen o Chloe, Oliver ani nevystupuje.
-- [I] Krev tu dostanou jen věrní vojáci. V S09E19 odletí ze Fortress i Vala a ostatní z Faořiny skupiny, aniž recap řekne, kdy schopnosti získali.
+- [I] Krev tu dostanou jen věrní vojáci. V S09E19 odletí ze Fortress i Vala a ostatní z Faořiny skupiny, aniž souhrn řekne, kdy schopnosti získali.
 - Podle poznámek na wiki se natočil i jiný konec: Corben po Loisině odmítnutí sám znovu zapne čip a zbaví se citů. Do epizody se nedostal.
 - [I] Clark se po vystřízlivění zřejmě nesnaží Zoda hned zastavit, přestože nyní zná jeho schopnosti.
-- [I] Lois během jediné epizody třikrát ztratí vědomí cizím zásahem nebo výbuchem. Jak si po uspání vyloží události v laboratoři, recap neuvádí.
+- [I] Lois během jediné epizody třikrát ztratí vědomí cizím zásahem nebo výbuchem. Jak si po uspání vyloží události v laboratoři, souhrn neuvádí.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Upgrade

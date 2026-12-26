@@ -1,6 +1,6 @@
 # Metropolis: menší místa
 
-Metropolis se v seriálu neskládá z mapy, ale z adres. Každá odpovídá na jinou otázku: kam se jde bavit (Ace of Clubs), kde se studuje a krvácí (univerzita, nemocnice), kam se utíká (penthouse, Suicide Slums), kde se čeká na druhého (kavárna, telefonní budka) a kde se nakonec bydlí (byt č. 207). Tento soubor popisuje místa, která nemají vlastní dokument. Celkový obraz města je v souboru [Metropolis a svět za ní](../02_Metropolis_a_svet.md), redakce v souboru [Daily Planet](07_Daily_Planet.md).
+Metropolis se v seriálu neskládá z mapy, ale z adres. Každá odpovídá na jinou otázku: kam se jde bavit (Ace of Clubs), kde se studuje a krvácí (univerzita, nemocnice), kam se utíká (penthouse, Suicide Slums), kde se čeká na druhého (kavárna, telefonní budka) a kde se nakonec bydlí (byt č. 207). Tato kapitola popisuje místa, která nemají vlastní dokument. Celkový obraz města je v kapitole [Metropolis a svět za ní](../02_Metropolis_a_svet.md), redakce v kapitole [Daily Planet](07_Daily_Planet.md).
 
 Zdroje popisují vzhled nerovnoměrně. O klubu Ace of Clubs prozrazují hodně, o vězení Stryker's Island skoro nic. Kde popis chybí, je to řečeno a nic není domyšleno.
 
@@ -119,7 +119,7 @@ Zdroje popisují vzhled nerovnoměrně. O klubu Ace of Clubs prozrazují hodně,
 | S08E02 | Chloe a Davis se starají o Bette po výbuchu autobusu. | Chloe ji vezme domů. |
 | S08E03 | Oliverova společnice Adrianna dostane adrenalin, na chvíli se zlepší a pak zkolabuje. | Clark a Davis pochopí, proč se Oliver nemocnici bránil. |
 | S08E06 | Davis tu ze sebe smyje krev a zjistí, že sám zraněný není. V suterénu přizná Chloe, že za vraha pokládá sebe. | Chloe trvá na jeho nevině. |
-| S08E07 | Chloe zahltí mozek Sebastiana Kanea daty Brainiaca. | Clarkovo tajemství je v bezpečí. **[R]** Wikipedia mluví o katatonii, v S08E14 Oliver připomíná Sebastianovu smrt. |
+| S08E07 | Chloe zahltí mozek Sebastiana Kanea daty Brainiaca. | Clarkovo tajemství je v bezpečí. **[R]** Wikipedie mluví o katatonii, v S08E14 Oliver připomíná Sebastianovu smrt. |
 | S08E08 | Faora řekne Davisovi, že je jeho matka, a probodne ho kovovou tyčí z lůžka. Pak bojuje s Clarkem. | Čepel nože se o Davisovu hruď roztříští. |
 | S08E09 | Chloe přichází o paměť. Magnetická rezonance selže a Chloe uteče k sanitkám za Davisem. | Pamatuje si jen své a jeho jméno. |
 | S08E10 | Sem míří ranění ze svatby. | Jimmy je převezen do Star City. |
@@ -212,7 +212,7 @@ Zdroje popisují vzhled nerovnoměrně. O klubu Ace of Clubs prozrazují hodně,
 
 **Význam.** `[I]` Dalekohled je klíč k místu. Kluk z podkroví jím pozoroval cizí život, teď míří do města, kam sám patří. Dvojník prozradí svou povahu tím, že mu na něm nezáleží.
 
-> **Poznámka (Season 11, mimo seriál):** komiksy byt dál používají a ukazují ložnici, sprchu a okno, kterým Clark vylétá.
+> **Poznámka (Season Eleven, mimo seriál):** komiksy byt dál používají a ukazují ložnici, sprchu a okno, kterým Clark vylétá.
 
 ## Kalův penthouse (Clarkův letní byt)
 
@@ -263,6 +263,8 @@ Bývalý ředitel Terrence Reynolds později vede Smallville High a Lexem pohrd�
 | Vraní hnízdo | střecha nad městem, jméno mu dá Tess (S09E21); Clarkova strážnice (S09E01), Oliver se tu ke Clarkovi vrátí jako Green Arrow (S09E05), Clark tu varuje Zoda, ať se drží dál od Lois (S09E10), a chytí Chloe v pádu (S09E12, místo jen wiki); odtud Clark zničí věž RAO (S09E13) a po souboji se Zodem padá s modrou dýkou v těle (S09E21) |
 | JSA Brownstone | dům hrdinů se společným portrétem a relikviemi (S09E11), interiér je přestavěná dekorace Luthor Mansion; umístění seriál neurčuje (wiki) |
 | 200 North Hamilton Drive | Jimmyho byt, kam Lois vezme Clarka v alternativním světě (S07E18); natáčelo se v upravené kanceláři Isis Foundation (wiki) |
+| Oliverův tryskáč | soukromé letadlo Queen Industries a pojízdná kancelář: Chloe tu Olivera žádá o generátor (S08E08), pilot tajně stáhne data z routeru, který Clark nechce vydat (S08E10), Chloe tu pátrá po Schottovi (S08E14), Tess na palubě zinscenuje výbuch, aby Clarka donutila odhalit se (S08E16) |
+| Věž RAO | solární věž LuthorCorpu, dvě budovy s paprskem mezi nimi (wiki); v budoucnosti zbarví slunce do ruda (S09E09), rozestavěnou ji Clark zničí tepelným zrakem (S09E13), její krystaly Tess přenese do vraního hnízda (S09E21) |
 | Fortune Casino | herna s jevištěm, kde zpívají Emil a Tess a kde Lois hledá ztracený prsten (S10E15) |
 
 ## Jaké scény se tu odehrávají
@@ -273,7 +275,7 @@ Bývalý ředitel Terrence Reynolds později vede Smallville High a Lexem pohrd�
 4. **Někdo se vydává za někoho jiného:** hosté Jonesovi, Clark Luthor, koroner Desaad (S10E14, S10E17).
 5. **Loupež nebo vloupání pod nátlakem** (S01E09, S07E17).
 
-## Proměny po sezónách
+## Proměny po sezonách
 
 - **S01–S03:** jednorázové výlety. Muzeum, Club Zero, penthouse. `[I]` Město je spojené s penězi a pokušením.
 - **S04–S05:** univerzita dá městu všední život.

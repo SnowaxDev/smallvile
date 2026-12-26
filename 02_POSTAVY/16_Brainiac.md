@@ -123,16 +123,16 @@ Vlastní byt ani soukromí mu použité zdroje nepřipisují.
 
 ## Kdo to je a co chce
 
-- **Vnější cíl** má tři podoby. V 5. sezóně chce osvobodit Zoda a obnovit na Zemi Krypton (S05E08, S05E22). V 7. sezóně chce přežít, a proto Clarka zabít nebo ovládnout (S07E17, S07E20). V 8. sezóně chce shromáždit veškeré vědění a zbytek nechat zničit (S08E11).
+- **Vnější cíl** má tři podoby. V 5. sezoně chce osvobodit Zoda a obnovit na Zemi Krypton (S05E08, S05E22). V 7. sezoně chce přežít, a proto Clarka zabít nebo ovládnout (S07E17, S07E20). V 8. sezoně chce shromáždit veškeré vědění a zbytek nechat zničit (S08E11).
 - **Slabina:** počítá s lidskými city jako s pákou, ale neumí odhadnout, kdy se obrátí proti němu. Přepočítá se u Chloe (S05E08, S07E20) i u Clarka (S07E20, S08E11). Fyzicky ho omezuje spotřeba energie.
 - **Proč to chce:** viz [Psychologie](#psychologie).
 
-## Příběh po sezónách
+## Příběh po sezonách
 
 ### Před příchodem: Krypton
 Dax-Ur ho podle vlastních slov sestrojil s vědomím, že z něj může být ničitel světů. Vinu si odpykával životem mezi lidmi (S07E10). Brainiac 5 později řekne, že jeho i Clarka „tak či onak“ stvořil Jor-El a oba měli zachraňovat civilizace (S10E04). Wiki doplňuje, že si ho u Jor-Ela vyžádala rada do války proti Zodovi. Ten ho však zkazil a konstrukt pak Zor-Elovi pomohl zažehnout jádro planety.
 
-### Sezóna 4 a 5: učitel s hotovým plánem
+### Sezona 4 a 5: učitel s hotovým plánem
 S druhým meteorickým rojem dopadne do Smallville černá loď (S04E22). Lex ji ukryje do skladu a z trupu vyteče tekutina, která se zformuje v muže (S05E01).
 
 Milton Fine začne učit a na první přednášce srovná Lexe s diktátory. Clark se Lexe zastane a nabídku asistentského místa odmítne. Jakmile sám zjistí, že Lex vyrábí zbraň, vrátí se a přijme ji (S05E04). Fine tedy nemusí lhát, stačí mu ukázat na skutečnou Lexovu vinu `[I]`. Lexovi mezitím dobrovolně předloží vlastní spis, ve Warehouse 15 zabije strážného kovovým bodcem a Clarka navede na Project 1138. Rada pomůže zachránit nakaženou Chloe i Lanu, takže jeho důvěryhodnost roste (S05E05).
@@ -147,10 +147,10 @@ V [S05E21](../01_CHRONOLOGIE/SEZONA_05/S05E21_Oracle.md) se Fine vydává za mrt
 
 Tak vznikne náhradní schránka. Černá loď Lexe odnese k další přípravě a v poli po ní zůstane vypálený Zodův znak. Clark měl být původně nádobou sám, ale nosí v sobě příliš mnoho z Jor-Ela. Když odmítne poslední nabídku, Fine pustí do sítí počítačový virus a jeho kopie odveze Marthu s Lois v letadle bez kyslíku. Clark dostal od Jor-Ela dýku a příkaz nádobu zabít. Lexe zabít nedokáže a dýku vrhne po Fineovi. Právě tím otevře portál: energie projde Finem do Lexe a promluví Zod ([S05E22](../01_CHRONOLOGIE/SEZONA_05/S05E22_Vessel.md)). Sluha splnil úkol a zmizel při tom.
 
-### Sezóna 6: zbytek v krabici
+### Sezona 6: zbytek v krabici
 Po Zodově porážce (S06E01) zůstane jen poškozená černá skříňka, datové jádro lodi. Lex ji nechává zkoumat. Lana výzkum zprvu podporuje (S06E04), pak ji označí za příliš nebezpečnou a chce, aby si Lex vybral mezi ní a skříňkou. Raya v nákresu pozná plán konstruktu. Uprchlý vězeň Baern skříňku vysaje a promění v prach (S06E06). V Clarkově halucinaci z ústavu je „Dr. Milton Fine“ jen jméno z rozhlasu (S06E12), nikoli Brainiac.
 
-### Sezóna 7: konec služby
+### Sezona 7: konec služby
 Lex prach uchová. V Projectu Scion se z něj stane živá, vědomá tekutina, kterou drží v klidu kryptonit. Když se Clark utká s Lanou, která na čas získala jeho schopnosti, nádobu rozbije a tekutina najde hostitelku v laborantce Casey Brock (S07E07). Opustí ji otrávenou kovy a v jejím kryptonském blábolení zůstane chybové hlášení systému, který se učí znovu spustit (S07E09).
 
 V [S07E10](../01_CHRONOLOGIE/SEZONA_07/S07E10_Persona.md) už má Fineovu podobu, ale je slabý. Sedmi bezdomovcům vysál z těla kovy. Bizarro ho najde a chce lék na své potíže se sluncem. Brainiac ho pošle za Dax-Urovým majákem, protože tvůrce potřebuje sám. Pak v Lionelově podobě prozradí Clarkovi, jak Bizarra zničit modrým kryptonitem, který má právě Dax-Ur. Clark maják aktivuje, Brainiac signál zachytí a tvůrci vysaje z mysli, co potřebuje k opravě. Jedním tahem se zbaví spojence a obnoví síly.
@@ -159,18 +159,18 @@ V [S07E15](../01_CHRONOLOGIE/SEZONA_07/S07E15_Veritas.md) umí létat. Potřebuj
 
 Míří na Krypton těsně před zánikem, aby Kal-Ela zabil jako nemluvně (S07E17). Jor-El mezitím Clarkovi předvede svět bez něj, v němž Fine pomáhá prezidentu Lexovi rozpoutat jadernou zkázu a připravuje ho pro Zoda. Na Kryptonu pak Kara Brainiaca probodne krystalem a Clark své dětské já pošle na cestu ([S07E18](../01_CHRONOLOGIE/SEZONA_07/S07E18_Apocalypse.md)).
 
-Domů se však nevrátila Kara. V [S07E20](../01_CHRONOLOGIE/SEZONA_07/S07E20_Arctic.md) Brainiac v její podobě shodí letadlo s Edwardem Teaguem a hledá kouli, jíž lze Poutníka ovládnout. Použít ji smí jen člověk, proto přesvědčí Lexe, že je jeho osudem Poutníka porazit. Chloe na něj nastraží zelený kryptonit, který nezabere. Pokusí se jí vniknout do mozku, její schopnost ho odrazí a oslabí. Clark ho najde u vedení vysokého napětí. Brainiac se posmívá, že ho Clark nezabije, protože to nemá v povaze. Clark odpoví, že před ním stojí stroj, a proudem ho zničí. Lana procitne, pravá Kara ale zůstává v Phantom Zone.
+Domů se však nevrátila Kara. V [S07E20](../01_CHRONOLOGIE/SEZONA_07/S07E20_Arctic.md) Brainiac v její podobě shodí letadlo s Edwardem Teaguem a hledá kouli, jíž lze Poutníka ovládnout. Použít ji smí jen člověk, proto přesvědčí Lexe, že je jeho osudem Poutníka porazit. Chloe na něj nastraží zelený kryptonit, který nezabere. Pokusí se jí vniknout do mozku, její schopnost ho odrazí a oslabí. Clark ho najde u vedení vysokého napětí. Brainiac se posmívá, že ho Clark nezabije, protože to nemá v povaze. Clark odpoví, že před ním stojí stroj, a proudem ho zničí. Lana procitne, pravá Kara ale zůstává ve Phantom Zone.
 
-### Sezóna 8: hostitelka Chloe
+### Sezona 8: hostitelka Chloe
 Část Brainiaca přežije v Chloe. Její léčivá schopnost při tom podle wiki možná zmizela. Zprvu vypadá jako dar: nadlidská inteligence (S08E01, S08E03) a moc nad počítači. V S08E07 jí Chloe zabije Sebastiana Kanea, aby uchránila Clarkovo tajemství, v S08E08 z ní krystal při pokusu vrátit Clarka a Lois z Phantom Zone vytáhne takovou sílu, že jednou rukou odhodí Olivera. Ironií je, že díky Brainiacově dědictví přitom osvobodí i Karu, kterou tam uvěznil on `[I]`.
 
 V [S08E09](../01_CHRONOLOGIE/SEZONA_08/S08E09_Abyss.md) jí vzpomínku za vzpomínkou přepisuje kryptonským kódem, až zná jen Davise Bloomea. Clark kvůli léčbě obnoví Pevnost. Jor-El Brainiaca z Chloe vypudí, ten se ale vsákne do krystalů, ovládne stavbu a ohlásí Doomsdaye. Clarkova snaha o záchranu mu tak předá otcovo sídlo.
 
 Doomsday Chloe unese ze svatby do nakažené Pevnosti a Brainiac se do ní vrátí (S08E10). Že má přežít, zařizuje i někdo z budoucnosti: Persuader v [S08E11](../01_CHRONOLOGIE/SEZONA_08/S08E11_Legion.md) rozbije marťanský krystal, do něhož ho Legie chtěla uvěznit. Brainiac oznámí Davisovi, že je jen lidská maska Ničitele, a uzavře ho do kukly. Clarkovi řekne, že si Chloe vybral, protože jí Clark neublíží. V Daily Planet hypnotizuje lidi znakem na obrazovkách a odebírá jim znalosti. Legie z budoucnosti chce Chloe obětovat, Clark ale prosadí jiné řešení. Garth Brainiaca oslabuje elektřinou, Rokk magnetismem vytáhne kov a Imra s Clarkem drží Chloe a mluví k její mysli. Zbude černá koule, kterou Legie odnese k přeprogramování.
 
-Následky zůstávají i po jeho odchodu. Davis si vybaví, že je podle Brainiaca předurčen zničit Clarka (S08E15). Vysátá Pevnost je dál poškozená a černý krystal z S05E08 použije sám Clark, když chce Davise uvěznit v Phantom Zone (S08E20). Rokk nakonec přizná, že záchranou Chloe zachovali i její pouto k Doomsdayovi, a tím ohrozili budoucnost (S08E22).
+Následky zůstávají i po jeho odchodu. Davis si vybaví, že je podle Brainiaca předurčen zničit Clarka (S08E15). Vysátá Pevnost je dál poškozená a černý krystal z S05E08 použije sám Clark, když chce Davise uvěznit ve Phantom Zone (S08E20). Rokk nakonec přizná, že záchranou Chloe zachovali i její pouto k Doomsdayovi, a tím ohrozili budoucnost (S08E22).
 
-### Sezóna 10: Brainiac 5
+### Sezona 10: Brainiac 5
 Den před školním srazem zastaví čas a úpravou vzpomínek zneškodní výchovnou poradkyni, která Clarka nenávidí. Na srazu čas zmrazí znovu a vezme Clarka na cestu ([S10E04](../01_CHRONOLOGIE/SEZONA_10/S10E04_Homecoming.md)). Clark čeká útok. Brainiac 5 vysvětlí, že ho Legie nezničila, ale vyléčila, a že totéž přišel udělat pro něj. Začne u Jonathanova pohřbu, kde se podle něj Clark nechal zkazit vinou, a pak mu ukáže samotnou osudnou noc: Jonathan se na Lionela vrhl z vlastního rozhodnutí. V přítomnosti mu předvede osamělého Olivera a Lois. Budoucnost roku 2017, kam Clark omylem odletí s jeho prstenem, mu prý chtěl ukázat tak jako tak. Rozloučí se s tím, že hrdina vzniká v přítomném okamžiku.
 
 ## Klíčové zlomy
@@ -196,7 +196,7 @@ Den před školním srazem zastaví čas a úpravou vzpomínek zneškodní vých
 - **Clark Kent.** Od svůdného učitele (S05E04–S05E07) přes zrádce (S05E08) k lovci (S07E17). Zná ho lépe než většina přátel a útočí přes jeho nejlepší vlastnosti: lásku k matce, lítost, odpor k zabíjení. Dvakrát proto zvítězí jen tím, že Clark jedná čestně (S05E22, S08E09) `[I]`. V S10E04 se vztah obrátí, Clark mu nakonec poděkuje. Víc v profilu [Clark Kent](01_Clark_Kent.md).
 - **Lex Luthor.** Fine ho veřejně pranýřuje (S05E04), pak ho získá strachem z invaze (S05E16) a použije jako obal pro Zoda (S05E22). V S07E20 ho v Kařině podobě pošle do Arktidy. Lexova potřeba být obráncem lidstva je pokaždé návnadou `[I]`. Viz [Lex Luthor](02_Lex_Luthor.md).
 - **Zod.** Pán, kvůli němuž existuje (S05E08). Od S07E10 už o něm v hlavní realitě nejde, jen ve světě bez Clarka plán pokračuje (S07E18).
-- **Chloe Sullivan.** Dvakrát mu překazí plány (S05E08, S07E20) a on jí první zásah připomene. V 8. sezóně se z odpůrkyně stane tělo, v němž přežívá. Viz [Chloe Sullivan](04_Chloe_Sullivan.md).
+- **Chloe Sullivan.** Dvakrát mu překazí plány (S05E08, S07E20) a on jí první zásah připomene. V 8. sezoně se z odpůrkyně stane tělo, v němž přežívá. Viz [Chloe Sullivan](04_Chloe_Sullivan.md).
 - **Martha a Jonathan Kentovi.** Marthu málem zabije nemocí (S05E08), navštíví ji v podobě mrtvého manžela (S05E21) a jeho kopie ji s Lois odveze v letadle bez kyslíku (S05E22). Jonathan ho podezíral jako první z rodiny (S05E08). Právě jeho tvář si později vypůjčí.
 - **Lana Lang.** Oběť určená k vydírání Clarka: v S05E07 nástrahou, v S07E15 mučením.
 - **Kara.** Láká ji domů, unese ji a ukradne její tvář (S07E15–S07E20).
@@ -245,6 +245,6 @@ Zlý Brainiac končí v S08E11 jako černá koule. Rokk ho chce předělat v ně
 
 ## Zdroje
 
-- Soubory epizod v `01_CHRONOLOGIE`: S04E22, S05E01, S05E04, S05E05, S05E07, S05E08, S05E16 až S05E18, S05E20 až S05E22, S06E01, S06E04, S06E06, S06E12, S07E07, S07E09, S07E10, S07E15, S07E17, S07E18, S07E20, S08E01, S08E03, S08E07 až S08E11, S08E15, S08E20, S08E22, S10E03, S10E04; přehled [8. sezóny](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md).
+- Soubory epizod v `01_CHRONOLOGIE`: S04E22, S05E01, S05E04, S05E05, S05E07, S05E08, S05E16 až S05E18, S05E20 až S05E22, S06E01, S06E04, S06E06, S06E12, S07E07, S07E09, S07E10, S07E15, S07E17, S07E18, S07E20, S08E01, S08E03, S08E07 až S08E11, S08E15, S08E20, S08E22, S10E03, S10E04; přehled [8. sezony](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md).
 - Smallville Wiki (Fandom): heslo *Brainiac* (https://smallville.fandom.com/wiki/Brainiac), dále *Dax-Ur* a *Krypton*; vyjádření Jamese Marsterse z podcastu Talk Ville podle článku *Solitude*; články k epizodám, zejména *Solitude*, *Vessel*, *Persona*, *Veritas*, *Apocalypse*, *Arctic*, *Legion*, *Homecoming* a *Finale, Part 2*.
-- Wikipedie: přehledy 5., 7., 8. a 10. sezóny.
+- Wikipedie: přehledy 5., 7., 8. a 10. sezony.

@@ -1,4 +1,4 @@
-# Sezóna 10 – přehled
+# Sezona 10 – přehled
 
 **Jednou větou:** Clark vstane z mrtvých s obavou, že se stane zbraní temnoty, a musí postupně přestat lhát Lois, litovat minulosti i odmítat své otce, aby na konci dokázal vzlétnout, porazit Darkseida a stát se Supermanem.
 
@@ -9,7 +9,7 @@
 | Počet epizod | 22 (S10E01–S10E22) |
 | Vysílání v USA | 24. září 2010 – 13. května 2011, stanice The CW, pátek 20:00; oba finálové díly v jeden večer |
 | Tvůrci seriálu | Alfred Gough a Miles Millar |
-| Vedení sezóny | Kelly Souders a Brian Peterson; Tom Welling se stal plnohodnotným výkonným producentem |
+| Vedení sezony | Kelly Souders a Brian Peterson; Tom Welling se stal plnohodnotným výkonným producentem |
 | Hlavní obsazení (počet epizod) | Tom Welling – Clark Kent (22), Erica Durance – Lois Lane (22), Cassidy Freeman – Tess Mercer (17), Justin Hartley – Oliver Queen (17), Allison Mack – Chloe Sullivan (7) |
 | Návraty bývalých hlavních postav | John Schneider – Jonathan Kent, Annette O'Toole – Martha Kent, John Glover – Lionel Luthor z Earth-2, Laura Vandervoort – Kara Kent, Callum Blue – Zod, Michael Rosenbaum – Lex Luthor, Aaron Ashmore – mladší bratr Jimmyho Olsena |
 | Další významné role | Terence Stamp – hlas Jor-Ela, Lucas Grabeel a další – Alexander / Conner Kent, Michael Hogan – Slade Wilson, Ted Whittall – Rick Flag, Keri Lynn Pratt – Cat Grant, Christine Willes – Granny Goodness, Steve Byers – Desaad, Michael Daingerfield – Gordon Godfrey, Alessandro Juliani – Emil Hamilton, Michael Shanks – Carter Hall |
@@ -17,11 +17,11 @@
 | Sledovanost v USA | nejvíc 3,19 mil. (S10E04), nejméně 1,99 mil. (S10E19), premiéra 2,98 mil., finále 3,02 mil. |
 | Milníky | dvoustá epizoda (S10E04); podle Wikipedie se seriál stal nejdéle běžícím sci-fi seriálem v USA a překonal rekord Stargate SG-1 |
 
-## O čem sezóna je
+## O čem sezona je
 
 **Dramatická otázka:** Dokáže se Clark zbavit pochybností dřív, než je proti němu a celé Zemi použije Darkseid?
 
-Tvůrci téma popsali jako setkání s duchy minulosti, které člověku pomůže jít dál. Sezóna je proto stavěná jako řada návratů: strašák v poli (S10E01), školní sraz (S10E04), zánik starých míst (S10E07, S10E13) a Jonathan ve třech podobách, jako zjevení (S10E01), jako cizí muž z jiného světa (S10E17) a jako otec, který syna pouští dál (S10E21).
+Tvůrci téma popsali jako setkání s duchy minulosti, které člověku pomůže jít dál. Sezona je proto stavěná jako řada návratů: strašák v poli (S10E01), školní sraz (S10E04), zánik starých míst (S10E07, S10E13) a Jonathan ve třech podobách, jako zjevení (S10E01), jako cizí muž z jiného světa (S10E17) a jako otec, který syna pouští dál (S10E21).
 
 Darkseid není protivník, kterého by šlo přeprat. Vstupuje do lidí skrz pochybnost, pýchu a hněv (S10E03, S10E09, S10E14). Každá Clarkova osobní slabina je tím zároveň hrozbou pro svět. Vedle hlavní otázky běží tři další:
 
@@ -39,7 +39,7 @@ Darkseid není protivník, kterého by šlo přeprat. Vstupuje do lidí skrz poc
 - **Lex Luthor:** úředně mrtvý od výbuchu v S08E14. Zůstaly po něm klony v Cadmus Labs (S10E01).
 - **Jor-El:** pokládá Clarkovo sebeobětování za chybu a čeká příchod velkého zla (S10E01).
 
-## Příběh sezóny po fázích
+## Příběh sezony po fázích
 
 ### 1. Návrat z mrtvých a zavržení (S10E01–S10E04)
 
@@ -211,21 +211,21 @@ Osobní vítězství předchází kosmickému. Oliverovo osvobození je důkazem
 
 Klasický cliffhanger chybí, epilog z roku 2018 však nechává příběh otevřený dopředu: Lex je prezidentem, svatba se stále odkládá a Superman běží k další bombě. Cliffhangery uvnitř řady jsou tři výrazné: omráčení hrdinové na pohřbu (S10E11), Darkseid u Lexova hrobu (S10E16) a odřeknutá svatba (S10E20).
 
-## Co přechází do další sezóny
+## Co přechází do další sezony
 
-Další televizní sezóna neexistuje. Příběh pokračuje jen v komiksové jedenácté řadě, která není součástí tohoto přehledu. Na konci seriálu zůstává otevřené:
+Další televizní sezona neexistuje. Příběh pokračuje jen v komiksové jedenácté řadě, která není součástí tohoto přehledu. Na konci seriálu zůstává otevřené:
 
 - **Lex Luthor:** živý, bez vzpomínek, budoucí prezident (S10E22). Kolik si z nenávisti ke Clarkovi podrží, seriál neřekne.
 - **Svatba Clarka a Lois:** nedokončená ani po sedmi letech (S10E22).
-- **Chloe a její syn:** otce díl výslovně nepotvrdí `[R]`; Wikipedia ho označuje za syna Olivera.
+- **Chloe a její syn:** otce díl výslovně nepotvrdí `[R]`; Wikipedie ho označuje za syna Olivera.
 - **Conner Kent:** žije mimo obraz a do finále nezasáhne (S10E17, S10E22).
 - **Kara:** v budoucnosti s prstenem Legie (S10E20).
-- **Zod:** uvězněný v Phantom Zone bez krystalu (S10E19).
+- **Zod:** uvězněný ve Phantom Zone bez krystalu (S10E19).
 - **Toymanova skupina:** má rozdělené cíle a nikdo ji nezastavil (S10E20).
 - **Booster Gold a Jaime Reyes:** nová dvojice učitele a žáka (S10E18).
 - **Dvojníci na Earth-2:** Clark Luthor u Jor-Ela, Jonathan u Marthiných dveří (S10E17).
 
-## Problémy sezóny
+## Problémy sezony
 
 - **Hlavní hrozba na okraji.** Darkseid je uveden v první epizodě, ale řada dílů ho nepotřebuje a rozhodující střet trvá jediný okamžik letu (S10E22). Tvůrci jeho nepřítomnost plánovali, výsledku však chybí stupňování `[I]`.
 - **Kolísavá pravidla posednutí.** Kara z Godfreyho temnotu vyžene (S10E03), a přesto se vrátí jako prorok (S10E08). Zod má kryptonské tělo, a Darkseid ho neovládne (S10E19) `[I]`.
@@ -239,10 +239,10 @@ Další televizní sezóna neexistuje. Příběh pokračuje jen v komiksové jed
 - **Lexův návrat ve zkratce.** Přežití výbuchu z S08E14 se nevysvětlí, na postavu zbude několik scén a ztráta paměti škrtne jeho vědomí společné minulosti `[I]`. Jeho zvolení prezidentem naplní vizi z S01E06, cestu k moci ale díl neukáže (S10E22).
 - **Smrt Tess.** Uzavírá motiv vykoupení, nikdo z přátel se však o ní na obrazovce nedozví `[I]`.
 - **Sedm let bez svatby.** Odklad z S10E22 je vtip, který oslabuje důraz, jaký na slib kladla S10E21 `[I]`.
-- **Časová osa.** Díkůvzdání (S10E07) předchází epizodě s Tessinými narozeninami, které wiki klade na 12. listopadu (S10E08) `[I]`. V S10E19 běží čas v Phantom Zone současně s odpočtem, a přesto uplynou tři týdny.
+- **Časová osa.** Díkůvzdání (S10E07) předchází epizodě s Tessinými narozeninami, které wiki klade na 12. listopadu (S10E08) `[I]`. V S10E19 běží čas ve Phantom Zone současně s odpočtem, a přesto uplynou tři týdny.
 - **Rozpory zdrojů** `[R]`: v kolika letech Tess do sirotčince přišla či odešla (S10E08), Sladeova hodnost (S10E09), důvod Chloeina odchodu (S10E12), příčina Connerova útěku (S10E16), výrobní kódy S10E19 a S10E21.
 
-**Co naopak funguje** `[I]`: partnerství Clarka a Lois konečně stojí na pravdě a každá další krize ho prověřuje jinak. Oliverova linie od S10E14 po S10E21 je nejlépe vystavěná příčinná řada sezóny. Tess dostává úplný oblouk od Lexovy nástupkyně k jeho protikladu.
+**Co naopak funguje** `[I]`: partnerství Clarka a Lois konečně stojí na pravdě a každá další krize ho prověřuje jinak. Oliverova linie od S10E14 po S10E21 je nejlépe vystavěná příčinná řada sezony. Tess dostává úplný oblouk od Lexovy nástupkyně k jeho protikladu.
 
 ## Tabulka epizod
 

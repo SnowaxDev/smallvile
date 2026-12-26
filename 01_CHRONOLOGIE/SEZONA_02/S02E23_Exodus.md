@@ -37,7 +37,7 @@ Díl navazuje bez přestávky na S02E22: Clark sestupuje do krytu za světlem a 
 15. **Ztráta.** Clark rodiče dostane do nemocnice. Jonathan je v pořádku, Martha má lehký otřes mozku a přijde o dítě. Clark přizná, co udělal. Jonathan ho v hněvu nechá stát a jde za Marthou.
 16. **Vina.** Lana ho najde u zbytků krytu. Říká jí, že svým blízkým vždy přináší utrpení, a dokud zůstane, bude jim ubližovat dál.
 17. **Dohoda.** Chloe přijde za Lionelem a přijme jeho nabídku: hloubkový profil Clarka výměnou za týdenní sloupek.
-18. **Prsten.** V nemocnici Clark zahlédne otce, jak drží plačící Marthu. V Torchi prohledává zásuvky, až najde Chloin školní prsten s červeným kryptonitem. Pete ho nedokáže zastavit, Clark ví jen to, že mu červený kryptonit uleví.
+18. **Prsten.** V nemocnici Clark zahlédne otce, jak drží plačící Marthu. V Torchi prohledává zásuvky, až najde Chloein školní prsten s červeným kryptonitem. Pete ho nedokáže zastavit, Clark ví jen to, že mu červený kryptonit uleví.
 19. **Rozloučení.** Lana na něj čeká na farmě a v slzách ho prosí, aby neodjížděl. Vyznají si lásku, Clark si přesto nasadí prsten a odjede na otcově motocyklu.
 20. **Prázdné letadlo.** Lex se probudí v turbulenci. Letadlo je prázdné, řízení nefunguje a stroj míří do oceánu. Helen i pilot jsou pryč.
 21. **Poslední slovo.** Clark ujíždí ze Smallville a hlas mu říká: „You will obey me, Kal-El.“
@@ -65,7 +65,7 @@ Kryt na farmě, dosud úkryt pro tajemství, se mění v kráter. Jeskyně jsou 
 - Clark: supersíla a superrychlost.
 - **Loď** nese vůli Jor-Ela, umí měnit tvar a vypálit znamení rodu.
 - **Klíč z rafinovaného kryptonitu** loď zničí. Původní klíč zůstává na farmě: Jonathan ho použije v S03E01.
-- **Červený kryptonit** v Chloině prstenu uvolňuje zábrany (dříve S02E04 a S02E14).
+- **Červený kryptonit** v Chloeině prstenu uvolňuje zábrany (dříve S02E04 a S02E14).
 - **Kompas** Kentů.
 - Tvůrci se lodi chtěli zbavit, protože spojení s Kryptonem mohly převzít jeskyně.
 

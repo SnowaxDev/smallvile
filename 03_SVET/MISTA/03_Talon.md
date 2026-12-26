@@ -66,7 +66,7 @@ Koupelna je nejnebezpečnější místnost domu. Lanu tu Tim Westcott, který pr
 
 ### Sklep
 
-Sklad, do kterého se schází po schodech. Dveře nahoře mají závoru (S08E18). Davis tu žije v úkrytu, Oliver a Jimmy tu jsou jeho vězni (S08E20). Svíčky a květiny patří jen do Chloina snu (S08E20), skutečné vybavení sklepa zdroje nepopisují `[N]`. Při Loisině sestupu je v S09E17 na okamžik vidět plakát „It's All Downhill From Here“.
+Sklad, do kterého se schází po schodech. Dveře nahoře mají závoru (S08E18). Davis tu žije v úkrytu, Oliver a Jimmy tu jsou jeho vězni (S08E20). Svíčky a květiny patří jen do Chloeina snu (S08E20), skutečné vybavení sklepa zdroje nepopisují `[N]`. Při Loisině sestupu je v S09E17 na okamžik vidět plakát „It's All Downhill From Here“.
 
 ## Atmosféra a význam
 
@@ -163,7 +163,7 @@ V S08E12 sem Clark přijde, protože nemůže spát. Řekne Laně, že když př
 | S10E05 | Lois si zkouší, jak Clarkovi řekne, že zná tajemství | odnese amulet Isis |
 | S10E07 | Lois se postaví otci; Flag odpálí raketu na pero se sledovačem | Blur ji zachrání, Talon zaniká |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
 | Sezona | Stav |
 |---|---|
@@ -190,7 +190,7 @@ Lana v S10E07 není. Místo, které zachránila, padne bez ní a odbude se to ry
 ## Rozpory
 
 - `[R]` **Kdy byt vznikl.** Wiki jeho uvedení klade do S03E11, ale Clark v něm s Lanou opravuje trubku už v S02E11. Smířit se to dá tím, že šlo o nezařízený prostor.
-- `[R]` **Topení.** Popis bytu zná starodávná kamna, soubor S04E08 mluví o krbu. Anglický článek píše jen o ohni, u něhož Lana s Jasonem sedí, takže může jít o táž kamna `[N]`.
+- `[R]` **Topení.** Popis bytu uvádí starodávná kamna, popis S04E08 mluví o krbu. Anglický článek píše jen o ohni, u něhož Lana s Jasonem sedí, takže může jít o táž kamna `[N]`.
 - `[R]` **Ložnice.** Podle wiki ji neodděluje příčka, přitom z ní postavy „vycházejí“ (S06E03, S08E13).
 - `[R]` **Moc majitele.** Podle S02E15 smlouva zabránila vyhazovu Lany; Alexander přesto hrozí zavřením (S04E17). Lana mezitím podíl prodala, takže hrozba může být platná.
 - `[R]` **Seznámení rodičů.** Wiki setkání Laury a Lewise vkládá k znovuotevření roku 1955, což k rodičům dívky narozené v osmdesátých letech sotva sedí `[I]`. Epizody mluví jen o kině (S01E12).

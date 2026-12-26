@@ -1,8 +1,8 @@
 # Město Smallville: menší místa
 
-Kolem velkých kulis, jako jsou [farma Kentových](01_Kent_Farm.md), [sídlo Luthorových](02_Luthor_Mansion.md) nebo [Talon](03_Talon.md), leží město, které seriál ukazuje po kouscích: jedna ulice, nemocnice, cela, hřbitov, most, jezero a několik polí pojmenovaných po farmářích. Tato místa drží Smallville pohromadě. Hlavní postavy tu většinou nežijí. Zraní se tu, loučí se, schovávají důkazy a hledají těla `[I]`. Celkový obraz města je v souboru [Smallville: město a jeho místa](../01_Smallville_mesto.md).
+Kolem velkých kulis, jako jsou [farma Kentových](01_Kent_Farm.md), [sídlo Luthorových](02_Luthor_Mansion.md) nebo [Talon](03_Talon.md), leží město, které seriál ukazuje po kouscích: jedna ulice, nemocnice, cela, hřbitov, most, jezero a několik polí pojmenovaných po farmářích. Tato místa drží Smallville pohromadě. Hlavní postavy tu většinou nežijí. Zraní se tu, loučí se, schovávají důkazy a hledají těla `[I]`. Celkový obraz města je v kapitole [Smallville: město a jeho místa](../01_Smallville_mesto.md).
 
-**Jak soubor číst.** Každé heslo má podstatu, základní údaje, podobu, význam, lidi, typické scény a události. Proměny, skryté prostory, rozpory a zásady pro psaní jsou společné na konci. Zdroje popisují vzhled menších míst skoupě. Kde mlčí, je to napsáno výslovně `[N]`.
+**Jak kapitolu číst.** Každé heslo má podstatu, základní údaje, podobu, význam, lidi, typické scény a události. Proměny, skryté prostory, rozpory a zásady pro psaní jsou společné na konci. Zdroje popisují vzhled menších míst skoupě. Kde mlčí, je to napsáno výslovně `[N]`.
 
 ## Main Street
 
@@ -87,7 +87,7 @@ Nejčastější menší dějiště seriálu. Kdo tu leží, konečně mlčí neb
 |---|---|
 | Adresa | Smallville, přesněji neuvedena |
 | Výskyt | nemocniční scény od S01E06; jmenovitě v soupisech wiki od S01E12; naposledy jistě v S07E19 |
-| Osud | stojí; od osmé sezóny ji nahrazuje Metropolis General |
+| Osud | stojí; od osmé sezony ji nahrazuje Metropolis General |
 | Natáčení | Langley Memorial Hospital v Murrayville, Langley Township |
 
 **Uspořádání.** Celkový plán neexistuje, epizody ale doloží tyto části:
@@ -105,7 +105,7 @@ Nejčastější menší dějiště seriálu. Kdo tu leží, konečně mlčí neb
 
 **Atmosféra.** Barvy a světlo zdroje nepopisují `[N]`. Doložená je jen výjimka: speciální osvětlení, pod nímž leží Byron (S02E05).
 
-**Lidé.** Dr. Harden, která prohlásí Clarka za mrtvého (S05E03), Helen Bryce (2. sezóna), Dr. MacIntyre (S02E19, S03E15), Jonathanův chirurg Dr. Scanlan (S03E15), Dr. Langston, který Laně vede falešné těhotenství (S06E14), a recepční D. Halifax. Lana tu podle wiki leží častěji než kdokoli jiný, mezi pravidelné pacienty patří i Chloe, Lex a Lionel. Wiki zmiňuje křídlo pojmenované po Laně jako Lexův dar, zdroj však sama postrádá `[N]`.
+**Lidé.** Dr. Harden, která prohlásí Clarka za mrtvého (S05E03), Helen Bryce (2. sezona), Dr. MacIntyre (S02E19, S03E15), Jonathanův chirurg Dr. Scanlan (S03E15), Dr. Langston, který Laně vede falešné těhotenství (S06E14), a recepční D. Halifax. Lana tu podle wiki leží častěji než kdokoli jiný, mezi pravidelné pacienty patří i Chloe, Lex a Lionel. Wiki zmiňuje křídlo pojmenované po Laně jako Lexův dar, zdroj však sama postrádá `[N]`.
 
 **Typické scény.** Pacient neví, co opravdu prožil (Lois v S06E01, Lamar v S06E06), omluva u lůžka (S05E07), hádka Clarka s Lexem u Laniných dveří (S06E05), falešná diagnóza (S06E14, S06E17), útočník uvnitř nemocnice (S05E01, S05E20).
 
@@ -137,7 +137,7 @@ Zákon je ve Smallville osobní věc. Šerif zná všechny jménem, a právě pr
 | Údaj | Hodnota |
 |---|---|
 | Působnost | Lowell County |
-| Šerifové | Douglas Parker (60. léta), Mark Waid (oba wiki), Ethan Miller (v S01E09 ještě zástupce, šerifem do S02E13), Nancy Adams (S02E19–S05E11), Carson (S07E03) |
+| Šerifové | Douglas Parker (60. léta), Mark Waid (oba wiki), Ethan Miller (v S01E09 ještě zástupce, šerifem do S02E13), Nancy Adams (S02E19–S05E11), Carson (v obsazení S06E19 a S07E03, předtím jen ve vystřižené scéně S05E14) |
 | Výskyt | okresní policie od S01E04, zadržovací cela na stanici S07E03 |
 | Osud | nezjištěn |
 
@@ -172,7 +172,7 @@ Místo první skutečné rozmluvy Clarka s Lanou a poslední opory, kterou Clark
 
 **Podoba.** Náhrobky, kamenné krypty dost velké, aby do nich šlo zavřít člověka (S01E04), křoví a les na dosah (S02E05). Lana sem přijíždí na koni. Zdejším znakem je kamenný anděl: podle wiki se při Clarkových návštěvách objevuje s ním v záběru. Déšť provází pohřeb George Fordmana (S01E19) i honičku s Emily (S02E21).
 
-**Hroby.** Langovi, Hiram a Jessica Kentovi, Emily Dinsmore, George Fordman, Alicia Baker, Jonathan Kent. Tři hroby lžou: Byronův (S02E05), Chloin (S04E01) a podle wiki i Gabea Sullivana.
+**Hroby.** Langovi, Hiram a Jessica Kentovi, Emily Dinsmore, George Fordman, Alicia Baker, Jonathan Kent. Tři hroby lžou: Byronův (S02E05), Chloein (S04E01) a podle wiki i Gabea Sullivana.
 
 | Kód | Co se stalo | Následek |
 |---|---|---|
@@ -201,7 +201,7 @@ Tady seriál začíná doopravdy. Most je bod, ke kterému se Clark a Lex vracej
 | Osud | stojí |
 | Natáčení | Old Silver Bridge na Harris Road, Pitt Meadows, přes řeku Alouette |
 
-**Podoba.** Silniční most, na němž se dá stát a dívat do vody. Barvu, konstrukci ani zábradlí použité zdroje nepopisují `[N]`.
+**Podoba.** Silniční most, na němž se dá stát a dívat do vody. Má zábradlí, které Lexovo Porsche prorazí (S01E01). Barvu ani konstrukci použité zdroje nepopisují `[N]`.
 
 **Události.** Lex vjede na kov spadlý z náklaďáku, srazí Clarka a oba spadnou do vody. Clark strhne střechu vozu a Lexe oživí (S01E01). Lex nechá nehodu vyšetřovat a Nixon potvrdí, že auto Clarka zasáhlo (S01E12). Z téhož mostu sjelo auto Sarah Conroy; rodiče zahynuli a ona zůstala šest let v kómatu (S03E04). Kal později řekne, že by Lexe z řeky už nevytáhl (S06E13). Klon LX-13 záchranu označí za počátek Clarkovy samolibosti (S10E01). Most, z něhož Emily shodí Lanu (S02E21), epizoda nejmenuje `[N]`.
 
@@ -238,7 +238,7 @@ Kukuřičné pole, na němž se z žertu stane rituál. Kdo tu visí, ten dostan
 
 **Podoba.** Vysoká kukuřice, v níž se dítě ztratí, a uprostřed dřevěný kříž. Znak se maluje rudě na nahou hruď, v případě Lois na košili (S10E01).
 
-**Události.** Roku 1989 tu devítiletý Lex najde přivázaného Jeremyho Creeka a rázová vlna ho připraví o vlasy. V roce 2001 tu visí Clark s náhrdelníkem na krku; Jeremy ho odmítne odvázat, Lex ho osvobodí a najde upadlý náhrdelník (S01E01). V desáté sezóně Clark po pádu ze střechy Daily Planet stojí ve vidině na témže poli u svého náhrobku. LX-13 na kříž přiváže Lois a pole zapálí, Clark oheň uhasí rychlostí (S10E01).
+**Události.** Roku 1989 tu devítiletý Lex najde přivázaného Jeremyho Creeka a rázová vlna ho připraví o vlasy. V roce 2001 tu visí Clark s náhrdelníkem na krku; Jeremy ho odmítne odvázat, Lex ho osvobodí a najde upadlý náhrdelník (S01E01). V desáté sezoně Clark po pádu ze střechy Daily Planet stojí ve vidině na témže poli u svého náhrobku. LX-13 na kříž přiváže Lois a pole zapálí, Clark oheň uhasí rychlostí (S10E01).
 
 ## Miller's Field
 
@@ -290,7 +290,7 @@ Domov Peta, Abigail a Billa Rossových. Důležitější než obytná část je 
 
 - **S02E03:** Pete s Clarkem sem odvezou loď, protože Clark nenajde výmluvu, proč ji vzít k sobě. Odtud ji ukradne Dr. Hamilton. Clark pak Petovi prozradí pravdu a ten uraženě odejde. Hamilton se do kůlny vrátí hledat chybějící disk a Peta unese.
 - **S02E16:** loď sem má zamířit znovu, cestou však Clark zeslábne a vjede do příkopu. Zda do kůlny dorazila, zdroje neříkají `[N]`.
-- **S03E18:** Pete pod vlivem Chloiny schopnosti prozradí jejich plán na večer: zápas v televizi, k němuž Clark doběhne pro párky v rohlíku až na stadion v Metropolis. Že se měli dívat u Rossových, uvádí wiki.
+- **S03E18:** Pete pod vlivem Chloeiny schopnosti prozradí jejich plán na večer: zápas v televizi, k němuž Clark doběhne pro párky v rohlíku až na stadion v Metropolis. Že se měli dívat u Rossových, uvádí wiki.
 - **S03E21:** rodiče se rozvádějí, matka odchází do Wichity a Pete nakonec s ní. Bill podle wiki zřejmě zůstává.
 
 Adresu, barvu ani pokoje zdroje neuvádějí `[N]`.
@@ -339,14 +339,20 @@ Bar, kde se nikdo neptá na věk. Dospělost se tu předvádí, ne prožívá `[
 | Saunder's Gorge | rokle, do níž Perry skočí s lanem u nohy, aby Clarka odhalil; oba vytáhne Pete autem (S03E05) |
 | Evan's Field | pole s kráterem, kde Clark s Lanou najdou kojence (S04E20) |
 | Heartland Motel | pokoj s mrtvým Meachamem ve vaně (S02E19) |
+| Dům Sullivanových | domov Chloe a Gabea; Lana sem jde po odchodu Nell (S02E08) a po další hádce o Clarka se rozhodne odejít (S02E17); Clark tu Chloe zastihne s Ianem (S02E09). Dům ve vzpomínce na rok 1995 (S06E18) zdroje s tímto neztotožňují `[N]` |
+| Autobusové nádraží | jižně od města; Lana se tu loučí s Whitneym těsně před tornádem (S01E21), podle wiki se vrací v S06E09, kde odtud Clark odnese Javiera před policií. Na zastávce, od níž má Perry odjet, dopadne Clarkem hozený traktor (S03E05) |
+| Central Kansas A&M (také CKU) | univerzita nedaleko Smallville (wiki); vyrabovaná pracovna Jeremiaha Holdsclawa se symbolem na stěně (S03E20), Fineovy přednášky (S05E04, S05E05) a pracovna, v níž Clark blouzní (S05E07), schůzka Students for Lex Luthor (S05E10). Po Jonathanově smrti tu Clarka podle wiki už nevidíme. Neplést s Metropolis University |
+| Kansas State Penitentiary | Lionelova věznice (S04E01, S04E02, S04E06): sprchy, kde ho pobodají, cela se stěnou výstřižků o kamenech, společný sál se vzpourou. Rozsudek mu zruší vlivný neznámý (S04E10). Lexe odtud pustí po cizím přiznání k vraždě Lany (S07E02). Soupisy ji v S04 řadí pod Smallville, v S07E02 zvlášť; přesná poloha chybí `[N]` |
+| Fort Ryan | vojenská základna v Kansasu; Clark a Lois se tu srazí při pátrání po Chloe (S04E02), Slade Wilson odtud prosazuje registraci vigilantů a v pracovně má podobizny podezřelých (S10E09) |
+| Edge City | město v Siegel County (wiki), odkud lidé přicházejí a kam mizí: Ryanova teta (S01E16), Lucas v herně (S02E15), Carter Bowfry, který vycvičí Lanu (S08E13), úkryt Chloe a Davise (S08E22) |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
-- **1. sezóna:** město je nejúplnější. Main Street má banku, obchody a dvě soupeřící kavárny. Vítězství Talonu Beanery vymaže.
-- **2. a 3. sezóna:** přibývají rizika: Wild Coyote, Granville, cely. Nell odejde a její dům dostane zlověstného nájemníka. Miller padne, přijde Adams.
-- **4. a 5. sezóna:** po druhém roji hledají v nemocnici Kal-Ela Zodovi stoupenci (S05E01). Hřbitov získá nejdůležitější hrob seriálu (S05E12). Smrtí Adams zmizí i tvář místního zákona (S05E11).
-- **6. a 7. sezóna:** nemocnice slouží hlavně lžím a zázrakům kolem Lany a Chloe. Slavnost v S07E03 je poslední velký obraz pospolitého města.
-- **8. až 10. sezóna:** název „Main Street“ v soupisech wiki už znamená ulici v Metropolis. Ze Smallville zbývají symbolická místa: Miller's Field, mlýn, strašákovo pole a hřbitov.
+- **1. sezona:** město je nejúplnější. Main Street má banku, obchody a dvě soupeřící kavárny. Vítězství Talonu Beanery vymaže.
+- **2. a 3. sezona:** přibývají rizika: Wild Coyote, Granville, cely. Nell odejde a její dům dostane zlověstného nájemníka. Miller padne, přijde Adams.
+- **4. a 5. sezona:** po druhém roji hledají v nemocnici Kal-Ela Zodovi stoupenci (S05E01). Hřbitov získá nejdůležitější hrob seriálu (S05E12). Smrtí Adams zmizí i tvář místního zákona (S05E11).
+- **6. a 7. sezona:** nemocnice slouží hlavně lžím a zázrakům kolem Lany a Chloe. Slavnost v S07E03 je poslední velký obraz pospolitého města.
+- **8. až 10. sezona:** název „Main Street“ v soupisech wiki už znamená ulici v Metropolis. Ze Smallville zbývají symbolická místa: Miller's Field, mlýn, strašákovo pole a hřbitov.
 
 ## Tajemství a skryté prostory
 
@@ -360,24 +366,24 @@ Bar, kde se nikdo neptá na věk. Dospělost se tu předvádí, ne prožívá `[
 
 ## Rozpory
 
-- `[R]` **Strašákovo pole.** Recap pilotu i článek wiki říkají Riley Field, seznam míst téže epizody Lawson's Field. Článek o městě obě pole rozlišuje: na Riley Field zranil roj Lexe, na Lawson's Field se věšel strašák. V S10E01 dialogový vzkaz zve na Lawson's Field, wiki v soupisu uvádí obě.
+- `[R]` **Strašákovo pole.** Souhrn pilotu i článek wiki říkají Riley Field, seznam míst téže epizody Lawson's Field. Článek o městě obě pole rozlišuje: na Riley Field zranil roj Lexe, na Lawson's Field se věšel strašák. V S10E01 dialogový vzkaz zve na Lawson's Field, wiki v soupisu uvádí obě.
 - `[R]` **Kam dopadla loď.** Pilot vede k Riley Field, S01E20 a S08E18 k Miller's Field.
 - `[R]` **Smrt Davise.** Článek o Miller's Field píše, že ho Tess zabila. V S08E18 výbuch přežije.
 - `[R]` **Wild Coyote.** Clark tam v S02E04 vede Peta, v S02E13 ho jako nováčka poučuje Pete. Wiki nabízí dva stejnojmenné bary.
-- `[R]` **Most v S03E18.** V recapu Coughlin Bridge, v soupisu Loeb Bridge. Natáčelo se na témže mostě.
+- `[R]` **Most v S03E18.** V souhrnu Coughlin Bridge, v soupisu Loeb Bridge. Natáčelo se na témže mostě.
 - `[R]` **Kde leží zranění ze svatby (S08E10).** Soupis epizody uvádí Metropolis General, článek o nemocnici Smallville Medical Center.
 - `[R]` **Konec Beanery.** Wiki připouští krátké znovuotevření. Zda ji potrestali hygienici, nebo ji potopily noviny, líčí zdroje S01E18 různě.
 - `[R]` **Granville, nebo Grandville.** Podoba jména kolísá; titulek v S05E09 má podle wiki Granville.
 - **Mlýn** je v S04E20 zničen a v S10E03 stojí bez vysvětlení.
 - **Jonathanův náhrobek** uvádí rok 1954, v S03E06 je ale jeho matka těhotná v roce 1961.
-- **Chloin náhrobek** má rok 1987, osmnáctiny však slaví už v S04E08.
+- **Chloein náhrobek** má rok 1987, osmnáctiny však slaví už v S04E08.
 - **Vzdálenost.** Lois zraněná v Metropolis se léčí ve Smallville (S07E07).
 
 ## Zásady pro další psaní
 
 1. Rozhovor, který má slyšet celé město, patří na Main Street. Přiznání patří na hřbitov nebo k nemocničnímu lůžku.
 2. Beanery používat jen v podzimních měsících roku 2001; od S01E14 se schází parta v Talonu.
-3. Šerif podle data: Miller do S02E13, Adams od S02E19 do S05E11, Carson v S07E03.
+3. Šerif podle data: Miller do S02E13, Adams od S02E19 do S05E11, potom Carson (S06E19, S07E03).
 4. V nemocnici vždy hlídat Clarkovu krev a jehly. Olověná zástěra visí na radiologii.
 5. U strašákova pole zvolit jedno jméno a držet se ho; bezpečné je Riley Field s poznámkou o rozporu.
 6. Miller's Field patří příchodu, Chandler's Field výšce, Loeb Bridge dluhu mezi Clarkem a Lexem `[I]`.
@@ -387,7 +393,7 @@ Bar, kde se nikdo neptá na věk. Dospělost se tu předvádí, ne prožívá `[
 ## Zdroje
 
 - České soubory epizod v `01_CHRONOLOGIE`, kódy uvedeny v textu; klíčové: [S01E01](../../01_CHRONOLOGIE/SEZONA_01/S01E01_Pilot.md), [S01E04](../../01_CHRONOLOGIE/SEZONA_01/S01E04_X_Ray.md), [S01E20](../../01_CHRONOLOGIE/SEZONA_01/S01E20_Obscura.md).
-- Fanouškovská wiki: Main Street, Smallville Beanery, Fordman's Department Store, Smallville Medical Center, Smallville's sheriff station, Smallville Cemetery, Longneck Cemetery, Loeb Bridge, Crater Lake, Riley Field, Miller's Field, Nell Potter's house, Ross house, Granville, Wild Coyote, Smallville Savings and Loan, Smallville Lanes, Smallville a články epizod.
+- Fanouškovská wiki: Main Street, Smallville Beanery, Fordman's Department Store, Smallville Medical Center, Smallville's sheriff station, Smallville Cemetery, Longneck Cemetery, Loeb Bridge, Crater Lake, Riley Field, Miller's Field, Nell Potter's house, Ross house, Central Kansas A&M, Edge City, Granville, Wild Coyote, Smallville Savings and Loan, Smallville Lanes, Smallville a články epizod.
 - Údaje o natáčení, číslech domů, letech založení a zaměstnancích stojí jen na wiki.
 
 **Poznámka ke komiksům (mimo seriál):** Fordman's i zdejší banka mají předobraz v komiksech; nemocnice vznikla pro seriál a do komiksů se podle wiki dostala až v prosinci 2023.

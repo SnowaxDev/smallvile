@@ -62,7 +62,7 @@ Epizoda je postavená na zvuku: školní chodba se mění v mučírnu, stodola p
 ## Důsledky a návaznosti
 - S03E11: Chloe balí stůl v Daily Planet, Clark jí zradu zpočátku vyčítá a na konci se usmíří.
 - S03E11, S03E13, S03E15 a S03E16: supersluch Clarkovi zůstává a pomáhá mu v dalších případech.
-- S03E14: „někdo nový", Adam Knight, je odhalen jako Lionelův zvěd.
+- S03E14: „někdo nový“, Adam Knight, je odhalen jako Lionelův zvěd.
 - S04E17: tepelný zrak kryptonit neodrazí, ale promění v černý.
 - S07E16: Lex vyhodí z Daily Planet i samotnou Chloe.
 - S06E20, S07E18 a S09E08: Clark má znovu brýle (v S06E20 jen v Jimmyho snu), narážky na budoucí civilní převlek se tak vracejí.

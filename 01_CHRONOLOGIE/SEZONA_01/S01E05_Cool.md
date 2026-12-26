@@ -59,7 +59,7 @@ Zimní jezero s meteority na dně, školní bazén proměněný v led a zatemně
 
 ## Mytologie, schopnosti, předměty
 - **Seanova schopnost:** odebírá teplo ohni, vodě, strojům i lidem. Jeho vlastní tělo teplo neudrží.
-- **Clark:** síla, rychlost a rentgenové vidění. Obnoví se i po extrémním podchlazení a jeho zásoba energie je výrazně větší než u člověka.
+- **Clark:** síla, rychlost a rentgenový zrak. Obnoví se i po extrémním podchlazení a jeho zásoba energie je výrazně větší než u člověka.
 - Chloein vtip o ledové planetě a její poznámka, že Clarkovi sluší modrá, mrkají na Krypton a Supermanův oblek.
 
 ## Důsledky a návaznosti

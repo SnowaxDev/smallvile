@@ -1,4 +1,4 @@
-# Sezóna 9 – přehled
+# Sezona 9 – přehled
 
 **Jednou větou:** Clark se po Jimmyho smrti pokusí přestat být člověkem, místo toho se zamiluje do Lois a zkusí soucitem odvrátit budoucnost pod Zodovou vládou, jenže právě jeho milosrdenství dá Zodovi moc a Clark za její konec zaplatí vlastním tělem.
 
@@ -9,18 +9,18 @@
 | Počet epizod | 21 (S09E01–S09E21); [R] fandomová wiki počítá 22, protože dvojdíl S09E11 bere jako dvě epizody |
 | Vysílání v USA | 25. září 2009 – 14. května 2010, stanice The CW, nově pátek 20:00 (předtím čtvrtek) |
 | Vývoj seriálu | Alfred Gough a Miles Millar |
-| Vedení sezóny | Kelly Souders a Brian Peterson; Todd Slavkin a Darren Swimmer odešli po osmé sezóně |
+| Vedení sezony | Kelly Souders a Brian Peterson; Todd Slavkin a Darren Swimmer odešli po osmé sezoně |
 | Hlavní obsazení (počet epizod) | Tom Welling – Clark Kent (21), Allison Mack – Chloe Sullivan (21), Erica Durance – Lois Lane (18), Cassidy Freeman – Tess Mercer (17), Justin Hartley – Oliver Queen (17), Callum Blue – Zod (12) |
 | Významné vedlejší role | Alessandro Juliani – Emil Hamilton, Sharon Taylor – Faora, Monique Ganderton – Alia, Adrian Holmes – Basqat, Crystal Lowe – Vala, Brian Austin Green – John Corben, Pam Grier – Amanda Waller, Gil Bellows – Maxwell Lord, Phil Morris – John Jones, Michael Shanks – Carter Hall, Terence Stamp – hlas Jor-Ela, Julian Sands – Jor-El v těle, Annette O'Toole – Martha Kent, Michael McKean – Perry White |
 | Režie členů obsazení | Tom Welling (druhá část S09E11), Allison Mack (S09E12); Justin Hartley spolupsal S09E19 |
 | Sledovanost v USA | nejvíc 2,77 mil. (S09E11), nejméně 1,56 mil. (S09E17), finále 2,40 mil. [R] Wikipedie uvádí průměr 2,38 mil., prostý průměr hodnot z její tabulky je asi 2,33 mil.; u premiéry se tabulka (2,57) a text (2,58) liší |
 | Doba děje | začíná tři týdny po Doomsdayovi, na obrazovce 25. září 2009; dál ji ukotvuje Valentýn v S09E13 |
 
-## O čem sezóna je
+## O čem sezona je
 
 **Dramatická otázka:** Může Clark zachránit svět, aniž by se vzdal lidskosti, a lze soucitem zachránit i člověka, který má ten svět zničit?
 
-Tvůrci sezónu popisovali jako Clarkovu nejtemnější hodinu a současně jako období, kdy přijme, že je mimozemšťan. Zod vedle něj funguje jako zkouška i zrcadlo `[I]`: také ztratil rodinu, také vede lidi a také věří, že nabízí ráj. Rozdíl neleží v síle, ale v tom, co udělá s vinou. Clark o své mluví (S09E21), Zod ji přehazuje na jiné (S09E19).
+Tvůrci sezonu popisovali jako Clarkovu nejtemnější hodinu a současně jako období, kdy přijme, že je mimozemšťan. Zod vedle něj funguje jako zkouška i zrcadlo `[I]`: také ztratil rodinu, také vede lidi a také věří, že nabízí ráj. Rozdíl neleží v síle, ale v tom, co udělá s vinou. Clark o své mluví (S09E21), Zod ji přehazuje na jiné (S09E19).
 
 Příběh se opakovaně vrací ke třem otázkám:
 
@@ -34,10 +34,10 @@ Příběh se opakovaně vrací ke třem otázkám:
 - **Lois Lane** zmizela, když při rvačce s Tess sáhla na prsten Legie (S08E22).
 - **Chloe Sullivan** přišla o Jimmyho a zůstala sama ve Watchtower (S09E01).
 - **Oliver Queen** zabil Lexe (S08E14), rozešel se s Clarkem i s rolí hrdiny a pije.
-- **Tess Mercer** věří, že z orbu vzejde spása Země. Místo ní se stane vězenkyní Zodových vojáků (S09E01).
+- **Tess Mercer** věří, že z Orbu vzejde spása Země. Místo ní se stane vězenkyní Zodových vojáků (S09E01).
 - **Zod** je mladý major, klon bez schopností. Neví, jak se na Zem dostal, a vlastní vojáci ho neposlouchají (S09E01).
 
-## Příběh sezóny po fázích
+## Příběh sezony po fázích
 
 ### 1. Muž, který nechce být člověkem (S09E01–S09E06)
 
@@ -53,13 +53,13 @@ Fázi uzavírají dva kroky vpřed. Lois Oliverovi přizná, že patří Clarkov
 
 ### 2. Otec a budoucnost (S09E07–S09E09)
 
-Na Kent Farm přijde klon Jor-Ela, který o synovi neví. Chloe mu o něm poví a on jí vysvětlí původ Kandořanů: jsou to klony z krve odebrané před zničením Kandoru a schopnosti jim vzal sám Jor-El, když orb ozářil modrým kryptonitem. Kdysi také odmítl Zodovi obnovit mrtvého syna, a tím přátelství skončilo (S09E07). Tess ho unese, aby Zoda utvrdila v omylu a Clarka ukryla. Zod ho najde, mučí a z jeho soucitu pochopí, že Blur je Jor-Elův syn. Clark dorazí ve chvíli, kdy otec umírá s prosbou, aby Zoda zachránil. Bere ji jako nesplnitelnou.
+Na Kent Farm přijde klon Jor-Ela, který o synovi neví. Chloe mu o něm poví a on jí vysvětlí původ Kandořanů: jsou to klony z krve odebrané před zničením Kandoru a schopnosti jim vzal sám Jor-El, když Orb ozářil modrým kryptonitem. Kdysi také odmítl Zodovi obnovit mrtvého syna, a tím přátelství skončilo (S09E07). Tess ho unese, aby Zoda utvrdila v omylu a Clarka ukryla. Zod ho najde, mučí a z jeho soucitu pochopí, že Blur je Jor-Elův syn. Clark dorazí ve chvíli, kdy otec umírá s prosbou, aby Zoda zachránil. Bere ji jako nesplnitelnou.
 
 Lois se zatím k pravdě dostane poprvé. V telefonu zaslechne Clarkův hlas, zastane se Blura před městem a na okraji střechy je ochotna spadnout, jen aby se neprozradil (S09E08). Chloe a Clark její jistotu rozbijí jediným hovorem s počítačovým hlasem. Lois se omluví, políbí Clarka a zhroutí se pod náporem vidin.
 
 Tess ji unese z nemocnice a napojí se na její paměť (S09E09). Uvidí rok pod rudým sluncem: Kent Farm jako tábor, Zoda generálem a vlastní smrt rukou Chloe. Clark se omylem napojí na závěr téže vzpomínky a zjistí dvě věci. Věž dá Kandořanům schopnosti a jemu je vezme. A nejhorší svět vznikl poté, co opustil přátele a bojoval sám. Přehodnotí proto otcovo přání a místo války nabídne Kandořanům pomoc. Chloe a Oliver nesouhlasí. Lois si nic nepamatuje, ale začne s Clarkem chodit.
 
-Tady se sezóna láme `[I]`. Clark zná cíl, kterému se má vyhnout, a každý další krok měří podle něj.
+Tady se sezona láme `[I]`. Clark zná cíl, kterému se má vyhnout, a každý další krok měří podle něj.
 
 ### 3. Příměří, které nikdo nemyslí stejně (S09E10–S09E14)
 
@@ -77,7 +77,7 @@ Od této chvíle má každý své tajemství. Chloe a Oliver tají vztah (S09E15
 
 Checkmate mezitím láká hrdiny do svých služeb. Přes Green Arrowa se dostane k Chloe, ta skončí spoutaná a Clark dostane ultimátum (S09E16). Tess a Oliver si navzájem odhalí tvář, John Jones vymaže Waller paměť a zničí ukradenou kandorskou krev. Na šachovnici však leží rudá dáma, kterou tam Waller nedala.
 
-Clark po zásahu červeným kryptonitem najde Chloiny sklady, vyloží si je jako zradu a přijme Zodovu nabídku bratrství (S09E17). Pálí s ním zásoby kryptonitu a ukáže mu Fortress of Solitude. Zachrání ho Corben, vyslaný Chloe. Clark se omluví a přizná, co ho lákalo: představa rodiny. Zod se mezitím kryptonitovou dýkou řízne a vlastní krví předá schopnosti věrným vojákům.
+Clark po zásahu červeným kryptonitem najde Chloeiny sklady, vyloží si je jako zradu a přijme Zodovu nabídku bratrství (S09E17). Pálí s ním zásoby kryptonitu a ukáže mu Fortress of Solitude. Zachrání ho Corben, vyslaný Chloe. Clark se omluví a přizná, co ho lákalo: představa rodiny. Zod se mezitím kryptonitovou dýkou řízne a vlastní krví předá schopnosti věrným vojákům.
 
 Falešný Blur nakonec rozleptá i vztah s Lois. Clark se od ní dozví, že jí volá někdo jiný, oba přijdou kvůli Sacksovu večírku o práci a černý král Maxwell Lord chce z cizích vzpomínek složit Blurovu tvář (S09E18). Clark přístroj zničí a jako Blur se s Lois navždy rozloučí. Na otázku, zda jí teď stačí on sám, nedostane odpověď.
 
@@ -108,7 +108,7 @@ Ve finále se tyto nitě spojí (S09E21). Podrobně viz níže.
 - **Zod** nezačíná jako tyran. Věrnost si získá řečí o vlastních obětech (S09E01), opravdu se zastává svých (S09E14) a po Jor-Elovi truchlí. Zároveň trestá smrtí i užitečné vojáky (S09E03, S09E13). Armádu neztratí porážkou, ale jedinou vlastní větou, kterou vojáci zachytí supersluchem (S09E21).
 - **Checkmate** má dvě tváře. Amanda Waller chce metahumany využít (S09E11, S09E16), Maxwell Lord vyhladit (S09E18).
 - **Tess Mercer** je protivnice, spojenkyně i oběť podle toho, kdo podle ní právě Zemi zachrání.
-- **Protivníci epizod:** Alia (S09E01), John Corben (S09E02), Coats (S09E03), Toyman (S09E04), Victoria Sinclair (S09E05), Rick DeGroot (S09E06), Ray Sacks (S09E08, S09E18), Vordigan (S09E10), Icicle (S09E11), Alec Abrams v moci kletby (S09E12), Bernard Chisholm (S09E14), Silver Banshee (S09E15). Podle wiki je to první sezóna, kde protivníkem týdne není nikdo zasažený meteority.
+- **Protivníci epizod:** Alia (S09E01), John Corben (S09E02), Coats (S09E03), Toyman (S09E04), Victoria Sinclair (S09E05), Rick DeGroot (S09E06), Ray Sacks (S09E08, S09E18), Vordigan (S09E10), Icicle (S09E11), Alec Abrams v moci kletby (S09E12), Bernard Chisholm (S09E14), Silver Banshee (S09E15). Podle wiki je to první sezona, kde protivníkem týdne není nikdo zasažený meteority.
 
 ## Proměny postav
 
@@ -118,7 +118,7 @@ Ve finále se tyto nitě spojí (S09E21). Podrobně viz níže.
 | Lois Lane | hledá smysl v hlasu z telefonu (S09E01) | věří vlastnímu úsudku, odhalí podvodníka i pravého Blura (S09E21) |
 | Chloe Sullivan | truchlící žena, která chce vrátit čas (S09E01) | přijme Clarkův odchod a vyzná lásku Oliverovi (S09E21) |
 | Oliver Queen | trestá se za Lexe a Jimmyho (S09E01, S09E04) | vede tým a riskuje pro druhé (S09E21) |
-| Tess Mercer | čeká na spasitele z orbu (S09E01) | sama se postaví tomu, koho vypustila (S09E21) |
+| Tess Mercer | čeká na spasitele z Orbu (S09E01) | sama se postaví tomu, koho vypustila (S09E21) |
 | Zod | major bez moci a odpovědí (S09E01) | generál, kterého opustili všichni, pro něž prý bojoval (S09E19, S09E21) |
 | Faora | věrná vojačka (S09E01) | zemře za soužití s lidmi (S09E19) |
 | Martha Kent | senátorka mimo obraz | tajná hráčka, která chrání syna i proti jeho vůli (S09E20) |
@@ -139,7 +139,7 @@ Ve finále se tyto nitě spojí (S09E21). Podrobně viz níže.
 
 ## Prostředí
 
-- **Metropolis** je skutečným domovem sezóny. Clark ji hlídá ze střech a z vraního hnízda, odkud také odejdou Kandořané (S09E21).
+- **Metropolis** je skutečným domovem sezony. Clark ji hlídá ze střech a z vraního hnízda, odkud také odejdou Kandořané (S09E21).
 - **Watchtower** se mění z Jimmyho svatebního daru ve velín (S09E01), v terč (S09E10, S09E16), v past (S09E19) a nakonec v základnu spojených týmů (S09E21).
 - **Daily Planet:** redakce, střecha a telefonní budka na ulici, v níž vztah Lois s Blurem žije i končí (S09E18, S09E21).
 - **Kent Farm:** zaprášená (S09E02), místo Jor-Elovy smrti (S09E07), v budoucnosti tábor (S09E09), pak zase rodinný stůl (S09E20).
@@ -150,14 +150,14 @@ Ve finále se tyto nitě spojí (S09E21). Podrobně viz níže.
 
 ## Nové prvky mytologie
 
-- **Kandořané jako klony** a orb jako archiv krve (S09E07).
+- **Kandořané jako klony** a Orb jako archiv krve (S09E07).
 - **Modrý kryptonit** bere síly, dokud je nablízku (S09E01, S09E07, S09E21).
 - **Drahokamový kryptonit** dává moc přesvědčit (S09E13).
 - **Clarkova krev** léčí virus (S09E03), oživuje a předává schopnosti (S09E14, S09E17).
 - **Dočasná telepatie** od Jor-Ela (S09E04) a mrazivý dech (S09E17).
 - **Sluneční věž**, která barví slunce do ruda (S09E06, S09E09).
 - **Book of Rao** (S09E07, S09E10, S09E20, S09E21).
-- **Černý oblek** se znakem rodu El (S09E01), první civilní brýle (S09E08) a barevný kostým od Marthy (S09E21).
+- **Černý oblek** se znakem rodu El (S09E01), brýle jako výmluva před Lois (S09E08; trvalou maskou budou až v S10E14) a barevný kostým od Marthy (S09E21).
 - **Justice Society of America**, helma Nabu a pojem metahuman (S09E11).
 - **Checkmate** (S09E11, S09E16) a **Suicide Squad** (S09E11, S09E21).
 - **Granny Goodness**, předzvěst další hrozby (S09E21).
@@ -189,7 +189,7 @@ Na střeše se Zod přizná, že vlastní dítě zabít nechtěl. Vojáci to sly
 
 **Otevřené zůstává:** Clarkův život, Loisino čerstvé poznání, únos Olivera útočníky, kteří nejsou Kandořané, a zahalená žena, která za sebou zavřela dveře pokoje mrtvé Tess.
 
-## Co přechází do další sezóny
+## Co přechází do další sezony
 
 - **Clark** přežije, protože Lois dýku vytáhne a zatají mu, co ví (S10E01). Přizná se jí až v S10E05.
 - **Kostým** skončí v ledu (S10E01), Clark ho získá až v závěru seriálu (S10E22).
@@ -201,7 +201,7 @@ Na střeše se Zod přizná, že vlastní dítě zabít nechtěl. Vojáci to sly
 - **Hawkman** a **Suicide Squad** hrají dál (S10E02, S10E11). Toyman, Corben, Victoria a Vordigan se vracejí v S10E20.
 - **Létání** zůstává nesplněným úkolem až do S10E22.
 
-## Problémy sezóny
+## Problémy sezony
 
 - **Kolísavý kalendář** `[R]`: S09E01 klade následky S08E22 do září 2009, heslo v S09E19 odkazuje na květen. Sacks je v S09E18 osm měsíců ve vězení, ačkoli byl zatčen až v S09E08.
 - **Zodova známá tvář** `[I]`: Lois ho poznala jako Clarkova přítele (S09E10), v S09E14 se jí představí jako agent FBI a zároveň projde redakcí v přestrojení, ačkoli krátce předtím vystupoval před novináři jako šéf RAO (S09E13).
@@ -211,12 +211,12 @@ Na střeše se Zod přizná, že vlastní dítě zabít nechtěl. Vojáci to sly
 - **Účel Book of Rao** se posouvá: v S09E10 má pomoci změnit slunce, v S09E20 a S09E21 odnáší Kryptoňany pryč. S09E21 rozpor částečně zahladí tím, že Zod o knize lhal.
 - **Odložená válka** `[I]`: po odhalení Zodovy moci (S09E17) ji Clark hned neřeší a S09E18 se věnuje jiné zápletce.
 - **Opakované couvnutí** `[I]`: Lois dojde k pravdě v S09E08 a příběh ji vrátí zpět. Dramaticky to připraví finále, ale oslabuje to její novinářský instinkt.
-- **Beztrestnost spojenců** `[I]`: Chloina hra, sledování a krádeže ani Marthin podíl na týrání Tess nemají odpovídající dohru.
+- **Beztrestnost spojenců** `[I]`: Chloeina hra, sledování a krádeže ani Marthin podíl na týrání Tess nemají odpovídající dohru.
 - **Neuzavřené osudy:** Waller a Stuart Campbell po S09E19 zmizí bez vysvětlení, Mia po S09E10.
 - **Hosté místo linie** `[I]`: S09E12 a S09E15 rozvíjejí hlavně páry a hlavní konflikt v nich ustupuje.
 - **Rozpory zdrojů** `[R]`: Wikipedie nechává Victorii zemřít (S09E05), wiki ji ukazuje živou. U S09E07 mluví Wikipedie o Zodovi, který Jor-Ela propustil smrtelně zraněného, S09E13 vraždu připisuje Alii.
 
-**Co naopak funguje** `[I]`: Clarkovo milosrdenství není trestáno jako hloupost, protože právě Faora, Vala a Basqat dokážou, že Kandořané zachránitelní byli. Oliverův pád a návrat má jasný oblouk. S09E09 dá celé sezóně měřítko a finále je splatí, aniž by vidinu doslova zopakovalo.
+**Co naopak funguje** `[I]`: Clarkovo milosrdenství není trestáno jako hloupost, protože právě Faora, Vala a Basqat dokážou, že Kandořané zachránitelní byli. Oliverův pád a návrat má jasný oblouk. S09E09 dá celé sezoně měřítko a finále je splatí, aniž by vidinu doslova zopakovalo.
 
 ## Tabulka epizod
 

@@ -1,6 +1,6 @@
-# Sezóna 8 – přehled
+# Sezona 8 – přehled
 
-Přehled shrnuje 22 epizod. Podrobnosti jsou v souborech jednotlivých dílů, na které vede [tabulka epizod](#tabulka-epizod). Značky `[N]`, `[R]` a `[I]` vysvětluje `00_META/STANDARD.md`.
+Přehled shrnuje 22 epizod. Podrobnosti jsou v rozborech jednotlivých dílů, na které vede [tabulka epizod](#tabulka-epizod). Značky `[N]`, `[R]` a `[I]` vysvětluje `00_META/STANDARD.md`.
 
 ## Základní údaje
 
@@ -15,15 +15,15 @@ Přehled shrnuje 22 epizod. Podrobnosti jsou v souborech jednotlivých dílů, n
 | Děj začíná | zhruba čtyři týdny po pádu Fortress of Solitude v S07E20 |
 | Děj končí | podle wiki začátkem září (S08E22) |
 
-**Změna za kamerou.** Tvůrci seriálu Alfred Gough a Miles Millar odešli po sedmé sezóně a vedení převzala čtveřice výkonných producentů. Darren Swimmer označil za téma sezóny dvojí identitu. Slavkin a Swimmer po jejím konci seriál opustili.
+**Změna za kamerou.** Tvůrci seriálu Alfred Gough a Miles Millar odešli po sedmé sezoně a vedení převzala čtveřice výkonných producentů. Darren Swimmer označil za téma sezony dvojí identitu. Slavkin a Swimmer po jejím konci seriál opustili.
 
-**Změna před kamerou.** Mezi stálými postavami skončili Lex, Lana, Lionel a Kara. Kristin Kreuk se vrátila v pěti dílech (S08E10–S08E14), Laura Vandervoort v jednom (S08E08). Lexe zde Michael Rosenbaum nehraje, postavu zastoupili jiní herci. Allison Mack režírovala S08E13 a Tom Welling S08E21. Od této sezóny se seriál natáčel digitálně ve vysokém rozlišení.
+**Změna před kamerou.** Mezi stálými postavami skončili Lex, Lana, Lionel a Kara. Kristin Kreuk se vrátila v pěti dílech (S08E10–S08E14), Laura Vandervoort v jednom (S08E08). Lexe zde Michael Rosenbaum nehraje, postavu zastoupili jiní herci. Allison Mack režírovala S08E13 a Tom Welling S08E21. Od této sezony se seriál natáčel digitálně ve vysokém rozlišení.
 
-## O čem sezóna je
+## O čem sezona je
 
 **Dramatická otázka:** Může Clark přijmout roli hrdiny, a přitom zůstat člověkem, který věří v dobro a nezabíjí?
 
-Sezóna mu na to dává tři zkoušky:
+Sezona mu na to dává tři zkoušky:
 
 1. **Veřejná role.** Clark přechází z farmy do Metropolis. Ze zachránce, který se skrývá, se stává symbol, tedy Red-Blue Blur. Musí se naučit žít ve dvou identitách (S08E07, S08E15, S08E16).
 2. **Zásada nezabíjet.** Nejprve odmítne obětovat Chloe ovládanou Brainiacem (S08E11), potom málem zabije Lexe (S08E14) a nakonec chrání Davise, ačkoli na jeho smrti trvá Oliver (S08E20–S08E22).
@@ -46,7 +46,7 @@ Dvojí identitu zrcadlí skoro každý `[I]`. Davis je záchranář a ničitel, 
 | **Lex Luthor** | Nezvěstný od pádu Fortress (S07E20). |
 | **Kara Kent** | Uvězněná ve Phantom Zone (S07E18, S08E08). |
 
-## Příběh sezóny po fázích
+## Příběh sezony po fázích
 
 ### Fáze 1: Nový život v Metropolis (S08E01–S08E05)
 
@@ -144,10 +144,10 @@ Rokk se vrátí s varováním, že Doomsday Clarka zítra zabije, a dá mu nový
 
 - **Clark a Lois.** Rivalita se mění v oporu. Lois své city pozná první, Clark je dlouho jen naznačuje. Blízkost se dvakrát vymaže: poprvé Laniným příchodem (S08E10), podruhé návratem v čase (S08E15). Náhradou je telefonický vztah s Blurem (S08E19).
 - **Clark a Lana.** Sblíží se znovu ještě před tím, než padne lež o dobrovolném odchodu (S08E12, S08E13). Vztah skončí jako obrácený začátek seriálu. V S01E01 mu v přiblížení bránil její kryptonitový náhrdelník, teď je kryptonitem ona (S08E14).
-- **Clark a Chloe.** Nejdůležitější přátelství sezóny `[I]`. Clark jí bez souhlasu odebere paměť (S08E09), pak ji zachrání proti dějinám (S08E11). Ona mu tají Lanin návrat (S08E13), Lexovu vraždu (S08E14) i Davise (S08E18). Oba lžou, aby druhého chránili.
+- **Clark a Chloe.** Nejdůležitější přátelství sezony `[I]`. Clark jí bez souhlasu odebere paměť (S08E09), pak ji zachrání proti dějinám (S08E11). Ona mu tají Lanin návrat (S08E13), Lexovu vraždu (S08E14) i Davise (S08E18). Oba lžou, aby druhého chránili.
 - **Chloe a Jimmy.** Zkouška detektorem slibuje život bez tajností (S08E05), Chloe ho však neuvede do toho podstatného. Rozpadnou se kvůli Davisovi a usmíří se minuty před Jimmyho smrtí (S08E16, S08E22).
 - **Chloe a Davis.** Začíná vzájemným pochopením (S08E02, S08E06), pokračuje nátlakem (S08E09) a závislostí (S08E18). Chloe nakonec řekne, že s ním odešla kvůli Clarkovi (S08E22).
-- **Clark a Oliver.** Oliver soudí, že některé hrozby je nutné zabít, Clark to odmítá. Spor je začátkem i koncem ligy v této sezóně.
+- **Clark a Oliver.** Oliver soudí, že některé hrozby je nutné zabít, Clark to odmítá. Spor je začátkem i koncem ligy v této sezoně.
 - **Oliver a Tess.** Bývalí milenci z doby po ostrově (S08E03). Spojí je noc (S08E05) a obchod (S08E12), rozdělí nedůvěra (S08E21).
 - **Tess a Lex.** Vděčnost a láska se po odhalení nanovysílače obrátí v odpor (S08E12), jeho posedlost Clarkem ale Tess převezme (S08E18).
 
@@ -215,9 +215,9 @@ S08E22 má dva vrcholy, které jdou proti sobě.
 - Oliver, Dinah a Bart se po pohřbu rozešli.
 - Orb vypálil do země Zodův znak a uprostřed něj stojí Zod.
 
-## Co přechází do další sezóny
+## Co přechází do další sezony
 
-- **Zod a Kandorians:** Orb přivedl na Zemi nového protivníka (S08E22, S09E01).
+- **Zod a Kandořané:** Orb přivedl na Zemi nového protivníka (S08E22, S09E01).
 - **Loisina cesta:** vrací se po třech týdnech (S09E01). Teprve později vyjde najevo, že byla v budoucnosti o rok dál (S09E09).
 - **Clark bez „Clarka Kenta“:** cvičí ve Fortress a nosí černé oblečení (S09E01). Chloe se později omluví, že s ní po Jimmyho smrti nebyl (S09E02).
 - **Oliverova vina:** vede k jeho pádu (S09E01, S09E03) a Schott ho chce donutit k veřejnému přiznání (S09E04).
@@ -226,9 +226,9 @@ S08E22 má dva vrcholy, které jdou proti sobě.
 - **Lexova smrt** není konečná. Ukáže se, že si připravil klony (S10E01), a v S10E22 se vrátí.
 - **Další návraty:** Kara (S10E03), Brainiac 5 (S10E04), Plastique (S10E02), Zatanna (S09E12). Mladší bratr má v budoucnosti převzít jméno i práci Jimmyho Olsena (S10E04).
 
-## Problémy sezóny
+## Problémy sezony
 
-- **Doomsday slibuje víc, než dostane.** `[I]` Celá sezóna připravuje předurčený souboj, ten však zabere jen část finále a skončí pohřbením. Jak Clark výbuch přežil, díl neřekne (S08E22).
+- **Doomsday slibuje víc, než dostane.** `[I]` Celá sezona připravuje předurčený souboj, ten však zabere jen část finále a skončí pohřbením. Jak Clark výbuch přežil, díl neřekne (S08E22).
 - **Rokkovo proroctví se nenaplní bez vysvětlení.** Clark měl zemřít a nezemřel (S08E22).
 - **Chloe opakovaně přehlíží důkazy.** `[I]` Zklidní Davise dotekem uprostřed proměny, a přesto Jimmymu neuvěří (S08E16). Později ukrývá vraha, přestože její blízkost zabití nezabrání (S08E19).
 - **Clark je za zásah do Chloeiny paměti sotva postižen.** `[I]` Lana ho odsoudí (S08E10), paměť se však vzápětí vrátí a s Chloe to zásadně neřeší (S08E11).
@@ -237,7 +237,7 @@ S08E22 má dva vrcholy, které jdou proti sobě.
 - **Nevyřešené záhady.** Kdo je X a kdo poslal krystal, seriál neřekne. Scenárista Al Septien až dodatečně uvedl, že šlo o Lexe (S08E04, S08E08). Neví se ani, kdo ukradl Orb (S08E22).
 - **Kolísavá pravidla.** Prsten Legie je zničen (S08E15), a ve finále přijde nový (S08E22). Tess prohlásí strážného George za mrtvého (S08E13), pak jí dál slouží (S08E18). Vzdálenost mezi Smallville a Metropolis se mění podle potřeby (S08E09, S08E19).
 - **Tess mění záměry rychle.** `[I]` Přijde Lanu varovat a pak ji málem zabije (S08E13). Davise nejprve vyhodí do vzduchu a potom mu vysvětluje osud (S08E18).
-- **Oddělený Davis zůstane bez dozoru.** `[I]` Po sezóně vražd ho nikdo nespoutá a Jimmy za to zaplatí životem (S08E22).
+- **Oddělený Davis zůstane bez dozoru.** `[I]` Po sezoně vražd ho nikdo nespoutá a Jimmy za to zaplatí životem (S08E22).
 - **`[R]` Sporná místa mezi zdroji:** osud Sebastiana Kanea (smrt, nebo katatonie, S08E07), rozsah Randyho viny (S08E06), definitivnost Lexovy smrti (S08E14) a důvod zničení krystalu (S08E21).
 
 **Co naopak funguje** `[I]`: Clarkova práce v redakci dává seriálu nový motor, Tess je víc než náhrada za Lexe a otázka zabíjení propojuje Lanu, Olivera, Chloe i Davise do jednoho tématu.
@@ -260,7 +260,7 @@ Důležitost: 1 = samostatná výplň, 3 = posouvá vedlejší linie, 5 = klíč
 | [S08E10](S08E10_Bride.md) | Bride | Doomsday přepadne svatbu Chloe a Jimmyho a nevěstu unese. | 5 |
 | [S08E11](S08E11_Legion.md) | Legion | Legie z budoucnosti pomůže Clarkovi vyrvat Brainiaca z Chloe. | 5 |
 | [S08E12](S08E12_Bulletproof.md) | Bulletproof | Clark odhalí zkorumpované policisty a Tess zjistí, že ji Lex sleduje. | 3 |
-| [S08E13](S08E13_Power.md) | Power | Lana si nechá vpravit oblek Prometheus a vyrovná se Clarkovi. | 4 |
+| [S08E13](S08E13_Power.md) | Power | Lana si nechá vpravit oblek Prometheus a získá nadlidské schopnosti. | 4 |
 | [S08E14](S08E14_Requiem.md) | Requiem | Lana obětuje vztah s Clarkem a Oliver tajně zabije Lexe. | 5 |
 | [S08E15](S08E15_Infamous.md) | Infamous | Clark zveřejní své tajemství, zažije hon a vrátí čas. | 4 |
 | [S08E16](S08E16_Turbulence.md) | Turbulence | Tess zkouší Clarka v padajícím letadle a manželství Chloe a Jimmyho skončí. | 4 |
@@ -271,7 +271,7 @@ Důležitost: 1 = samostatná výplň, 3 = posouvá vedlejší linie, 5 = klíč
 | [S08E21](S08E21_Injustice.md) | Injustice | Tessin tým a falešná Chloe mají Clarka donutit k zabití Davise. | 4 |
 | [S08E22](S08E22_Doomsday.md) | Doomsday | Doomsday je pohřben, Jimmy a Davis zemřou a Clark se zřekne lidskosti. | 5 |
 
-**Nejkratší cesta sezónou** (díly s důležitostí 5): S08E01, S08E08, S08E09, S08E10, S08E11, S08E14, S08E18, S08E22. Pro pochopení finále je dobré přidat S08E16, S08E20 a S08E21.
+**Nejkratší cesta sezonou** (díly s důležitostí 5): S08E01, S08E08, S08E09, S08E10, S08E11, S08E14, S08E18, S08E22. Pro pochopení finále je dobré přidat S08E16, S08E20 a S08E21.
 
 ## Zdroje
 

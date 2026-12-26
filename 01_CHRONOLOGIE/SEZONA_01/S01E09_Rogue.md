@@ -40,7 +40,7 @@ dulezitost: 4
 15. **Loupež.** Phelan chce Alexandrův pancíř. Vyřadí zabezpečení a hlášením o bombě vyláká stráže. Lex v automatu na noviny najde balíček a v něm jen budík: hrozba byla falešná. Clark uvnitř ohne mříže, rozbije sklo a Phelan uloží pancíř do tašky.
 16. **Druhá zrada.** Clark tašku prohodí oknem strážím k nohám. Rozzuřený Phelan prohlásí, že Clark není neprůstřelný, a vystřelí. Clark kulce superrychlostí uhne. Vracející se stráže Phelan ostřeluje a ony ho zabijí.
 17. **Návrat domů.** Obvinění proti Jonathanovi padne a vrací se domů. Clark ujistí matku, že ho nikdo neviděl.
-18. **Kwan ustupuje.** Lana otiskne úvodník o tom, že Kwan drtí svobodu slova. Obhájí ho jeho vlastními pravidly: píše o studentce a školním klubu, bez mutantů. Kwan vrátí Chloe místo, pokud nebude tisknout nic, co nedokáže. Chloe se Laně omluví.
+18. **Kwan ustupuje.** Lana otiskne úvodník o tom, že Kwan drtí svobodu slova. Obhájí ho jeho vlastními pravidly: píše o studentce a školním klubu, bez zmínek o nakažených. Kwan vrátí Chloe místo, pokud nebude tisknout nic, co nedokáže. Chloe se Laně omluví.
 19. **Poslední záběr.** Lex si přehrává bezpečnostní záznam z muzea. Clark je na něm jako rozmazaná šmouha.
 
 ## Vyvrcholení
@@ -69,7 +69,7 @@ Galerie Luthor Hall v Metropolis Museum, byt č. 517 v domě, kam se Clark vrát
 - **S01E10, S01E11, S01E12:** pokračuje linie Victorie Hardwick a boje o LuthorCorp.
 - **S01E11:** Clark zjistí, že je neprůstřelný.
 - **S01E14:** retrospektiva ukáže Phelana v noci vraždy v Club Zero.
-- **S01E21:** Clark tvrdí, že si dává pozor „od Phelana".
+- **S01E21:** Clark tvrdí, že si dává pozor „od Phelana“.
 - **S02E13:** wiki připomíná útok na Phelana jako jeden z případů, kdy Clark málem zabil.
 - **S03E01:** Clark bydlí v domě, kde se tu vloupal.
 - **S10E05:** další scéna v Metropolis Museum.
@@ -79,7 +79,7 @@ Galerie Luthor Hall v Metropolis Museum, byt č. 517 v domě, kam se Clark vrát
 - Čí tělo Phelan do stodoly nastražil, zdroje neuvádějí [N].
 - [I] V muzeu Clarka zachytily kamery, ačkoli Phelan předtím vyřadil zabezpečení. O záznam se navíc nezajímá policie, jen Lex.
 - [I] Hlášení o bombě má budovu vyprázdnit, Clark přitom tašku hodí přesně strážím k nohám. Že nikdo nepátrá po druhém lupiči, díl nevysvětlí.
-- Produkce: podle Wikipedie díl vyšel z otázky, co když někdo zjistí Clarkovo tajemství. Vývoj trval déle než obvykle, protože šlo o první „kriminální" příběh mimo vzorec monstra týdne.
+- Produkce: podle Wikipedie díl vyšel z otázky, co když někdo zjistí Clarkovo tajemství. Vývoj trval déle než obvykle, protože šlo o první „kriminální“ příběh mimo vzorec monstra týdne.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Rogue

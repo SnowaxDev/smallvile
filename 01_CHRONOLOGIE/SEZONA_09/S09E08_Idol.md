@@ -24,8 +24,8 @@ Na konci S09E06 Clark Lois políbil a ona si vzala volno. Clark jí jako Blur p�
 
 ### Pokažené záchrany
 1. Lois se probouzí nahá v podkroví. Clark ji zezadu obejme, lituje, že nemají víc času, a líbají se pod rudým sluncem. Je to denní snění v redakci: Lois nevnímá, ani když Clark rozlije kávu.
-2. Clark chce mluvit o jejich polibku. Lois se začervená a uteče k poslíčkovi s balíkem. V bedně, kterou v suterénu otevřou, jsou svlečení muži. Vyjde najevo, že jde o tajné policisty, které někdo omylem „předal spravedlnosti".
-3. Na sousední budově září obří znak rodu El. Lois omyl přičte Blurovi a přizná, jak ji štve, že jí přestal volat. Pak odspěchá na „přísně tajný rozhovor".
+2. Clark chce mluvit o jejich polibku. Lois se začervená a uteče k poslíčkovi s balíkem. V bedně, kterou v suterénu otevřou, jsou svlečení muži. Vyjde najevo, že jde o tajné policisty, které někdo omylem „předal spravedlnosti“.
+3. Na sousední budově září obří znak rodu El. Lois omyl přičte Blurovi a přizná, jak ji štve, že jí přestal volat. Pak odspěchá na „přísně tajný rozhovor“.
 4. Ve skutečnosti jde k psychiatričce Dr. Evans. Rozpačitě ze sebe dostane, že se jí zdají erotické sny o Clarku Kentovi. Lékařka soudí, že nahota může znamenat pocit, že Clark něco skrývá. Lois dodá, že čím je mu blíž, tím silněji cítí, že zmizí. Řeč přijde i na tři týdny bez paměti. Když zavolá Blur, Lois hovor okázale odmítne.
 5. Volal Clark z Watchtower. Chloe mu vysvětlí, že Lois Blurovi hned neodpustí. O napodobiteli zjistila, že mu založil profily na sociálních sítích a že má na svědomí dalších pět zpackaných zásahů. Podle ní chce pomáhat. Clark trvá na tom, že musí přestat.
 
@@ -53,16 +53,16 @@ Na konci S09E06 Clark Lois políbil a ona si vzala volno. Clark jí jako Blur p�
 ### Rozuzlení
 19. Lois děkuje Clarkovi za záchranu. Ten tvrdí, že sjel výtahem. V budce vedle nich zazvoní telefon a ozve se Blur, zatímco Clark stojí přímo před ní. Její teorie se zhroutí.
 20. Clark v převleku navštíví dvojčata, poděkuje jim a ukáže jim svou tvář. Mají sloužit poselství znaku, ne jemu, a být sami sebou. Upozorní je, že když se dívá celý svět, nesmějí si dovolit chyby.
-21. Lois si u psychiatričky vyčítá, že se na Clarka dívala „brýlemi zbarvenými Blurem". Připustí, že by bylo snazší, kdyby byli jeden člověk. Blurův hovor ji sice potěšil, myslí však na Clarka.
+21. Lois si u psychiatričky vyčítá, že se na Clarka dívala „brýlemi zbarvenými Blurem“. Připustí, že by bylo snazší, kdyby byli jeden člověk. Blurův hovor ji sice potěšil, myslí však na Clarka.
 22. Chloe ukáže Clarkovi zboží se znakem. Sacks míří do vězení. Prozradí, že do budky volala ona s novým programem napodobujícím Blurův hlas. Že trefila správný okamžik, vysvětlí sledováním kamer a mobilů po celém městě. Clarka znepokojí, jak hluboko zasahuje do jeho soukromí. Chloe odpoví, že jinak by Lois znala pravdu.
-23. V kopírce Clark Lois „přizná" své tajemství: je krátkozraký. Nasadí si brýle s černými obroučkami. Lois se omluví, že ho považovala za Blura, protože dvěma lidmi najednou nikdo být nemůže, a dlouze ho políbí.
+23. V kopírce Clark Lois „přizná“ své tajemství: je krátkozraký. Nasadí si brýle s černými obroučkami. Lois se omluví, že ho považovala za Blura, protože dvěma lidmi najednou nikdo být nemůže, a dlouze ho políbí.
 24. Při polibku ji zaplaví další vidina: Clark pod rudým sluncem, zotročená Metropolis a mrtvá Chloe na zemi. Lois se Clarkovi zhroutí v náručí.
 
 ## Vyvrcholení
 Clark visí přes římsu a nedosáhne na Lois o kousek, zatímco dole blikají fotoaparáty. Lois dává najevo, že ví o jeho dvojím životě, a žádá ho, aby se kvůli ní neprozradil a nechal ji pádem zemřít. Zan se promění v hustou mlhu, která davu zakryje výhled. Lois se neudrží, Clark sjede superrychlostí dolů a položí ji bezpečně na zem. Největší Loisin čin v dílu, ochota zemřít za Clarkovo tajemství, je vzápětí odměněn lží.
 
 ## Vedlejší linie
-- **Loisina paměť:** Úvodní „sen" i závěrečná vidina jsou vzpomínky na skutečně prožitou budoucnost (S09E09).
+- **Loisina paměť:** Úvodní „sen“ i závěrečná vidina jsou vzpomínky na skutečně prožitou budoucnost (S09E09).
 - **Chloe** vede dohled nad celým městem a hájí ho výsledkem.
 - **Sacksův pád** vypadá definitivně, ale není (S09E18).
 
@@ -78,7 +78,7 @@ Téměř celé v Metropolis: suterén, kopírka a střecha Daily Planet, telefon
 ## Mytologie, schopnosti, předměty
 - **Zan** se mění v různé podoby vody (led, mlha), **Jayna** ve zvířata (puma, beruška, zřejmě i pes v limuzíně [I]). Aktivují se dotykem prstenů.
 - **Program napodobující Blurův hlas** se podle wiki objeví jen v tomto dílu.
-- **Brýle** Clark poprvé nasazuje jako součást civilní masky.
+- **Brýle** Clark nasazuje jednorázově, jako výmluvu před Lois. Vůbec poprvé je měl v S03E10, trvalou maskou se stanou až v S10E14.
 - **Znak rodu El** se stává městským symbolem i zbožím.
 
 ## Důsledky a návaznosti

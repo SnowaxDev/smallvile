@@ -30,11 +30,11 @@ Jonathan má za sebou dohodu s Jor-Elem z S03E01: dostal dočasně nadlidské s�
 5. Na chodbě Clark vezme Jordana za rameno. Místo smrti chlapec spatří vlající rudý plášť a tichý, nekonečný prostor plný hvězd. Prozradí jen, že nesnáší doteky. Clark si všimne, že sebou při každém kontaktu trhne, a zeptá se, zda o Altmanově činu věděl předem. Jordan odejde.
 6. Lana zavírá Talon a z bytu slyší Adamův křik. Zmítá se v noční můře a kopne ji do břicha. Mluvit o tom nechce. Lex má později stížnosti sousedů i účty za opravy a upozorní Lanu, že o svém nájemníkovi mnoho neví.
 7. Chloe a Pete chtějí Clarkovi něco říct o Adamovi, on si to však zakáže poslouchat, aby si nepokazil přátelství s Lanou. Mluví radši o Jordanovi a má radost, že s ním Chloe zase pátrá.
-8. V prázdné třídě Chloe přistihne Adama, jak si píchá injekci. Stříkačku si schová, Clarkovi ale nakonec nic neřekne. Ten jí ukáže článek: šestiletý Jordan předpověděl ženě smrt na horské dráze. Zjistí také, že jeho matka zemřela v den jeho narození, za meteorického deště.
+8. V prázdné třídě Chloe přistihne Adama, jak si píchá injekci. Stříkačku si schová, Clarkovi ale nakonec nic neřekne. Ten jí ukáže článek: šestiletý Jordan předpověděl ženě smrt na horské dráze. Zjistí také, že jeho matka zemřela v den jeho narození, za meteorického roje.
 9. Venku Jordan naléhá na Megan, že ji doprovodí domů, a ona křičí, ať ji nechá. Clarkovi pod tlakem řekne, že Megan zemře, a uteče. Když ho Clark dohoní a dá najevo, že mu věří, Jordan popíše vizi požáru. Žádnou předpověď se mu dosud nepodařilo zvrátit, až Clark zachránil Altmana. U Clarka prý žádný konec neviděl.
 10. U Meganina domu už je šerifka. Našlo se jen její opuštěné auto a podezřelý je Jordan kvůli hádce. Otec ho chce odvézt a nadobro nechat doma, aby ho chránil. Clark se za něj přimlouvá, Jordan mezitím znovu zmizí.
 11. Chloe řekne Laně o stříkačce. Adam v sídle Lexe ohromí hrou na klavír. Lex mu oznámí, že prověřuje jeho minulost, že jeho učitelé odpovídali jako podle scénáře a že s tím nepřestane.
-12. Lana si Adama pozve do redakce a ptá se na jehlu. Adam uhýbá, naštvaně odejde a vrazí do Jordana, kterého dotek otřese. Lana Jordana najde a chce ho utěšit. Při doteku přijde jiná vize než poprvé: Lana křičí v plamenech mezi fotografiemi, květinami a hračkami u cedule „Wandering Hills". Jordan ji prosí, ať neopouští školu, a otočí se, aby došel pro Clarka. Maskovaný muž ho srazí, Lanu uspí a odvleče.
+12. Lana si Adama pozve do redakce a ptá se na jehlu. Adam uhýbá, naštvaně odejde a vrazí do Jordana, kterého dotek otřese. Lana Jordana najde a chce ho utěšit. Při doteku přijde jiná vize než poprvé: Lana křičí v plamenech mezi fotografiemi, květinami a hračkami u cedule „Wandering Hills“. Jordan ji prosí, ať neopouští školu, a otočí se, aby došel pro Clarka. Maskovaný muž ho srazí, Lanu uspí a odvleče.
 13. Chloe prohledá Adamův byt a najde lahvičku čiré tekutiny. Přistihne ji Lex. Shodnou se na podezření a Lex jí jen řekne, ať za sebou zamkne.
 14. Clark Jordana celou noc hledal. Jonathan rozumí otci, který chce syna před světem schovat, a radí vyčkat. Vtom Jordan přijde sám a vylíčí únos i proměněnou vizi. Na fotografii Julie Altman pozná tvář z ohně a cedule jim prozradí čtvrť. Jordan trvá na tom, že pojede také.
 
@@ -62,7 +62,7 @@ Clark vynese dívky a vrátí se pro bezvědomého Jordana. Dostanou se ven těs
 Školní chodba plná těl je pro Jordana minové pole. Altmanův sklep je svatyní i hrobkou. Stodola Kentových, obvyklé místo útěchy, je v závěru místem katastrofy.
 
 ## Mytologie, schopnosti, předměty
-- **Jordanovy vize:** vidí smrt člověka při doteku. Narodil se v den meteorického deště. O schopnost přijde po klinické smrti.
+- **Jordanovy vize:** vidí smrt člověka při doteku. Narodil se v den meteorického roje. O schopnost přijde po klinické smrti.
 - **Rudý plášť a hvězdy:** první náznak Supermanova kostýmu v seriálu. Podle tvůrců má vyjadřovat Clarkovu možnou nesmrtelnost a jeho schopnost osud měnit. Plášť vznikl celý v počítači.
 - **Předchozí vize budoucnosti:** v S01E06 slepá Cassandra ukázala Clarkovi budoucnost, v níž stojí mezi náhrobky svých blízkých.
 - **Adamovo sérum:** wiki ho označuje jako Lazarus Serum.
@@ -78,7 +78,7 @@ Clark vynese dívky a vrátí se pro bezvědomého Jordana. Dostanou se ven těs
 - S10E22: Clark přijme svůj osud a jako Superman zachrání letadlo Air Force One. [I] Naplní se tak obraz rudého pláště.
 
 ## Problémy a nelogičnosti
-- [R] Wikipedia uvádí, že Jordan varuje Clarka před Laninou smrtí ohněm v nejbližších dnech. Podle wiki viděl nejprve její smrt ve stáří, Megan v ohni a teprve po další změně i Lanu.
+- [R] Wikipedie uvádí, že Jordan varuje Clarka před Laninou smrtí ohněm v nejbližších dnech. Podle wiki viděl nejprve její smrt ve stáří, Megan v ohni a teprve po další změně i Lanu.
 - Lana říká, že Julia zemřela teprve minulý měsíc po letech v nemocnici. Nekrolog, který drží Clark, je však datovaný týden po nehodě a Altmana nazývá ředitelem.
 - Clark v závěru volá matku, místo aby otce sám rychle odnesl do nemocnice. Vytkl to i Michael Rosenbaum v podcastu Talk Ville; část diváků to hájí panikou.
 - [I] Vlastní otázka epizody zůstává otevřená: osud mění Clark, nebo Jordan, bez jehož znalosti by Clark nezasáhl? Altman navíc nakonec stejně zemře.

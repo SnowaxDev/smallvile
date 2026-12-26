@@ -22,7 +22,7 @@ V S03E06 Lex zjistil, že požár, při němž zahynuli Lionelovi rodiče, nebyl
 
 Lexova psychika má viditelné trhliny. Na pustém ostrově v S03E01 halucinoval, a psychiatrička Claire Foster mu v S03E05 odmítla podepsat potvrzení o zotavení. Kdokoli chce Lexe označit za blázna, má tedy připravenou půdu.
 
-[R] Osud Edge: Wikipedia ho v popisu S03E02 vede mezi zabitými, S03E08 však ukazuje, že přestřelku s Lionelovými lidmi a pád do vody přežil.
+[R] Osud Edge: Wikipedie ho v popisu S03E02 vede mezi zabitými, S03E08 však ukazuje, že přestřelku s Lionelovými lidmi a pád do vody přežil.
 
 ## Děj
 1. V Metropolis snímají lékaři Edgeovi obvazy po rozsáhlé plastické operaci. V prstech přebírá růženec s korálky z kryptonitu. Lex ho vypátrá ve skladu a přiměje ho přiznat na záznam, že se s Lionelem domluvili na smrti Lexových prarodičů a o peníze z pojištění domu se rozdělili s jeho majitelem. Už tady působí Lex nervózně.
@@ -51,7 +51,7 @@ Clark zmizí ve chvíli, kdy přijíždí doktorka Foster se svými lidmi. Lexe 
 - **Chloe jako vyšetřovatelka:** dodá informace o Lexově dětství i klíčovou úvahu o droze.
 
 ## Vývoj postav a vztahů
-- **Lex:** ztrácí schopnost rozeznat spojence od nepřítele. Tragédie spočívá v tom, že jádro jeho „bludu" je pravdivé.
+- **Lex:** ztrácí schopnost rozeznat spojence od nepřítele. Tragédie spočívá v tom, že jádro jeho „bludu“ je pravdivé.
 - **Lionel:** syna nezabije, zničí však jeho důvěryhodnost a hodlá mu vzít vzpomínky. Navenek hraje ustaraného otce.
 - **Clark:** postaví se za přítele proti radě rodičů a následky dopadnou na Lanu. Lex ho v jednu chvíli málem zastřelí, a Clark mu přesto vzápětí zachrání život i za cenu odhalení.
 - **Clark a Lana:** Lana sama žádá o oddělení, tentokrát ze strachu, ne z dotčenosti.

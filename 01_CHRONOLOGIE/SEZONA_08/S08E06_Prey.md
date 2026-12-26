@@ -37,7 +37,7 @@ Chloe po S08E02 znovu otevřela Isis Foundation. Davis v témže díle procitl n
 
 8. **Krev bez rány.** Davis ve sprše zjistí, že je celý od krve, ale nemá jediné zranění. Zhroutí se, protože krev musí patřit obětem. Potají si odebere vlastní vzorek. Jimmy ho přitom požádá, aby ho vzal na výjezd, a přesvědčí ho tím, že to udělá kvůli Chloe.
 
-9. **Zneužitá důvěra.** Clark předá Jonesovi jména, která si ze seznamu bleskově zapamatoval. Jones ho varuje, aby se případem nedal pohltit, a oznámí mu, že nejméně u pěti podobných vražd byl jako první na místě tentýž záchranář: Davis Bloome.
+9. **Zneužitá důvěra.** Clark předá Jonesovi jména, která si ze seznamu bleskově zapamatoval. Jones ho varuje, aby se případem nedal pohltit, a oznámí mu, že podobných vražd bylo za poslední měsíce nejméně pět a že jako první na místě býval nejčastěji tentýž záchranář: Davis Bloome.
 
 10. **Přiznání.** Chloe najde Davise v suterénu nemocnice, jak odebírá vzorky zpod nehtů mrtvého. Hledá pitevní zprávu Mary, za jejíž smrt se cítí odpovědná. Davis jí řekne, že za vraha považuje sám sebe. V Isis Foundation jí popíše celoživotní výpadky, které jsou čím dál častější, a probouzení v cizí krvi. Chloe trvá na jeho nevině.
 

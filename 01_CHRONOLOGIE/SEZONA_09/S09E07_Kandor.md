@@ -18,7 +18,7 @@ dulezitost: 5
 **Logline:** Klon Clarkova biologického otce dorazí na Kent Farm, ale Zod ho najde dřív než Clark. Jor-El umírá synovi v náručí a žádá ho, aby Zoda zachránil.
 
 ## Výchozí situace
-Zod a jeho vojáci vystoupili z orbu na konci S08E22, na Zemi však nemají schopnosti. Podle znaků rodu El vypálených po Metropolis usoudili, že je mezi lidmi Jor-El a že sílu žlutého slunce ovládl jen pro sebe (S09E03). Clark od S09E05 ví, že na Zemi jsou další Kandořané, netuší však, že je mezi nimi i Zod. Tess Mercer ví, že Blur je Clark, a tají to. V S09E06 se jeden z jejích lidí ukázal jako Zodův agent a zaplatil za to životem. Lois po polibku z konce S09E06 zmizela z města.
+Zod a jeho vojáci vystoupili z Orbu na konci S08E22, na Zemi však nemají schopnosti. Podle znaků rodu El vypálených po Metropolis usoudili, že je mezi lidmi Jor-El a že sílu žlutého slunce ovládl jen pro sebe (S09E03). Clark od S09E05 ví, že na Zemi jsou další Kandořané, netuší však, že je mezi nimi i Zod. Tess Mercer ví, že Blur je Clark, a tají to. V S09E06 se jeden z jejích lidí ukázal jako Zodův agent a zaplatil za to životem. Lois po polibku z konce S09E06 zmizela z města.
 
 ## Děj
 
@@ -30,26 +30,26 @@ Zod a jeho vojáci vystoupili z orbu na konci S08E22, na Zemi však nemají scho
 ### Stopa v písku
 4. Ve Watchtower Chloe pátrá po dalších kandorských znacích. Zjistila, že Tess rozeslala po světě hledací týmy a jeden pracuje v turecké poušti. Radí Clarkovi, ať se tam vypraví s Oliverem. Clark ho do toho nechce tahat a zkusí zmizet sám, Oliver už ale přichází a nabízí tryskáč.
 5. Na okraji Metropolis Tess do telefonu kritizuje pouštní tým za nulové výsledky. Zod ji čeká u budovy se znakem rodu El, žádá o pomoc s hledáním Jor-Ela a slibuje rovné partnerství. Tess souhlasí, aby si nad ním udržela náskok. O Clarkovi mu neřekne nic.
-6. V poušti Clark rentgenovým pohledem najde pod pískem obrovský znak rodu El a superdechem ho odkryje. Na místě leží vojenská známka jeho biologického otce.
+6. V poušti Clark rentgenovým zrakem najde pod pískem obrovský znak rodu El a superdechem ho odkryje. Na místě leží vojenská známka jeho biologického otce.
 
 ### Otec, který o synovi neví
 7. Na Kent Farm se objeví Jor-El a narazí na Chloe. Když mu řekne, že je otcem jejího přítele, nevěří jí, protože žádného syna nemá. Chloe mu ukáže Clarkovu fotografii, prozradí jméno Kal-El a vysvětlí, že dítě poslal na Zemi, aby ho uchránil před zkázou Kryptonu. Jor-El se tak najednou dozvídá o synovi, o konci své planety i o ztrátě ženy.
 8. Chloe chce najít zbylé Kandořany. Jor-El varuje, že to nebude snadné: vycvičil je velký velitel a jeho nejlepší přítel Zod.
-9. Vzpomíná, proč je Zodovi zavázán. Rada ho soudila za zradu, protože zastavil stavbu orbu, který měl uchovat krev Kandořanů pro případ zániku Kryptonu. Hájil se, že jeho vynálezy mají léčit, ne klonovat mrtvé, a že proti Kandořanům vypuštěným na Zemi by lidé neměli šanci. Hrozil mu trest smrti.
-10. Zod přerušil jednání a označil ho za největšího hrdinu, jakého zná, protože vědu používá pro druhé a ne pro válku. Rada Jor-Ela omilostnila s podmínkou, že orb dokončí a vloží do něj i DNA svou a Zodovu, aby obnovené Kandořany vedli dva největší hrdinové. Jor-El uznal, že je Zodovým dlužníkem. Chloe mu na oplátku poví, kam až Zod později došel.
+9. Vzpomíná, proč je Zodovi zavázán. Rada ho soudila za zradu, protože zastavil stavbu Orbu, který měl uchovat krev Kandořanů pro případ zániku Kryptonu. Hájil se, že jeho vynálezy mají léčit, ne klonovat mrtvé, a že proti Kandořanům vypuštěným na Zemi by lidé neměli šanci. Hrozil mu trest smrti.
+10. Zod přerušil jednání a označil ho za největšího hrdinu, jakého zná, protože vědu používá pro druhé a ne pro válku. Rada Jor-Ela omilostnila s podmínkou, že Orb dokončí a vloží do něj i DNA svou a Zodovu, aby obnovené Kandořany vedli dva největší hrdinové. Jor-El uznal, že je Zodovým dlužníkem. Chloe mu na oplátku poví, kam až Zod později došel.
 
 ### Farma a vinný sklep
 11. Cestou domů Clark s Oliverem řeší, proč mu umělá inteligence Jor-Ela ve Fortress of Solitude jeho přítomnost na Zemi zamlčela. Clark podezírá, že část programu nechce, aby poznal skutečného otce. Oliver mu radí, ať se nad tím zamyslí.
 12. Jor-El si v podkroví prohlíží Clarkovy věci. Mrzí ho, že syn nevyrostl na Kryptonu. Chloe ho ujišťuje, že měl na Zemi rodinu, přátele i dobrý život. Jor-El vzpomíná na Hirama Kenta, u kterého zažil laskavost, a dochází mu, proč později vybral právě tuto rodinu.
 13. Ze stodoly se ozve hluk. Jor-El Chloe raději omráčí, aby ji ochránil, a jednoho vetřelce přemůže. Druhý ho srazí taserem a odvlečou ho.
 14. Ve vinném sklepě Luthor Mansion se ukáže, že únos nařídila Tess. Tvrdí, že chrání jeho i Kal-Ela a že Kandořany vypustila pro záchranu Země. Jor-El to považuje za chybu a odmítá její představu, že se Kryptoňané od lidí zásadně liší. Tess ho ujistí, že Zod o Kal-Elovi neví, a požádá ho, aby se za Blura vydával. Dá mu černé tričko se znakem rodu El. Jor-El souhlasí, aby syna kryl.
-15. Clark najde na farmě bezvědomou Chloe. Od ní se dozví, že tu byl Jor-El a že se z orbu vrátil i Zod.
+15. Clark najde na farmě bezvědomou Chloe. Od ní se dozví, že tu byl Jor-El a že se z Orbu vrátil i Zod.
 16. Zod si v sídle prohlédne snímek Jor-Elova příchodu v poušti a připije si s Tess. Pak oznámí, že jeho lidé Jor-Ela ve sklepě už našli. Tess po něm vztekle hodí sklenicí, sotva však Zod odejde, usměje se. Jor-El v tričku Blura má Zoda utvrdit v omylu [I].
 17. Clark zjistí, že Chloe po souboji s Doomsdayem na farmu tajně umístila kamery, a rozzlobí se. Záznam nicméně únos potvrdí. Jít za Tess mu Chloe i Oliver rozmlouvají, ale marně.
 
 ### Výslech
 18. Alia, Faora a Basqat přivedou Jor-Ela k Zodovi. Ten mu zasalutuje a žádá schopnosti jako splátku za to, jak se rozešli.
-19. Poslední vzpomínka ukazuje rozchod. Jor-El orb dokončil a tajně ho ozářil modrým kryptonitem, aby klony na Zemi neměly sílu. Zod přišel odevzdat vzorek a prosil přítele, aby mu z pramene vlasů obnovil mrtvého syna. Jor-El kvůli riziku deformací a mutací odmítl. Zod si nechal vzít krev, ale prohlásil ho pro sebe za mrtvého.
+19. Poslední vzpomínka ukazuje rozchod. Jor-El Orb dokončil a tajně ho ozářil modrým kryptonitem, aby klony na Zemi neměly sílu. Zod přišel odevzdat vzorek a prosil přítele, aby mu z pramene vlasů obnovil mrtvého syna. Jor-El kvůli riziku deformací a mutací odmítl. Zod si nechal vzít krev, ale prohlásil ho pro sebe za mrtvého.
 20. Zod Jor-Ela mučí. Ten přizná modrý kryptonit: nechtěl, aby Kandořané vládli Zemi jako bohové. Řekne mu také, že Krypton zanikl a že k tomu Zod sám přispěl válkou proti Radě. Nabízí mu nový začátek a lituje, že ho odmítnutím syna možná sám dovedl k tomu, čím se stal.
 21. Právě soucit Jor-Ela prozradí. Zod pochopí, že jeho přítel má syna a že tím synem je Blur. Nařídí Jor-Ela pustit a hledat Kal-Ela.
 
@@ -78,10 +78,10 @@ Krypton je viděn před zkázou: pohraničí v občanské válce, soudní síň 
 
 ## Mytologie, schopnosti, předměty
 - **Orb:** Archiv krve a DNA Kandořanů. Všichni vojáci včetně Zoda a Jor-Ela jsou na Zemi klony.
-- **Modrý kryptonit:** Jor-El jím orb ozářil a klonům tak vzal schopnosti.
-- **Kameny moci:** V Jor-Elově pracovně jsou vidět spolu s orbem, nesou vědění 28 galaxií.
+- **Modrý kryptonit:** Jor-El jím Orb ozářil a klonům tak vzal schopnosti.
+- **Kameny moci:** V Jor-Elově pracovně jsou vidět spolu s Orbem, nesou vědění 28 galaxií.
 - **Jor-Elovo zařízení:** Ukryto v domě Kentových; pozdější díly ho ztotožňují s Book of Rao.
-- **Clarkovy schopnosti:** Rentgenový pohled, superdech, rychlost, síla.
+- **Clarkovy schopnosti:** Rentgenový zrak, superdech, rychlost, síla.
 
 ## Důsledky a návaznosti
 - S03E06: Jor-Elova návštěva Země a setkání s Hiramem Kentem.
@@ -93,13 +93,13 @@ Krypton je viděn před zkázou: pohraničí v občanské válce, soudní síň 
 - S09E21: Kandořané odejdou skrze Book of Rao na jiné místo a Zod je k odchodu s nimi donucen.
 
 ## Problémy a nelogičnosti
-- [R] Závěr: podle Wikipedie Zod propustí Jor-Ela už smrtelně zraněného a ten ho nevědomky dovede ke Clarkovi. Recap wiki mluví jen o rozkazu Jor-Ela pustit a hledat jeho syna. S09E13 vraždu připisuje Alii.
+- [R] Závěr: podle Wikipedie Zod propustí Jor-Ela už smrtelně zraněného a ten ho nevědomky dovede ke Clarkovi. Souhrn na wiki mluví jen o rozkazu Jor-Ela pustit a hledat jeho syna. S09E13 vraždu připisuje Alii.
 - Zničení Kandoru dvacet let před koncem Kryptonu nesedí s Kařinou vzpomínkou z S07E02, že z Kandoru utíkala za tetou. Narodila se až po zkáze, město by tedy muselo být obnoveno.
-- Kameny moci a orb podle dílu vznikají zhruba v 60. letech 20. století, čtvrtá sezona však kameny posílá do předmětů starých staletí i tisíciletí.
-- Jor-El používá název „modrý kryptonit", přestože ho tak pojmenovali až lidé kolem Clarka. Zod se nad slovem nepozastaví.
+- Kameny moci a Orb podle dílu vznikají zhruba v 60. letech 20. století, čtvrtá sezona však kameny posílá do předmětů starých staletí i tisíciletí.
+- Jor-El používá název „modrý kryptonit“, přestože ho tak pojmenovali až lidé kolem Clarka. Zod se nad slovem nepozastaví.
 - Není vysvětleno, odkud Tess zná přesnou podobu Blurova oblečení.
-- Scény se odehrávají v „turecké poušti", která v této podobě neexistuje.
-- [I] Přítomný Jor-El nic neví o synovi, pamatuje si ale věci až do dokončení orbu. Klonům zřejmě zůstává paměť do okamžiku odběru; díl to nevysloví.
+- Scény se odehrávají v „turecké poušti“, která v této podobě neexistuje.
+- [I] Přítomný Jor-El nic neví o synovi, pamatuje si ale věci až do dokončení Orbu. Klonům zřejmě zůstává paměť do okamžiku odběru; díl to nevysloví.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Kandor_(episode)

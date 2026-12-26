@@ -1,10 +1,28 @@
 # Příběh celého seriálu
 
-Tohle je Smallville převyprávěný jako jeden souvislý příběh, od meteorického roje v roce 1989 po epilog v roce 2018. Nepostupuje epizodu po epizodě. Sleduje příčiny a následky, takže vynechává samostatné případy, které hlavní příběh neposunuly. Kódy v závorkách říkají, kde se daná věc stane. Podrobnosti najdete v souborech epizod a v přehledech sezón, na které vedou odkazy na začátku jednotlivých jednání.
+Tohle je Smallville převyprávěný jako jeden souvislý příběh, od meteorického roje v roce 1989 po epilog v roce 2018. Nepostupuje epizodu po epizodě. Sleduje příčiny a následky, takže vynechává samostatné případy, které hlavní příběh neposunuly. Kódy v závorkách říkají, kde se daná věc stane. Podrobnosti najdete v rozborech epizod a v přehledech sezon, na které vedou odkazy na začátku jednotlivých jednání.
 
 Pro úplného nováčka stačí vědět tohle. Clark Kent je mimozemský sirotek, kterého vychovali farmáři v Kansasu, a jednou z něj bude Superman. Seriál vypráví, co tomu předcházelo. Zelený kámen, který dopadl na Zemi spolu s ním, ho oslabuje a může ho zabít, zatímco některým lidem dává podivné schopnosti. Říká se mu kryptonit. A nejlepším přítelem Clarkova dospívání je Lex Luthor, tedy muž, který se má stát jeho největším nepřítelem.
 
 Značka `[I]` označuje výklad, `[R]` místo, kde si zdroje odporují.
+
+**Základní místa a pojmy**
+
+- **Smallville a Metropolis.** Venkovské městečko, kde Clark vyrůstá, a velkoměsto, kde z něj bude hrdina. V Metropolis vychází deník [Daily Planet](../03_SVET/MISTA/07_Daily_Planet.md).
+- **LuthorCorp.** [Firma Lionela Luthora](../03_SVET/MISTA/09_LuthorCorp_a_laboratore.md). Patří jí továrna ve Smallville i většina laboratoří, z nichž vzejdou pozdější hrozby.
+- **[Talon](../03_SVET/MISTA/03_Talon.md).** Staré kino, které Lana s Lexovými penězi promění v kavárnu (S01E13, S01E14). Scházejí se tu všichni a v bytě nad ním se postupně vystřídá několik postav.
+- **[Fortress of Solitude](../03_SVET/MISTA/06_Fortress_of_Solitude.md) (Pevnost).** Kryptonská stavba v Arktidě, z níž k Clarkovi od páté sezony mluví Jor-El, záznam jeho kryptonského otce.
+- **Phantom Zone.** Kryptonské vězení mimo náš prostor, viz [Krypton a další světy](../03_SVET/03_Krypton_a_dalsi_svety.md).
+
+**Jména, která se pletou**
+
+- **Alexander** je celé křestní jméno Lexe. V textu tak vystupuje také jeho dětské já v Lexově mysli (S07E12, S07E16) a chlapec naklonovaný v Cadmus Labs, z něhož vyroste Conner Kent (S10E01, S10E16).
+- **Kara** ze S03E22 je pozemská dívka Lindsay Harrison, kterou ovládá Jor-El. Skutečná Clarkova sestřenice Kara přijde až v S07E01.
+- **Zod** je nejdřív generál bez těla, který obsadí Lexe (S05E22, S06E01), později jeho mladší kopie, major Zod (S08E22 až S09E21).
+- **Lionel** zemře v S07E16. V desáté sezoně se objeví jeho dvojník ze světa Earth-2 (S10E10 až S10E22).
+- **Jimmy Olsen** zemře v S08E22. Fotograf Supermana v epilogu je jeho mladší bratr (S10E22).
+
+**Kde hledat víc:** [rychlé karty postav](../02_POSTAVY/00_RYCHLE_KARTY.md), [rychlé karty míst](../03_SVET/00_RYCHLE_KARTY_MIST.md), [vztahy a mapa postav](../02_POSTAVY/27_Vztahy_a_mapa_postav.md), [kryptonit a předměty](../03_SVET/05_Kryptonit_a_predmety.md), [schopnosti a pravidla](../03_SVET/06_Schopnosti_a_pravidla.md), [časová osa](../03_SVET/08_Casova_osa.md), [kdo zná Clarkovo tajemství](05_Tajemstvi_kdo_co_vi.md).
 
 ---
 
@@ -24,7 +42,7 @@ Trojí utajení zůstane skryté nejdéle. Lionel nepřijel jen kvůli továrně
 
 ## První jednání: Chlapec, který nesmí mluvit
 
-*[1. sezóna](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md) a [2. sezóna](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md)*
+*[1. sezona](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md) a [2. sezona](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md)*
 
 ### 1. Most
 
@@ -58,13 +76,15 @@ Clark mezitím slíbí Chloe, že na jarním plese nebude jen náhradnice. Tanč
 
 ### 3. Jméno
 
-Lex se nakonec rozhodne otce vytáhnout. Clark přinese Lanu z tornáda živou. A Nixona, který chce Clarka ukázat světu jako živý důkaz a při rvačce se chystá bodnout Jonathana, Lex zastřelí (S02E01). Kentovi tak dluží život muži, který si jejich pronásledovatele sám najal. Lionel při nehodě oslepne a synova špatného svědomí využije k tomu, aby se nastěhoval do jeho sídla (S02E01). Zrak se mu vrátí, ale on to týdny tají, dokud ho Lex s nevlastním bratrem Lucasem neodhalí (S02E15).
+Lex se nakonec rozhodne otce vytáhnout. Clark přinese Lanu z tornáda živou. A Nixona, který chce Clarka ukázat světu jako živý důkaz a při rvačce se chystá bodnout Jonathana, Lex zastřelí (S02E01). Kentovi tak dluží život muži, který si jejich pronásledovatele sám najal. Lionel při nehodě oslepne a synova špatného svědomí využije k tomu, aby se nastěhoval do jeho sídla (S02E01). Zrak se mu vrátí, ale on to týdny tají, dokud ho Lex s polorodým bratrem Lucasem neodhalí (S02E15).
 
 Kruh zasvěcených se rozšíří o prvního člověka mimo rodinu. Pete najde loď v kukuřici a Clark mu navzdory rodičům řekne pravdu. Pete se zlobí, ne kvůli tomu, čím Clark je, ale že mu to léta tajil (S02E03). Ta reakce se bude vracet u všech.
 
 Brzy se ukáže, proč se Clark bojí i sám sebe. V módě jsou prsteny s levným červeným kamenem, který je ve skutečnosti červeným kryptonitem. Clarkovi nebere sílu, ale zábrany. Uráží rodiče, bere, co chce, a říká si Kal. Zastaví ho Pete s Jonathanem (S02E04).
 
 Druhý rok patří otázce, odkud pochází. Žena, která tvrdí, že je jeho matka, donutí Kentovy přiznat pravdu o adopci (S02E07). Pod městem se Clark propadne do jeskyní Kawatche, jejichž stěny vyprávějí o Namanovi. Ten podle pověsti spadne z nebe v dešti ohně a bude mít sílu deseti mužů. Jeho nejbližší přítel Sageeth se mu stane nepřítelem. Ve skále je otvor ve tvaru osmihranného klíče a Lex si ho všimne také (S02E10).
+
+Legendu mu vyloží [Kyla Willowbrook](../02_POSTAVY/24_Vedlejsi_postavy.md#kyla-willowbrook), dívka z kmene Kawatche. Pozná v něm Namana, zamilují se do sebe a jeho síla ji neděsí, protože sama nosí tajemství: umí se proměnit ve vlčici. Když v této podobě zaútočí na Lionela, který chce na posvátném místě stavět, smrtelně se poraní o okno a zemře Clarkovi v náručí (S02E10). Clark s ní poprvé zažije, jaké to je být milován i s pravdou, a hned o to přijde `[I]`.
 
 Clarka v tu dobu opouštějí lidé, které jeho moc neochrání. Malý telepat Ryan James, který u Kentových našel domov, umírá na nádor, a Clark pochopí, že někoho nemůže zachránit vůbec (S02E08). Whitney se vrátí z války, jenže to není on: padl v Indonésii a jeho podobu si vzala měňavkyně Tina Greer (S02E11).
 
@@ -74,7 +94,7 @@ Radost trvá jednu cestu domů. Ve sklepě loď vydá druhý vzkaz, tentokrát o
 
 ### 4. Loď
 
-Vztahy kolem Clarka mezitím praskají. Lionel opakovaně nabízí Chloe místo v Daily Planet, pokud mu bude o Clarkovi podávat zprávy (S02E20, S02E22). Lex se zamiluje do lékařky Helen Bryce, která zná výjimečnost Clarkovy krve, a pustí ji do zamčené místnosti, kde schraňuje všechno o Clarkovi (S02E16, S02E18). Jeho překladatel, kterého jeskyně zničily, před oběma Luthory zakřičí, že poslední syn se jmenuje Clark Kent a musí zemřít. Pak na farmě uhoří (S02E22).
+Vztahy kolem Clarka mezitím praskají. Lionel opakovaně nabízí Chloe místo v Daily Planet (S02E20) a brzy za něj žádá zprávy o Clarkovi (S02E22). Lex, kterého nedávno feromony omámila ke sňatku podvodnice [Desirée Atkins](../02_POSTAVY/23_Rodina_Luthoru.md#desirée-atkins) (S02E02), se zamiluje do lékařky Helen Bryce, která zná výjimečnost Clarkovy krve, a pustí ji do zamčené místnosti, kde schraňuje všechno o Clarkovi (S02E16, S02E18). Doktor Walden, kterého si Lex najal na výklad nápisů a jehož síla jeskyně uvrhla do katatonie (S02E14, S02E17), se probere a před oběma Luthory zakřičí, že poslední syn se jmenuje Clark Kent a musí zemřít. Pak na farmě uhoří (S02E22).
 
 A právě v těch dnech je Clark konečně šťastný. S Lanou se po dvou letech stanou párem. Chloe, které slíbil upřímnost, je uvidí líbat se a odejde v slzách (S02E22).
 
@@ -88,7 +108,7 @@ Téže noci přijme zrazená Chloe Lionelovu nabídku. A Lex, který se právě 
 
 ## Druhé jednání: Dluhy
 
-*[3. sezóna](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md), [4. sezóna](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md) a [5. sezóna](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md)*
+*[3. sezona](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md), [4. sezona](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md) a [5. sezona](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md)*
 
 ### 5. Kal
 
@@ -112,7 +132,7 @@ O měsíc později prosí Clarka, aby ho dostal ven. Clark odmítne a rozmyslí 
 
 Clark za ním přijde, vidí, že si nic nepamatuje, a neřekne mu nic. Rodičům se uleví. Lionel si pustí záznam z jejich rozhovoru v Belle Reve a pochopí, že jeho syn o Clarkovi něco věděl (S03E09). Seriál má spoustu krutějších scén, ale jen málo tak důležitých: Clark tu poprvé nechá přítele napospas, aby ochránil sebe `[I]`.
 
-Zbytek roku vytahuje na světlo staré viny Luthorů. Lex si místo ztracených týdnů vybaví dětství. Jeho malého bratra Juliana neudusil on, jak si Lionel celý život myslel. Udusila ho matka Lillian a devítiletý Lex vzal vinu na sebe `[R]` (přesný věk zdroje neuvádějí jednotně). Lionel přijde s lítostí, o kterou už syn nestojí (S03E19). Stará kawatchská čepel se má rozpadnout v ruce Sageetha, budoucího nepřítele hrdiny. Lionel a Lex se jí dotknou zároveň a rozsype se jim oběma (S03E20).
+Zbytek roku vytahuje na světlo staré viny Luthorů. Lex si místo ztracených týdnů vybaví dětství. Jeho malého bratra Juliana neudusil on, jak si Lionel celý život myslel. Udusila ho matka Lillian a asi dvanáctiletý Lex vzal vinu na sebe. Lionel přijde s lítostí, o kterou už syn nestojí (S03E19). Stará kawatchská čepel se má rozpadnout v ruce Sageetha, budoucího nepřítele hrdiny. Lionel a Lex se jí dotknou zároveň a rozsype se jim oběma (S03E20).
 
 ### 7. Všichni odcházejí
 
@@ -122,7 +142,7 @@ Lana mezitím málem doplatí na to, komu uvěřila. Do bytu nad Talonem se k n�
 
 Peta mezitím zmlátí agent FBI, který z něj chce dostat Clarkovo tajemství. Pete nepromluví, ale odstěhuje se, protože neví, jestli by vydržel podruhé. Clark se zrovna odhodlával říct Laně pravdu. Z Petova osudu si odnese opačné ponaučení: kdo to ví, toho zničí (S03E21).
 
-Nakonec si dluh přijde vybrat Jor-El. Z jeskyně vyjde dívka, která umí to co Clark a říká si Kara z Kryptonu. Prozradí, že Jonathan za svou sílu slíbil jednou vydat syna. Lionel pošle z vězení klíč od Lexovy zamčené místnosti a Clark v ní najde sám sebe: fotografie, rodokmen, i to rozbité auto z mostu (S02E18, S03E22). Přátelství skončí. Laně slíbil, že ji odveze na letiště a cestou jí všechno řekne. Dorazí pozdě, uvidí ji loučit se s Lexem a beze slova odejde. Zůstane po něm jen bílá růže a Lana odletí do Paříže (S03E22).
+Nakonec si dluh přijde vybrat Jor-El. Z jeskyně vyjde dívka, která umí to co Clark a říká si Kara z Kryptonu. Ve skutečnosti je to pozemšťanka, kterou Jor-El ovládá. Prozradí, že Jonathan za svou sílu slíbil jednou vydat syna. Lionel pošle z vězení klíč od Lexovy zamčené místnosti a Clark v ní najde sám sebe: fotografie, rodokmen, i to rozbité auto z mostu (S02E18, S03E22). Přátelství skončí. Laně slíbil, že ji odveze na letiště a cestou jí všechno řekne. Dorazí pozdě, uvidí ji loučit se s Lexem a beze slova odejde. Zůstane po něm jen bílá růže a Lana odletí do Paříže (S03E22).
 
 Zlomený Clark je ochoten odejít. Teprve Chloe podle otisků zjistí, že „Kara“ je obyčejná dívka, která zmizela v den roje. Lest selhala, a tak Jor-El přitlačí silou. Začne Jonathana škrtit a Clark vstoupí do světla, aby otce zachránil (S03E22).
 
@@ -178,7 +198,7 @@ Clark teď ví, že by ho Lana přijala. Ví také, že za její život zaplatil
 
 ## Třetí jednání: Bratři a nepřátelé
 
-*[5. sezóna](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md), [6. sezóna](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md) a [7. sezóna](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md)*
+*[5. sezona](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md), [6. sezona](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md) a [7. sezona](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md)*
 
 ### 11. Nádoba
 
@@ -230,7 +250,7 @@ Podezření vysloví Swannova dcera Patricia a krátce nato ji Lex nechá zavra�
 
 Lex si pro klíč přijde sám. Ptá se otce, kvůli komu ho tehdy přivezl do Smallville a co mu zničilo život. Pak ho vystrčí z okna mrakodrapu. V hlavě mu dítě Alexander opakuje, že zabil tátu, a Lex ho v představě hodí do ohně. U hrobu stojí proti Clarkovi. Nikdo nic neřekne, Clark jen vsype hrst hlíny. Klíč najde Lex v Chloeině stole a rovnou ji vyhodí (S07E16).
 
-Stopa ho vede do Curychu (S07E17) a do katedrály v Montrealu. Tam Clarka mezitím přepadne Edward Teague, Jasonův otec a poslední z Veritas. Chce Poutníka raději obětovat, než aby ho někdo ovládl. Clarka zachrání Chloe a potom se ho zeptá, proč Lexe prostě nezabije. Clark odpoví, že by se jím stal. To, co Lex hledá, leželo celou dobu v krbu jeho vlastního sídla: koule, která ukáže cestu do Arktidy (S07E19).
+Stopa ho vede do Curychu (S07E17) a do katedrály v Montrealu. Tam Clarka mezitím přepadne Edward Teague, Jasonův otec a poslední z Veritas. Chce Poutníka raději obětovat, než aby ho někdo ovládl. Clarka zachrání Chloe a potom se ho zeptá, proč Lexe prostě nezabije. Clark odpoví, že by se jím stal. To, co Lex hledá, leželo celou dobu v krbu jeho vlastního sídla: kryptonská koule zvaná Orb, která ukáže cestu do Arktidy (S07E19).
 
 Mezitím se obnovil i Brainiac. Lanu uvrhl do katatonie, unesl Karu (S07E15) a vydal se do minulosti zabít Kal-Ela v kolébce (S07E17). Clark váhá, zda ho nenechat. Bez něj by přece bylo všem líp. Jor-El mu takový svět ukáže. Lana i Chloe jsou v něm šťastné, Kentovi adoptovali jiného chlapce, taky Clarka, a prezident Lex Luthor odpálí jaderné zbraně. Clark se vydá na umírající Krypton, vlastníma rukama uloží sám sebe do lodi a pošle se na Zemi (S07E18). Osud, který mu kdysi vnutili, si tím poprvé zvolí `[I]`.
 
@@ -244,7 +264,7 @@ Týž den požádá Jimmy Chloe o ruku. Než stačí odpovědět, odvedou ji ozb
 
 ## Čtvrté jednání: Muž, který nechtěl být člověkem
 
-*[8. sezóna](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md) a [9. sezóna](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md)*
+*[8. sezona](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md) a [9. sezona](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md)*
 
 ### 15. Slunce
 
@@ -276,7 +296,7 @@ V Pevnosti z ní Brainiac udělá svou schránku a začne vysávat lidstvu vědo
 
 ### 17. Odkud se nevrací
 
-Lana neodešla z vlastní vůle. Nahrávku na rozloučenou ji přinutili natočit Lexovi lidé a vedla je Tess. Lana jim utekla, uřízla si dlouhé vlasy, nechala se vycvičit a začala hledat projekt Prometheus, kostým z nanitů, který měl Lexovi dát nadlidskou moc. Vezme si ho sama. Vyjde z laboratoře stejně silná a rychlá jako Clark (S08E13).
+Lana neodešla z vlastní vůle. Nahrávku na rozloučenou ji přinutili natočit Lexovi lidé a vedla je Tess. Lana jim utekla, uřízla si dlouhé vlasy, nechala se vycvičit a začala hledat projekt Prometheus, kostým z nanitů, který měl Lexovi dát nadlidskou moc. Vezme si ho sama. Vyjde z laboratoře s nadlidskými schopnostmi: má superrychlost a chytí kulku (S08E13).
 
 Na chvíli se zdá, že se příběh dočkal šťastného konce. Nikdo z nich nemusí nic skrývat ani druhého chránit. Lana také řekne Tess, že jí Lex dal do očního nervu vysílač a dívá se jejíma očima (S08E12). Tess se od něj odvrátí a pomůže Oliverovi získat v LuthorCorpu rozhodující podíl (S08E14).
 
@@ -294,7 +314,7 @@ Davis přijde na to, že bestii utiší, když zabíjí sám (S08E15). Vybírá 
 
 Když Davis pochopí, čím je, poprosí Chloe, aby ho zabila. Clark ho přemlouvá, že mohli být bratry a že si může zvolit. Davis se na něj vrhne a Chloe ho zalije tekutým kryptonitem. Zemře. A vrátí se, tentokrát proti kryptonitu odolný. Řekne jí, že bestie mlčí jen v její blízkosti. Chloe za sebou ve sklepě Talonu zastrčí závoru (S08E18).
 
-Od té chvíle lže úplně všem. Odklízí po Davisovi těla (S08E19). Není to jen láska: dokud je u něj, Davis Clarka nezabije. Oliver chce Davise odstranit. Clark odmítá zabít kohokoli a chce ho uvěznit v Phantom Zone. Ve chvíli, kdy je brána otevřená, objeví se Chloe, vytáhne krystal a s Davisem zmizí. Od benzinové pumpy Clarkovi zavolá, ať ji nehledá, a než Davis přijde s lízátkem ve tvaru srdce, utře si slzy (S08E20).
+Od té chvíle lže úplně všem. Odklízí po Davisovi těla (S08E19). Není to jen láska: dokud je u něj, Davis Clarka nezabije. Oliver chce Davise odstranit. Clark odmítá zabít kohokoli a chce ho uvěznit ve Phantom Zone. Ve chvíli, kdy je brána otevřená, objeví se Chloe, vytáhne krystal a s Davisem zmizí. Od benzinové pumpy Clarkovi zavolá, ať ji nehledá, a než Davis přijde s lízátkem ve tvaru srdce, utře si slzy (S08E20).
 
 Tess věří, že se Poutník stane zachráncem, teprve až zabije svého protivníka. Aby k tomu Clarka dotlačila, podstrčí mu dokonce falešnou Chloe. Podvod praskne a spolu s ním vyjde najevo, že Lexe zabil Oliver (S08E21). Clark s Oliverem skončí.
 
@@ -304,7 +324,7 @@ Z popravy nic není. Davis se začne měnit, Chloe sáhne po černém kryptonitu
 
 Jimmy zatím odvezl Chloe a bezvědomého Davise do podkroví vysoko nad Metropolis, které jí chtěl dát jako svatební dar. Usmíří se. Davis, teď už jen člověk, zaslechne, že ho Chloe nikdy nemilovala, a probodne Jimmyho zezadu. Umírající Jimmy ho ještě stihne nabodnout na železo (S08E22).
 
-Tentokrát nevraždila bestie, ale člověk, za kterého se Clark zaručil. Po pohřbu, z něhož si Jimmyho malý bratr odnese jeho fotoaparát, řekne Clark Chloe, že Jimmyho zabily lidské city, kterým sám ustoupil, a že Clark Kent je mrtvý. Odejde. Lois je pryč také: při rvačce s Tess sebrala prsten Legie a zmizela. A před sídlem Luthorů vypálí kryptonská koule zvaná Orb do země Zodův znak. Uprostřed stojí muž (S08E22).
+Tentokrát nevraždila bestie, ale člověk, za kterého se Clark zaručil. Po pohřbu, z něhož si Jimmyho malý bratr odnese jeho fotoaparát, řekne Clark Chloe, že Jimmyho zabily lidské city, kterým sám ustoupil, a že Clark Kent je mrtvý. Odejde. Lois je pryč také: při rvačce s Tess sebrala prsten Legie a zmizela. A před sídlem Luthorů vypálí do země Zodův znak Orb, tatáž koule, kterou Lex zbořil Pevnost a která se mezitím dostala k Tess (S07E20, S08E18). Uprostřed stojí muž (S08E22).
 
 ### 19. Černý kabát
 
@@ -354,7 +374,7 @@ Rok předtím se Clark pokusil přestat být člověkem, aby mohl zachraňovat. 
 
 ## Páté jednání: Temnota a světlo
 
-*[10. sezóna](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)*
+*[10. sezona](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)*
 
 ### 22. Kdo je v ní čistý
 
@@ -370,13 +390,13 @@ Darkseid nevede armádu. Mluví ústy rozhlasového moderátora Gordona Godfreyh
 
 Clark se bojí, že klon měl pravdu. Vyléčí ho z toho nečekaný host: Brainiac, z něhož Legie v budoucnosti udělala spojence. Na školním srazu ho provede časem. Clark zjistí, že Jonathana nezabilo jeho rozhodnutí, ale otcova vlastní volba. Uvidí Olivera, který potřebuje přítele právě teď. A pak rok 2017, v němž nosí brýle a Lois ho na střeše líbá a zároveň mu hubuje, že při záchraně vrtulníku zapomněl na kostým. V té budoucnosti láska hrdinu neničí, naopak ho drží. Clark se vrátí, zakope u hrobu otcovy hodinky a ve stodole pod diskokoulí řekne Lois, že ji miluje. Ani jeden si nevšimne, že se při tanci vznášejí (S10E04).
 
-Pak se nadechne ještě jednou a řekne jí to druhé: že je Blur. Napoprvé to vyjde naprázdno, protože Lois právě ovládá duch bohyně Isis z prokletého amuletu. Podruhé už ho slyší ona sama. Lois ho povalí mezi krabice a zeptá se, co mu tak trvalo (S10E05). Lana na pravdu čekala šest sezón a dostala ji, když už bylo pozdě. Lois ji unese hned, protože ji zná od chvíle, kdy ji Blur políbil, a stihla se s ní naučit žít `[I]`.
+Pak se nadechne ještě jednou a řekne jí to druhé: že je Blur. Napoprvé to vyjde naprázdno, protože Lois právě ovládá duch bohyně Isis z prokletého amuletu. Podruhé už ho slyší ona sama. Lois ho povalí mezi krabice a zeptá se, co mu tak trvalo (S10E05). Lana na pravdu čekala šest sezon a dostala ji, když už bylo pozdě. Lois ji unese hned, protože ji zná od chvíle, kdy ji Blur políbil, a stihla se s ní naučit žít `[I]`.
 
 ### 23. Zákon
 
 Strach, který Darkseid zasel, dostane úřední podobu: registraci vigilantů (VRA), zákon, který hrdiny podřizuje státu. Prosazuje ho i generál Sam Lane, Loisin otec, který na Díkůvzdání přijede Clarka prověřit. Voják Rick Flag, jenž Olivera unesl, chce odstranit každého, kdo hrdiny ohrožuje. Jeho raketa míří na generála a rozmetá byt nad Talonem. Generál nakonec Clarka po boku své dcery uzná, zákon ale projde (S10E07).
 
-Rodinné tajemství čeká i na Tess. V sirotčinci, kam ji otec kdysi odložil, vychovává Granny Goodness děti pro Darkseida a maže jim vzpomínky. Tess tam pozná místo svého dětství a rodný list pak najde v sídle Luthorů. Jmenuje se Lutessa Lena Luthor. Je to Lionelova dcera s Pamelou Jenkins, a tedy Lexova nevlastní sestra (S10E08). Ve stejnou dobu Lois sama dojede do Pevnosti a vyčte Jor-Elovi, jak se synem zachází. Odpovědí jí obrazy Jor-Ela i Lary. Přejí synovi plný život s velkou láskou a otec slíbí, že v něj nepřestane věřit (S10E08). Clark ve Watchtower, kterou teď vede Tess (S10E05), Lois představí týmu (S10E09).
+Rodinné tajemství čeká i na Tess. V sirotčinci, kam ji otec kdysi odložil, vychovává Granny Goodness děti pro Darkseida a maže jim vzpomínky. Tess tam pozná místo svého dětství a rodný list pak najde v sídle Luthorů. Jmenuje se Lutessa Lena Luthor. Je to Lionelova dcera s Pamelou Jenkins, a tedy Lexova polorodá sestra (S10E08). Ve stejnou dobu Lois sama dojede do Pevnosti a vyčte Jor-Elovi, jak se synem zachází. Odpovědí jí obrazy Jor-Ela i Lary. Přejí synovi plný život s velkou láskou a otec slíbí, že v něj nepřestane věřit (S10E08). Clark ve Watchtower, kterou teď vede Tess (S10E05), Lois představí týmu (S10E09).
 
 Oliver se jako první přihlásí k registraci, aby ochránil ostatní. Je to past. Důstojník Slade Wilson hrdiny mučí a na čele mu Clark rentgenovým zrakem najde vypálenou Omegu (S10E09).
 
@@ -416,7 +436,7 @@ Tess objeví, že planeta Apokolips není pověst. Je ve vesmíru, hoří a mí�
 
 V kapli jde Clark s Lois uličkou a mezi hosty vidí Jonathana. Oba řeknou svůj slib. Pak Oliver podá prsteny. Chloe si všimne divného lesku a odrazí ho od Clarkovy ruky. Olivera oči zčernají a Darkseid promluví jeho hlasem (S10E21).
 
-Celá sezóna se tu rozhoduje beze zbraní `[I]`. Prsten leží mezi nimi. Clark ví, že by o všechno přišel, a přesto se nebrání. Řekne Oliverovi, že se ho nevzdá. Kdysi totéž říkal Davisovi a Zodovi a prohrál. Oliver sevře prsten v pěsti, aby ho rozdrtil. Z očí mu vyteče čerň a Omega zmizí. V tu chvíli Slunce zakryje jiná planeta (S10E21).
+Celá sezona se tu rozhoduje beze zbraní `[I]`. Prsten leží mezi nimi. Clark ví, že by o všechno přišel, a přesto se nebrání. Řekne Oliverovi, že se ho nevzdá. Kdysi totéž říkal Davisovi a Zodovi a prohrál. Oliver sevře prsten v pěsti, aby ho rozdrtil. Z očí mu vyteče čerň a Omega zmizí. V tu chvíli Slunce zakryje jiná planeta (S10E21).
 
 Pod rudou oblohou Clark dojde do podkroví, kde na něj čeká Jonathan. Uzná, že lidé, od kterých se chtěl odpoutat, jsou důvodem, proč má smysl svět zachraňovat. Otec mu řekne, že dál už ho pozemští rodiče nedovedou. Musí zpátky k tomu druhému. Martha je obejme oba (S10E21).
 
@@ -466,8 +486,8 @@ A třetí je Lex. Měl peníze, rozum i odvahu, a to jediné, co potřeboval, mu
 
 ## Zdroje
 
-- Přehledy sezón ve složce `01_CHRONOLOGIE`: [1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md), [2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md), [3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md), [4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md), [5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md), [6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md), [7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md), [8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md), [9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md), [10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)
+- Přehledy sezon ve složce `01_CHRONOLOGIE`: [1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md), [2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md), [3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md), [4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md), [5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md), [6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md), [7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md), [8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md), [9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md), [10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)
 - Ověřené soubory epizod, jejichž kódy text uvádí; každý má vlastní seznam zdrojů.
-- Smallville Wiki, stránky sezón: `https://smallville.fandom.com/wiki/Season_1` až `Season_10`
-- Wikipedia, stránky sezón: `https://en.wikipedia.org/wiki/Smallville_season_1` až `Smallville_season_10`
+- Smallville Wiki, stránky sezon: `https://smallville.fandom.com/wiki/Season_1` až `Season_10`
+- Wikipedie, stránky sezon: `https://en.wikipedia.org/wiki/Smallville_season_1` až `Smallville_season_10`
 - Související rozbory: [Dějové linie](02_Dejove_linie.md), [Konflikty a vyvrcholení](03_Konflikty_a_vyvrcholeni.md)

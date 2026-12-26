@@ -20,7 +20,7 @@ dulezitost: 5
 Clark má po S02E16 znovu v držení klíč k lodi. O původu ví jen to, že přiletěl při meteorickém roji. Jeskyně Kawatche nesou stejné symboly jako kus jeho lodi (S02E10) a pracuje v nich Lexem najatý Dr. Frederick Walden (S02E14). Lex už Clarka spojuje s tajemstvím jeskyní. Lana bydlí u Chloe a z jejího dopisu ví o citech ke Clarkovi (S02E16). Martha čeká dítě.
 
 ## Děj
-1. Clark ve snu letí nad Smallvillem do jeskyní Kawatche. Zastaví se před kruhovým obrazcem, vloží klíč do otvoru a oslepí ho světlo. Probudí se v pyžamu uprostřed silnice, kde jen taktak zastaví Lexovo auto.
+1. Clark ve snu letí nad Smallville do jeskyní Kawatche. Zastaví se před kruhovým obrazcem, vloží klíč do otvoru a oslepí ho světlo. Probudí se v pyžamu uprostřed silnice, kde jen taktak zastaví Lexovo auto.
 2. Lex ho odveze domů. Rodičům Clark přizná opakující se sny a pocit, že ho jeskyně volají a nabízejí odpovědi. Jonathan to pokládá za nebezpečné, Clark se nechce vzdát.
 3. Lex vyčte Waldenovi, že ho obchází. Památkový úřad protestuje proti jeho záměru vyříznout kus stěny a chce LexCorpu odebrat správu jeskyní. Lex za tím tuší otce. Walden tvrdí, že je blízko průlomu, a dostane tři dny.
 4. Ve škole dostanou všichni za úkol rodokmen. Pete je nadšený, zatímco Clark, Lana i Chloe se brání, protože mají komplikované rodiny. Clarka náhle zasáhne pronikavý tón, který nikdo jiný neslyší, a v bolestech odejde.
@@ -70,7 +70,7 @@ Díl má dva vrcholy, které jdou proti sobě. V planetáriu dostane Clark jmén
 - **Srdce lodi:** samostatný díl se symboly, odlišný od osmihranného klíče. Po vložení spustí uložený vzkaz. Clark si jeho symbolů všímá v S02E10, kde se shodují s malbami v jeskyni. Dřívější výskyt v S01E01 článek o pilotu nezmiňuje `[N]`.
 - **Znalost kryptonštiny** Clarkovi zůstává.
 - **Kryptonit:** poznámky wiki uvádějí, že se zde Clark dozvídá správný název kamenů. Na obrazovce slovo zazní až v S02E18.
-- **Let:** jen ve snu, probuzení na silnici však naznačuje, že skutečně letěl ve spánku. Wiki to pokládá za pravděpodobné, recap to výslovně nepotvrzuje.
+- **Let:** jen ve snu, probuzení na silnici však naznačuje, že skutečně letěl ve spánku. Wiki to pokládá za pravděpodobné, souhrn to výslovně nepotvrzuje.
 - Schopnosti: síla, tepelný zrak (i neovládaný).
 
 ## Důsledky a návaznosti
@@ -90,8 +90,8 @@ Díl má dva vrcholy, které jdou proti sobě. V planetáriu dostane Clark jmén
 - Clark věří, že klíč zanikl, Walden ho však najde ve stěně. Díl to využívá, nejde o skutečný rozpor.
 - Vzkazy rodičů si odporují tónem: jeden prosí o ochranu před zlem, druhý mluví o nadvládě. Napětí je zřejmě záměrné `[I]`.
 - Titulní fotka znaku vypáleného do Clarkovy stodoly by měla zaujmout i Lionela. Zdroje jeho reakci v této epizodě nezmiňují, v díle nevystupuje `[I]`.
-- Poznámka wiki k S07E18 tvrdí, že rok zániku Kryptonu 1986 se Clark dozvěděl od Swanna právě zde. Recap této epizody žádné datum neuvádí `[N]`.
-- Wikipedie a wiki se v základním ději shodují. Drobný rozdíl: Wikipedie umisťuje znak na vrata stodoly, recap na wiki na její stěnu `[R]`.
+- Poznámka wiki k S07E18 tvrdí, že rok zániku Kryptonu 1986 se Clark dozvěděl od Swanna právě zde. Souhrn této epizody žádné datum neuvádí `[N]`.
+- Wikipedie a wiki se v základním ději shodují. Drobný rozdíl: Wikipedie umisťuje znak na vrata stodoly, souhrn na wiki na její stěnu `[R]`.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Rosetta

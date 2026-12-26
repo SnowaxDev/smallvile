@@ -1,6 +1,6 @@
 # Další protivníci
 
-Soubor shrnuje nepřátele, kteří nemají vlastní dokument: vojáky a agenty z 9. a 10. sezony, vracející se zločince a výrazné jednorázové postavy. U každé je kromě příběhu i portrét: vzhled, povaha, mluva, slabina a úloha v ději. Kde zdroje vzhled nepopisují, je to řečeno. Nejde o ligu rovnocenných padouchů. Většinu z nich si někdo najal, vyrobil nebo zneužil, ať už Lex, Tess, Checkmate, nebo Zod. Clarka neohrožují hlavně silou. Každý ukazuje jednu jeho možnou podobu: moc bez výchovy (Eric Summers), záchranu s mrtvým na druhém konci (John Corben), cizí tvář místo vlastního života (Tina Greer) nebo sílu, nad kterou má bdít stát (Slade Wilson). `[I]`
+Kapitola shrnuje nepřátele, kteří nemají vlastní dokument: vojáky a agenty z 9. a 10. sezony, vracející se zločince a výrazné jednorázové postavy. U každé je kromě příběhu i portrét: vzhled, povaha, mluva, slabina a úloha v ději. Kde zdroje vzhled nepopisují, je to řečeno. Nejde o ligu rovnocenných padouchů. Většinu z nich si někdo najal, vyrobil nebo zneužil, ať už Lex, Tess, Checkmate, nebo Zod. Clarka neohrožují hlavně silou. Každý ukazuje jednu jeho možnou podobu: moc bez výchovy (Eric Summers), záchranu s mrtvým na druhém konci (John Corben), cizí tvář místo vlastního života (Tina Greer) nebo sílu, nad kterou má bdít stát (Slade Wilson). `[I]`
 
 | Postava | Herec | Výskyt | Konec |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Soubor shrnuje nepřátele, kteří nemají vlastní dokument: vojáky a agenty 
 | Cameron Mahkent / Icicle | Wesley MacInnes | S09E11 | postřelen, další osud nejasný `[R]` |
 | Siobhan McDougal / Silver Banshee | Odessa Rae | S09E15 | zahnána do podsvětí |
 | Persuader | Fraser Aitcheson | S08E11 | zmizel po ztrátě prstenu Legie |
-| Faora | Sharon Taylor, v těle Lois Erica Durance | S08E08; klon S09E01 až S09E19 | původní v Phantom Zone, klon zabit Zodem |
+| Faora | Sharon Taylor, v těle Lois Erica Durance | S08E08; klon S09E01 až S09E19 | původní ve Phantom Zone, klon zabit Zodem |
 | Vala | Crystal Lowe | S09E14 až S09E21 | odešla s Kandořany |
 | Alia | Monique Ganderton | S09E01 až S09E13 | mrtvá v obou podobách |
 | Basqat | Adrian Holmes | S09E01 až S09E21 | odešel s Kandořany |
@@ -60,7 +60,7 @@ Soubor shrnuje nepřátele, kteří nemají vlastní dokument: vojáky a agenty 
 **Význam pro celek.** Slade převádí Darkseidovu temnotu z proroctví do úřední řeči. Nepotřebuje nadpřirozenou moc, stačí mu zákon, strach a kamera. Smrt Cartera Halla zároveň zvýší cenu, kterou hrdinové za odpor platí. `[I]`
 
 - `[R]` Hodnost: wiki ho v S10E09 označuje jako generálporučíka i plukovníka, Wikipedie jako plukovníka, v S10E19 je na wiki generálem.
-- `[I]` Přežití dvou explozí díl nevysvětluje. Jeho věta o „smrti" je hlavně narážka na komiksové jméno Deathstroke.
+- `[I]` Přežití dvou explozí díl nevysvětluje. Jeho věta o „smrti“ je hlavně narážka na komiksové jméno Deathstroke.
 
 ---
 
@@ -180,7 +180,7 @@ Teleportuje se (S10E07). `[R]` Wikipedie píše LeSalle. Přezdívku Warp mu dá
 **Příběh.**
 - **Lexův hračkář.** Pro Lexe zabije bombou v Newtonově houpačce správní radu LuthorCorp. Přežije jen Oliver. Schott ho v nemocnici připoutá k posteli a spustí opičku s činely, která má udeřit jednou za každý patent a pak vybuchnout. Na obrazovce jich podle wiki zazní 69, tedy o šestnáct víc. Oliver se osvobodí, spoutá ho a přinutí bombu vysvětlit. Schotta rozváže nic netušící sestra, on propíchne přinesené balonky, uspí ji i Chloe plynem a uprchne. Oliver zatím jeho hračkou odpálí kamion, v němž je Lex, a vina zůstane na Schottovi (S08E14).
 - **Kryptonitová bomba.** Na střeše Daily Planet stojí bomba celá z kryptonitu a model města v Schottově skrýši ji prozradí. Lana záření pohltí a od Clarka je tím navždy oddělena (S08E14).
-- **Slovo „vrah".** Toyman navleče cizímu člověku masku a výbušný pás a posadí ho mezi rukojmí v továrně Queen Industries. V Ace of Clubs pak do sluchátka nutí Olivera, aby se před akcionáři přiznal k vraždě Lexe. Clark pochopí, že ten, kdo nesnáší lidskou chybu, nenechá výbuch na tlakové desce. Najde časovač v robotovi s Toymanovou tváří a zničí ho. Skutečného Schotta vystopuje Chloe (S09E04).
+- **Slovo „vrah“.** Toyman navleče cizímu člověku masku a výbušný pás a posadí ho mezi rukojmí v továrně Queen Industries. V Ace of Clubs pak do sluchátka nutí Olivera, aby se před akcionáři přiznal k vraždě Lexe. Clark pochopí, že ten, kdo nesnáší lidskou chybu, nenechá výbuch na tlakové desce. Najde časovač v robotovi s Toymanovou tváří a zničí ho. Skutečného Schotta vystopuje Chloe (S09E04).
 - **Hračka do cely.** Tess mu ve výslechové místnosti prostřelí koleno a potom mu dá na hraní Corbenovo kryptonitové srdce (S09E04).
 - **Marionette Ventures.** Z vězení Stryker's Island řídí skupinu zločinců, která skupuje podniky nad zásobárnou vody pro Metropolis. Zařízením na ovládání mysli přinutí jednat Courtney Whitmore a po ní Lois, která má právě Clarkovy schopnosti. Lois si ho ze strachu o zranitelného Clarka nasadí sama a dostane rozkaz zabít Blura (S10E20).
 
@@ -258,7 +258,7 @@ Teleportuje se (S10E07). `[R]` Wikipedie píše LeSalle. Přezdívku Warp mu dá
 
 **Portrét.**
 - **Vzhled a styl.** Jeho podobu zdroje nepopisují `[N]`. Pohybuje se po tribuně, chodbách a redakci jako průměrný výměnný student. Své příjmení vyslovuje přibližně „mix-ill-pit-ill-lick“ (wiki).
-- **Povaha.** *Podnikavý:* během školního roku řídí sázkařský kruh. *Podezíravý:* u Chloe si hned všimne, že přišla až na konci sezony a píše odhalení. *Zvrhle hravý:* k mlčení ji donutí polibkem. *Bezohledný:* Clarkovi zastaví dech a s nožem u Chloina krku vydírá celé finále (vše S04E07).
+- **Povaha.** *Podnikavý:* během školního roku řídí sázkařský kruh. *Podezíravý:* u Chloe si hned všimne, že přišla až na konci sezony a píše odhalení. *Zvrhle hravý:* k mlčení ji donutí polibkem. *Bezohledný:* Clarkovi zastaví dech a s nožem u Chloeina krku vydírá celé finále (vše S04E07).
 - **Mluva a projev.** Zdvořilý, uhlazený, nikdy nemusí křičet. Příkaz zašeptá sám pro sebe a na hřišti se někdo skácí. Když moc ztratí, mluví s Lexem o „ztraceném talentu“ a poprvé zní bezradně (S04E07).
 - **Motiv a slabina.** Vyrostl v zemi zničené válkou a nechce zpátky. Opírá se o jedinou schopnost, a tu stačí zarušit vysokým tónem (S04E07).
 - **Funkce v příběhu.** Obrací Clarkův strach naruby. Tentokrát hrozí, že zraní spoluhráče kvůli tomu, že své tělo sám neřídí. `[I]`
@@ -344,7 +344,7 @@ Fantom, který se snaží převzít Clarkovo tělo zevnitř. Vytvoří ústav, v
 - **Funkce v příběhu.** Mluví hlasem Clarkovy vlastní touhy být obyčejný, a proto je z uprchlíků nejnebezpečnější. `[I]`
 
 ### Titan (Glenn Jacobs, S06E17)
-Zápasník s hrotem, který mu vyjíždí z ruky. Vítězí v ilegální aréně, kterou řídí ředitel Belle Reve Richter Maddox a do níž posílá pacienty se schopnostmi. Clark tam po Lanině svatbě hledá spíš rvačku než spravedlnost. V souboji Titana srazí na jeho vlastní hrot; umírající soupeř ho pochválí za dobrý boj. Clark Marthě přizná, že neví, jestli to byla nehoda. `[R]` Wikipedie tvrdí, že ho zabít musel, recap wiki popisuje neúmyslný náraz. Lex z Titanova těla získá DNA pro Project Ares (S06E21).
+Zápasník s hrotem, který mu vyjíždí z ruky. Vítězí v ilegální aréně, kterou řídí ředitel Belle Reve Richter Maddox a do níž posílá pacienty se schopnostmi. Clark tam po Lanině svatbě hledá spíš rvačku než spravedlnost. V souboji Titana srazí na jeho vlastní hrot; umírající soupeř ho pochválí za dobrý boj. Clark Marthě přizná, že neví, jestli to byla nehoda. `[R]` Wikipedie tvrdí, že ho zabít musel, souhrn na wiki popisuje neúmyslný náraz. Lex z Titanova těla získá DNA pro Project Ares (S06E21).
 
 **Portrét.**
 - **Vzhled a styl.** Velmi vysoký a svalnatý, v tmavě zelené, hnědé a černé. Pravé oko má světle modré, levé hnědé, krev černou. Na pravé paži nese kryptonské tetování, které ho podle Clarka označuje za bojovníka upraveného k boji, a vyjíždí mu z ní hrot (S06E17).
@@ -364,7 +364,7 @@ Zápasník s hrotem, který mu vyjíždí z ruky. Vítězí v ilegální aréně
 **Herečka:** Lizzy Caplan; v převzatých podobách Kristin Kreuk, Eric Johnson, Michael Rosenbaum, Tom Welling, Allison Mack a John Schneider.
 **Výskyt:** S01E04, S02E11. Následky v S03E03, zmínka v S10E04.
 
-**Kdo to je a co chce.** Tina měla v dětství smrtelnou chorobu kostí a krátce po meteorickém roji 1989 se zázračně uzdravila. Umí převzít cizí podobu, její kostra při rentgenovém pohledu zeleně září. Upíná se k Laně. Nejdřív chce mít její život, později ji samotnou (S01E04, S02E11). Touží, aby si ji někdo vybral, a přitom nikomu neukáže vlastní tvář. `[I]`
+**Kdo to je a co chce.** Tina měla v dětství smrtelnou chorobu kostí a krátce po meteorickém roji 1989 se zázračně uzdravila. Umí převzít cizí podobu, její kostra pod rentgenovým zrakem zeleně září. Upíná se k Laně. Nejdřív chce mít její život, později ji samotnou (S01E04, S02E11). Touží, aby si ji někdo vybral, a přitom nikomu neukáže vlastní tvář. `[I]`
 
 **Portrét.**
 - **Vzhled a styl.** Její vlastní podobu zdroje nepopisují `[N]`, což se k postavě hodí `[I]`. Chodí ve tvářích druhých: jako Lex loupí, jako Rose prodává v obchodě a jako Lana líbá Clarka (S01E04), jako Whitney, Clark, Jonathan i Chloe manipuluje v S02E11. Prozradí ji zeleně zářící kostra. Detaily typu otisků prstů napodobit neumí (wiki).
@@ -376,7 +376,7 @@ Zápasník s hrotem, který mu vyjíždí z ruky. Vítězí v ilegální aréně
 **Příběh.**
 - **Banka a schody.** V podobě Lexe vyloupí banku. Matka Rose chce peníze vrátit, přetahují se o batoh a Rose se zabije pádem ze schodů. Tina její smrt utají a chodí po městě v její podobě (S01E04).
 - **Krypta.** Lanino zaváhání nad společným bydlením bere jako odmítnutí. V Lanině podobě políbí Clarka v podkroví, a když se prozradí, prohodí ho stěnou stodoly. Jako Whitney vyláká Lanu na hřbitov a zavře ji do krypty, aby zaujala její místo. Clark Tinu přemůže, a protože tvrdí, že je Lana mrtvá, prohlíží hrobky jednu po druhé, dokud nenajde živou kostru (S01E04).
-- **Návrat vojáka.** Ústav hlásí, že se upálila; ohořelé tělo však patřilo spolubydlící Amandě Page (wiki). O týden později je v Smallville jako Whitney vracející se z války. Ubije poručíka McNultyho, který přinesl zprávu o Whitneyho smrti, a jeho matku drží v domě jako zdroj vzpomínek (S02E11).
+- **Návrat vojáka.** Ústav hlásí, že se upálila; ohořelé tělo však patřilo spolubydlící Amandě Page (wiki). O týden později je ve Smallville jako Whitney vracející se z války. Ubije poručíka McNultyho, který přinesl zprávu o Whitneyho smrti, a jeho matku drží v domě jako zdroj vzpomínek (S02E11).
 - **Clarkův život.** Jako Jonathan spoutá Clarka ve sklepě kryptonitem a odchází k Laně v jeho podobě. Loď ve sklepě kryptonit zneškodní. Lana pozná pravého Clarka podle toho, že ví o opravené trubce. V uličce se Tina při výpadu napíchne na zlomené dřevo (S02E11).
 
 **Vztah k hlavním postavám.** S Clarkem ji pojí tajemství, meteorický roj i láska k téže dívce. `[I]` Laně vezme náhrdelník, důvěru i pravdu o Whitneym.
@@ -405,7 +405,7 @@ Zápasník s hrotem, který mu vyjíždí z ruky. Vítězí v ilegální aréně
 
 **Příběh.**
 - **Blesk.** Clark ho na přehradě chytí za ruku, udeří do nich blesk a přes sáček s meteoritem přejdou Clarkovy schopnosti do Erica. Clark zůstane člověkem (S01E12).
-- **Super Boy.** Eric chytí zloděje Chloina laptopu a město mu tleská. Otec ho místo pochvaly chce vzít na testy. Eric vyhrožuje Hollyinu příteli, zraní Clarka, který se mu postaví, a Holly ho nazve zrůdou. Rodiče zavolají šerifa (S01E12).
+- **Super Boy.** Eric chytí zloděje Chloeina laptopu a město mu tleská. Otec ho místo pochvaly chce vzít na testy. Eric vyhrožuje Hollyinu příteli, zraní Clarka, který se mu postaví, a Holly ho nazve zrůdou. Rodiče zavolají šerifa (S01E12).
 - **Zpět na přehradě.** Clark mu řekne, že se s mocí dá naučit žít, ale marně. Zaútočí na něj Laniným náhrdelníkem ve chvíli, kdy Eric drží živé elektrické vedení, a schopnosti se vrátí (S01E12).
 - **Belle Reve.** Za dva roky se spojí s Ianem Randallem a Vanem McNultym. Clark přijde osvobodit Lexe, oni ho srazí meteoritem a vysokým napětím přenesou jeho síly do Erica. Ten odhodí i Iana, který ho nabádá k útěku. Clark ho s meteoritem v ruce natlačí na elektrickou skříň a síly si vezme zpět. Pak skříň vypne, tím ale nechtěně vrátí proud do přístroje, k němuž je připoutaný Lex, a ten přijde o paměť (S03E09).
 
@@ -451,7 +451,7 @@ Zápasník s hrotem, který mu vyjíždí z ruky. Vítězí v ilegální aréně
 **Kdo to je a co chce.** Hráčka o vysoké sázky s velkým tetováním na zádech. V S09E05 vystupuje jako nepřítel na objednávku.
 
 **Portrét.**
-- **Vzhled a styl.** Atraktivní mladá Asiatka v červených čínských šatech a na podpatcích, s hůlkami ve vlasech. Tetování začíná na levé lopatce a táhne se až na nohu. `[R]` Oliver mluví o drakovi stejně jako wiki v jejím popisu, recap epizody o hadovitém vzoru (S09E05). V S10E20 ji hraje neuvedená herečka.
+- **Vzhled a styl.** Atraktivní mladá Asiatka v červených čínských šatech a na podpatcích, s hůlkami ve vlasech. Tetování začíná na levé lopatce a táhne se až na nohu. `[R]` Oliver mluví o drakovi stejně jako wiki v jejím popisu, souhrn epizody o hadovitém vzoru (S09E05). V S10E20 ji hraje neuvedená herečka.
 - **Povaha.** *Pohotová psycholožka:* v Oliverovi hned pozná hráče, kterého už žádná hra neuspokojí. *Herečka:* předvede oběť, spojence i vlastní smrt po výstřelu. *Estétka zla:* past má podle ní být elegantní. *Rvačka:* s Lois se popere o Oliverovo auto (vše S09E05).
 - **Mluva a projev.** Svádivá a sebejistá, mluví v pojmech hry a pravidel. Na otázku, kdo hru řídí, odpovídá otázkou, koho zničil on (S09E05).
 - **Motiv a slabina.** Pracuje na objednávku a za hrou má pověst pořadatelky ilegálních zápasů. Její trik stojí na tom, že se v Oliverovi ozve hrdina, a tak ji „porazí“ právě jeho soucit (S09E05).
@@ -459,11 +459,11 @@ Zápasník s hrotem, který mu vyjíždí z ruky. Vítězí v ilegální aréně
 
 **Příběh.** Oliver po S09E04 pije a na životě mu nezáleží. Victoria mu dá červenou pilulku a vtáhne ho do hry s rakví, honičkou, domnělým agentem FBI a zmizelými miliardami. Nakonec ho dožene k tomu, že ji přijde zastřelit. U baru však v její podobě sedí svázaná Lois. Klub začne hořet, Victorii přimáčkne trám a Oliver se pro ni vrátí. Teprve tehdy vstane a plameny zhasnou. Hru vymyslela Chloe a pomáhali jí Bart, Victor a Dinah (S09E05).
 
-**Vztah k hlavním postavám.** Oliverovi vrátí Green Arrowa. Clark se o Chloině podílu dozví až v S09E10 a rozzlobí se.
+**Vztah k hlavním postavám.** Oliverovi vrátí Green Arrowa. Clark se o Chloeině podílu dozví až v S09E10 a rozzlobí se.
 
 **Konec.** V S10E20 ji Toyman pověří útokem na Watchtower. Dopadena není.
 
-**Význam pro celek.** Padouch je tu kostým, který si oblékla Chloina péče. Epizoda se ptá, kolik škody smí přítel způsobit pro dobrou věc. `[I]`
+**Význam pro celek.** Padouch je tu kostým, který si oblékla Chloeina péče. Epizoda se ptá, kolik škody smí přítel způsobit pro dobrou věc. `[I]`
 
 ---
 
@@ -500,10 +500,10 @@ Zápasník s hrotem, který mu vyjíždí z ruky. Vítězí v ilegální aréně
 
 **Portrét.**
 - **Vzhled a styl.** V cizím těle ji prozradí bílý pramen vlasů. V plné síle má bílou kůži i vlasy, černé kruhy kolem očí a černobílé cáry (S09E15).
-- **Povaha.** *Pomstychtivá:* za bratrovu zradu platí všichni muži. *Zlomyslná:* zabíjí i pro zábavu, což Clarkovi přizná. *Smyslná:* v Chloině těle pustí Olivera z hlavy a jde za Clarkem. *Přelétavá:* tělo mění, jakmile jí jiné lépe poslouží (vše S09E15).
+- **Povaha.** *Pomstychtivá:* za bratrovu zradu platí všichni muži. *Zlomyslná:* zabíjí i pro zábavu, což Clarkovi přizná. *Smyslná:* v Chloeině těle pustí Olivera z hlavy a jde za Clarkem. *Přelétavá:* tělo mění, jakmile jí jiné lépe poslouží (vše S09E15).
 - **Mluva a projev.** V hostitelkách mluví svůdně a vyzývavě, vlastním tělem patosem dávné urozenosti: upřeli jí pomstu i moc a teď chce obojí. Její nejsilnější projev je křik (S09E15).
 - **Motiv a slabina.** Chce trůn a odplatu, které už získat nemůže. Portrét, z něhož vyšla, je i jejím koncem, stačí ho spálit (S09E15).
-- **Funkce v příběhu.** Nechá Chloe a Lois jednat bez zábran a donutí skutečné postavy mluvit o tom, co zbylo z Chloiny lásky. `[I]`
+- **Funkce v příběhu.** Nechá Chloe a Lois jednat bez zábran a donutí skutečné postavy mluvit o tom, co zbylo z Chloeiny lásky. `[I]`
 
 **Příběh.** Lois v hostinci McDougal Inn zavazadlem natrhne portrét, pod kterým je duch uvězněný. Siobhan posedne jednu z hostek a zabije jejího přítele, dotykem přejde do Chloe a pak do Lois, která vyláká Olivera do lesa. Křikem ho srazí na kolena a Clarkův tepelný zrak proti ní vyvolá jen výbuch. Maggie přeloží starý deník a Chloe hodí portrét do ohně.
 
@@ -622,7 +622,7 @@ Kandořané jsou klony vojáků, které na Zemi přivedl Orb (S09E01). Jejich ve
 **Herec:** Chad E. Donella.
 **Výskyt:** S01E02, S10E04.
 
-**Kdo to je a co chce.** Clarkův a Peteův kamarád z dětství, samotář a sběratel hmyzu, který tajně natáčí Lanu. Po pobodání nakaženým hmyzem získá sílu, vlákna a svléká kůži. Zabije matku a Lanu odnese do stromového domku jako družku. Po boji ve slévárně na něj spadne stroj a rozleze se zpod něj hmyz (S01E02). Na srazu po letech přijde klidný a Lois požádá, aby Clarkovi vyřídila díky (S10E04).
+**Kdo to je a co chce.** Clarkův a Petův kamarád z dětství, samotář a sběratel hmyzu, který tajně natáčí Lanu. Po pobodání nakaženým hmyzem získá sílu, vlákna a svléká kůži. Zabije matku a Lanu odnese do stromového domku jako družku. Po boji ve slévárně na něj spadne stroj a rozleze se zpod něj hmyz (S01E02). Na srazu po letech přijde klidný a Lois požádá, aby Clarkovi vyřídila díky (S10E04).
 
 **Portrét.**
 - **Vzhled a styl.** Před proměnou akné a brýle, po ní čistá pleť a dobrý zrak; při svlékání kůže odpadává v cárech (S01E02, podle wiki). Pokoj má zavěšený vlákny a vytopený na 103 °F, asi 39 °C (S01E02).
@@ -664,7 +664,7 @@ Jednorázoví protivníci s vlastním článkem na wiki, například Jeremy Cree
 
 ### Van McNulty
 
-**Herec:** Jesse Metcalfe. **Výskyt:** S03E03, S03E09. Syn poručíka, kterého zabila Tina Greer (S02E11). Střílí lidi zasažené meteoritem podle Chloiny databáze a kryptonitovou kulkou zraní Clarka. Lana mu uštědří kopanec do rozkroku (S03E03). V Belle Reve prodá Clarkovu slabinu za slib útěku a Ian ho zabije činkou (S03E09).
+**Herec:** Jesse Metcalfe. **Výskyt:** S03E03, S03E09. Syn poručíka, kterého zabila Tina Greer (S02E11). Střílí lidi zasažené meteoritem podle Chloeiny databáze a kryptonitovou kulkou zraní Clarka. Lana mu uštědří kopanec do rozkroku (S03E03). V Belle Reve prodá Clarkovu slabinu za slib útěku a Ian ho zabije činkou (S03E09).
 
 **Portrét.**
 - **Vzhled a styl.** Zdroje ho nepopisují `[N]`. Patří k němu policejní vysílačka na odposlech, střelná zbraň a lovecká chata (S03E03).
@@ -705,7 +705,7 @@ Tess vycvičila bývalé vězně z Black Creeku a každému nechala v hlavě imp
 
 **Portrét.**
 - **Vzhled a styl.** Ovládá elektřinu; další popis chybí `[N]`.
-- **Povaha.** *Bystrá:* jako jediná žádá vysvětlení, kdo je Traveler. *Vzpurná:* po Neutronově smrti chce odejít. *Bez iluzí:* roli hrdinky na objednávku odmítne (vše S08E21).
+- **Povaha.** *Bystrá:* jako jediná žádá vysvětlení, kdo je Poutník. *Vzpurná:* po Neutronově smrti chce odejít. *Bez iluzí:* roli hrdinky na objednávku odmítne (vše S08E21).
 - **Mluva a projev.** Nakvašená ironie, Tess si má prý najít jiného hlupáka.
 - **Motiv a slabina.** Chce přežít. Zaplatí za to, že odejít chce nahlas.
 - **Funkce v příběhu.** Její smrt prozradí implantáty a rozloží Tessin tým. `[I]`

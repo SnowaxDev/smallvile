@@ -17,7 +17,7 @@ dulezitost: 5
 
 **Logline:** Výbuch kryptonitu rozdělí Lexe na dobrou a zlou polovinu a ta zlá odhalí Clarkovo tajemství, uvězní své lepší já a vrátí Lionela ke zlu.
 
-*Poznámka k názvosloví: tento soubor používá označení z recapu fan wiki, tedy Lex = dobrá polovina, Alexander = zlá. K rozporu viz Problémy.*
+*Poznámka k názvosloví: zde se drží označení ze souhrnu na fan-wiki, tedy Lex = dobrá polovina, Alexander = zlá. K rozporu viz Problémy.*
 
 ## Výchozí situace
 Lionel žije od S04E06 jako napravený muž: tvrdí, že ho výboj ve vězení uzdravil a zbavil ničivé touhy po moci. Lex v S04E16 nazval Clarka bratrem, ale v honbě za Kameny moci lhal a manipuloval (S04E15). Černý kryptonit se v seriálu objevil v S04E01, kde rozdělil Clarka a Kal-Ela. Chloe zná Clarkovo tajemství od S04E12.
@@ -35,7 +35,7 @@ Lionel žije od S04E06 jako napravený muž: tvrdí, že ho výboj ve vězení u
 10. Clark přijde za Alexanderem, který se vydává za dobrého Lexe a dokazuje to znalostí jejich rozhovoru v laboratoři. Clark mu řekne o rozdělení. Alexander ho s Chloe vláká do laboratoře a shodí na ně betonový blok. Clark Chloe zachytí a ochrání, zatímco Alexander sleduje jeho sílu.
 11. Chloe se ptá, jak mohli přežít. Clark se nepřizná. Ona ví, ale mlčí.
 12. Ve stodole Alexander Clarkovi nabídne spojenectví: společně by mohli vládnout světu jako bohové mezi lidmi. Clark odmítne a chytí ho za krk. Alexander si nasadí prsten s kryptonitem a oznámí, že zná jeho slabinu. Když vejdou Martha a Jonathan, střelí Jonathana do nohy a odejde.
-13. Clark zajede s otcem do nemocnice a pak do sídla. Superslyšením zachytí sténání a osvobodí Lexe z vinného sklepa. Alexander s tím počítal a prstenem ho srazí.
+13. Clark zajede s otcem do nemocnice a pak do sídla. Supersluchem zachytí sténání a osvobodí Lexe z vinného sklepa. Alexander s tím počítal a prstenem ho srazí.
 14. Lex se postaví sám proti sobě a s Alexanderem zápasí. Clark mezitím tepelným zrakem zahřeje zelený kámen v prstenu, takže zčerná. Jeho energie obě poloviny znovu spojí.
 15. Spojený Lex si na Alexanderovy činy, včetně Clarkova tajemství, nepamatuje. Omluví se Clarkovi, který ho ujistí, že ten druhý nebyl on. Lex si tím jistý není: ptá se, zda kryptonit zlo stvořil, nebo jen odhalil, kým opravdu je.
 16. Lex se omluví i Laně, která omluvu přijme jen zčásti.
@@ -49,7 +49,7 @@ Souboj ve vinném sklepě: Lex proti Alexanderovi, Clark oslabený prstenem. Cla
 - **Chloe** zažije, jak ji Clark zachrání silou, a znovu mu dá příležitost k přiznání.
 
 ## Vývoj postav a vztahů
-- **Lex** otevřeně pojmenuje strach ze sebe sama. Fan wiki připouští výklad, že jde o bod, od něhož se začíná měnit k horšímu.
+- **Lex** otevřeně pojmenuje strach ze sebe sama. Fan-wiki připouští výklad, že jde o bod, od něhož se začíná měnit k horšímu.
 - **Lionel** ztrácí roli kajícníka a znovu nastupuje jako mocenský hráč.
 - **Clark** přítele zachrání a jeho tajemství přežije jen díky Lexově ztrátě paměti. Ujišťuje ho, že zlo nebylo jeho, ačkoli viděl, čeho je Lexova část schopná.
 - **Lana** se Lexovi postaví a jeho omluvu přijme se zdrženlivostí.
@@ -61,23 +61,23 @@ Laboratoř a sklep fungují jako dvě strany téhož domu Luthorů: v jedné se 
 - **Černý kryptonit** vzniká zahřátím zeleného a dokáže osobnost rozdělit i spojit. Je to jeho druhý výskyt po S04E01.
 - **Kryptonitový prsten:** Alexander ho použije jako osobní zbraň proti Clarkovi.
 - **Kryptonitem pěstované plodiny** rostou v extrémech, ale chutnají zkaženě. [I] Obraz luthorovského dobra: účel dobrý, výsledek zkažený.
-- **Clark** použije tepelný zrak, rychlost, sílu a superslyšení.
+- **Clark** použije tepelný zrak, rychlost, sílu a supersluch.
 - Díl zachycuje první polibek Lexe a Lany; podnikne ho Alexander.
 
 ## Důsledky a návaznosti
 - V S04E19 Clark obdobným způsobem zachrání Chloe před padajícími sloupy; opět to vidí někdo, kdo zapomene.
 - Lexova bezohlednost stoupá v S04E20 (výzkum Evanova těla si nechá) a v S04E22, kdy opustí katatonického Lionela, uzavře kámen v trezoru a prohlásí se za syna, jakého si otec přál.
-- Přátelství s Clarkem se v 5. sezoně rozpadá; v S05E04 Lex podle fan wiki mučí Arthura Curryho.
+- Přátelství s Clarkem se v 5. sezoně rozpadá; v S05E04 Lex podle fan-wiki mučí Arthura Curryho.
 - Rozdělené já se vrací v S07E12 a v S07E16 Lex své dobré já symbolicky zabije.
 - Verze Lexova kryptonitového prstenu se objeví v S08E14 a S08E21; černý kryptonit také v S08E21.
 - Navazuje na S04E01 (první černý kryptonit), S04E06 (Lionelova proměna) a S01E03 (dřívější šermířský souboj otce a syna).
 
 ## Problémy a nelogičnosti
-- [R] Fan wiki recap i seznam postav označují zlou polovinu jako Alexander. Wikipedia a podle fan wiki i produkce ji nazývají Lex a dobrou Alexander. V díle jsou oba oslovováni Lex.
-- [R] Recap říká, že Lionel v šermu Alexandera přemůže; poznámky téhož článku tvrdí, že vyhraje Alexander.
-- V S03E10 se tepelný zrak od zeleného kryptonitu odrazil a Clarka oslepil. Fan wiki navrhuje rozdíl v tvaru kamene nebo v síle paprsku.
+- [R] Souhrn na fan-wiki i seznam postav označují zlou polovinu jako Alexander. Wikipedie a podle fan-wiki i produkce ji nazývají Lex a dobrou Alexander. V díle jsou oba oslovováni Lex.
+- [R] Souhrn říká, že Lionel v šermu Alexandera přemůže; poznámky téhož článku tvrdí, že vyhraje Alexander.
+- V S03E10 se tepelný zrak od zeleného kryptonitu odrazil a Clarka oslepil. Fan-wiki navrhuje rozdíl v tvaru kamene nebo v síle paprsku.
 - Hrozba uzavřením Talonu nesedí s dřívějším ujednáním, které to Lexovi mělo znemožnit.
-- Lex má znovu ztratit paměť na Clarkovo tajemství; podobně se to stalo v S01E11 a po odhalení v S03E08 (paměť mu vymazali v S03E09). Fan wiki připočítává i snového Lexe z S03E04.
+- Lex má znovu ztratit paměť na Clarkovo tajemství; podobně se to stalo v S01E11 a po odhalení v S03E08 (paměť mu vymazali v S03E09). Fan-wiki připočítává i snového Lexe z S03E04.
 - [I] Prsten se v S04E17 objeví bez vysvětlení, kde se vzal.
 
 ## Zdroje

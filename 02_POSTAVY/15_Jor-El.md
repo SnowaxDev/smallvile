@@ -17,7 +17,7 @@ Kryptonský vědec Jor-El zemřel se svou planetou dřív, než se jeho syn nau�
 | Povolání | vědec; vynálezce a poradce, jehož práci si vynucuje Vládnoucí rada (S09E07); po smrti rádce a cvičitel syna |
 | Krycí jméno | Joe (S03E06) |
 
-**Kdo je kdo.** V textu značí „Jor-El“ bez přívlastku umělou inteligenci. Člověk z Kryptonu je „původní Jor-El“, dvojník z orbu „klon“.
+**Kdo je kdo.** V textu značí „Jor-El“ bez přívlastku umělou inteligenci. Člověk z Kryptonu je „původní Jor-El“, dvojník z Orbu „klon“.
 
 ## Portrét postavy
 
@@ -40,7 +40,7 @@ Kde není uvedeno jinak, řeč je o umělé inteligenci. Mladík z roku 1961, kl
 4. **Učitelství zkouškou.** Místo výkladu připraví situaci: svět bez Clarka (S07E18), telepatii (S09E04), Lois s Clarkovými schopnostmi (S10E20). *Rozpor:* chce, aby žák pochopil sám, ale když pochopí špatně, místo pomoci ho odsoudí (S10E01).
 5. **Skrytá něha.** Vyléčí syna, aniž se přihlásí (S03E20), obejme ho a vysloví lásku, má-li k tomu tělo (S05E03), poděkuje Marthě (S06E01). *Rozpor:* laskavost skoro vždy doprovodí účtem nebo úkolem.
 6. **Vina** (původní Jor-El a klon). Raya vypráví, že si nedokázal odpustit neschopnost Krypton zachránit a vykoupení viděl jen v synově cestě (S06E06), klon lituje, že odmítl Zodovi obnovit syna (S09E07), nahrávka mluví o selháních, která nemají zatížit dítě, a otec v ní řekne, že syn má na rozdíl od něj velké možnosti; Lara mu to sebeponížení hned vymlouvá (S10E08). *Rozpor:* chtěl syna vin zbavit, a právě proto mu poslal učitele, který nemá slitování `[I]`.
-7. **Věda jako služba** (původní Jor-El). Před Radou hájí vynálezy určené k léčení (S09E07), synovu loď promýšlí do poslední drobnosti včetně dečky (S06E06). *Rozpor:* postaví i orb a Brain InterActive Construct (S07E06) a orb tajně znehodnotí, místo aby se s přítelem utkal otevřeně (S09E07).
+7. **Věda jako služba** (původní Jor-El). Před Radou hájí vynálezy určené k léčení (S09E07), synovu loď promýšlí do poslední drobnosti včetně dečky (S06E06). *Rozpor:* postaví i Orb a Brain InterActive Construct (S07E06) a Orb tajně znehodnotí, místo aby se s přítelem utkal otevřeně (S09E07).
 
 ### Psychologie
 
@@ -70,7 +70,7 @@ Mladý Jor-El mluví jinak, obrazně a zasněně: Louise líčí neznámé barvy
 | Situace | Umělá inteligence | Člověk nebo klon |
 |---|---|---|
 | Pod tlakem | zopakuje úkol a připomene, kdo ho zanedbal (S04E22) | drží se zásady i před hrozbou popravy (S09E07) |
-| Když klame | nastrčí prostředníka, falešnou Karu (S03E22), nebo vynechá podstatnou okolnost (S05E22) | orb upraví a Zodovi to neřekne; za Blura se vydává kvůli synovi (S09E07) |
+| Když klame | nastrčí prostředníka, falešnou Karu (S03E22), nebo vynechá podstatnou okolnost (S05E22) | Orb upraví a Zodovi to neřekne; za Blura se vydává kvůli synovi (S09E07) |
 | Když je raněn | ohlásí zklamání a trest (S07E08) | zesmutní a hledá, co mohl udělat jinak (S09E07) |
 | V hněvu | nekřičí, zvyšuje sílu: provazec (S03E22), otřesy proti Bizarrovi (S07E10) | v popsaných scénách se hněvu nepoddá; zásah proti Lachlanovi je ochrana (S03E06) |
 | V lásce | chrání tělo, zraní city (S05E03) | odejde, aby druhého nevystavil svému světu (S03E06); Chloe omráčí, aby ji ochránil před únosci (S09E07), takže i on chrání bez ptaní `[I]` |
@@ -134,7 +134,7 @@ Podstatné vysvětlení přijde pozdě: původní Jor-El do přístroje záměrn
 
 Jor-Ela pošle na Zemi jeho vlastní otec za trest. V roce 1961 se ve Smallville ujímá role tuláka Joea, zachrání před lupičem Louise McCallum a zamiluje se do ní. Louise je vdaná a chce odejít s ním, on ji odmítne, protože by ji jeho svět nepřijal. Lachlan Luthor na něj vystřelí, kulka však zabije ji. Pomohou mu Hiram a Jessica Kentovi. Medailon, k němuž se teď vážou zlé vzpomínky, neodnese otci, ale ukryje v jeskyních Kawatche. Odejde, aniž by svědectvím pomohl Louisinu manželovi Dexovi, který si za vraždu nevinně odsedí čtyřicet let (S03E06). Mladý Jor-El má tedy za sebou totéž, co bude později synovi vyčítat: lásku k pozemské ženě. `[I]`
 
-Na Kryptonu žije v době občanské války. Jeho nejlepším přítelem je Zod. Jor-El přeruší odběr krve pro orb, z něhož by se Kandořané dali později klonovat. Vzápětí povstalci zničí Kandor a on strhne Zoda zpět, aby neběžel na smrt za ženou a dítětem. Za zásah proti orbu ho Rada soudí jako zrádce. Hájí se, že jeho vynálezy mají léčit. Zod mu zachrání život, podmínkou milosti je však orb dokončit. Jor-El poslechne, ale tajně ho ozáří modrým kryptonitem, aby klony na Zemi neměly moc. Zodovu prosbu, aby mu obnovil mrtvého syna, odmítne a přátelství skončí (S09E07).
+Na Kryptonu žije v době občanské války. Jeho nejlepším přítelem je Zod. Jor-El přeruší odběr krve pro Orb, z něhož by se Kandořané dali později klonovat. Vzápětí povstalci zničí Kandor a on strhne Zoda zpět, aby neběžel na smrt za ženou a dítětem. Za zásah proti Orbu ho Rada soudí jako zrádce. Hájí se, že jeho vynálezy mají léčit. Zod mu zachrání život, podmínkou milosti je však Orb dokončit. Jor-El poslechne, ale tajně ho ozáří modrým kryptonitem, aby klony na Zemi neměly moc. Zodovu prosbu, aby mu obnovil mrtvého syna, odmítne a přátelství skončí (S09E07).
 
 Druhý rozkol prochází rodinou. Bratr Zor-El miluje Laru a pokusí se Jor-Ela zabít (S07E04, S07E06). Lara se roku 1986 tajně vypraví na Zemi a prohlédne si dům, kde by syn mohl vyrůstat. Bojí se, že válku neukončí ani Jor-Elův Brain InterActive Construct, tedy budoucí Brainiac. Podle ní Jor-El vybral Kentovy, protože umějí milovat (S07E06). Jor-El založí Phantom Zone (S06E01) a před koncem do ní schová svou asistentku Rayu, aby přežila (S06E01). Syna pošle na Zemi.
 
@@ -168,7 +168,7 @@ Lionel píše v transu jeho vzkazy a dotekem zaplaší Finea převlečeného za 
 
 ### 6. sezona: poděkování a ticho
 
-Martha poprvé a naposledy mluví s tím, kdo jí svěřil dítě. Obviní ho z pádu letadla, on odpoví, že ji zachránil, pošle ji s dýkou za Lexem a poděkuje jí, že jeho synovi byla světlem (S06E01). Clark mezitím poznává otcovo dílo zevnitř: ocitne se v Phantom Zone, kde vězni nenávidí rod El. Uniknout může východem, který Jor-El pro vlastní krev připravil, a Zoda porazí Jor-Elovým krystalem bez zabití (S06E01).
+Martha poprvé a naposledy mluví s tím, kdo jí svěřil dítě. Obviní ho z pádu letadla, on odpoví, že ji zachránil, pošle ji s dýkou za Lexem a poděkuje jí, že jeho synovi byla světlem (S06E01). Clark mezitím poznává otcovo dílo zevnitř: ocitne se ve Phantom Zone, kde vězni nenávidí rod El. Uniknout může východem, který Jor-El pro vlastní krev připravil, a Zoda porazí Jor-Elovým krystalem bez zabití (S06E01).
 
 Pak Pevnost umlkne. Prázdno vyplní Raya, první svědek, který původního Jor-Ela osobně znal. Líčí ho jako statečného muže, který synův odlet pečlivě chystal, a Clark se zastydí, že výcvik odkládal (S06E06). Obraz ovšem není jednoznačný: vězni vědí, že Jor-El zachránil jen vlastní dítě, a chtějí se mstít. Raya padne při boji s jedním z nich, Baernem. Jeho energie zachycená v Jor-Elově krystalu Pevnost znovu rozsvítí, Clark však výcvik odloží, dokud nepochytá uprchlé fantomy (S06E06).
 
@@ -180,11 +180,11 @@ S Karou přijde rod, o kterém Jor-El mlčel. Tvrdí, že o jejím příletu nev
 
 Když Clark z modrého krystalu uslyší matku volat, Jor-El mu zakáže vložit ho do konzole. Clark neposlechne. Vrátí se Lara, ale i Zor-El, obojí jen kopie. Lara, zmanipulovaná Zor-Elem, dá synovi otcův prsten s modrým kryptonitem a připraví ho o sílu. Nakonec ho sama požádá, aby krystal roztříštil, i když ji tím ztratí. Jor-El je pro další neposlušnost tak zklamaný, že syna v Pevnosti zmrazí (S07E08). Propustí ho, až když je třeba zastavit Bizarra (S07E10).
 
-Potom převáží mlčení, ne však nečinnost. Na Chloeinu prosbu beze slova vrátí Kaře paměť a sílu (S07E14). Clarkovi místo odpovědi na otázky přehraje Kařino volání z Kryptonu (S07E17). A když Clark prohlásí, že by bez něj bylo světu lépe, ukáže mu svět, v němž nikdy nepřiletěl: prezident Lex v něm odpálí jaderný arzenál. Clark pak vlastní rukou uloží sebe sama jako nemluvně do lodi (S07E18). Je to Jor-Elova nejúčinnější lekce, protože důvod tentokrát ukáže dřív, než vydá příkaz `[I]`. Sezonu uzavře odvrácená strana jeho opatrnosti: Lex najde orb a zboří jím Pevnost (S07E20).
+Potom převáží mlčení, ne však nečinnost. Na Chloeinu prosbu beze slova vrátí Kaře paměť a sílu (S07E14). Clarkovi místo odpovědi na otázky přehraje Kařino volání z Kryptonu (S07E17). A když Clark prohlásí, že by bez něj bylo světu lépe, ukáže mu svět, v němž nikdy nepřiletěl: prezident Lex v něm odpálí jaderný arzenál. Clark pak vlastní rukou uloží sebe sama jako nemluvně do lodi (S07E18). Je to Jor-Elova nejúčinnější lekce, protože důvod tentokrát ukáže dřív, než vydá příkaz `[I]`. Sezonu uzavře odvrácená strana jeho opatrnosti: Lex najde Orb a zboří jím Pevnost (S07E20).
 
 ### 8. sezona: „Otče“
 
-Bez Pevnosti nemá Clark vedení (S08E01). Když ji kvůli Chloe obnoví, zeptá se na orb přímo. Jor-El přizná, že sebezničení i ztrátu schopností naprogramoval sám pro případ, že by Clark Zemi ohrožoval. Clark ho přesvědčí, že už své roli rozumí. Jor-El z Chloe odstraní Brainiaca a na Clarkovo přání i vzpomínky na jeho tajemství. Podpoří ho proti ničiteli a Clark ho poprvé osloví „Otče“ (S08E09). Smír nemá čas se projevit. Brainiac se vsákl do konzole, Pevnost zčerná a hlas zmizí.
+Bez Pevnosti nemá Clark vedení (S08E01). Když ji kvůli Chloe obnoví, zeptá se na Orb přímo. Jor-El přizná, že sebezničení i ztrátu schopností naprogramoval sám pro případ, že by Clark Zemi ohrožoval. Clark ho přesvědčí, že už své roli rozumí. Jor-El z Chloe odstraní Brainiaca a na Clarkovo přání i vzpomínky na jeho tajemství. Podpoří ho proti ničiteli a Clark ho poprvé osloví „Otče“ (S08E09). Smír nemá čas se projevit. Brainiac se vsákl do konzole, Pevnost zčerná a hlas zmizí.
 
 ### 9. sezona: učitel a muž
 
@@ -242,7 +242,7 @@ V souboji s Darkseidem Jor-El zastaví synův pád a ukáže mu deset let zachr�
 - **Život, tělo a paměť:** léčí na dálku (S03E20), křísí za cenu jiného života (S05E03), vkládá i maže vzpomínky (S08E09).
 - **Prostor a čas:** krystal vracející den, použitelný jen jednou (S05E12), přenos lidí (S06E01), simulovaný svět (S07E18), odeslání na Earth-2 (S10E17).
 - **Násilí:** energetický provazec a rozklad hmoty (S03E22), zmrazení (S07E08).
-- **Předměty:** osmihranný klíč, přívěsek se vzpomínkami (S03E06), kryptonská dýka na ochranu rodiny (S07E08) i k zabití Zodovy nádoby (S05E22), krystal se znakem rodu El (S06E01), vítězný prsten s modrým kryptonitem (S07E08), orb (S09E07), Book of Rao (S09E21).
+- **Předměty:** osmihranný klíč, přívěsek se vzpomínkami (S03E06), kryptonská dýka na ochranu rodiny (S07E08) i k zabití Zodovy nádoby (S05E22), krystal se znakem rodu El (S06E01), vítězný prsten s modrým kryptonitem (S07E08), Orb (S09E07), Book of Rao (S09E21).
 - **Omezení:** Brainiac dokáže Pevnost ovládnout (S08E09), konzoli lze rozbít (S09E21) nebo vypnout (S10E20), přístroje na Earth-2 ho umlčí (S10E10).
 
 ## Tajemství
@@ -275,7 +275,7 @@ Původní Jor-El a Lara umírají na Kryptonu a klon leží v hrobě označeném
 - **Jor-El a Kandor.** Přístroj v S09E05 o Kandořanech mluví, klon otce ale zamlčí. Clark spekuluje, že část programu nechce, aby poznal skutečného otce (S09E07). Odpověď nepřijde.
 - **Smrt klonu** `[R]`: podle Wikipedie ho Zod propustí už smrtelně zraněného, podle S09E13 ho zabila Alia.
 - **Konec telepatie** `[R]`: fan-wiki uvádí zpětnou vazbu mikrofonu, Wikipedie Jor-Ela (S09E04).
-- **Ztráta schopností po S07E20** `[R]`: jednou ji působí orb, jindy Jor-El; S08E09 obojí spojuje v jeho pojistku `[I]`.
+- **Ztráta schopností po S07E20** `[R]`: jednou ji působí Orb, jindy Jor-El; S08E09 obojí spojuje v jeho pojistku `[I]`.
 - **Zavržení, nebo ochrana?** Kara tvrdí, že se Jor-El syna zřekl (S10E03). On sám později vysvětlí, že byl Clark na temnotu ještě slabý (S10E20). Zda šlo od začátku o zkoušku, seriál neřekne. `[I]`
 - **Pohodlné mlčení.** Pevnost odpovídá, nebo neodpovídá podle potřeby zápletky, například v S07E17 a S09E17. `[I]`
 

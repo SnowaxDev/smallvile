@@ -26,7 +26,7 @@ Checkmate vedená Amandou Waller pomohla v S09E11 vrátit na scénu Justice Soci
 1. Waller na šachovnici ve své kanceláři se bílou dámou dotkne černého pěšce a pak jí srazí vlastního bílého jezdce.
 2. Tess zjistí, že z její šachovnice v Daily Planet zmizel bílý jezdec. Vyzvedne z tajné přihrádky zbraň a uspávadlo, skluzem opustí kancelář a na ulici se objeví v tmavé paruce. Napadnou ji dva agenti Checkmate. Jednoho z nich omráčí Green Arrow a prohodí s ní vtip o černé na černé. Přepadení byla návnada: Tess ho srazí, uspí a agenti ho odvezou.
 3. Ve Watchtower má Chloe obavu, protože se Oliver neozval a kamery v okolí jeho zmizení nefungují. Vyčte Clarkovi, že nedodržuje postupy a nebyl k zastižení. Kamery naskočí a na místě ukážou Johna Jonese, kterého nikdo nevolal.
-4. Jones Clarkovi tvrdí, že je na místě služebně, a žádá o důvěru. Clark ho prohlédne rentgenovým pohledem a uvidí v kapse sluchátko. Jones mu vyčte, že to neměl dělat, a odletí.
+4. Jones Clarkovi tvrdí, že je na místě služebně, a žádá o důvěru. Clark ho prohlédne rentgenovým zrakem a uvidí v kapse sluchátko. Jones mu vyčte, že to neměl dělat, a odletí.
 
 ### Nabídka, která se neodmítá
 5. Olivera vezou v nákladním voze spoutaného a v bezvědomí. Tess mu chce nahlédnout pod kapuci, ale Waller jí přes obrazovku připomene, že na to nemá prověření, a pošle ji pryč. Elektrický výboj Olivera probudí. Waller mu nabídne službu vlasti. On si při jejím výkladu odemkne pouta, výbušninou vyrazí dveře a sjede na nich po silnici do bezpečí.
@@ -81,7 +81,7 @@ Clark dorazí do ústředí a Waller mu dá ultimátum: vstoupí do Checkmate a 
 - [I] Waller chce od Clarka jména, tváře a adresy členů týmu, podle poznámek na wiki však celou sestavu hrdinů zná. Neznámá jí zřejmě zůstává jen jejich civilní totožnost.
 - [I] Clark získá informace držením Tess nad propastí, ač v S09E13 zabíjení odmítl.
 - [I] Tess tvrdí, že neví, co Watchtower je, přestože v S09E13 pronikla do jejích systémů a střetla se kvůli tomu s Chloe. Zdroje to nevysvětlují.
-- [I] Jones maže paměť jen Waller. Zda něco vědí i další agenti nebo záznamy, recap neřeší.
+- [I] Jones maže paměť jen Waller. Zda něco vědí i další agenti nebo záznamy, souhrn neřeší.
 - Zdroje se v hlavních bodech shodují. Wikipedie přidává, že se Clark při závěrečném rozhovoru opírá o svou vizi budoucnosti.
 
 ## Zdroje

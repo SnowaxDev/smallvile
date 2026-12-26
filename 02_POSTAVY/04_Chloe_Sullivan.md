@@ -33,7 +33,7 @@ Chloe Sullivan je původní postava seriálu bez předlohy v komiksech. Začín�
 
 **Výjimečné kostýmy** téměř vždy znamenají, že Chloe není sama sebou. V Clarkově dresu a v úboru roztleskávačky ji drží nápoj lásky (S04E04), s korunkou a sekerou ji ovládá duch Dawn Stiles, favoritky na titul královny plesu, jejíž tělo leží v kómatu (S04E18) a z krátkých svatebních šatů s bižuterií se probudí bez paměti (S10E15). Bílé oblečení má v S10E14 její svádějící dvojnice, ne ona.
 
-**Rekvizity.** Káva (podle wiki objednává mandlové mocha s extra šlehačkou), notebook, kufr auta plný sledovací techniky (S05E02) a paralyzér s povolením (S05E14). Oblíbenou květinou je tulipán (S01E13, S04E05), oblíbenou knihou *Tales of the Weird & Unexplained* (S08E09, S08E17). Jezdí oranžovočerveným Volkswagenem Beetle s černou stahovací střechou, a to až do finále páté sezóny. Potom řídí Toyotu Yaris (od S06E03), jejíž barva se podle wiki mezi epizodami mění ze světle modré na šedou a zpět. V osmé sezóně ji zdroje zachycují na skútru (S08E09) a ve žlutém Pontiacu Sunfire (S08E15, S08E19).
+**Rekvizity.** Káva (podle wiki objednává mandlové mocha s extra šlehačkou), notebook, kufr auta plný sledovací techniky (S05E02) a paralyzér s povolením (S05E14). Oblíbenou květinou je tulipán (S01E13, S04E05), oblíbenou knihou *Tales of the Weird & Unexplained* (S08E09, S08E17). Jezdí oranžovočerveným Volkswagenem Beetle s černou stahovací střechou, a to až do finále páté sezony. Potom řídí Toyotu Yaris (od S06E03), jejíž barva se podle wiki mezi epizodami mění ze světle modré na šedou a zpět. V osmé sezoně ji zdroje zachycují na skútru (S08E09) a ve žlutém Pontiacu Sunfire (S08E15, S08E19).
 
 **Herečka.** Allison Mack sama odehrála kaskadérské záběry s hořící redakcí (S01E03) i vysení na laně asi patnáct metrů nad zemí (S01E13). Za Chloe získala cenu Teen Choice pro nejlepší parťačku v letech 2006 a 2007. Rozbor jejího herectví použité zdroje nenabízejí `[N]`; doložitelný je rozsah: hrála také Chloe posednutou pěti různými bytostmi a měničku Evu Greer, která se za Chloe vydává (S08E21).
 
@@ -130,12 +130,12 @@ Chloe Sullivan je původní postava seriálu bez předlohy v komiksech. Začín�
 
 ### Její místa
 
-- **Redakce Torche** ([Smallville](../03_SVET/01_Smallville_mesto.md)). První domov. Počítače, výstřižky a v temné komoře Wall of Weird. Když ji zničí, řekne Chloe, že ztratila jediné místo, kam mohla přijít, když ji všichni zklamali (S02E20). Zeď ukazuje její mysl: chaos, který drží pohromadě souvislosti.
-- **Suterén Daily Planet** ([Metropolis](../03_SVET/02_Metropolis_a_svet.md)). Podlaží stážistů a začátečníků, kam se probojovala (S05E05). Je uvnitř snu, ale pod úrovní ulice, a výš se nikdy nedostane.
-- **Byt nad Talonem.** Tyrkysové stěny, filmové plakáty, okna s vitrážemi. Domácnost s Lois, později s Jimmym (S08E01). Seriál ji tu ukazuje hlavně zraněnou: v koupelně s pořezanými zápěstími (S05E14), po útoku Brainiaca (S07E20), se ztracenou pamětí (S08E09). Dole ve sklepě ukryje Davise (S08E18).
-- **Isis Foundation.** Vpředu poradna, vzadu tajný počítačový sál (S07E07). Přesný obraz Chloe v osmé sezóně: vstřícná tvář a za stěnou stroj `[I]`. Tady si stěny polepí lístky o vlastním životě (S08E09), obrácenou Wall of Weird, na níž je záhadou ona sama.
-- **Watchtower.** Svatební dar proměněný v pomník a pak ve velín. Courtney si všimne, že tu chybí fotografie (S09E11). Barevné okno nabízí výhled na celé město a Chloe se místo něj dívá do monitorů `[I]`.
-- **Loft na Kent Farm.** Cizí prostor, kde bývá nejupřímnější. Tady kdysi Clarkovi řekla o matce a políbila ho (S01E20, S08E09).
+- **[Redakce Torche](../03_SVET/MISTA/04_Smallville_High_a_Torch.md).** První domov. Počítače, výstřižky a v temné komoře Wall of Weird. Když ji zničí, řekne Chloe, že ztratila jediné místo, kam mohla přijít, když ji všichni zklamali (S02E20). Zeď ukazuje její mysl: chaos, který drží pohromadě souvislosti.
+- **[Suterén Daily Planet](../03_SVET/MISTA/07_Daily_Planet.md).** Podlaží stážistů a začátečníků, kam se probojovala (S05E05). Je uvnitř snu, ale pod úrovní ulice, a výš se nikdy nedostane.
+- **[Byt nad Talonem](../03_SVET/MISTA/03_Talon.md).** Tyrkysové stěny, filmové plakáty, okna s vitrážemi. Domácnost s Lois, později s Jimmym (S08E01). Seriál ji tu ukazuje hlavně zraněnou: v koupelně s pořezanými zápěstími (S05E14), po útoku Brainiaca (S07E20), se ztracenou pamětí (S08E09). Dole ve sklepě ukryje Davise (S08E18).
+- **Isis Foundation.** Vpředu poradna, vzadu tajný počítačový sál (S07E07). Přesný obraz Chloe v osmé sezoně: vstřícná tvář a za stěnou stroj `[I]`. Tady si stěny polepí lístky o vlastním životě (S08E09), obrácenou Wall of Weird, na níž je záhadou ona sama.
+- **[Watchtower](../03_SVET/MISTA/08_Watchtower_a_uzemi_hrdinu.md).** Svatební dar proměněný v pomník a pak ve velín. Courtney si všimne, že tu chybí fotografie (S09E11). Barevné okno nabízí výhled na celé město a Chloe se místo něj dívá do monitorů `[I]`.
+- **[Loft na Kent Farm](../03_SVET/MISTA/01_Kent_Farm.md).** Cizí prostor, kde bývá nejupřímnější. Tady kdysi Clarkovi řekla o matce a políbila ho (S01E20, S08E09).
 
 ### Zásady pro další psaní
 
@@ -157,15 +157,15 @@ Chloe Sullivan je původní postava seriálu bez předlohy v komiksech. Začín�
 
 **Vnější cíl.** Nejdřív chce být velkou novinářkou a dostat se do Daily Planet (S01E19, S01E20). Jejím vzorem je Nellie Bly, jejíž jméno si půjčí jako krycí (S04E02), a školní ročenka jí předpovídá Pulitzerovu cenu. Od S04E12 k tomu přibývá druhý cíl, chránit Clarka, a postupně ten první vytlačí. V S08E17 se snu o reportérství sama vzdá a přijme roli Watchtower. V S10E15 se k novinám vrací, tentokrát bez Clarka v zádech.
 
-**Dramatická otázka `[I]`.** Dokáže Chloe žít i bez toho, aby ji někdo potřeboval? Každé období odpovídá stejně: najde si nového chráněnce. Teprve desátá sezóna odpoví jinak. Vnitřní potřebu, strach a slabinu rozebírá Psychologie v portrétu výše.
+**Dramatická otázka `[I]`.** Dokáže Chloe žít i bez toho, aby ji někdo potřeboval? Každé období odpovídá stejně: najde si nového chráněnce. Teprve desátá sezona odpoví jinak. Vnitřní potřebu, strach a slabinu rozebírá Psychologie v portrétu výše.
 
-## Příběh po sezónách
+## Příběh po sezonách
 
 ### Před začátkem
 
 Moira odešla, když byla Chloe malá. Teprve S06E18 vysvětlí proč: meteority jí daly moc ovládat nakažené, a tedy i vlastní dceru, a ona se bála, že jí ublíží. Chloe vyrůstá s otcem a s přesvědčením, že o ni matka nestála. V osmé třídě se přistěhuje do Smallville. Clark ji provede školou i farmou a ona ho bez varování políbí (S01E20). Vzpomínka v S08E09 k tomu doplňuje, co polibku předcházelo: v loftu mu vyprávěla o matce a o knize ztracené při stěhování, on jí knihu superrychlostí přinesl z knihovny a tvrdil, že ji má dávno.
 
-### Sezóna 1: kronikářka podivností
+### Sezona 1: kronikářka podivností
 
 Chloe vede Torch a v redakci má Wall of Weird, stěnu výstřižků o všem, co se ve Smallville stalo od meteorického roje v roce 1989. Ukáže ji Clarkovi v S01E01 a tím mu nevědomky doloží, co jeho přílet způsobil. Její teorie, že za podivnostmi stojí meteority, se potvrzuje díl za dílem. V S01E07 ji vyloží Lexovi, zmíní odborníka Hamiltona a tím přispěje k tomu, že Lex rozjede vlastní výzkum.
 
@@ -175,7 +175,7 @@ Zároveň se poprvé střetne s Clarkem kvůli jeho původu. V S01E14 zjistí, �
 
 Clark ji pozve na jarní ples. Chloe mu předem řekne, čeho se bojí: že dá přednost Laně a nechá ji v tělocvičně samotnou. Tančí spolu, málem se políbí a potom se to přesně tak stane (S01E21).
 
-### Sezóna 2: přítelkyně z hrdosti
+### Sezona 2: přítelkyně z hrdosti
 
 Chloe navrhne, ať zůstanou jen přáteli, a Clark souhlasí s viditelnou úlevou. Rozpláče se až před Petem (S02E01). Od S02E08 k ní směřuje Lana, která nechce odejít s Nell do Metropolis, a v S02E09 už s Chloe a jejím otcem bydlí. Ze sokyň se stávají skoro sestry, což všechno ostatní komplikuje.
 
@@ -185,7 +185,7 @@ V S02E14 ji nakazí parazit z jeskyně. Pod jeho vlivem Clarka líbá, uvidí je
 
 Přátelství s Clarkem praskne v S02E20. Přesně v tu chvíli přichází Lionel Luthor a nabízí obnovu redakce i sloupek v Daily Planet. V S02E22 požádá o protislužbu, profil Clarka Kenta, a Chloe rozhořčeně odmítne. Téhož dne spatří Clarka s Lanou při polibku. V S02E23 jí Lana zalže do očí, že jde s Clarkem jen jako s kamarádem, Clark se odpovědi vyhne, a Chloe Lionelovu nabídku přijme.
 
-### Sezóna 3: cena dohody
+### Sezona 3: cena dohody
 
 Chloe ví, kde se Clark v Metropolis skrývá, a mlčí o tom dva měsíce, protože jí pohrozil, že zmizí. Lana jí to nezapomene (S03E01, S03E02).
 
@@ -197,19 +197,19 @@ V S03E11 ji Molly Griggs zkouší zabít rukama jejích blízkých, protože Chl
 
 Zákon o neptání nevydrží dlouho. V S03E18 ji v laboratoři LuthorCorpu zasáhne plyn, po kterém jí každý odpoví pravdu. Odhalí minulost oblíbené učitelky, zničí jí život a baví ji to. Vyláká ale také z Lionela přiznání, že nechal zabít své rodiče. Nahrávku jí smaže. V S03E21 řekne vše Lexovi, ten záznam nechá obnovit a Lionel je zatčen. Chloe slíbí svědčit, s otcem nastoupí do chráněného domu a dům vyletí do povětří (S03E22).
 
-### Sezóna 4: svědkyně, která se rozhodne mlčet
+### Sezona 4: svědkyně, která se rozhodne mlčet
 
-Rakev je prázdná (S04E01). Výbuch i pohřeb zinscenoval Lex, aby svědkyni ochránil; Clark s Lois ji zachrání před vrahem Trentem MacGowenem a Lionel je odsouzen (S04E02, S04E03).
+Rakev je prázdná (S04E01). Výbuch i pohřeb zinscenoval Lex, aby svědkyni ochránil; Clark s Lois ji zachrání před vrahem Trentem MacGowenem a Lionel je odsouzen (S04E02).
 
 V posledním ročníku drží Torch skoro sama. Po nápoji lásky se Clarkovi vnutí a on jí poprvé jasně řekne, že ji má rád jen jako kamarádku (S04E04). V S04E10 mu svěří, že našla matku v léčebně a bojí se dědičné nemoci. Clark dostane příležitost svěřit se na oplátku a nevyužije ji.
 
 Zlom přichází v [S04E12](../01_CHRONOLOGIE/SEZONA_04/S04E12_Pariah.md). Alicia Baker ji přenese do auta, šlápne na plyn a zavolá Clarkovi, že selhaly brzdy. Chloe vidí, jak vůz chytí holýma rukama. Stará Chloe by měla titulní stranu. Nová se zeptá Lois, co má dělat přítel, který zná cizí tajemství, a vyslechne radu počkat. Ze Zdi podivností začne sundávat články o Clarkovi.
 
-Následuje půl sezóny náznaků. Kryje ho před Lois (S04E14), dává mu příležitosti k přiznání (S04E17), z předstíraného bezvědomí odkouká, co s ním dělá kryptonit (S04E18), a když Clark ztratí paměť, naučí ho jeho vlastní schopnosti (S04E19). Na jeho dotaz, zda dělal něco neobvyklého, odpoví, že jí důvěřoval. V S04E18 je zároveň zvolena královnou plesu, čímž outsiderka získá uznání, o které nestála.
+Následuje půl sezony náznaků. Kryje ho před Lois (S04E14), dává mu příležitosti k přiznání (S04E17), z předstíraného bezvědomí odkouká, co s ním dělá kryptonit (S04E18), a když Clark ztratí paměť, naučí ho jeho vlastní schopnosti (S04E19). Na jeho dotaz, zda dělal něco neobvyklého, odpoví, že jí důvěřoval. V S04E18 je zároveň zvolena královnou plesu, čímž outsiderka získá uznání, o které nestála.
 
 V S04E21 zavře redakci a sundá Wall of Weird. V S04E22 odtáhne Clarka od kryptonitu, Lex ji dovleče do jeskyní a ona ho srazí na stěnu. Krystal přenese do Arktidy i ji.
 
-### Sezóna 5: jediná, která ví všechno
+### Sezona 5: jediná, která ví všechno
 
 V [S05E01](../01_CHRONOLOGIE/SEZONA_05/S05E01_Arrival.md) mrzne v Pevnosti a v yukonské nemocnici se přizná, že ví. Považovala ho ovšem za člověka změněného meteority; že je z jiné planety, se dozví teprve teď. Od té chvíle je Clarkovou parťačkou, technickou podporou i svědomím.
 
@@ -219,7 +219,7 @@ Clark jí v paranoie vyvolané stříbrným kryptonitem vyčte zradu a ona ho za
 
 V S05E14 ji ovládá duch zavražděné Gretchen Winters a všichni kolem ji mají za sebevražedkyni. Po vyřešení případu si dojde k matce do léčebny a beze slova ji obejme. Ve finále, v rozvráceném Metropolis, Clarka vášnivě políbí, protože ho možná vidí naposledy, a vzápětí ji dav vytáhne z Lionelovy limuzíny (S05E22).
 
-### Sezóna 6: Watchtower a nakažená
+### Sezona 6: Watchtower a nakažená
 
 Polibek odbude poznámkou, že na přátelství nic nemění, a představí Clarkovi Jimmyho Olsena, svou letní lásku ze stáže (S06E01, srov. S04E11). Vztah s Jimmym má od začátku trhlinu: Chloe mu stále nemůže říct, proč Clark potřebuje právě ji. V S06E13 Jimmy odejde, v S06E14 k sobě znovu najdou cestu.
 
@@ -229,7 +229,7 @@ V S06E15 ji unesou Lexovi lidé. Vrátí se bez vzpomínek a z Clarkova pohledu 
 
 Lana jí svěří, že si Lexe vzala pod výhrůžkou. Slib mlčení ji rozhádá s Clarkem (S06E20, S06E21). V S06E22 najde Lois umírající po bodnutí. Pláče, slza dopadne na ránu, Lois ožije a Chloe zůstane ležet bez známek života.
 
-### Sezóna 7: žena, která umírá místo jiných
+### Sezona 7: žena, která umírá místo jiných
 
 Probudí se v zásuvce márnice, strhne svůj úmrtní list a s Clarkem o tom mluvit nechce (S07E01). Jimmy mezitím nahlas prohlašuje, že nakažení se časem zblázní a město je třeba od nich očistit (S07E03). Chloe proto jde k doktoru Knoxovi, který nabízí vyléčení výměnou za vzpomínky, a napíše Jimmymu dopis na rozloučenou. Zákrok se neuskuteční a Jimmy odejde, protože pravdu neslyšel (S07E04). Přizná se mu až ve výtahu s bombou v S07E09 a místo odmítnutí přijde polibek. Léčení mu pak předvede na pořezaném prstu.
 
@@ -239,7 +239,7 @@ Vůči Clarkovi je tvrdší než dřív. Pohádá se s Lanou o hranice (S07E07) 
 
 V S07E20 jde místo Clarka do střetu s falešnou Karou. Je to Brainiac. Její schopnost jeho útok odrazí, ale něco v ní zůstane. Jimmy ji požádá o ruku s plastovým prstenem a dřív, než odpoví, ji zatknou ozbrojenci.
 
-### Sezóna 8: dar, který bere paměť
+### Sezona 8: dar, který bere paměť
 
 V Black Creeku zjistí, že myslí jako stroj. Vyluští zašifrovaná telefonní čísla, aniž tuší, komu patří, a podle nich jsou dopadeni Arthur a Dinah. U třetího čísla pozná Olivera a odmítne pokračovat; vydá ho až pod sérem poslušnosti vyrobeným z Moiřiny DNA. Léčit už neumí. Po osvobození přijme Jimmyho nabídku (S08E01).
 
@@ -257,7 +257,7 @@ V S08E18 uzná, že měl Jimmy pravdu, a na Davisovu prosbu ho zabije tekutým k
 
 V [S08E22](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md) ho černým kryptonitem oddělí od Doomsdaye. Jimmy ji odveze do bytu, který jí chtěl dát ke svatbě a který se jmenuje Watchtower. Smíří se. Davis slyší, že ho nemilovala, a Jimmyho probodne. Umírá i on. Clark prohlásí Clarka Kenta za mrtvého a Chloe zůstane ve věži sama.
 
-### Sezóna 9: žena ve věži
+### Sezona 9: žena ve věži
 
 Prosí Clarka, aby prstenem Legie vrátil čas a zachránil Jimmyho. Odmítne (S09E01). V S09E02 se jí omluví, že s ní po pohřbu nebyl.
 
@@ -267,7 +267,7 @@ Varování se vrší. Doctor Fate tvrdí, že kráčí stejnou cestou jako on, a
 
 Checkmate ji unese a Clark uzná, že je v akci stejně ohrožená jako on (S09E16). Když najde její sklady a pod červeným kryptonitem ji srazí k zemi, pohádají se; později připustí, že v budoucnosti byly tyto zbraně jedinou nadějí (S09E17). V S09E19 se s Tess uvězní ve vlastní pevnosti a musí ji zničit, aby se dostala ven. Potom Tess na čas zastaví srdce, zaváhá, zda ji nechat mrtvou, a oživí ji. V S09E20 Clarkovi přizná, že Watchtower funguje dávno, jen ona nebyla připravená. S Oliverem si vyznají lásku krátce předtím, než ho unesou (S09E21).
 
-### Sezóna 10: zmizení a návrat
+### Sezona 10: zmizení a návrat
 
 V [S10E01](../01_CHRONOLOGIE/SEZONA_10/S10E01_Lazarus.md) si nasadí helmu Nabu, přestože se jí ptá, zda za odpověď dá zdravý rozum. Uvidí Olivera i budoucnost a potají se vydá Ricku Flagovi výměnou za něj. Smrt předstírá kyanidem a protijedem, s Tessinou pomocí po sobě smaže všechny záznamy (S10E02). Přátelům zůstane esemeska s iniciálami (S10E04) a dopis k Loisiným zásnubám (S10E11).
 
@@ -284,13 +284,13 @@ Na Clarkově svatbě vyrazí Oliverovi z ruky prsten ze zlatého kryptonitu, kte
 | S01E21 | Clark ji nechá na plese a běží zachránit Lanu | naplní se strach, že je vždy druhá; navrhne přátelství (S02E01) |
 | S02E23 | přijme Lionelovu nabídku špehovat Clarka | z odmítnuté lásky se stane zrada, která ji stojí sloupek i otcovo místo (S03E10) |
 | S03E03 | podle její databáze se zabíjí | ztratí iluzi, že informace nikomu neublíží |
-| S03E22 | slíbí svědčit proti Lionelovi a zdánlivě zemře; proces proběhne až v S04E03 | z hledačky senzací je svědkyně, která riskuje život |
+| S03E22 | slíbí svědčit proti Lionelovi a zdánlivě zemře; proces proběhne až v S04E02 | z hledačky senzací je svědkyně, která riskuje život |
 | S04E12 | vidí Clarka chytit auto | místo článku zvolí mlčení |
 | S05E01 | řekne Clarkovi, že ví | vzniká rovnocenné partnerství |
 | S06E11 | poprvé vede tým jako Watchtower | začátek druhé kariéry |
 | S06E15 | zjistí, že je nakažená | patří na vlastní Wall of Weird |
 | S06E22 | zemře místo Lois | schopnost, která odměňuje jen sebezničení `[I]` |
-| S07E16 | Lex ji vyhodí z Daily Planet | konec novinářské dráhy na tři sezóny |
+| S07E16 | Lex ji vyhodí z Daily Planet | konec novinářské dráhy na tři sezony |
 | S08E07 | zabije Sebastiana Kanea | ochrana Clarka překročí hranici, kterou on sám ctí |
 | S08E09 | Clark jí nechá vymazat své tajemství | poprvé o ní rozhodne ten, za kterého jinak rozhoduje ona |
 | S08E18 | ukryje Davise za závorou | řetězec, na jehož konci zemře Jimmy |
@@ -300,6 +300,8 @@ Na Clarkově svatbě vyrazí Oliverovi z ruky prsten ze zlatého kryptonitu, kte
 | S10E15 | odejde do Star City | poprvé si vybere život, ve kterém Clark není středem |
 
 ## Vztahy
+
+*Profily druhých stran: [Clark](01_Clark_Kent.md), [Lex](02_Lex_Luthor.md), [Lana](03_Lana_Lang.md), [Lois](05_Lois_Lane.md), [Lionel](06_Lionel_Luthor.md), [Oliver](09_Oliver_Queen.md), [Tess](10_Tess_Mercer.md), [Pete](11_Pete_Ross.md), [Jimmy](12_Jimmy_Olsen.md), [Davis](14_Davis_Bloome_Doomsday.md). Vývoj po sezonách ukazuje [mapa vztahů](27_Vztahy_a_mapa_postav.md).*
 
 ### Clark Kent
 Nejdůležitější vztah jejího života a podle Clarka i jeho nejlepší přátelství (S08E10). Prochází pěti fázemi. **Neopětovaná láska** (S01E01 až S02E16), v níž je Chloe vždy ta, kterou opustí kvůli Laně. **Zrada a smír** (S02E23 až S03E11). **Jednostranné vědění** (S04E12 až S04E22), kdy ona ví a on neví, že ví. **Partnerství** (od S05E01), nejpevnější vazba střední části seriálu. A nakonec **spor o to, kdo smí rozhodovat**, od vymazané paměti (S08E09) přes odmítnutou záchranu Jimmyho (S09E01) po kryptonitové sklady (S09E17). Lásku mu projeví třikrát a pokaždé tak, že z toho nic nevzejde: dopis v horečce nevnímá (S02E16), po nápoji lásky ji laskavě odmítne (S04E04) a polibek na konci světa ona sama vzápětí zlehčí (S05E22, S06E01). Uzavře ji v S09E15. Omylem prožitá „svatba“ v S10E15 je pak už jen společný vtip.
@@ -326,7 +328,7 @@ Vztah vzájemného užitku. V S01E13 jí po pádu zaplatí špičkové lékaře,
 Pozná v ní ctižádost a zaplatí za ni (S02E20). Vydírá ji otcovým zaměstnáním (S03E03), nechá ho zařadit na černou listinu (S03E18) a pokusí se ji umlčet navždy (S03E22, S04E02). O to divnější je pozdější příměří: vyměňují si zprávy (S05E07), dodává jí tipy (S05E08) a kryje její zázračné uzdravení Lexe (S07E12). Když ji v S07E15 prosí o vyslechnutí, neuvěří mu a krátce nato zemře.
 
 ### Pete Ross
-Miluje ji od první sezóny. Vyčte jí to pod vlivem květiny (S01E15) a přizná až v S03E18, kdy polibkem zakryje, co ví o Clarkovi. Ona si toho celé roky nevšímá. V S07E13 se vrátí a znovu kvůli ní riskuje.
+Miluje ji od první sezony. Vyčte jí to pod vlivem květiny (S01E15) a přizná až v S03E18, kdy polibkem zakryje, co ví o Clarkovi. Ona si toho celé roky nevšímá. V S07E13 se vrátí a znovu kvůli ní riskuje.
 
 ### Rodiče
 **Gabe** je tichá obětní položka Chloeiných voleb; její spor s Luthory ho stojí práci (S03E10). Po S04E02 z příběhu mizí. **Moira** je prázdné místo, které Chloe vysvětluje nemocí, dokud nezjistí pravdu (S02E07, S04E10, S05E14, S06E18).
@@ -386,17 +388,17 @@ Otevřené zůstává manželství. Oliver v epilogu není vidět ani zmíněn a
 - **[R] Co Chloe o matčině nemoci ví.** V S04E10 mluví o dědičné chorobě, v S05E14 tvrdí, že diagnózu nezná.
 - **Nákaza bez předchozího pobytu.** Do Smallville se přistěhovala v osmé třídě (S01E20), její meteoritová infekce i Moiřina moc však počítají s dřívějším kontaktem (S06E15, S06E18). Scenárista Al Septien to podle wiki vysvětlil mimo obrazovku průjezdem městem při roji v roce 1989.
 - **Zmizelé léčení.** Od S08E01 schopnost prostě nefunguje. Nejpravděpodobnější příčinou je Brainiacův útok, seriál to ale nikde neřekne `[I]`.
-- **Gabe Sullivan** zmizí po začátku čtvrté sezóny. Není na dceřině svatbě ani se neřeší, jak vnímá její druhou zdánlivou smrt `[I]`.
+- **Gabe Sullivan** zmizí po začátku čtvrté sezony. Není na dceřině svatbě ani se neřeší, jak vnímá její druhou zdánlivou smrt `[I]`.
 - **Rychlé smíření s Lionelem.** Chloe s ním po dvou pokusech o vraždu mluví skoro přátelsky (S05E08) a sedí vedle něj u svátečního stolu (S06E07).
 - **Davisova linie.** Chloe drží v ruce jeho začínající proměnu a nic neprověří (S08E16); teorie, že její přítomnost brání vraždám, padne v S08E19, a přesto na ní staví útěk (S08E20) `[I]`. Žena, která jinak odhalí všechno, tu nevidí nic, protože to potřebuje zápletka.
-- **Nedořešené zabití.** Sebastianova smrt (S08E07) se připomene jedinkrát (S08E14) a svede se na Brainiaca. `[R]` Podle Wikipedie Sebastian jen upadl do katatonie, dialog v S08E14 však mluví o zabití. Že by se o ní dozvěděl Clark, soubory epizod nedokládají `[N]`.
+- **Nedořešené zabití.** Sebastianova smrt (S08E07) se připomene jedinkrát (S08E14) a svede se na Brainiaca. `[R]` Podle Wikipedie Sebastian jen upadl do katatonie, dialog v S08E14 však mluví o zabití. Že by se o ní dozvěděl Clark, epizody nedokládají `[N]`.
 - **Výmaz paměti bez následků.** Clarkův nejtěžší přečin vůči ní (S08E09) odsoudí Lana, ne Chloe. Rozhovor, který by si vztah zasloužil, chybí `[I]`.
-- **Konec novinářky.** Šest sezón cílí k Daily Planet a po výpovědi (S07E16) už se tam nevrátí, ani když Clark nabídne cestu zpět (S08E02). Důvod je dramaturgický: místo hlavní reportérky potřeboval seriál uvolnit pro Lois `[I]`.
+- **Konec novinářky.** Šest sezon cílí k Daily Planet a po výpovědi (S07E16) už se tam nevrátí, ani když Clark nabídne cestu zpět (S08E02). Důvod je dramaturgický: místo hlavní reportérky potřeboval seriál uvolnit pro Lois `[I]`.
 - **Oddací list.** V S10E15 nejprve tvrdí, že kaple svatbu považuje za žert, a pak platí. Kromě toho si předtím smazala úřední existenci (S10E02) a v S10E14 sama mluví o tom, že nemá identitu. Obě manželství navíc uzavírá ve stavu, kdy si nemůže být jistá vlastní myslí (S08E10, S10E15).
 - **Vliv na budoucnost.** Legie Chloe nezná, což S08E11 vykládá jako znamení smrti. Pozdější smazání záznamů (S10E02) nabízí hezčí vysvětlení, seriál je však výslovně nespojí `[I]`.
 
 ## Zdroje
 
-- Soubory epizod v `01_CHRONOLOGIE` (S01E01 až S10E22) a přehledy sezón, hlavně [sezóna 4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md), [sezóna 5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md) a [sezóna 6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md).
+- Soubory epizod v `01_CHRONOLOGIE` (S01E01 až S10E22) a přehledy sezon, hlavně [sezona 4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md), [sezona 5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md) a [sezona 6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md).
 - Smallville Wiki (Fandom): hesla *Chloe Sullivan*, *Smallville Torch*, *Talon Apartment*, *Isis Foundation* a *Watchtower*; články k epizodám, zejména *Pandora*, *Hostage*, *Fortune* a *Finale, Part 2*.
-- Wikipedie: přehledy sezón, využité prostřednictvím souborů epizod u rozporů označených `[R]`.
+- Wikipedie: přehledy sezon, využité prostřednictvím souborů epizod u rozporů označených `[R]`.

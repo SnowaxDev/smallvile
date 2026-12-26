@@ -18,7 +18,7 @@ dulezitost: 4
 **Logline:** Tříska stříbrného kryptonitu vyvolá u Clarka bludy, že ho zrazují všichni blízcí, a zachrání ho profesor Fine, který nákazu sám nastražil, aby si získal jeho důvěru.
 
 ## Výchozí situace
-Clark má od S05E03 zpět schopnosti a Laně o nich stále nic neřekl. O jeho původu ví Chloe, Jonathan a Martha však netuší, že ho zná. Lana studuje astronomii na Metropolis University a nepřestává pátrat po lodi, kterou viděla otevřenou při druhém meteorickém dešti (S05E01). Lex její existenci popírá, ačkoli ji ukrývá ve Warehouse 15.
+Clark má od S05E03 zpět schopnosti a Laně o nich stále nic neřekl. O jeho původu ví Chloe, Jonathan a Martha však netuší, že ho zná. Lana studuje astronomii na Metropolis University a nepřestává pátrat po lodi, kterou viděla otevřenou při druhém meteorickém roji (S05E01). Lex její existenci popírá, ačkoli ji ukrývá ve Warehouse 15.
 
 Milton Fine učí Clarka dějepis na Central Kansas A&M a soustavně ho popuzuje proti Lexovi. Divák už ví, že vzešel z černé lodi, Clark ne. Senátor Jack Jennings odstoupil z voleb a navrhl, aby místo něj kandidoval Jonathan (S05E06).
 

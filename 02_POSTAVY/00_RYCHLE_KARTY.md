@@ -1,16 +1,16 @@
 # Rychlé karty postav
 
-Zkrácené profily 42 postav pro chvíli, kdy je potřeba rychle ověřit, kdo to je, jak vypadá, jak mluví a jak skončí. Všechno vychází z podrobných souborů v této složce; odkaz na konci karty vede k plnému profilu s rozpory a doklady.
+Zkrácené profily 42 postav pro chvíli, kdy je potřeba rychle ověřit, kdo to je, jak vypadá, jak mluví a jak skončí. Všechno vychází z podrobných portrétů v této složce; odkaz na konci karty vede k plnému profilu s rozpory a doklady.
 
 **Jak karty číst**
 
 - *Rysy* a řádek *Chce / bojí se / slabina* jsou zhuštěný výklad, proto nesou značku `[I]`. Kódy epizod u nich ukazují scénu, o kterou se výklad opírá.
 - Údaje o vzhledu bez kódu pocházejí z popisů fan-wiki. `[N]` znamená, že zdroje údaj neuvádějí nebo není ověřený, `[R]`, že si odporují.
-- *Epizody* jsou výběr zlomů, ne úplný výskyt; kód vede k souboru dílu. Sloupec *Sezóny* v tabulce zahrnuje i hostování, zjevení a vzpomínky. „Zdálky“ znamená Carterův pohřeb (S10E11): postava u hrobu stojí, ale kamera ji zblízka neukáže a účast původního herce není doložená `[N]`.
+- *Epizody* jsou výběr zlomů, ne úplný výskyt; kód vede k rozboru dílu. Sloupec *Sezony* v tabulce zahrnuje i hostování, zjevení a vzpomínky. „Zdálky“ znamená Carterův pohřeb (S10E11): postava u hrobu stojí, ale kamera ji zblízka neukáže a účast původního herce není doložená `[N]`.
 
 ## Přehled
 
-| Č. | Postava | Herec | Sezóny | Funkce |
+| Č. | Postava | Herec | Sezony | Funkce |
 |---|---|---|---|---|
 | 1 | Clark Kent | Tom Welling | 1–10 | hlavní hrdina |
 | 2 | Lex Luthor | Michael Rosenbaum | 1–7, 10 (v 8. náhradník Kevin Miller) | přítel, pak úhlavní protivník |
@@ -59,7 +59,7 @@ Zkrácené profily 42 postav pro chvíli, kdy je potřeba rychle ověřit, kdo t
 
 ### 1. Clark Kent / Kal-El
 - **Role:** Kryptonský chlapec z kansaské farmy, který se deset let učí unést, kým je.
-- **Vzhled:** Asi 190 cm, široká ramena, vlnité tmavohnědé vlasy, tmavě modré oči. Kostkované košile, později červená bunda s modrým tričkem; v 9. sezóně černý kabát (od S09E01), trvalé brýle od S10E14, oblek až v S10E22.
+- **Vzhled:** Asi 190 cm, široká ramena, vlnité tmavohnědé vlasy, tmavě modré oči. Kostkované košile, později červená bunda s modrým tričkem; v 9. sezoně černý kabát (od S09E01), trvalé brýle od S10E14, oblek až v S10E22.
 - **Rysy `[I]`:** věří v dobro druhých (S05E18); bere na sebe vinu (S08E06); chrání, až poručníkuje (S08E09); vyžaduje upřímnost, kterou sám nedává (S03E10, S05E12).
 - **Chce / bojí se / slabina `[I]`:** být znám celý a přesto milován / že ho po odhalení pravdy opustí (S04E10) / rozhoduje za druhé, co smějí vědět. Tělesně kryptonit a magie.
 - **Mluva:** Věcná, krátké věty, suchý sebeironický humor. Vymlouvá se na farmu nebo na práci.
@@ -136,7 +136,7 @@ Zkrácené profily 42 postav pro chvíli, kdy je potřeba rychle ověřit, kdo t
 
 ### 8. Martha Kent
 - **Role:** Clarkova matka, která od kuchyňského stolu dojde do Senátu a k tajné identitě Red Queen.
-- **Vzhled:** Drobná, modré oči, zrzavé vlasy (v 9. a 10. sezóně spíš hnědé, u kořínků šedivé), hřejivý úsměv. Nejdřív košile a džíny, po vstupu do politiky uhlazenější šaty.
+- **Vzhled:** Drobná, modré oči, zrzavé vlasy (v 9. a 10. sezoně spíš hnědé, u kořínků šedivé), hřejivý úsměv. Nejdřív košile a džíny, po vstupu do politiky uhlazenější šaty.
 - **Rysy `[I]`:** rozvážná (S01E03); vynalézavá (S04E06); přímá (S05E14); tvrdá k nepříteli (S09E20).
 - **Chce / bojí se / slabina `[I]`:** rodinu pohromadě a syna v bezpečí / že o Clarka přijde (S02E01) / věří, že mlčením chrání (S02E16), a důvěřuje Lionelovi.
 - **Mluva:** Zeptá se, pojmenuje problém a teprve potom poradí. Suchý domácí humor; jako Red Queen jen strohé povely.
@@ -241,7 +241,7 @@ Zkrácené profily 42 postav pro chvíli, kdy je potřeba rychle ověřit, kdo t
 - **Mluva:** Vznosná, o sobě ve třetí osobě, plná mýtů. „Kneel before Zod!“ přijde, když dojdou argumenty (S09E01).
 - **Místo:** zabraná velitelství, hlavně Luthor Mansion.
 - **Epizody:** [S05E22](../01_CHRONOLOGIE/SEZONA_05/S05E22_Vessel.md), [S06E01](../01_CHRONOLOGIE/SEZONA_06/S06E01_Zod.md), [S08E22](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md), [S09E07](../01_CHRONOLOGIE/SEZONA_09/S09E07_Kandor.md), [S09E14](../01_CHRONOLOGIE/SEZONA_09/S09E14_Conspiracy.md), [S09E19](../01_CHRONOLOGIE/SEZONA_09/S09E19_Sacrifice.md), [S09E21](../01_CHRONOLOGIE/SEZONA_09/S09E21_Salvation.md), [S10E19](../01_CHRONOLOGIE/SEZONA_10/S10E19_Dominion.md).
-- **Konec:** Naživu a uvězněný v Phantom Zone; Clark po návratu portálem rozdrtí krystal, který otevíral cestu ven (S10E19).
+- **Konec:** Naživu a uvězněný ve Phantom Zone; Clark po návratu portálem rozdrtí krystal, který otevíral cestu ven (S10E19).
 - [Plný profil](17_Zod.md)
 
 ### 18. Darkseid a jeho proroci
@@ -285,7 +285,7 @@ Zkrácené profily 42 postav pro chvíli, kdy je potřeba rychle ověřit, kdo t
 - **Rysy `[I]`:** manipulativní (S04E09); obchodnice (S04E12); bezohledná (S04E21); přeceňuje se (S04E20).
 - **Chce / bojí se / slabina `[I]`:** moc kamenů / Isobelinu kletbu (S04E14) / nevidí, že ji sama přivolává.
 - **Mluva:** Zdvořilá, o osudu a starosti o syna; hrozbu podá jako věcnou úvahu.
-- **Místo:** domov soubory neuvádějí `[N]`; rozhodující je pro ni Lanin byt nad Talonem, kde zemře (S04E22).
+- **Místo:** domov zdroje neuvádějí `[N]`; rozhodující je pro ni Lanin byt nad Talonem, kde zemře (S04E22).
 - **Epizody:** [S04E09](../01_CHRONOLOGIE/SEZONA_04/S04E09_Bound.md), [S04E14](../01_CHRONOLOGIE/SEZONA_04/S04E14_Krypto.md), [S04E20](../01_CHRONOLOGIE/SEZONA_04/S04E20_Ageless.md), [S04E21](../01_CHRONOLOGIE/SEZONA_04/S04E21_Forever.md), [S04E22](../01_CHRONOLOGIE/SEZONA_04/S04E22_Commencement.md).
 - **Konec:** Isobel ji v Lanině těle probodne kamenem (S04E22).
 - [Plný profil](19_Whitney_Jason_Teagueovi.md#genevieve-teague)
@@ -429,7 +429,7 @@ Zkrácené profily 42 postav pro chvíli, kdy je potřeba rychle ověřit, kdo t
 - [Plný profil](23_Rodina_Luthoru.md#lillian-luthor)
 
 ### 34. Helen Bryce
-- **Role:** Lékařka a Lexova druhá žena, jeho naděje na lepší život i její konec.
+- **Role:** Lékařka a Lexova druhá žena (první byla [Desirée Atkins](23_Rodina_Luthoru.md#desirée-atkins), S02E02), jeho naděje na lepší život i její konec.
 - **Vzhled:** Hnědovláska, podrobnosti zdroje neuvádějí `[N]`.
 - **Rysy `[I]`:** prudká (S02E09); hrdá (S02E11); diskrétní lékařka (S02E16); chladnokrevná lhářka (S03E02).
 - **Chce / bojí se / slabina `[I]`:** rovnocenné partnerství i peníze / podřízené postavení (S02E18) / věří, že Lexe ovládne.
@@ -531,14 +531,21 @@ Zkrácené profily 42 postav pro chvíli, kdy je potřeba rychle ověřit, kdo t
 - **Konec:** Ve vězení. Zná Clarkovu totožnost, a Clark soudí, že ji neprozradí, protože by si neměl s kým hrát (S10E20).
 - [Plný profil](25_Dalsi_protivnici.md#winslow-schott-toyman)
 
+## Důležité postavy bez vlastní karty
+
+- **Clarkův svět:** [Kyla Willowbrook](24_Vedlejsi_postavy.md#kyla-willowbrook), první láska, která zná pravdu (S02E10); [Nell Potter](24_Vedlejsi_postavy.md#nell-potter), Lanina teta; [Moira](24_Vedlejsi_postavy.md#moira-sullivan) a [Gabe Sullivanovi](24_Vedlejsi_postavy.md#gabe-sullivan), Chloeini rodiče; [Lucy Lane](24_Vedlejsi_postavy.md#lucy-lane), Loisina sestra (S04E16).
+- **Luthorovi:** [Desirée Atkins](23_Rodina_Luthoru.md#desirée-atkins), Lexova první žena (S02E02); [Victoria Hardwick](23_Rodina_Luthoru.md#victoria-hardwick), jeho milenka a obchodní soupeřka (S01E12); [Lucas](23_Rodina_Luthoru.md#lucas-luthor), nevlastní bratr (S02E15); [Julian a jeho klon Grant Gabriel](23_Rodina_Luthoru.md#julian-luthor) (S03E19, S07E09).
+- **Slídilové a zločinci:** [Roger Nixon](24_Vedlejsi_postavy.md#roger-nixon), novinář, který jde po Clarkovi (S01E21); [Morgan Edge](24_Vedlejsi_postavy.md#morgan-edge), gangster spojený s Lionelem (S03E08); [Linda Lake](24_Vedlejsi_postavy.md#linda-lake), sloupkařka, která se mění ve vodu (S06E10); [John Corben](25_Dalsi_protivnici.md#john-corben-metallo), muž s kryptonitovým srdcem (S09E02).
+- **Hrdinové:** [Legie](22_Dalsi_hrdinove.md#legie) z budoucnosti (S08E11); [Zatanna](21_Justice_League.md#zatanna-zatara), kouzelnice (S08E17); [Courtney Whitmore (Stargirl)](22_Dalsi_hrdinove.md#courtney-whitmore-stargirl) (S09E11); [Booster Gold](22_Dalsi_hrdinove.md#booster-gold) (S10E18).
+
 ## Kam dál
 
-- Vztahy mezi postavami po sezónách: [Vztahy a mapa postav](27_Vztahy_a_mapa_postav.md).
+- Vztahy mezi postavami po sezonách: [Vztahy a mapa postav](27_Vztahy_a_mapa_postav.md).
 - Protivníci jednotlivých dílů: [Katalog protivníků po epizodách](26_Katalog_protivniku_po_epizodach.md).
-- Postavy bez vlastní karty hledejte v souborech [Další hrdinové](22_Dalsi_hrdinove.md), [Rodina Luthorů](23_Rodina_Luthoru.md), [Vedlejší postavy](24_Vedlejsi_postavy.md) a [Další protivníci](25_Dalsi_protivnici.md).
+- Postavy bez vlastní karty hledejte v kapitolách [Další hrdinové](22_Dalsi_hrdinove.md), [Rodina Luthorů](23_Rodina_Luthoru.md), [Vedlejší postavy](24_Vedlejsi_postavy.md) a [Další protivníci](25_Dalsi_protivnici.md).
 
 ## Zdroje
 
 Karty jsou výtahem z ověřených souborů 01 až 25 ve složce `02_POSTAVY`; konkrétní soubor uvádí odkaz pod každou kartou. Tyto soubory čerpají z přehledů epizod, z fan-wiki Smallville a z Wikipedie a samy uvádějí podrobné zdroje.
 
-Sporná místa (sezóny výskytu, konce postav) byla porovnána se soubory epizod v `01_CHRONOLOGIE` a s hesly fan-wiki, mimo jiné J'onn J'onzz, John Jones' apartment, Bart Allen, Virgil Swann, Martha Kent a S09E21, S10E19, S10E20.
+Sporná místa (sezony výskytu, konce postav) byla porovnána se soubory epizod v `01_CHRONOLOGIE` a s hesly fan-wiki, mimo jiné J'onn J'onzz, John Jones' apartment, Bart Allen, Virgil Swann, Martha Kent a S09E21, S10E19, S10E20.

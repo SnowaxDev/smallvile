@@ -79,7 +79,7 @@ Baern přijde v Pevnosti se silou skříňky. Clark první výboj zčásti pohlt
 ## Mytologie, schopnosti, předměty
 - **Baern** je fantom, který ovládá hostitele a vysává radiaci.
 - **Krystal rodu El** dokáže energii odejmout, vězně vrátit a obnovit Pevnost.
-- **Černá skříňka** je část Brainiaca. V dílu podle wiki poprvé zazní samotné jméno „Brainiac".
+- **Černá skříňka** je část Brainiaca. V dílu podle wiki poprvé zazní samotné jméno „Brainiac“.
 - **Žluté Slunce:** Baern jako první výslovně řekne, že z něj Kryptoňané na Zemi čerpají své schopnosti.
 - **Clark** používá rychlost, nezranitelnost a hojení.
 

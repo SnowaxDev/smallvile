@@ -20,7 +20,7 @@ Lionel Chloe pronásleduje od chvíle, kdy s ním přestala spolupracovat: v S03
 ## Děj
 1. **Ukradená karta.** Chloe se setká s otcovým bývalým kolegou Jackem Colem a ptá se, zda někdo maří otcovo hledání práce. Cole řekne, že Lex rozjíždí projekty, s nimiž nechce mít nikdo nic společného, a Gabeovi je lépe mimo LuthorCorp. Chloe mu v autě vezme identifikační kartu a vnikne do střežené laboratoře v továrně. Omylem stiskne tlačítko, spustí poplach a zasáhne ji zelený plyn. Krátce omdlí, pak uteče.
 2. **První upřímnost.** Ve škole pobízí Clarka, aby byl s rozhovorem pro Učitele roku průbojnější, protože mu paní Taylor uniká. Když se Chloe sama zeptá, vydechne zelený opar a učitelka přizná, že místo přípravy sledovala televizi, a proto třídu čeká překvapivý test.
-3. **Peteovo prořeknutí.** V redakci se Chloe ptá na večerní plány. Pete bez zaváhání odpoví, že Clark doběhne nadzvukovou rychlostí na stadion pro párky a za deset minut bude zpět. Clark to vydá za žert a Petea odvede. Pete netuší, proč to řekl.
+3. **Petovo prořeknutí.** V redakci se Chloe ptá na večerní plány. Pete bez zaváhání odpoví, že Clark doběhne nadzvukovou rychlostí na stadion pro párky a za deset minut bude zpět. Clark to vydá za žert a Peta odvede. Pete netuší, proč to řekl.
 4. **Lex pod dohledem.** Lionel se Lexe vyptává na únik chemické látky v továrně. Lex mu nic nevysvětlí. V autě se ukáže, že i tenhle rozhovor nahrával.
 5. **Martha se svěřuje.** U Kentových se Chloe zdvořile zeptá na Jonathanovo zdraví. Martha jí vylíčí jeho deprese, Clarkovu vinu a to, že za všechno může Clarkův biologický otec. Clark přijde v půli věty a tvrdí, že šlo o metaforu. Chloe vyvede ze dveří. Marthě ani jemu není jasné, proč to řekla, Clark však pochopí, že se s Chloe něco stalo.
 6. **Podezření.** V Talonu Clark najde Lanu nad brožurou umělecké školy v Paříži. Od ní se dozví, že starý kolega hledá kartu. Začne věřit, že Chloe laboratoř opravdu vykradla.
@@ -64,14 +64,14 @@ Torch se z místa kamarádství stává nástrojem veřejného zostuzení. Akčn
 - **S04E10:** Lionel vinu za vraždu, z níž byl odsouzen, popírá, ačkoli se k ní přiznal zde.
 - **S05E03:** Znovu se objeví článek Torche o zatčení Marianne Taylor.
 - **S07E12:** Lionel Lexovi poprvé řekne, že ho miluje; Lex už na to nereaguje.
-- **S07E13:** Peteova stará náklonnost k Chloe stále trvá.
+- **S07E13:** Petova stará náklonnost k Chloe stále trvá.
 ## Problémy a nelogičnosti
 - **[R]** Lionel mluví o životním pojištění rodičů, kdežto Edge v S03E08 o rozdělení pojistky za nemovitost s domácím. Podle wiki může platit obojí, pokud Lionel o druhé pojistce Edgeovi neřekl.
-- **[R]** Wiki uvádí v recapu Coughlin Bridge, v seznamu míst Loeb Bridge.
+- **[R]** Wiki uvádí v souhrnu Coughlin Bridge, v seznamu míst Loeb Bridge.
 - Vzdálenost Smallville a Metropolis je v seriálu nejednotná. Podle poznámky k S09E08 zde cesta trvá asi tři hodiny, jinde méně.
 - Chloe řídí vůz svého otce Ford Thunderbird místo vlastního Beetlu, zjevně kvůli natáčení havárie.
 - Podle poznámky u S08E18 je zvláštní, že Lionel pátrá po Clarkově původu, pokud ho v pozdějším výkladu znal.
-- Co se po pokusu o vraždu stane s Willem, recap neuvádí `[N]`.
+- Co se po pokusu o vraždu stane s Willem, souhrn neuvádí `[N]`.
 - V původním scénáři měla paní Taylor poměr se studentem. Tvůrci to změnili, protože by si příběh vyžádal víc scén.
 ## Zdroje
 - https://smallville.fandom.com/wiki/Truth

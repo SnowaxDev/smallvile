@@ -21,7 +21,7 @@ dulezitost: 3
 Lana se právě nastěhovala k Chloe a jejímu otci, protože odmítla odejít s Nell do Metropolis (S02E08). Obě dívky mají s Clarkem nevyjasněný vztah. Martha pracuje pro Lionela Luthora, což zatěžuje domácnost Kentových. Lex je pod tlakem otcových zásahů.
 
 ## Děj
-1. V hodině práce s kovem pracují Clark a Pete spolu. Učitel Frankel není spokojen s prací Iana Randalla. Clark si po hodině rentgenovým viděním přečte klasifikaci: Pete má B+, on sám C+ a Ian C.
+1. V hodině práce s kovem pracují Clark a Pete spolu. Učitel Frankel není spokojen s prací Iana Randalla. Clark si po hodině rentgenovým zrakem přečte klasifikaci: Pete má B+, on sám C+ a Ian C.
 2. Ian po učiteli chce vysvětlení. Známka mu ohrožuje stipendium LuthorCorpu, kvůli němuž se snaží stihnout všechny předměty. Když mu Frankel C potvrdí, Ian ho zabije.
 3. Lex vyjde z Talonu a právě dostává pokutu za parkování. Hádka s kontrolorkou nepomáhá, a tak vytáhne ze zadního sedadla golfovou hůl a před jejíma očima jí rozmlátí auto. Vztek v něm ve skutečnosti vyvolává spor s otcem.
 4. Jonathan opravuje traktor, zvedák praskne a stroj mu rozdrtí nohu. Clark ji zrentgenuje, vidí zlomeninu a odveze ho do nemocnice. Ošetřující lékařka Helen Bryce je optimistická. Martha dorazí pozdě, protože byla na poradě. Lex nabídne špičkového ortopeda. Helen se dotkne, že někdo zpochybňuje její úsudek, ale unese to. Clark se Lexovi svěří, že matku trápí svědomí.
@@ -58,7 +58,7 @@ Dílna, redakce Torch a dům Sullivanových, kde teď Lana bydlí. Přehrada je 
 
 ## Mytologie, schopnosti, předměty
 - Ianova schopnost rozdělit se na dvě samostatné, vraždy schopné osoby.
-- Clark použije sílu, rychlost, rentgenové a teleskopické vidění a zřejmě poprvé někoho nese ve velké rychlosti.
+- Clark použije sílu, rychlost, rentgenový a teleskopický zrak a zřejmě poprvé někoho nese ve velké rychlosti.
 - V dílně vyrobí písmeno S, které vypadá jako budoucí znak rodu El.
 - Lana má ve skříňce báseň od Byrona (S02E05).
 

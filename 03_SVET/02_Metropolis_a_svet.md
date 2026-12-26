@@ -1,6 +1,6 @@
 # Metropolis a svět za ní
 
-Metropolis je v Smallville nejdřív světlo na obzoru: město, kde se rozhoduje o osudu továrny, odkud Lex přijel a kam se utíká. V posledních třech sezonách je domovem. Tento soubor popisuje její hlavní místa, jejich vzhled a funkci i události, které se v nich odehrály. Druhá část sleduje svět mimo Kansas: Arktidu, stopy kamenů moci, Lexovy laboratoře a města ostatních hrdinů. Podrobné rozbory jednotlivých míst jsou ve složce `MISTA`, odkazy najdete v závěru.
+Metropolis je ve Smallville nejdřív světlo na obzoru: město, kde se rozhoduje o osudu továrny, odkud Lex přijel a kam se utíká. V posledních třech sezonách je domovem. Tato kapitola popisuje její hlavní místa, jejich vzhled a funkci i události, které se v nich odehrály. Druhá část sleduje svět mimo Kansas: Arktidu, stopy Kamenů moci, Lexovy laboratoře a města ostatních hrdinů. Podrobné rozbory jednotlivých míst jsou ve složce `MISTA`, odkazy najdete v závěru.
 
 ## Stručný přehled
 
@@ -125,7 +125,7 @@ Pozor na záměnu: Milton Fine učí na Clarkově Central Kansas A&M, ne na Met 
 
 **Lanina zástěrka (S07).** Lana nadaci zaplatí z rozvodového vyrovnání s Lexem. V S07E04 ještě není otevřená, v S07E06 ji Chloe navštíví a na Laninu prosbu o ní před Clarkem mlčí. Pomoc je skutečná, zároveň však kryje sledování Lexe. V S07E07 Chloe Clarka do kanceláře přivede a on skrytý sál uvidí rentgenovým zrakem. V S07E09 v něm Lana ukáže své výsledky Clarkovi, ve skutečnosti Bizarrovi. V S07E15 ji zde napadne Brainiac a uvrhne do katatonie. V S07E16 tu Chloe na zvětšené fotografii pozná Lexe jako vraha, Gina ji však omráčí a důkaz smaže.
 
-**Chloeina poradna (S08).** Po výpovědi z redakce se o nadaci stará Chloe (S07E17). Na Davisovo povzbuzení ji znovu otevře (S08E02) a vede skupinová sezení. Clark si v S08E06 z jejího seznamu klientů zapamatuje jména a předá je detektivu Jonesovi, protože mezi nimi hledá vraha. Roztržka ukáže, že pomoc a podezírání se do jedné místnosti nevejdou `[I]`. Isis slouží i jako ošetřovna pro otráveného Olivera (S08E03). V S08E09 si tu Chloe lepí po stěnách lístky s fakty o vlastním životě, protože ztrácí paměť.
+**Chloeina poradna (S08).** Po výpovědi z redakce se o nadaci stará Chloe (S07E16, S07E17). Na Davisovo povzbuzení ji znovu otevře (S08E02) a vede skupinová sezení. Clark si v S08E06 z jejího seznamu klientů zapamatuje jména a předá je detektivu Jonesovi, protože mezi nimi hledá vraha. Roztržka ukáže, že pomoc a podezírání se do jedné místnosti nevejdou `[I]`. Isis slouží i jako ošetřovna pro otráveného Olivera (S08E03). V S08E09 si tu Chloe lepí po stěnách lístky s fakty o vlastním životě, protože ztrácí paměť.
 
 **Provizorní velín.** V S08E17 Chloe zasedne k počítačům a definitivně přijme roli Watchtower. V S08E21 tu v Chloeině podobě zemře měňavkyně Eva Greer z týmu, který sestavila Tess, a podle wiki se nadace objevuje naposledy. Co se s ní stalo, seriál neřekne. Lidé, kterým měla pomáhat, tím z příběhu tiše vypadnou `[I]`.
 
@@ -191,7 +191,7 @@ Clark se sem poprvé přenese po spojení tří kamenů (S04E22) a z krystalu vy
 
 ### Laboratoře a sídla moci
 
-**Belle Reve** je ústav, kam seriál odkládá lidi se schopnostmi i Lexe, když ho otec nechá umlčet (S03E08, S03E09). Bezpečnost je chabá a pacienti se vracejí horší, než přišli. **Ridge Facility** je pobočka 33.1, kterou vyhodí do povětří Oliverův tým (S06E11). **Cadmus Labs** skrývá klony Lexe (S10E01). **Hrad Checkmate** slouží vládní organizaci, která chce hrdiny naverbovat, nebo odstranit. V pracovně Amandy Waller stojí šachovnice, na níž přesouvá lidi jako figury; tajný skluz ale není na hradě, nýbrž v Tessině kanceláři v Daily Planet (S09E16). Zod hrad spálí (S09E19).
+**Belle Reve** je ústav, kam seriál odkládá lidi se schopnostmi i Lexe, když ho otec nechá umlčet (S03E08, S03E09). Bezpečnost je chabá a pacienti se vracejí horší, než přišli. **Ridge Facility** je pobočka 33.1, kterou vyhodí do povětří Oliverův tým (S06E11). **Cadmus Labs** skrývá klony Lexe (S10E01). **Hrad Checkmate** slouží vládní organizaci, která chce hrdiny naverbovat, nebo odstranit. V pracovně Amandy Waller stojí šachovnice, na níž přesouvá lidi jako figury; tajný skluz ale není na hradě, nýbrž v Tessině kanceláři v Daily Planet (S09E16). Zod nejdřív zničí metropolskou pobočku, potom spálí i hrad (S09E19). Ten podle wiki stojí ve Skalnatých horách `[R]`.
 
 ### Města ostatních hrdinů
 

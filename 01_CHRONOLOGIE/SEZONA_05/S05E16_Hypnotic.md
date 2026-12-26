@@ -41,7 +41,7 @@ Milton Fine byl v S05E08 zdánlivě zničen a černá loď zmizela. Lex po něm 
 
 10. **Chloe vyšetřuje.** Clark jí klidně řekne, že se zamiloval a že Simone o jeho schopnostech ví. Chloe ho varuje, že s ním Simone manipuluje. V domě pak před Simone předstírá radost z jejich vztahu a nepozorovaně jí vezme z kabelky kartičku.
 
-11. **Lex a Fine.** V Hondurasu Fine tvrdí, že Lexovi nechával stopy schválně. Lex věří, že jde o agenta tajné složky ministerstva zahraničí. Fine tuto roli přijme: v Smallville prý vyšetřoval mimozemskou přítomnost a ví o lodi, kterou LuthorCorp odvezl. Vesničané potvrdí, že loď viděli. Hlavní svědek ale podle Finea uhořel. Fine navrhne spolupráci proti hrozící invazi.
+11. **Lex a Fine.** V Hondurasu Fine tvrdí, že Lexovi nechával stopy schválně. Lex věří, že jde o agenta tajné složky ministerstva zahraničí. Fine tuto roli přijme: ve Smallville prý vyšetřoval mimozemskou přítomnost a ví o lodi, kterou LuthorCorp odvezl. Vesničané potvrdí, že loď viděli. Hlavní svědek ale podle Finea uhořel. Fine navrhne spolupráci proti hrozící invazi.
 
 12. **Minulost Simone.** Chloe s Lois zjistí, že její otec, lékař a hypnotizér, zemřel při údajné loupeži a na fotografii má na krku tentýž amulet. Usoudí, že ho Simone kvůli němu zabila. Chloe si ze zásuvky vezme kryptonit.
 

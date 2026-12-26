@@ -2,7 +2,7 @@
 
 Skupina hrdinů, z níž v komiksech vzejde Justice League, vzniká v seriálu po kouscích. Clark potká Barta Allena (S04E05), Arthura Curryho (S05E04) a Victora Stonea (S05E15) dřív, než je Oliver Queen svede dohromady proti Lexovým laboratořím 33.1 (S06E11). Později přibudou Dinah Lance (S07E11), John Jones (S08E12) a na okraji Zatanna (S08E17). Tým se rozpadne po odhalení totožnosti (S08E01), podruhé po smrti Jimmyho Olsena (S08E22) a potřetí se rozejde kvůli zákonu o registraci vigilantů (S10E11). Pokaždé se vrátí trochu jiný: z Oliverova komanda se stává společenství, které uznává za vůdce Clarka (S09E11, S09E21).
 
-Dokument se věnuje šesti hostujícím hrdinům, dvěma lidem z jejich okruhu (Mera, Emil Hamilton) a skupině jako celku. Zakladatel a financiér má vlastní soubor [Oliver Queen](09_Oliver_Queen.md), obě ženy na postu Watchtower také: [Chloe Sullivan](04_Chloe_Sullivan.md) a [Tess Mercer](10_Tess_Mercer.md). Hawkman, Stargirl a další spojenci jsou v souboru [Další hrdinové](22_Dalsi_hrdinove.md).
+Dokument se věnuje šesti hostujícím hrdinům, dvěma lidem z jejich okruhu (Mera, Emil Hamilton) a skupině jako celku. Zakladatel a financiér má vlastní kapitolu [Oliver Queen](09_Oliver_Queen.md), obě ženy na postu Watchtower také: [Chloe Sullivan](04_Chloe_Sullivan.md) a [Tess Mercer](10_Tess_Mercer.md). Hawkman, Stargirl a další spojenci jsou v kapitole [Další hrdinové](22_Dalsi_hrdinove.md).
 
 Oddíly „Portrét“ popisují vzhled podle článků fan-wiki o postavách; míry pocházejí z rekvizit (Pembertonův spis, Toymanovy složky) nebo z wiki a jsou přepočtené a zaokrouhlené.
 
@@ -56,7 +56,7 @@ O dva roky později zneškodní lékaře, který míří na Chloe zbraní, a tvr
 
 Když Clark zmizí v Arktidě, prohledává Bart s Victorem jižní polokouli (S08E01). Později s Clarkem zasahuje v Keystone City (S08E17). Nejtemnější chvíle přijde v boji s Doomsdayem. Clark mu svěří černý kryptonit a plán, který má Davise Blooma ušetřit. Bart se však přikloní k Oliverovi, dívá se, jak Clark padá s kryptonitovou šipkou v zádech, a sám omráčí Chloe i Davise. Popravě zabrání až proměna: Davis ho odhodí a Chloe mu z tašky vezme právě ten kryptonit, který měl použít on (S08E22). Po Jimmyho pohřbu zmizí (S08E22, S09E01).
 
-Do Chloina plánu na záchranu Olivera se zapojí mimo obraz (S09E05). Fan-wiki mu připisuje, že ho vytáhl z auta před nárazem náklaďáku. O několik měsíců později je znovu v Metropolis a Clark navrhuje Chloe, ať se s ním sejde (S09E15).
+Do Chloeina plánu na záchranu Olivera se zapojí mimo obraz (S09E05). Fan-wiki mu připisuje, že ho vytáhl z auta před nárazem náklaďáku. O několik měsíců později je znovu v Metropolis a Clark navrhuje Chloe, ať se s ním sejde (S09E15).
 
 ### Vztahy
 
@@ -88,7 +88,7 @@ Student mořské biologie z univerzity v Miami, závodní plavec a ochránce oce
 
 **Motiv a slabina.** Moře pro něj není kulisa, ale domov a později království. Tělesně ho zlomí sucho, čehož využije Lex (S05E04) i Slade (S10E09). Citlivý má i sluch: tón Leviathanu, který Lois neslyší, mu rozkrvácí uši (S05E04). Povahově ho ohrožuje jistota, že dobrý cíl ospravedlní výbuch. `[I]`
 
-**Funkce v příběhu.** V páté sezóně Clarkův sok, na kterém se ukáže jeho žárlivost a předpojatost. V desáté je to o krok dál zralý muž, který už umí to, co se Clark teprve učí: sdílet nebezpečí s partnerkou. `[I]`
+**Funkce v příběhu.** V páté sezoně Clarkův sok, na kterém se ukáže jeho žárlivost a předpojatost. V desáté je to o krok dál zralý muž, který už umí to, co se Clark teprve učí: sdílet nebezpečí s partnerkou. `[I]`
 
 ### Příběh
 
@@ -225,7 +225,7 @@ Poslední přeživší z Marsu (S09E11) a Jor-Elův přítel (S07E04), podle fan
 
 **Rádce a strážce.** Napoví Clarkovi, že jeho silou je slunce, a poraženého Bizarra odnese (S07E01). Podle poznámky Chloe skončil fantom na Marsu (S07E01), odkud později unikne (S07E10). Na farmě chytí Karu pod krkem, obviní jejího otce z pokusu zavraždit Jor-Ela a zažehne nedůvěru, která bratrance a sestřenici rozdělí. V témže díle převezme nesmrtelného Curtise Knoxe a odmítne říct, co s ním udělal (S07E04).
 
-**Oběť.** Když Oliver pod vlivem séra Clarka smrtelně postřelí, John jeho tělo odnese do Slunce. Clarka tím uzdraví, sám však přijde o schopnosti ([S08E01](../01_CHRONOLOGIE/SEZONA_08/S08E01_Odyssey.md)). Zůstává na Zemi jako detektiv z oddělení vražd. Varuje Clarka, že nezachrání každého, a upozorní ho, že u pěti vražd byl jako první na místě záchranář Davis Bloome. Zároveň maří hlášení, která by ho mohla prozradit (S08E06). Jeho krystal pošle Faoru zpět do Phantom Zone (S08E08); později ho zničí Persuader (S08E11). Při prověřování vlastního okrsku ho postřelí kolega. Clark se ho ptá, proč nepožádal o pomoc, a John to nazve pýchou, která neopouští toho, kdo býval mocný. V tomtéž díle ho Oliver bere jako člena týmu ([S08E12](../01_CHRONOLOGIE/SEZONA_08/S08E12_Bulletproof.md)).
+**Oběť.** Když Oliver pod vlivem séra Clarka smrtelně postřelí, John jeho tělo odnese do Slunce. Clarka tím uzdraví, sám však přijde o schopnosti ([S08E01](../01_CHRONOLOGIE/SEZONA_08/S08E01_Odyssey.md)). Zůstává na Zemi jako detektiv z oddělení vražd. Varuje Clarka, že nezachrání každého, a upozorní ho, že u nejméně pěti podobných vražd býval jako první na místě nejčastěji záchranář Davis Bloome. Zároveň maří hlášení, která by ho mohla prozradit (S08E06). Jeho krystal pošle Faoru zpět do Phantom Zone (S08E08); později ho zničí Persuader (S08E11). Při prověřování vlastního okrsku ho postřelí kolega. Clark se ho ptá, proč nepožádal o pomoc, a John to nazve pýchou, která neopouští toho, kdo býval mocný. V tomtéž díle ho Oliver bere jako člena týmu ([S08E12](../01_CHRONOLOGIE/SEZONA_08/S08E12_Bulletproof.md)).
 
 **Návrat na Mars.** Při honu na Icicla hlídá s Doctorem Fatem sklad dusíku. Fate prohlásí, že dnešek není Johnův den, a přenese ho na okamžik na Mars. Tam se ukáže jeho skutečná podoba. Fatea zatím vrah probodne. John se probere z kómatu a s obnovenou silou vletí do Watchtower ve chvíli, kdy Icicle míří na Stargirl ([S09E11](../01_CHRONOLOGIE/SEZONA_09/S09E11_Absolute_Justice.md)). U policie zůstane, přestože už nemusí (S09E11). Když si Clark vezme s Lois volný víkend, hlídá město místo něj (S09E15).
 
@@ -376,10 +376,10 @@ Každý člen mu ukazuje jinou verzi jeho samotného. Bart je moc bez zodpovědn
 
 ## Poznámka: mimo seriál
 
-Komiksové pokračování Season 11 do této knihy nepatří a neovlivňuje výše uvedené statusy. Podle fan-wiki v něm skupina vystupuje jako Watchtower Network a formální Justice League vznikne až v příběhu Continuity. Bart tam padne v souboji s Black Flashem (Haunted). Paralelní příběh Smallville Legends: Justice & Doom sleduje tažení týmu proti laboratořím 33.1.
+Komiksové pokračování Season Eleven do této knihy nepatří a neovlivňuje výše uvedené statusy. Podle fan-wiki v něm skupina vystupuje jako Watchtower Network a formální Justice League vznikne až v příběhu Continuity. Bart tam padne v souboji s Black Flashem (Haunted). Paralelní příběh Smallville Legends: Justice & Doom sleduje tažení týmu proti laboratořím 33.1.
 
 ## Zdroje
 
 - Ověřené soubory epizod ve složce [01_CHRONOLOGIE](../01_CHRONOLOGIE/): S04E05, S05E04, S05E15, S06E08, S06E11, S06E12, S06E13, S06E17, S06E21, S06E22, S07E01, S07E04, S07E10, S07E11, S08E01, S08E06, S08E07, S08E08, S08E11, S08E12, S08E17, S08E21, S08E22, S09E01, S09E03, S09E05, S09E09, S09E10, S09E11, S09E12, S09E15, S09E16, S09E21, S10E03, S10E05, S10E07, S10E09, S10E11, S10E12, S10E13, S10E15, S10E17, S10E19, S10E20, S10E21, S10E22.
 - Smallville Wiki (Fandom): články Justice League, Bart Allen, Arthur Curry, Victor Stone, Dinah Lance, J'onn J'onzz, Zatanna Zatara, Emil Hamilton; články epizod S04E05, S05E04, S06E11, S08E17, S09E11, S09E16, S09E21, S10E09, S10E11, S10E12, S10E20.
-- Wikipedia: stránky 4.–10. řady (obsazení, odchylky v popisu děje).
+- Wikipedie: stránky 4.–10. řady (obsazení, odchylky v popisu děje).

@@ -21,7 +21,7 @@ dulezitost: 4
 Clark má od S05E03 zpět schopnosti a nosí obvaz, aby předstíral, že se střelná rána hojí. Vztah s Lanou trvá, ona však o jeho síle neví. Přátelství s Lexem prasklo v S05E02, Clark ale zatím není připraven brát ho jako nepřítele. Milton Fine vznikl na konci S05E01 z tekutiny vyteklé z černé lodi a nyní se představuje jako vysokoškolský profesor.
 
 ## Děj
-1. **Nehoda na jezeře.** U Crater Lake probíhá letní večírek. Lois skočí pozpátku do vody, uhodí se o naplavené dřevo a klesá ke dnu. Chloe upozorní Clarka, ten se pod vodou rozjede superrychlostí, ale neznámý mladík ho předežene. Vytáhne Lois, přivede ji k vědomí a představí se jako Arthur „A.C." Curry.
+1. **Nehoda na jezeře.** U Crater Lake probíhá letní večírek. Lois skočí pozpátku do vody, uhodí se o naplavené dřevo a klesá ke dnu. Chloe upozorní Clarka, ten se pod vodou rozjede superrychlostí, ale neznámý mladík ho předežene. Vytáhne Lois, přivede ji k vědomí a představí se jako Arthur „A.C.“ Curry.
 
 2. **Přednáška.** Druhý den Milton Fine učí na univerzitě studenty prvního ročníku. Clark přijde pozdě a Fine si ho vyhlédne. Vysvětluje, že dějiny závisí na tom, kdo je vypráví, a plynule přejde k Lexovi. Přirovná ho k diktátorům, jako byli Stalin, Hitler nebo Napoleon. Clark se Lexe před celou třídou zastane.
 
@@ -84,7 +84,7 @@ Lex předvádí Leviathan admirálovi a zástupcům Pentagonu. Ve chvíli spušt
 - **Leviathan** je podvodní zbraň, která vysílá zvuk ničící život ve vodě.
 - **Clark** používá sílu, rychlost, nezranitelnost, zrak a superdech. Spojení jeho rychlosti s Arthurovou wiki přirovnává ke sdílení rychlosti (Speed Sharing), které v komiksech ovládá Flash.
 - **Milton Fine** tvrdí, že člověk využívá jen deset procent mozku. Jako superpočítač si při tom poklepe na čelo.
-- A.C. Clarkovi říká „Superboy" a „Boy Scout".
+- A.C. Clarkovi říká „Superboy“ a „Boy Scout“.
 
 ## Důsledky a návaznosti
 - **S05E05:** Lex začíná podezírat Clarka a Finea ze sbírání informací o tajných projektech.

@@ -18,7 +18,7 @@ dulezitost: 5
 **Logline:** Bizarro žije s Lanou Clarkův život a hledá lék na svou slabinu. Osvobozený Clark ho musí zničit modrým kryptonitem, ale rozbitou důvěru s Lanou tím nespraví.
 
 ## Výchozí situace
-Clarka drží Jor-El zmrazeného ve Fortress za trest (S07E08). Lana netuší, že s ní žije Bizarro (S07E09), a je s ním šťastnější než dřív, protože se jí „konečně otevřel". Brainiac opustil tělo Casey Brock a regeneruje. Grant Gabriel ví, že je klon Juliana Luthora, a vymanil se z Lexovy kontroly.
+Clarka drží Jor-El zmrazeného ve Fortress za trest (S07E08). Lana netuší, že s ní žije Bizarro (S07E09), a je s ním šťastnější než dřív, protože se jí „konečně otevřel“. Brainiac opustil tělo Casey Brock a regeneruje. Grant Gabriel ví, že je klon Juliana Luthora, a vymanil se z Lexovy kontroly.
 
 ## Děj
 1. **Ráno v posteli.** Lana se probouzí vedle Bizarra. Ten by s ní rád letěl do Paříže, ona je spokojená doma a slibuje mu slavnostní večeři. Když roztáhne závěsy, Bizarrova kůže se na slunci zdeformuje. Uskočí do stínu, změnu zamaskuje a přiměje ji závěsy zatáhnout.
@@ -41,11 +41,11 @@ Clarka drží Jor-El zmrazeného ve Fortress za trest (S07E08). Lana netuší, �
 
 10. **Dohoda padouchů.** Bizarro požádá Brainiaca o pomoc s Clarkovým zabitím. Sám to nedokáže, protože kryptonit v jeho blízkosti ztrácí sílu. Brainiac se mu vysmívá, že se zamiloval do Lany, ale slíbí Clarkovu pozornost odvést, aby si pro ni mohl jít.
 
-11. **Falešný Lionel.** Clark se u Lionela ptá, jak fantoma porazit. Dostane radu použít modrý kryptonit: zvýší Bizarrovu sílu natolik, že ji tělo neunese. Má najít Dax-Ura a štít aktivovat vyslovením jeho jména. Po Clarkově odchodu se „Lionel" ve výtahu promění v Miltona Finea. Clark tedy pracuje pro Brainiaca, aniž to tuší.
+11. **Falešný Lionel.** Clark se u Lionela ptá, jak fantoma porazit. Dostane radu použít modrý kryptonit: zvýší Bizarrovu sílu natolik, že ji tělo neunese. Má najít Dax-Ura a štít aktivovat vyslovením jeho jména. Po Clarkově odchodu se „Lionel“ ve výtahu promění v Miltona Finea. Clark tedy pracuje pro Brainiaca, aniž to tuší.
 
 12. **Důkaz sluncem.** Chloe se skutečného Clarka bojí, protože se shání po stejném předmětu jako předtím dvojník. Clark se postaví na přímé slunce a nic se mu nestane. Chloe ho obejme, štít mu vydá a po aktivaci ho maják přenese za Dax-Urem. Brainiac signál zachytí.
 
-13. **Kryptonec mechanikem.** V Arizoně Clark najde muže, který opravuje staré auto a nejprve tvrdí, že Dax-Ura nezná. Pak dorazí s obědem jeho žena Grace a syn Max. Dax-Ur nosí náramek s modrým kryptonitem, který ho zbavuje schopností. Na Zemi přišel jako kajícník: stvořil Brainiaca a věděl, že z něj může být ničitel světů. Svého lidského života nelituje. Domnívá se, že i Clark se chce kvůli lásce vzdát sil, a modrý kryptonit mu dá. Clark ho uloží do olověné krabičky.
+13. **Kryptoňan mechanikem.** V Arizoně Clark najde muže, který opravuje staré auto a nejprve tvrdí, že Dax-Ura nezná. Pak dorazí s obědem jeho žena Grace a syn Max. Dax-Ur nosí náramek s modrým kryptonitem, který ho zbavuje schopností. Na Zemi přišel jako kajícník: stvořil Brainiaca a věděl, že z něj může být ničitel světů. Svého lidského života nelituje. Domnívá se, že i Clark se chce kvůli lásce vzdát sil, a modrý kryptonit mu dá. Clark ho uloží do olověné krabičky.
 
 14. **Queen Tower.** Clark dorazí do věže, kde Bizarro drží Lanu (viz Vyvrcholení).
 
@@ -75,9 +75,9 @@ Slunce a stín fungují jako detektor pravdy: Bizarra odhalují a Clarka osprave
 ## Mytologie, schopnosti, předměty
 - **Bizarro:** má Clarkovy schopnosti, kryptonit absorbuje, slunce ho deformuje a modrý kryptonit ho zabije přetížením.
 - **Brainiac:** mění podobu, vysává kovy i informace a doplňuje síly.
-- **Dax-Ur:** tvůrce Brainiaca, na Zemi žije podle „Lionela" asi sto let. Ukazuje, že poslední přeživší z Kryptonu nejsou jen Clark a Kara.
+- **Dax-Ur:** tvůrce Brainiaca, na Zemi žije podle „Lionela“ asi sto let. Ukazuje, že poslední přeživší z Kryptonu nejsou jen Clark a Kara.
 - **Štít Dax-Ura:** hlasem ovládaný maják, který uživatele přenese k majiteli. Clark a Kara ho našli v S07E03.
-- **Modrý kryptonit:** Kryptonci bere schopnosti, dvojníkovi je znásobí. S náramkem může Kryptonec žít s člověkem a mít děti.
+- **Modrý kryptonit:** Kryptonci bere schopnosti, dvojníkovi je znásobí. S náramkem může Kryptoňan žít s člověkem a mít děti.
 
 ## Důsledky a návaznosti
 - Odcizení Clarka a Lany pokračuje v S07E11, kde se Lana dočasně odstěhuje.

@@ -27,7 +27,7 @@ Díl navazuje bez časového odstupu na S09E21. Clark tam Knihou Raa poslal Kand
 4. **Archiv.** Lois tam pročítá staré články z Torche a s novým klíčem k nim chápe, koho Clark léta zachraňoval a proč ho Kentovi tak chránili. Zaskočí ji, že se to dozvídá poslední. Když Clark přijde, tvrdí, že odlet do Afriky odložila, a vypráví o polibku s Blurem, což ho tajně potěší. Pak schválně upustí pero a zaleze pod stůl, aby mohl hledat svou rychlostí. Domluví si večer schůzku ve stodole.
 5. **Nabuova přilba.** Clark volá Chloe kvůli Cadmus Labs a z pozadí zachytí jméno Nabu. Chloe je v sídle JSA, kde chce od přilby Doctora Fatea zjistit, kde je Oliver. Přilba se ptá, zda za to dá svůj zdravý rozum. Chloe souhlasí. Clark ji najde v bezvědomí.
 6. **Výslech.** Oliver je se zavázanýma očima mučen. Flag z něj chce dostat, jak Blur souvisí s mimozemskými symboly, které Zodovi vojáci vypálili do světových památek.
-7. **Tess v Cadmu.** Probudí se se zahojenou tváří mezi klony Lexe. Chlapec, který si říká Alexander, vysvětlí, že jeho „bratři" měli svému tvůrci sloužit jako náhradní díly. Tess navzdory jeho varování otevře dveře, za nimiž někdo buší. Vyrazí starší klon LX-13 s Lexovými vzpomínkami. Tess pošle Alexandera na útěk a bojuje, klon ji však přemůže a laboratoř zapálí: Lex Luthor smí být jen jeden.
+7. **Tess v Cadmu.** Probudí se se zahojenou tváří mezi klony Lexe. Chlapec, který si říká Alexander, vysvětlí, že jeho „bratři“ měli svému tvůrci sloužit jako náhradní díly. Tess navzdory jeho varování otevře dveře, za nimiž někdo buší. Vyrazí starší klon LX-13 s Lexovými vzpomínkami. Tess pošle Alexandera na útěk a bojuje, klon ji však přemůže a laboratoř zapálí: Lex Luthor smí být jen jeden.
 8. **Vize.** Emil Hamilton u Chloe zjistí trauma z přetížení. Když se probere, řekne Clarkovi, že Oliver bude v pořádku, že Clarka viděla jako hrdinu světa, který už nenosí černou, a že Cadmus hoří. Clark odběhne. Chloe se s ním smutně rozloučí, až když už ji neslyší.
 9. **Oblek.** Lois na farmě otevře balíček od Marthy a nadchne se barevným kostýmem s erbem rodu El. Za zády jí něco zavrže a LX-13 ji omráčí.
 10. **Vzkaz.** Clark najde v troskách Cadmu spoutanou Tess. Klon zničil ostatní a ji nechal naživu, aby vyřídila pozvání na Lawson's Field. Lois se mezitím probere přivázaná jako strašák, s rudým S na košili. LX-13 ji označí za Clarkovu největší slabinu a pole zapálí.
@@ -62,7 +62,7 @@ Pole se strašákem uzavírá oblouk k pilotu, tentokrát v něm visí Lois. Cad
 ## Mytologie, schopnosti, předměty
 - **Modrý kryptonit** bere Kryptoňanům síly i schopnost hojení. Jakmile zmizí, léčí slunce.
 - **Nabuova přilba** ukazuje osud a žádá za to příčetnost.
-- **Klony LX:** orgánová banka pro raněného Lexe. Zrychlené klonování přináší degeneraci. Wikipedia označuje chlapce jako LX-15.
+- **Klony LX:** orgánová banka pro raněného Lexe. Zrychlené klonování přináší degeneraci. Wikipedie označuje chlapce jako LX-15.
 - **Darkseid** je zatím dým, který využívá pochybnosti a pýchu.
 - **Barevný oblek** Clark dostal, ale zatím ho nesmí nosit.
 
@@ -79,8 +79,8 @@ Pole se strašákem uzavírá oblouk k pilotu, tentokrát v něm visí Lois. Cad
 - Oliverovi při výslechu chybí jizva, kterou mu Zod způsobil v S09E19.
 - Klon ví, že Clark miluje Lois a že je Blur, ačkoli by Lexovy vzpomínky měly sahat k době Lany.
 - Lois mluví o Petovi, jako by ho znala. Na obrazovce se nikdy nepotkali.
-- `[R]` Účel přilby: podle wiki se Chloe ptá na Oliverovu polohu, Wikipedia píše, že chce vidět svou budoucnost. Vize nakonec obsahuje obojí.
-- Kdo Clarka „poslal zpět", díl nezodpoví. Jor-El to popře a nabízí se prosté vysvětlení, že stačilo vytáhnout dýku `[I]`.
+- `[R]` Účel přilby: podle wiki se Chloe ptá na Oliverovu polohu, Wikipedie píše, že chce vidět svou budoucnost. Vize nakonec obsahuje obojí.
+- Kdo Clarka „poslal zpět“, díl nezodpoví. Jor-El to popře a nabízí se prosté vysvětlení, že stačilo vytáhnout dýku `[I]`.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Lazarus

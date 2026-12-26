@@ -21,7 +21,7 @@ dulezitost: 3
 - Clark má podle Jor-Ela na Karu dohlížet a bojí se, že prozradí je oba.
 - Lana se skrývala v Šanghaji. Lex slíbil, že jí návrat dovolí a nechá ji být.
 - Lex má kresbu své létající zachránkyně a nechává ji hledat.
-- Jimmy nezná Chloinu schopnost ani Clarkův původ.
+- Jimmy nezná Chloeinu schopnost ani Clarkův původ.
 
 ## Děj
 1. **Slavnost.** Clark vezme Karu na stoletý Harvest Festival a žádá ji, ať nepoužívá síly a splyne s ostatními. Karu zaujme fotograf Jimmy Olsen, až se jí ozve tepelný zrak. Do soutěže Miss Sweet Corn se zapisují Tyler Crenshaw, Tempest Drake a Carly Meadows. Clark vypráví o časové schránce města a pověsti o pokladu.
@@ -57,7 +57,7 @@ Tempest vrhne na Clarka tornádo, které ze země vyrve meteority. Clark ztratí
 
 ## Vývoj postav a vztahů
 - **Kara** přejde od vzdoru k zodpovědnosti. K lidem má stále odstup.
-- **Clark** opakuje chyby svého otce: zákazy místo důvěry. Podobnost s Jonathanovými lekcemi ve druhé sezóně (S02E02) je zjevná.
+- **Clark** opakuje chyby svého otce: zákazy místo důvěry. Podobnost s Jonathanovými lekcemi ve druhé sezoně (S02E02) je zjevná.
 - **Lex** se podle Wikipedie snaží být lepším člověkem, posedlost záhadami ho však přemáhá.
 
 ## Prostředí

@@ -9,7 +9,7 @@ rezie: "Greg Beeman"
 postavy: [Clark Kent, Lana Lang, Lex Luthor, Pete Ross, Chloe Sullivan, Lionel Luthor, Martha Kent, Jonathan Kent, Henry Small, Jennifer Small, Rachel Dunleavy, Ethan Miller]
 lokace: [Kent Farm, Smallville High School, redakce Torch, Talon, Luthor Mansion, Smallville Medical Center, Miller's Field, dům Henryho Smalla, dům Rachel Dunleavy]
 temata: [původ, adopce, rodičovství, cena za pomoc, lež z lásky]
-linie: [Clarkův původ, adopce a Lionelův vliv na Kentovy, Lucas Luthor, Lana a Henry Small, Chloina matka]
+linie: [Clarkův původ, adopce a Lionelův vliv na Kentovy, Lucas Luthor, Lana a Henry Small, Chloeina matka]
 protivnik: "Rachel Dunleavy"
 dulezitost: 5
 ---
@@ -18,7 +18,7 @@ dulezitost: 5
 **Logline:** Žena, která věří, že je Clarkovou biologickou matkou, donutí Kentovy přiznat, že Clarkovu adopci zfalšoval Lionel Luthor, a zároveň odkryje existenci Lexova nevlastního bratra.
 
 ## Výchozí situace
-Clark ví, že ho rodiče našli v den meteorického deště roku 1989, okolnosti samotné adopce ale nezná. Od předchozí epizody navíc tuší, kolik rodinných vztahů jeho tajemství poškodilo: kvůli němu Kentovi drželi stranou Marthina otce (S02E06). Lana má ze stejné doby fotografii své matky s neznámým mužem a zjištění, že rodiče žili přes rok odloučeně (S02E06). Lionel je po operaci slepý (S02E01) a pobývá v Lexově sídle (S02E04).
+Clark ví, že ho rodiče našli v den meteorického roje roku 1989, okolnosti samotné adopce ale nezná. Od předchozí epizody navíc tuší, kolik rodinných vztahů jeho tajemství poškodilo: kvůli němu Kentovi drželi stranou Marthina otce (S02E06). Lana má ze stejné doby fotografii své matky s neznámým mužem a zjištění, že rodiče žili přes rok odloučeně (S02E06). Lionel je po operaci slepý (S02E01) a pobývá v Lexově sídle (S02E04).
 
 ## Děj
 1. Kentovi ráno odejdou do práce a do školy. Do prázdného domu vstoupí cizí žena a dojatě si prohlíží rodinné fotografie.
@@ -56,10 +56,10 @@ Akčním vrcholem je záchrana Lexe, kdy Clark rozbije sekeru vlastním tělem a
 - **Kentovi a Lex:** Jonathan Lexe v dětství zachránil; dluh mezi rodinami je tedy starší než přátelství synů `[I]`.
 
 ## Prostředí
-Retrospektivy ukazují Smallville těsně po meteorickém dešti: polehlou kukuřici, zraněné, zmatek. Režie je propojuje s přítomností přímo v záběru, inspirací byl film *Lone Star*. Poprvé je představeno, že město založila rodina Smallů.
+Retrospektivy ukazují Smallville těsně po meteorickém roji: polehlou kukuřici, zraněné, zmatek. Režie je propojuje s přítomností přímo v záběru, inspirací byl film *Lone Star*. Poprvé je představeno, že město založila rodina Smallů.
 
 ## Mytologie, schopnosti, předměty
-- Použité schopnosti podle fan-wiki: síla, rychlost, rentgenové, tepelné a teleskopické vidění.
+- Použité schopnosti podle fan-wiki: síla, rychlost, rentgenový, tepelný a teleskopický zrak.
 - Clark pochybuje, zda vůbec má DNA.
 - Falešné adopční papíry; medailon s Lucasovou fotografií.
 - Metropolis United Charities, adopční organizace, kterou založil Lionel.
@@ -67,9 +67,9 @@ Retrospektivy ukazují Smallville těsně po meteorickém dešti: polehlou kuku�
 ## Důsledky a návaznosti
 - **S02E10:** test potvrdí, že Henry Small je Lanin otec.
 - **S02E15:** Lucas Luthor se objeví živý a potvrdí se Lionelova lež.
-- **S04E10, S05E14, S06E18:** pokračuje linie Chloiny matky (nalezena, navštívena, na scéně).
+- **S04E10, S05E14, S06E18:** pokračuje linie Chloeiny matky (nalezena, navštívena, na scéně).
 - **S06E22:** Bizarro prokáže, že Clark DNA má.
-- **S08E18:** ukáže se, že Lionel přijel v den deště do Smallvillu kvůli Cestovateli a že mu tehdy volala Martha s prosbou o pomoc s adopcí. `[R]` Fan-wiki z toho vyvozuje, že Clarkovo tajemství znal už od té doby, sama ale dodává, že to výslovně nezazní; podle S05E19 ho poznal teprve díky kameni v S04E22.
+- **S08E18:** ukáže se, že Lionel přijel v den roje do Smallville kvůli Poutníkovi a že mu tehdy volala Martha s prosbou o pomoc s adopcí. `[R]` Fan-wiki z toho vyvozuje, že Clarkovo tajemství znal už od té doby, sama ale dodává, že to výslovně nezazní; podle S05E19 ho poznal teprve díky kameni v S04E22.
 - **S09E07:** Jor-El drží stejnou Clarkovu fotografii, jakou tu má Rachel.
 - **S10E08:** Lex má ještě dalšího nevlastního sourozence.
 

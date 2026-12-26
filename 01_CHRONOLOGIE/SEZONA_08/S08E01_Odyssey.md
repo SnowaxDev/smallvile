@@ -18,10 +18,10 @@ dulezitost: 5
 **Logline:** Clark bez schopností otročí v ruském táboře, Chloe nevědomky pomáhá LuthorCorpu lovit hrdiny a záchrana obou stojí Clarka život a Martian Manhuntera jeho síly.
 
 ## Výchozí situace
-Ve finále předchozí sezony (S07E20) vložil Lex Luthor v arktické Fortress of Solitude do konzole kouli, která měla ovládnout Travelera. Pevnost se na něj i na Clarka zřítila. Brainiac předtím zaútočil na Chloe a ta se jeho útoku ubránila. Jimmy ji pak požádal o ruku, ale odpověď nedostal: ozbrojenci vystupující jako Department of Domestic Security ji zatkli. Lana od Clarka odešla a rozloučila se jen videem. Lex i Clark jsou teď nezvěstní.
+Ve finále předchozí sezony (S07E20) vložil Lex Luthor v arktické Fortress of Solitude do konzole kouli, která měla ovládnout Poutníka. Pevnost se na něj i na Clarka zřítila. Brainiac předtím zaútočil na Chloe a ta se jeho útoku ubránila. Jimmy ji pak požádal o ruku, ale odpověď nedostal: ozbrojenci vystupující jako Department of Domestic Security ji zatkli. Lana od Clarka odešla a rozloučila se jen videem. Lex i Clark jsou teď nezvěstní.
 
 ## Děj
-1. **Arktida.** Zhruba čtyři týdny po zřícení pevnosti prohledávají týmy LuthorCorpu pod vedením Regana Matthewse ledovou pláň. Vrtulníkem přilétá Tess Mercer, kterou Lex určil jako svou zástupkyni pro případ nepřítomnosti, a žádá výsledky. Jeden z vědců najde ve sněhu lidské ostatky. Vzápětí skupinu přepadnou Green Arrow, Black Canary a Aquaman, kteří hledají Clarka. Po krátkém boji najdou jeho bundu a stáhnou se.
+1. **Arktida.** Zhruba čtyři týdny po zřícení Pevnosti prohledávají týmy LuthorCorpu pod vedením Regana Matthewse ledovou pláň. Vrtulníkem přilétá Tess Mercer, kterou Lex určil jako svou zástupkyni pro případ nepřítomnosti, a žádá výsledky. Jeden z vědců najde ve sněhu lidské ostatky. Vzápětí skupinu přepadnou Green Arrow, Black Canary a Aquaman, kteří hledají Clarka. Po krátkém boji najdou jeho bundu a stáhnou se.
 
 2. **Lois v sídle.** Lois se do Luthor Mansion dostane převlečená za pokojskou a pátrá po stopě své sestřenice Chloe. Tess ji přistihne, dá najevo, že o ní už nějakou dobu ví, a prohlásí, že když Lex nechal Chloe zatknout, musela být vinna. Ochranka Lois vyvede. Podle S08E07 si však Lois z knihovny sídla odnesla flash disk s údaji o Black Creeku.
 
@@ -31,7 +31,7 @@ Ve finále předchozí sezony (S07E20) vložil Lex Luthor v arktické Fortress o
 
 5. **Lov na Justice League.** LuthorCorp zachytil šifrovaný signál ze satelitu ligy a potřebuje rozluštit tři telefonní čísla. Ray je Chloe předloží jako další zkoušku. Teprve u třetího pozná, že patří Oliverovi, a pochopí, co způsobila. Arthura mezitím únosci zneškodní ve sprše v norském Tromsø a Dinah na požárním schodišti v grónském Qeqertarsuaqu. Chloe dojde, že Ray slouží LuthorCorpu, ne vládě. Pokusí se utéct, ale je dopadena.
 
-6. **Vykoupení z tábora.** Oliver dorazí do Ruska jako Roy Connor, zájemce o kaviár z černého trhu. Předstírá, že Clarka nezná, popere se s ním a nakonec ho od věznitelů odkoupí. V soukromém letadle Clark vypráví o pádu pevnosti. Lituje, že neposlechl Jor-Ela, protože Lex teď zná jeho tajemství. Oliver nevěří, že by Lex přežil, Clark ale namítá, že on sám přežil také. Cítí odpovědnost za Chloein osud. Oliver ví, že ji zřejmě drží v Montaně, a Clarka bez schopností pokládá za přítěž, ten ale trvá na tom, že půjde také.
+6. **Vykoupení z tábora.** Oliver dorazí do Ruska jako Roy Connor, zájemce o kaviár z černého trhu. Předstírá, že Clarka nezná, popere se s ním a nakonec ho od věznitelů odkoupí. V soukromém letadle Clark vypráví o pádu Pevnosti. Lituje, že neposlechl Jor-Ela, protože Lex teď zná jeho tajemství. Oliver nevěří, že by Lex přežil, Clark ale namítá, že on sám přežil také. Cítí odpovědnost za Chloein osud. Oliver ví, že ji zřejmě drží v Montaně, a Clarka bez schopností pokládá za přítěž, ten ale trvá na tom, že půjde také.
 
 7. **Sérum.** Chloe odmítá poslední číslo prozradit, i když před sebou vidí spoutaného Arthura a Dinah. Regan jí proto vpíchne sérum získané z DNA její matky Moiry, které člověka dočasně přinutí poslechnout jakýkoli rozkaz. Chloe číslo vydá. Únosci zjistí, že telefon je přímo v jejich objektu.
 
@@ -41,7 +41,7 @@ Ve finále předchozí sezony (S07E20) vložil Lex Luthor v arktické Fortress o
 
 10. **Slunce.** Vidina se promění ve skutečnost: Martian Manhunter se před trojicí opravdu zjeví právě ve chvíli, kdy Clark v Chloeině náručí umírá. Zvedne jeho tělo a odnese je vesmírem přímo do sluneční výhně.
 
-11. **Probuzení.** Clark se zdravý vzbudí ve stodole na farmě. Martian Manhunter vysvětlí, že ho uzdravilo Slunce, zatímco jeho samotného oheň připravil o schopnosti. Víckrát ho tedy zachránit nedokáže a bez pevnosti mu chybí i Jor-Elovo vedení. Clark uzná, že se příliš dlouho držel života, který už neexistuje, a že je čas přijmout svůj úděl.
+11. **Probuzení.** Clark se zdravý vzbudí ve stodole na farmě. Martian Manhunter vysvětlí, že ho uzdravilo Slunce, zatímco jeho samotného oheň připravil o schopnosti. Víckrát ho tedy zachránit nedokáže a bez Pevnosti mu chybí i Jor-Elovo vedení. Clark uzná, že se příliš dlouho držel života, který už neexistuje, a že je čas přijmout svůj úděl.
 
 12. **Nález pro Tess.** Asistentka přinese Tess fotografii otisku boty z trosek, který nepatří Lexovi, a kufřík. V něm září Crystal of Knowledge.
 
@@ -70,14 +70,14 @@ Oliverův druhý šíp na schodišti v Black Creeku. Clark je zranitelný jako k
 Epizoda je na poměry seriálu geograficky rozlehlá: Arktida, Rusko, Norsko, Grónsko, Montana, Kansas. Tábor ve Verchojansku ukazuje Clarka v úplné bezmoci. Black Creek je nové tajné zařízení LuthorCorpu, kde se drží a zkoumají lidé se schopnostmi. Závěr přesouvá těžiště z farmy do redakce v Metropolis.
 
 ## Mytologie, schopnosti, předměty
-- **Crystal of Knowledge:** pevnost nebyla zničena beze stopy, vrátila se do podoby krystalu.
+- **Crystal of Knowledge:** Pevnost nebyla zničena beze stopy, vrátila se do podoby krystalu.
 - **Sérum z DNA Moiry Sullivan:** vychází z její schopnosti ovládat lidi zasažené meteoritem (S06E18), zde ale působí na kohokoli.
 - **Žluté Slunce:** Clarka oživuje, Martian Manhuntera naopak ohněm připravuje o síly.
 - **Chloeina superinteligence:** následek Brainiacova útoku ze S07E20.
 - **Vybavení Green Arrowa:** výbušné, omračující a běžné šípy.
 
 ## Důsledky a návaznosti
-- Navazuje na S07E20 (pád pevnosti, zatčení Chloe, nabídka k sňatku, přihláška do redakce).
+- Navazuje na S07E20 (pád Pevnosti, zatčení Chloe, nabídka k sňatku, přihláška do redakce).
 - Clark už jednou zemřel jako člověk a vrátil se s obnovenými silami v S05E03.
 - S08E02: Clarkův první den v redakci a první setkání s Tess.
 - S08E04: Tess nechá krystal zkoumat, čímž vyšle signál do vesmíru; krystal jí je pak ukraden. V S08E08 dorazí ke Clarkovi.

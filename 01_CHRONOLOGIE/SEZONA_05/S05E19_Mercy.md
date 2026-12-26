@@ -25,7 +25,7 @@ dulezitost: 4
 - V S05E18 se Lex a Lana políbili.
 
 ## Děj
-1. **Limuzína na kolejích.** Lionel cestou po telefonu někoho vyhazuje. Přepážka ve voze se zavře a na obrazovce se objeví postava ve stříbrné masce. Řidič Alex zastaví na kolejích a odejde. Lionel musí uhodnout tajenku ve hře na oběšence, jinak ho smete vlak. Na poslední chvíli najde řešení „No Mercy", dveře se odemknou a vůz se rozletí na kusy. Na ceduli města je nasprejovaná otázka, jestli se už baví.
+1. **Limuzína na kolejích.** Lionel cestou po telefonu někoho vyhazuje. Přepážka ve voze se zavře a na obrazovce se objeví postava ve stříbrné masce. Řidič Alex zastaví na kolejích a odejde. Lionel musí uhodnout tajenku ve hře na oběšence, jinak ho smete vlak. Na poslední chvíli najde řešení „No Mercy“, dveře se odemknou a vůz se rozletí na kusy. Na ceduli města je nasprejovaná otázka, jestli se už baví.
 
 2. **Clarkovo podezření.** Clark se v Daily Planet svěří Chloe, že Lionel podle něj zná jeho tajemství. Matce to zatím říct nechce, protože si toho v poslední době vytrpěla dost.
 
@@ -39,11 +39,11 @@ dulezitost: 4
 
 7. **Polibek, o němž se mlčí.** Lana hraje s Lexem šachy a zeptá se, proč se týden vyhýbají zmínce o svém polibku. Lex řekne, že mu tu vzpomínku nikdo nevezme. Po jejím odchodu telefonicky nařídí utajit, že Lionel zmizel.
 
-8. **Zkouška vodou.** V další místnosti najde Lionel Marthu zavřenou v průhledné nádrži, která se plní vodou. Přes spínač spolu mohou mluvit, sklo však rozbít nejde. Mají rozluštit přesmyčku „a Toad like Fever". Nejdřív z ní složí větu, která jim nedává smysl.
+8. **Zkouška vodou.** V další místnosti najde Lionel Marthu zavřenou v průhledné nádrži, která se plní vodou. Přes spínač spolu mohou mluvit, sklo však rozbít nejde. Mají rozluštit přesmyčku „a Toad like Fever“. Nejdřív z ní složí větu, která jim nedává smysl.
 
 9. **Pátrání v LuthorCorp.** Lois zavolá Clarkovi, že Martha na benefici nedorazila. Clark s Chloe jdou do Lionelovy kanceláře, kde už Lex nechává procházet bezpečnostní záznamy. Clark rentgenovým zrakem najde v sošce skryté zařízení a upozorní na ni tak, aby se neprozradil. Lex sošku rozbije. Chloe přístroj zapne, vystopuje signál a pošle Clarka s Lexem na adresu asi pět mil odtud.
 
-10. **Řešení přesmyčky.** Martha už je celá pod vodou, když Lionel pochopí, že správné znění je „Failed Takeover" a míří na jeho nezdařené převzetí přes skupinu Apex. Nádrž se roztříští a oba se obejmou.
+10. **Řešení přesmyčky.** Martha už je celá pod vodou, když Lionel pochopí, že správné znění je „Failed Takeover“ a míří na jeho nezdařené převzetí přes skupinu Apex. Nádrž se roztříští a oba se obejmou.
 
 11. **Rozhovor ve výtahu.** Schodiště je dovede do výtahu, který se za nimi zamkne. Lionel vysvětluje, že Apex bylo asijské konsorcium, s nímž chtěl získat firmu zpět, a že při tom řada investorů o všechno přišla. Tvrdí, že Lexe učil tvrdé lekce, aby v sobě znovu našel lidskost. Martha nechápe, proč si s ním prostě nepromluvil.
 
@@ -55,7 +55,7 @@ dulezitost: 4
 
 15. **Komu věřit.** Na farmě Martha Lionela hájí. Clark mu pořád nevěří, podle Marthy však možná nemají jinou volbu.
 
-16. **Lex se ptá na „výjimečného chlapce".** Lionel si v budově prohlíží zbraň, když přijde Lex. Řekne mu, že únosce byl Lincoln Cole, kterému šlo jen o Lionelovu smrt a nevadilo by mu, že ho chytí. Pak chce vědět, co otec myslel slovy o Clarkovi. Lionel nic neprozradí a poradí mu, ať svou posedlost pustí.
+16. **Lex se ptá na „výjimečného chlapce“.** Lionel si v budově prohlíží zbraň, když přijde Lex. Řekne mu, že únosce byl Lincoln Cole, kterému šlo jen o Lionelovu smrt a nevadilo by mu, že ho chytí. Pak chce vědět, co otec myslel slovy o Clarkovi. Lionel nic neprozradí a poradí mu, ať svou posedlost pustí.
 
 17. **Zpověď a varování.** Clark přijde za Lionelem. Ten přizná, že jeho tajemství zná od chvíle, kdy držel jeden z krystalů, z nichž vznikla Fortress of Solitude (S04E22). Mlčí prý proto, že prozrazení by změnilo Clarkův osud a ublížilo Martě. Clark ho dál podezírá, že o prázdné zbrani věděl, a důrazně ho varuje, aby se držel dál od jeho matky.
 
@@ -79,18 +79,18 @@ Většina dílu se odehrává v potemnělých průmyslových prostorách s obraz
 ## Mytologie, schopnosti, předměty
 - Clark použije supersílu, superrychlost a rentgenový zrak.
 - Lionel své vědění odvozuje z krystalu ze S04E22. Závěrečný záchvat psaní obnovuje jeho roli prostředníka Jor-Ela.
-- Oheň, voda a pád vzduchem kopírují trojici kamenů moci, po nichž Lionel dřív pátral.
+- Oheň, voda a pád vzduchem kopírují trojici Kamenů moci, po nichž Lionel dřív pátral.
 
 ## Důsledky a návaznosti
 - **S05E21:** Clark využije podezření vůči Lionelovi jako důvod k útoku. Lionel mu pak ukáže celou skříň svých kryptonských zápisků.
 - **S05E22:** jeho písmo varuje, že nádobu je třeba obětovat.
-- **S08E03:** heslo „NO MERCY" se objeví na značce vozu Tess Mercer.
+- **S08E03:** heslo „NO MERCY“ se objeví na značce vozu Tess Mercer.
 - **S08E05 a S09E05:** variace na únosce, který nutí oběti hrát hry.
 - **Zpětně:** Coleovy výčitky kvůli smrti rodičů navazují na S03E08 a S03E22, kde se potvrzuje, že je Lionel zabil.
 
 ## Problémy a nelogičnosti
 - Okamžité zastavení kabiny by cestující zranilo podobně jako náraz. Seriál to neřeší; wiki uvádí, že v komiksech to vysvětluje taktilní telekineze.
-- Podle Lionelova deníku v S08E18 pátral po Travelerovi už v den meteorického roje roku 1989. Jeho tvrzení, že Clarkovo tajemství zná až od kontaktu s krystalem, proto může být neúplné `[I]`.
+- Podle Lionelova deníku v S08E18 pátral po Poutníkovi už v den meteorického roje roku 1989. Jeho tvrzení, že Clarkovo tajemství zná až od kontaktu s krystalem, proto může být neúplné `[I]`.
 - Cole podle wiki věří, že má zásluhu na Lionelově propuštění z vězení, podle S04E10 šlo ale o dílo Genevieve Teague.
 - Zdroje neuvádějí, co se s Colem po výbuchu lan stalo `[N]`.
 - Cole zvládne sám nastražit vlak, několik budov, falešný signál i tísňovou linku. Na propuštěného zaměstnance je to nepravděpodobně velký podnik `[I]`.

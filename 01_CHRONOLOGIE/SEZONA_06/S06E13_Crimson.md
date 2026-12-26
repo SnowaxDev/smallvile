@@ -82,8 +82,8 @@ Valentýnsky vyzdobený Talon, kancelář a telefonní budka v Daily Planet, st�
 
 ## Problémy a nelogičnosti
 
-- [R] Míra odhalení těhotenství: Wikipedia uvádí, že se už zde ukáže Lexovo falšování. Recap wiki obsahuje jen lékařovu dvojsmyslnou poznámku a vyjasnění klade do S06E18.
-- [R] Podle Wikipedie zelený kryptonit shánějí Chloe a Martha, podle recapu wiki ke Clarkovi jde Martha a Chloe s Jimmym mezitím léčí Lois.
+- [R] Míra odhalení těhotenství: Wikipedie uvádí, že se už zde ukáže Lexovo falšování. Souhrn na wiki obsahuje jen lékařovu dvojsmyslnou poznámku a vyjasnění klade do S06E18.
+- [R] Podle Wikipedie zelený kryptonit shánějí Chloe a Martha, podle souhrnu na wiki ke Clarkovi jde Martha a Chloe s Jimmym mezitím léčí Lois.
 - Lex by podle poznámky wiki neměl mít sílu dláto takto zdeformovat.
 - Lionel na zásnubách syna chybí. Vysvětlení, že je v zahraničí, zaznělo jen ve vystřižené scéně.
 - CD, které Lois vloží do přehrávače na farmě, má Clark v další scéně v Daily Planet; dá se to vysvětlit superrychlostí.

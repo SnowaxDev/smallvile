@@ -26,7 +26,7 @@ Clark ví z Loisiných vzpomínek, že solární věž promění slunce v rudé,
 1. Valentýnský večer tráví Clark a Lois u ohrady staveniště věže společnosti RAO. Lois mu stojí na ramenou, dívá se přes zeď a všimne si, že se pokročilá technika sváží v noci. Clark ji od článku odrazuje a navrhuje večeři při svíčkách. Lois svátek odsoudí jako obchod a dodá, že kdykoli se o romantiku pokusila, skončilo to pohromou.
 2. Dívka v kostýmu víly jim nabídne čokoládu a sfoukne na ně třpytivý prach. Clarkovi na vteřinu modře zazáří oči. Nikdo netuší, že prach obsahuje drahokamový kryptonit.
 3. V redakci Lois žertem řekne, že by Clark asi chtěl staromódnější vztah. Clark přitaká a teď modře zablesknou oči jí. Když se rozhovor vrátí k věži, jejíž otevření má být za dva dny, Lois mu článek bez odporu přenechá kvůli jeho kariéře. Sotva odejde, oznámí vedoucímu redaktorovi, že tradiční žena patří domů, a dá výpověď.
-4. Ve Watchtower si Clark vyzvedne pasy a průkazy pro Kandořany. Chloe by je raději poslala do Zóny přízraků a připomíná, že někdo z nich zabil Jor-Ela. Podrážděný Clark ji odbyde slovy, ať hlídá jeho záda a zbytek planety nechá na něm. I tohle zapůsobí jako rozkaz.
+4. Ve Watchtower si Clark vyzvedne pasy a průkazy pro Kandořany. Chloe by je raději poslala do Phantom Zone a připomíná, že někdo z nich zabil Jor-Ela. Podrážděný Clark ji odbyde slovy, ať hlídá jeho záda a zbytek planety nechá na něm. I tohle zapůsobí jako rozkaz.
 5. Na staveništi předá doklady Alie a Faoře. Obě uznají, že ho špatně odhadly. Clark chce na oplátku jméno vraha. Faora varuje, že Zod má mnoho věrných a útok na něj by znamenal válku.
 
 ### Lois hospodyňka
@@ -73,14 +73,14 @@ Kýčovitý Valentýn a domácnost z padesátých let ostře kontrastují s noč
 - S09E14: Kandořané bez věže zůstávají bezbranní, Zod viní Clarka a jako jediný z Kandořanů ví, že ji zničil.
 - S09E17: Tess ukáže Zodovi snímky, jak Clark dává Faoře a Alie doklady, a vydává to za přípravu vzpoury.
 - S09E20: Perry White zmíní oznámení o zasnoubení.
-- S09E21: Zod Tess smrtelně popálí. Krystaly zachráněné z trosek věže poslouží k aktivaci Knihy Rao.
+- S09E21: Zod Tess smrtelně popálí. Krystaly zachráněné z trosek věže poslouží k aktivaci Book of Rao.
 - S10E11: Clark požádá Lois o ruku doopravdy.
 
 ## Problémy a nelogičnosti
 - Zod pod sugescí označí za vražedkyni Tess, přestože vraždila Alia. Zdroje neřeší, zda tomu věřil, nebo na něj moc nepůsobila [I].
 - [I] Prach zasáhne Clarka i Lois, sugestivní moc však získá jen Clark.
 - Lois dala výpověď, v S09E14 však v redakci zase pracuje. Jak se vrátila, zdroje neuvádějí.
-- [R] Podle recapu na wiki zelený kryptonit na střeše zruší účinek na Clarka a Chloe, podle Wikipedie na všechny. Jak působí i na Lois, která na střeše není, zdroje nevysvětlují.
+- [R] Podle souhrnu na wiki zelený kryptonit na střeše zruší účinek na Clarka a Chloe, podle Wikipedie na všechny. Jak působí i na Lois, která na střeše není, zdroje nevysvětlují.
 - [R] Wiki mluví o jedné věži společnosti RAO, Wikipedie o solárních věžích LuthorCorp. Projekt je podle S09E06 společný.
 
 ## Zdroje

@@ -15,7 +15,7 @@ dulezitost: 4
 ---
 # S01E04 – X-Ray
 
-**Logline:** Clark se učí ovládat rentgenové vidění, právě když se městem pohybuje dívka, která umí převzít kteroukoli tvář a chce ukrást celý život Lany Lang.
+**Logline:** Clark se učí ovládat rentgenový zrak, právě když se městem pohybuje dívka, která umí převzít kteroukoli tvář a chce ukrást celý život Lany Lang.
 
 ## Výchozí situace
 Tina Greer se narodila s vážnou chorobou kostí a neměla se dožít šesti let. Kolem třetích narozenin, krátce po meteorickém roji 1989, se ale náhle uzdravila. Dnes umí měnit podobu. Žije s matkou Rose, která vede starožitnictví, a upíná se k Laně. Lexe dál trápí otázka, jak v S01E01 přežil pád z mostu.
@@ -39,7 +39,7 @@ Tina Greer se narodila s vážnou chorobou kostí a neměla se dožít šesti le
 16. Clark s Petem prohledají starožitnictví. Ve skříni najdou tělo Rose a k tomu listy popsané Laniným podpisem. Tina se připravuje převzít její život.
 17. Tina jako Lana vyláká od Whitneyho jeho sportovní bundu a pak jako Whitney přijde za Lanou na hřbitov. Vyčítá jí, že má skvělý život, neváží si ho a nezaslouží si ho. Pak se promění zpět v sebe, škrtí ji a vezme jí náhrdelník. Lana se probere zavřená v kryptě.
 18. Clark se s Tinou střetne a Lanu najde (viz Vyvrcholení).
-19. Doma ho rodiče ujistí, že Tina už nikomu neublíží. Whitney přijde utěšit Lanu. Clarkovi se samovolně zapne rentgenové vidění a musí sledovat jejich objetí i za dveřmi.
+19. Doma ho rodiče ujistí, že Tina už nikomu neublíží. Whitney přijde utěšit Lanu. Clarkovi se samovolně zapne rentgenový zrak a musí sledovat jejich objetí i za dveřmi.
 20. Chloe najde zvukovou nahrávku Lauřiny řeči. Lana ji poslouchá v autě a matčin skutečný hlas ji dojme.
 
 ## Vyvrcholení
@@ -58,7 +58,7 @@ Na hřbitově vypadá Tina jako Whitney a má u sebe náhrdelník. V Clarkově b
 Hlavní ulice poprvé výrazněji funguje jako dějiště: banka, optika a starožitnictví. Hřbitov, místo sblížení v S01E01, se mění v past. Vrak Porsche schovaný v sídle Luthorových prozrazuje Lexovu posedlost.
 
 ## Mytologie, schopnosti, předměty
-- **Rentgenové vidění:** objeví se s bolestí hlavy a postupně se dá zaostřit. Zobrazuje svaly, kosti i obsah zavřených předmětů.
+- **Rentgenový zrak:** objeví se s bolestí hlavy a postupně se dá zaostřit. Zobrazuje svaly, kosti i obsah zavřených předmětů.
 - **Zelená záře kostí** umožňuje Clarkovi poznat Tinu v každé podobě.
 - **Měnění podoby:** Tina převezme vzhled kohokoli, oblečení se s ní mění jen někdy. Tina má i nadlidskou sílu.
 - **Lanin náhrdelník:** po této epizodě ho Lana přestane nosit.
@@ -72,7 +72,7 @@ Hlavní ulice poprvé výrazněji funguje jako dějiště: banka, optika a staro
 - S02E11: Tina se vrací v podobě Whitneyho, znovu usiluje o Lanu a v boji s Clarkem umírá.
 
 ## Problémy a nelogičnosti
-- **[R] Tinin konec:** Wikipedie uvádí, že ji Clark omráčil a policie zatkla. Recap na wiki říká jen, že už nikomu neublíží. Její osud upřesňuje až S02E11, kde předstírala sebevraždu v nemocnici.
+- **[R] Tinin konec:** Wikipedie uvádí, že ji Clark omráčil a policie zatkla. Souhrn na wiki říká jen, že už nikomu neublíží. Její osud upřesňuje až S02E11, kde předstírala sebevraždu v nemocnici.
 - **[R] Dohoda s Nixonem:** Podle Wikipedie ho Lex najal, podle wiki ho k práci donutil výhrůžkou poté, co ho Nixon vydíral.
 - Téma Lauřina plesu na motivy Saturday Night Fever nesedí s rokem 1977, protože film šel do kin až v prosinci.
 - Chloe měla přepisovat řeč z předchozího roku, ač je teprve v prvním ročníku.

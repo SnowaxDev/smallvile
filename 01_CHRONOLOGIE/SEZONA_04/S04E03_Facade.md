@@ -21,7 +21,7 @@ dulezitost: 3
 Začíná poslední ročník střední školy. Lionel je po S04E02 odsouzen a Chloe se vrátila mezi živé. Jason přijel za Lanou do Smallville a nastupuje jako asistent fotbalového trenéra; vztah proto musí tajit. Lana zkoumá znamení, které má od návštěvy hrobky Isobel Thoreaux (S04E01) na zádech. Kentovi dluží nemocnici za Jonathanovu léčbu.
 
 ## Děj
-1. **Flashback do roku 2001.** Při školní slavnosti před zahájením sezony sedí Lana nad nádrží s vodou a Whitney Fordman vyzve prváka Clarka, ať ji trefou shodí. Clarkovi se kvůli jejímu kryptonitovému náhrdelníku roztřesou ruce. Přijde maskot týmu a hráč Brett Anderson mu strhne hlavu kostýmu: uvnitř je Abigail Fine, nenápadná dívka s akné a brýlemi. Brett ji před všemi zesměšní přezdívkou „Scabby Abby". Clark se jí zastane, ona uteče v slzách.
+1. **Návrat do roku 2001.** Při školní slavnosti před zahájením sezony sedí Lana nad nádrží s vodou a Whitney Fordman vyzve prváka Clarka, ať ji trefou shodí. Clarkovi se kvůli jejímu kryptonitovému náhrdelníku roztřesou ruce. Přijde maskot týmu a hráč Brett Anderson mu strhne hlavu kostýmu: uvnitř je Abigail Fine, nenápadná dívka s akné a brýlemi. Brett ji před všemi zesměšní přezdívkou „Scabby Abby“. Clark se jí zastane, ona uteče v slzách.
 
 2. **Zákrok.** V současnosti leží Abby na vyšetřovacím stole a ženský hlas jí slibuje, že poslední ročník bude jiný. Patří její matce, plastické chirurgyni Dr. Elise Fine. Spustí přístroj a do dívčiny kůže se zabodne síť jehel se zeleně zářící látkou.
 
@@ -35,11 +35,11 @@ Začíná poslední ročník střední školy. Lionel je po S04E02 odsouzen a Ch
 
 7. **Zkouška a sprcha.** Jason uhodne, že Clark souhlas nemá, přesto ho nechá hrát. Brett si při tréninku všimne Abby, na chodbě se jí omluví za minulost a odejdou se líbat do sprch; Lana je přitom vidí. Abby spadne náhrdelník do odtoku. Na Brettových ústech naskočí zelené žilky, vyděšená Abby odejde. Brett v odrazu vidí, jak mu odhnívá spodní polovina tváře, přestože mu nic není. V panice vyběhne přímo pod auto, které řídí Lois.
 
-8. **První stopy.** Otřesená Lois se pustí do výslechu hráčů v šatně. Clark u sprch najde Brettův dres a Abbyin náhrdelník. Lana mezitím přistihne Lexe, jak v Talonu otevírá její balík: knihy o hieroglyfech, na jedné je symbol z jejích zad. Lex ironicky poznamená, že zřejmě dělá na stejném „školním projektu" jako věčně Clark.
+8. **První stopy.** Otřesená Lois se pustí do výslechu hráčů v šatně. Clark u sprch najde Brettův dres a Abbyin náhrdelník. Lana mezitím přistihne Lexe, jak v Talonu otevírá její balík: knihy o hieroglyfech, na jedné je symbol z jejích zad. Lex ironicky poznamená, že zřejmě dělá na stejném „školním projektu“ jako věčně Clark.
 
 9. **Spor na farmě.** Jonathan zjistí, že Clark hraje bez svolení. Clark ujišťuje, že schopnosti ovládá a nikomu neublíží. Jonathan se víc bojí, že ho touha vyhrát strhne. Clark mu připomene, jak sám fotbal na střední miloval; chce dostat stejnou šanci.
 
-10. **Tetování, které není inkoust.** Lana se u Dr. Fine ptá na odstranění znamení. Dozví se, že je vypálené pod kůží a pomohl by jen kožní štěp. Vejde Abby a na otázku ohledně Bretta zapírá. Když Lana odejde, Abby se matky zoufale ptá, co s ní provedla. Dr. Fine prohlásí, že si to Brett zasloužil a Lanu je třeba odstranit jako svědkyni. Dceru zlomí hrozbou, že jinak léčba skončí a bude zase „Scabby Abby".
+10. **Tetování, které není inkoust.** Lana se u Dr. Fine ptá na odstranění znamení. Dozví se, že je vypálené pod kůží a pomohl by jen kožní štěp. Vejde Abby a na otázku ohledně Bretta zapírá. Když Lana odejde, Abby se matky zoufale ptá, co s ní provedla. Dr. Fine prohlásí, že si to Brett zasloužil a Lanu je třeba odstranit jako svědkyni. Dceru zlomí hrozbou, že jinak léčba skončí a bude zase „Scabby Abby“.
 
 11. **Polibek.** Jason chystá Laně narozeninové překvapení ve staré divadelní učebně. Přizná, že mu role autority nad skoro vrstevníky nesedí, zaváže jí oči a odejde. Abby se připlíží, Lanu políbí, omluví se a s pláčem uteče. Lana vidí v zrcadle rozpadající se tvář, couvne do velkého zrcadla, to se na ni zřítí a ona ztratí vědomí. V nemocnici u ní bdí Jason. Lex se mu představí a hned uhodne, že nejde jen o vztah trenéra a studentky.
 
@@ -63,11 +63,11 @@ Lana se Jasona ptá, zda ji nemá rád jen pro vzhled; on ji ujistí, že miluje
 - **Dr. Fine:** pomstu za dceřino ponížení vydává za lásku.
 
 ## Prostředí
-Smallville High jako divadlo rolí: hráči, roztleskávačky, maskot, „nová holka". Klinika Beechwood je chladný protiklad, kde se vzhled doslova vyrábí. Talon funguje jako kavárna i Lanino bydliště. Sídlo Luthorů se neobjeví.
+Smallville High jako divadlo rolí: hráči, roztleskávačky, maskot, „nová holka“. Klinika Beechwood je chladný protiklad, kde se vzhled doslova vyrábí. Talon funguje jako kavárna i Lanino bydliště. Sídlo Luthorů se neobjeví.
 
 ## Mytologie, schopnosti, předměty
-- **Zelená látka v přístroji:** kryptonitem posílený zákrok (tak ho popisuje i Wikipedia) dává Abby krásu a toxický polibek zvedající serotonin.
-- **Lanin starý náhrdelník:** ve flashbacku opět oslabuje Clarka.
+- **Zelená látka v přístroji:** kryptonitem posílený zákrok (tak ho popisuje i Wikipedie) dává Abby krásu a toxický polibek zvedající serotonin.
+- **Lanin starý náhrdelník:** ve vzpomínkové scéně opět oslabuje Clarka.
 - **Znamení přenosu:** nejde o tetování, ale o vypálenou stopu pod kůží.
 - **Clark:** síla, rychlost, teleskopický zrak a nadlidská zručnost.
 
@@ -83,10 +83,10 @@ Smallville High jako divadlo rolí: hráči, roztleskávačky, maskot, „nová 
 
 ## Problémy a nelogičnosti
 - **Náhrdelník:** Clark ho najde ve sprše, ale Abby ho má při polibku s Lanou opět na krku. Ve vystřižené scéně jí ho Clark vrací; wiki jinak připouští i druhý náhrdelník nebo přeházené natáčení.
-- **Příjmení chirurgyně:** wiki uvádí Elise Fine, Wikipedia v popisu Elise Brown. Dcera je v obou zdrojích Fine, proto se zde používá Fine. `[R]`
+- **Příjmení chirurgyně:** wiki uvádí Elise Fine, Wikipedie v popisu Elise Brown. Dcera je v obou zdrojích Fine, proto se zde používá Fine. `[R]`
 - **Osud Abby, její matky a vyléčení obětí:** použité zdroje je nepopisují. `[N]`
 - **Lex a Jason** viz S07E15; wiki připouští, že oba na dětství zapomněli.
-- **Produkční kód:** wiki uvádí 2T5202 (shodný s Gone), Wikipedia 2T5204. `[R]`
+- **Produkční kód:** wiki uvádí 2T5202 (shodný s Gone), Wikipedie 2T5204. `[R]`
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Façade

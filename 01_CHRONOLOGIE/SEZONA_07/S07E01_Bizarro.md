@@ -9,7 +9,7 @@ rezie: "Michael Rohl"
 postavy: [Clark Kent, Bizarro, Lex Luthor, Lois Lane, Chloe Sullivan, Lana Lang, Kara Kent, Lionel Luthor, John Jones, Keating, Marilyn, Gina]
 lokace: [Reeves Dam, Kent Farm, Smallville Medical Center, Luthor Mansion, LuthorCorp Plaza, byt nad Talonem, Šanghaj, vodárenská věž ve Smallville]
 temata: [dvojník a identita, vina a trest, smrtelnost blízkých, druhá šance]
-linie: [Bizarro, Lanina předstíraná smrt, Chloiny léčivé schopnosti, příchod Kary, Lexovo hledání zachránkyně, Lionelovo zmizení]
+linie: [Bizarro, Lanina předstíraná smrt, Chloeiny léčivé schopnosti, příchod Kary, Lexovo hledání zachránkyně, Lionelovo zmizení]
 protivnik: "Bizarro"
 dulezitost: 5
 ---
@@ -23,14 +23,14 @@ dulezitost: 5
 - Clark v S06E22 Lexe kvůli Laně málem zabil. Lana přitom předtím odešla od Lexe a od Clarka se dozvěděla celou pravdu o jeho původu.
 
 ## Děj
-1. **Hráz povoluje.** Pod přehradou rybaří otec se synem a o ničem nevědí. Uvnitř drží Lois ve stoupající vodě Chloino bezvládné tělo. Lex sedí zamčený v policejním autě na hrázi, dokud ho voda nesmete po proudu.
+1. **Hráz povoluje.** Pod přehradou rybaří otec se synem a o ničem nevědí. Uvnitř drží Lois ve stoupající vodě Chloeino bezvládné tělo. Lex sedí zamčený v policejním autě na hrázi, dokud ho voda nesmete po proudu.
 2. **Clark mezi dvěma povinnostmi.** V lese Clarka znovu napadne Bizarro. Clark ví, že přátelé zůstali v přehradě, a proto souboj ukončí jedinou ranou, která dvojníka odmrští daleko pryč.
 3. **Zastavená povodeň.** Otec při útěku upadne a ztratí vědomí, syn zůstane u něj. Clark se superrychlostí postaví před přívalovou vlnu a tepelným zrakem ji odpaří. Chlapec ho vidí, ale Clark zmizí dřív, než se na cokoli zeptá.
 4. **Lexův „anděl“.** Lex se v potopeném autě dusí. Než omdlí, zahlédne za oknem vznášející se mladou ženu. Probere se na břehu, ona nad ním stojí a pak odletí.
 5. **Bizarro se léčí.** Clarkův úder dvojníka nabodl na elektrický stožár. Vyprostí se, kolemjdoucího zabije tepelným zrakem a na Kent Farm nabere sílu ze zeleného kryptonitu. Co Clarka zabíjí, jeho uzdravuje.
 6. **V troskách přehrady.** Clark hledá Lionela, toho však z říčního břehu odtáhne postava v dlouhém kabátě. Lois se snaží Chloe dostat ven. Za dveřmi se zeleným světlem najde zatopený prostor s plovoucími mrtvými a také osmiletého chlapce, bývalého hostitele Bizarra. Clark prorazí zeď a všechny vyvede. Chloe ale nereaguje.
 7. **Lex se vzdá.** V Metropolis na Lexe čeká vrtulník, který ho má dostat ze země. Lex si je jistý, že ho zachránil anděl, a bere to jako příležitost k nápravě. S prstem na snubním prstenu oznámí zaskočené asistentce, že se půjde udat.
-8. **Nemocnice.** Lois popíše Clarkovi, jak ji bodli a jak se zázračně probrala vedle bezvládné Chloe. Clarkovi dojde, že za tím může být Chloina dosud spící meteoritová schopnost. Nahlas připustí i to, že jí mohli něco provést Lexovi lidé. Lois proto odjede pátrat do Luthor Mansion.
+8. **Nemocnice.** Lois popíše Clarkovi, jak ji bodli a jak se zázračně probrala vedle bezvládné Chloe. Clarkovi dojde, že za tím může být Chloeina dosud spící meteoritová schopnost. Nahlas připustí i to, že jí mohli něco provést Lexovi lidé. Lois proto odjede pátrat do Luthor Mansion.
 9. **Falešný Clark.** V sídle narazí Lois na Bizarra a pokládá ho za Clarka. On ji začne svádět a osahávat. Zmatená Lois mu dá facku a on odejde.
 10. **Chloe umírá a vstává.** Lékaři Chloe neoživí a prohlásí ji za mrtvou. O něco později se probudí v zásuvce márnice. Clark se právě dozvěděl, že zemřela, a v šoku ztratí vládu nad supersluchem. Z hluku kolem nakonec vyloví její křik a osvobodí ji. Chloe nedokáže vysvětlit, co se stalo, a mluvit o tom nechce. Strhne svůj úmrtní list a všimne si dalšího, na jméno Lana Lang.
 11. **Bizarro si jde pro Lexe.** Advokát Keating přehraje Lexovi ve vazbě nahrávku jeho poslední hádky s Lanou. Vzápětí Bizarro prorazí zeď a Keatinga zabije. Lex pochopí, že nemluví s Clarkem, a dvojník to potvrdí: je kopie. Přinutí Lexe, aby ho dovedl k dalším meteoritům.
@@ -57,12 +57,12 @@ Clark v přehradě dopadne pod otvor ve zdi, přímo do slunečního paprsku. Bi
 - **Lex** hledá smysl ve své záchraně a začíná se upínat na neznámou ženu.
 
 ## Prostředí
-Reeves Dam slouží jako tajná laboratoř LuthorCorp a její zkáza rozjíždí celou sezónu. Smallville působí jako místo po katastrofě. Protiklad tvoří anonymní ulice Šanghaje.
+Reeves Dam slouží jako tajná laboratoř LuthorCorp a její zkáza rozjíždí celou sezonu. Smallville působí jako místo po katastrofě. Protiklad tvoří anonymní ulice Šanghaje.
 
 ## Mytologie, schopnosti, předměty
 - **Bizarro:** má Clarkovu sílu, rychlost, tepelný i rentgenový zrak a navíc létá. Kryptonit pohlcuje a mění na čirý. Sluneční světlo ho oslabuje. V ději takto osloven není, Chloe pouze mluví o „Bizarro Clarkovi“.
 - **Žluté slunce:** Clarkův zdroj síly i hojení, zde použitý jako zbraň.
-- **Chloina schopnost:** léčí druhé za cenu vlastní dočasné smrti.
+- **Chloeina schopnost:** léčí druhé za cenu vlastní dočasné smrti.
 - **Kara:** ještě nepromluví. Vidíme let, sílu a náramek.
 
 ## Důsledky a návaznosti
@@ -74,7 +74,7 @@ Reeves Dam slouží jako tajná laboratoř LuthorCorp a její zkáza rozjíždí
 - Zrcadlí S01E01: tam vytáhl Lexe z potopeného auta Clark, tady jeho sestřenice.
 
 ## Problémy a nelogičnosti
-- Chloina cedulka v márnici uvádí 21 let. Podle data na náhrobku ze čtvrté sezóny (S04E01) by jí bylo 20.
+- Chloeina cedulka v márnici uvádí 21 let. Podle data na náhrobku ze čtvrté sezony (S04E01) by jí bylo 20.
 - Lionel je v krátkém záběru oholený, ačkoli v S06E22 měl strniště.
 - `[I]` Lionela odtáhne od řeky postava v kabátě hned po povodni, zatímco Lana se skrývá v Šanghaji. Podle S07E05 jde nejspíš o Marilyn, kterou Lana platí. Zdroje ale neříkají, jak to Lana tak rychle zařídila.
 - `[I]` Clark o dvojníkovi ví, a přesto Lois neřekne, že v sídle nebyl on.

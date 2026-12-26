@@ -9,7 +9,7 @@ rezie: "Jeannot Szwarc"
 postavy: [Clark Kent, Lana Lang, Lois Lane, Chloe Sullivan, Lex Luthor, Jason Teague, Jonathan Kent, Martha Kent, Margaret Isobel Thoreaux, Madelyn Hibbins, Brianna Withridge, Magistrate Wilkins, Mr. Jacobson]
 lokace: [Francie 1604, byt nad Talonem, Kent Farm, Luthor Mansion, les, Kawatche Caves]
 temata: [posedlost, pomsta, magie jako slabina, tajemství mezi blízkými, honba za mocí]
-linie: [kameny moci, Lanino tetování a Isobel, Lana a Jason, Lexův zájem o jeskyně]
+linie: [Kameny moci, Lanino tetování a Isobel, Lana a Jason, Lexův zájem o jeskyně]
 protivnik: "Margaret Isobel Thoreaux, Madelyn Hibbins, Brianna Withridge"
 dulezitost: 4
 ---
@@ -21,9 +21,9 @@ dulezitost: 4
 Lana má od S04E01 na zádech znamení, které jí zůstalo po dotyku náhrobku hraběnky Margaret Isobel Thoreaux v Paříži. V S04E05 je ukázala Jasonovi spolu se stejným symbolem v jeskyních. Clark, tehdy pod vlivem Kal-Ela, uložil v S04E01 do jeskynního oltáře první ze tří kamenů. Lex vlastní rukopis se skrytou mapou (S04E05). Jason právě přišel o práci (S04E07) a Lana si myslí, že ho udal Clark.
 
 ## Děj
-1. **Hranice, Francie 1604.** Isobel, Madelyn Hibbins a Brianna Withridge čekají na upálení za čarodějnictví. Soudce Wilkins nabídne Isobel možnost vyváznout, prozradí-li mu tajemství tří kamenů moci, a udeří ji. Isobel požádá o svou knihu kouzel a plivne krev na stránku se symbolem. Pronese latinské zaklínadlo, na zádech se jí objeví stejné znamení, jaké má později Lana, a z plamenů přísahá, že znovu povstane a získá kameny i pomstu.
+1. **Hranice, Francie 1604.** Isobel, Madelyn Hibbins a Brianna Withridge čekají na upálení za čarodějnictví. Soudce Wilkins nabídne Isobel možnost vyváznout, prozradí-li mu tajemství tří Kamenů moci, a udeří ji. Isobel požádá o svou knihu kouzel a plivne krev na stránku se symbolem. Pronese latinské zaklínadlo, na zádech se jí objeví stejné znamení, jaké má později Lana, a z plamenů přísahá, že znovu povstane a získá kameny i pomstu.
 2. **Kniha z internetové aukce.** Lana ukazuje Jasonovi v bytě nad Talonem Isobelinu knihu, za kterou vyčerpala kreditní kartu. Jakmile se dotkne zakrvácené stránky, oheň v krbu vyšlehne, oči se jí fialově rozzáří a do jejího těla vstoupí Isobel. Jasonovi jen odpoví, že jí nikdy nebylo lépe.
-3. **Vnucená oslava.** Lois přiveze na farmu výzdobu a oznámí Clarkovi, že se ve stodole bude druhý den konat překvapení k Chloiným osmnáctinám. Clark se brání: rodiče jsou pryč a má přijet zástupce Princetonu. Lois jeho námitky přejde.
+3. **Vnucená oslava.** Lois přiveze na farmu výzdobu a oznámí Clarkovi, že se ve stodole bude druhý den konat překvapení k Chloeiným osmnáctinám. Clark se brání: rodiče jsou pryč a má přijet zástupce Princetonu. Lois jeho námitky přejde.
 4. **Vlas dvou panen.** Lois a Chloe najdou Lanu nad podivným pokusem. Lana má držet Chloe stranou, místo toho sbírá přísady do lektvaru. Potřebuje vlasy dvou panen: jeden vezme sobě, druhý Lois. Ten se ukáže jako nepoužitelný, protože Lois na rozdíl od Lany a Clarka panna není.
 5. **Clarkova kštice.** Isobel přijde za Clarkem, který balí velký dárek, a pokusí se ho svést. Když mu chce ustřihnout vlas, nůžky se zlomí. Vymluví se na vzpomínkové album a otrávený Clark jí pár vlasů dá.
 6. **Klavír bez konce.** V sídle Luthorů si Isobel vyžádá staré víno „na oslavu“. Všimne si vystaveného rukopisu, rozhněvá se, že ho má Lex, a kouzlem ho nechá zmizet. Lexe znehybní, řekne mu, že mapa nebyla určena jemu, a prokleje ho, aby donekonečna hrál na klavír.
@@ -67,13 +67,13 @@ Prolog ve Francii roku 1604 dává sezonní linii historickou hloubku. Současn�
 - **S04E15:** Isobel se v Šanghaji v Lanině těle vrátí a bojuje s Clarkem o další kámen.
 - **S04E19:** Lois se o Clarkových schopnostech znovu dozví a znovu na ně zapomene.
 - **S04E22:** Isobel Laninýma rukama zabije Genevieve a znamení zmizí.
-- **S08E17:** magie se vrací se Zatannou, opět při Chloiných narozeninách.
+- **S08E17:** magie se vrací se Zatannou, opět při Chloeiných narozeninách.
 - **S10E05:** Lois posedne bohyně Isis; Clark čelí stejnému typu situace.
 
 ## Problémy a nelogičnosti
-- `[R]` Wiki spouští posedlost dotykem zakrvácené stránky, Wikipedia tím, že Lana z knihy čte.
+- `[R]` Wiki spouští posedlost dotykem zakrvácené stránky, Wikipedie tím, že Lana z knihy čte.
 - Podle této epizody Isobel bez knihy čarovat nemůže, v S04E15 to však svede. Na rozpor upozorňuje i wiki.
-- Chloin náhrobek v S04E01 uvádí rok narození 1987, tady slaví osmnáctiny. Buď je na náhrobku chyba, nebo se děj odehrává až počátkem roku 2005.
+- Chloein náhrobek v S04E01 uvádí rok narození 1987, tady slaví osmnáctiny. Buď je na náhrobku chyba, nebo se děj odehrává až počátkem roku 2005.
 - Lex v S03E12 tvrdil, že na klavír hrát neumí; zde hraje sám od sebe ještě před zakletím.
 - Lana při představení knihy prohodí hraběnčina křestní jména.
 - Zlomené nůžky otevírají otázku, jak se Clark vůbec stříhá. Seriál odpověď nedává; Clark své vlasy Isobel dá, zdroj ale nepopisuje jak.

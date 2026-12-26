@@ -7,9 +7,9 @@ vysilano: 2010-02-26
 scenar: "Al Septien & Turi Meyer"
 rezie: "Turi Meyer"
 postavy: [Clark Kent, Lois Lane, Chloe Sullivan, Oliver Queen, Tess Mercer, Zod, Faora, Vala, Bernard Chisholm, Molly Nichols]
-lokace: [Metropolis, knihkupectví, Daily Planet, kavárna, LuthorCorp, Metropolis General Hospital, Chisholmova laboratoř, Chloin sklad zbraní]
+lokace: [Metropolis, knihkupectví, Daily Planet, kavárna, LuthorCorp, Metropolis General Hospital, Chisholmova laboratoř, Chloein sklad zbraní]
 temata: [strach z cizinců, vina a odpovědnost, tajemství mezi spojenci, důvěra jako zbraň]
-linie: [Zod a Kandořané, Chloin arzenál, sbližování Clarka se Zodem, Checkmate, Lois a tajný kontakt]
+linie: [Zod a Kandořané, Chloein arzenál, sbližování Clarka se Zodem, Checkmate, Lois a tajný kontakt]
 protivnik: "Bernard Chisholm"
 dulezitost: 5
 ---
@@ -69,16 +69,16 @@ Chisholm chce Zoda rozřezat, když dovnitř vtrhne Clark a odhodí ho. Únosce 
 ## Důsledky a návaznosti
 - S09E15: Zod zkouší sluch, Tess jeho schopnosti odhalí a on se poprvé vydává za Blura.
 - S09E16: Amanda Waller má krev z laboratoře jako důkaz blížící se hrozby a John Jones ji zničí.
-- S09E17: Clark najde Chloiny sklady, Corben se vrátí a Zod předá svou krev vojákům.
+- S09E17: Clark najde Chloeiny sklady, Corben se vrátí a Zod předá svou krev vojákům.
 - S09E19: Vala se po Faořině smrti přidá k Zodovi.
 - S09E21: Tým hrdinů je na střet s Kandořany vyzbrojen kryptonitem.
 
 ## Problémy a nelogičnosti
 - [R] Podle wiki Chloe odmítá Clarkovi o zbraních říct, podle Wikipedie Oliver usoudí, že to vědět má, ale až nastane vhodná chvíle.
-- Lois viděla Zoda umírat. Jak jí bylo vysvětleno, že přežil, recap neuvádí. V S09E21 se na to sama ptá.
-- [I] Zod se Lois vydává za agenta FBI, ačkoli ho z S09E10 zná jménem jako Clarkova přítele. Recap neuvádí, že by ji to zarazilo.
+- Lois viděla Zoda umírat. Jak jí bylo vysvětleno, že přežil, souhrn neuvádí. V S09E21 se na to sama ptá.
+- [I] Zod se Lois vydává za agenta FBI, ačkoli ho z S09E10 zná jménem jako Clarkova přítele. Souhrn neuvádí, že by ji to zarazilo.
 - [I] Zod o pokusech svých vědců údajně nevěděl, přestože se odehrávaly dlouhodobě a hledaly přesně to, co chtěl.
-- [I] Clark se podle recapu nezeptá, zda jeho krev Zodovi nedala víc než život.
+- [I] Clark se podle souhrnu nezeptá, zda jeho krev Zodovi nedala víc než život.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Conspiracy

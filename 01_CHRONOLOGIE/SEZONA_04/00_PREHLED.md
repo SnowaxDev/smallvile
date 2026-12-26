@@ -1,6 +1,6 @@
 # Sezona 4 – přehled
 
-Souhrn 22 epizod od S04E01 do S04E22. Podrobnosti jsou v souborech jednotlivých dílů, na které odkazuje tabulka na konci. Značky jistoty podle `00_META/STANDARD.md`: `[R]` = zdroje si odporují, `[N]` = neověřeno, `[I]` = interpretace.
+Souhrn 22 epizod od S04E01 do S04E22. Podrobnosti jsou v rozborech jednotlivých dílů, na které odkazuje tabulka na konci. Značky jistoty podle `00_META/STANDARD.md`: `[R]` = zdroje si odporují, `[N]` = neověřeno, `[I]` = interpretace.
 
 ## Základní údaje
 
@@ -14,9 +14,9 @@ Souhrn 22 epizod od S04E01 do S04E22. Podrobnosti jsou v souborech jednotlivých
 | Změny v obsazení | odešel Sam Jones III (Pete Ross); Jensen Ackles je v titulcích jen v této sezoně a chybí v S04E17 a S04E20 |
 | Sledovanost v USA | nejvíc S04E04 (6,20 milionu), nejméně S04E17 (3,85 milionu) |
 
-`[R]` Wikipedia v textu uvádí průměr 4,4 milionu diváků. Čísla jednotlivých epizod v tabulce téže stránky dávají v průměru asi 5,0 milionu.
+`[R]` Wikipedie v textu uvádí průměr 4,4 milionu diváků. Čísla jednotlivých epizod v tabulce téže stránky dávají v průměru asi 5,0 milionu.
 
-**Okolnosti vzniku.** Podle Alfreda Gougha (podcast Talk Ville, citováno fan wiki) sezonu změnily tři události: smrt Christophera Reevea, dostupnost Margot Kidder jen na dvě epizody a uvolnění Jensena Acklese pro pilot seriálu Supernatural. Tvůrci pak museli Jasonův příběh rychle uzavřít.
+**Okolnosti vzniku.** Podle Alfreda Gougha (podcast Talk Ville, citováno fan-wiki) sezonu změnily tři události: smrt Christophera Reevea, dostupnost Margot Kidder jen na dvě epizody a uvolnění Jensena Acklese pro pilot seriálu Supernatural. Tvůrci pak museli Jasonův příběh rychle uzavřít.
 
 ## O čem sezona je
 
@@ -66,7 +66,7 @@ V S04E08 Lana koupí Isobelinu knihu kouzel a hraběnka ovládne její tělo. S 
 
 S04E09 zpochybní Lexe z jiné strany. Odložená milenka na něj hodí vraždu a Clark při očišťování zjistí, jak se k ženám chová. Pomáhá mu Lionel, jehož rady fungují. Do města zároveň přijíždí Jasonova matka Genevieve Teague, jejíž tvář Lana viděla ve snu o Isobelině popravě. Jason začne pochybovat, zda se s Lanou potkal náhodou.
 
-V S04E10 unikne z LuthorCorpu toxin vyvíjený pro armádu, který lidem ukazuje nejhorší strach. Clark vidí druhý meteorický déšť a Lanu, která ho po přiznání odmítne. Lex vidí sám sebe jako prezidenta, který zničí svět. Lex vyzkouší protilék na sobě, což je jeho nejčistší čin v sezoně `[I]`. Clark si odnese závěr, že má mlčet. Lionela mezitím neznámý příznivec dostane z vězení. Až S04E20 potvrdí, že to byla Genevieve a že za to chce protislužbu.
+V S04E10 unikne z LuthorCorpu toxin vyvíjený pro armádu, který lidem ukazuje nejhorší strach. Clark vidí druhý meteorický roj a Lanu, která ho po přiznání odmítne. Lex vidí sám sebe jako prezidenta, který zničí svět. Lex vyzkouší protilék na sobě, což je jeho nejčistší čin v sezoně `[I]`. Clark si odnese závěr, že má mlčet. Lionela mezitím neznámý příznivec dostane z vězení. Až S04E20 potvrdí, že to byla Genevieve a že za to chce protislužbu.
 
 ### Fáze 3: Cena mlčení (S04E11–S04E14)
 
@@ -97,9 +97,9 @@ Ples, amnézie, dočasné rodičovství a falešná škola uzavírají dospívá
 
 Na začátku finále je rozložení jasné: Fire je v jeskyni, Air má Lana, Water Lionel. Genevieve míří k Laně.
 
-### Fáze 6: Vyřazení a druhý déšť (S04E22)
+### Fáze 6: Vyřazení a druhý roj (S04E22)
 
-Genevieve přepadne Lanu, probudí se Isobel a kamenem ji probodne. Rodová msta je dokonána a znamení zmizí. Krev na kameni ale přivolá meteorický déšť a temnou sílu z Kryptonu. Lex najde Lanu nad mrtvolou a nabídne jí ochranu, Lionel tělo odveze a vydírá jím oba. Armáda přeruší slavnostní vyřazení evakuací. Zbytek popisuje oddíl Finále a cliffhanger.
+Genevieve přepadne Lanu, probudí se Isobel a kamenem ji probodne. Rodová msta je dokonána a znamení zmizí. Krev na kameni ale přivolá meteorický roj a temnou sílu z Kryptonu. Lex najde Lanu nad mrtvolou a nabídne jí ochranu, Lionel tělo odveze a vydírá jím oba. Armáda přeruší slavnostní vyřazení evakuací. Zbytek popisuje oddíl Finále a cliffhanger.
 
 ## Hlavní linie
 
@@ -108,7 +108,7 @@ Genevieve přepadne Lanu, probudí se Isobel a kamenem ji probodne. Rodová msta
 | **Kameny moci** | Kal-El uloží Fire v jeskyni (S04E01) | mapa v rukopisu (S04E05); Water vymění těla (S04E06); Air ze Šanghaje (S04E15); Lana předstírá krádež (S04E16); Water u Teagueových (S04E18) a u Lionela (S04E20, S04E21) | krev na kameni a sjednocení (S04E22) | vznikl Crystal of Knowledge, Clark ho v Arktidě odhodil |
 | **Clark a Jor-El** | návrat jako Kal-El (S04E01) | odklad kvůli normálnímu životu (S04E03–S04E07); Swannův odkaz a klíč (S04E15) | Jor-Elova výčitka a splnění úkolu (S04E22) | úkol splněn pozdě, následky se teprve ukážou |
 | **Clarkovo tajemství** | Martha zachraňuje Clarka (S04E01) | Bart zná jeho sílu i slabinu (S04E05); strach z odmítnutí (S04E10); Alicia (S04E11) | Chloe vidí chycené auto (S04E12) | Chloe mlčí a je s ním v Arktidě, aniž o tom ví (S04E22) |
-| **Clark a Lex** | rozchod po S03E22, složka jako smírčí dar (S04E04) | Jasonův vyhazov (S04E07); Shannon Bell (S04E09); „bratr" (S04E16) | rozdělený Lex (S04E17) | zdvořilá nedůvěra; Lex pátrá po Clarkově roli (S04E19, S04E22) |
+| **Clark a Lex** | rozchod po S03E22, složka jako smírčí dar (S04E04) | Jasonův vyhazov (S04E07); Shannon Bell (S04E09); „bratr“ (S04E16) | rozdělený Lex (S04E17) | zdvořilá nedůvěra; Lex pátrá po Clarkově roli (S04E19, S04E22) |
 | **Lana, Jason a Isobel** | hrobka v Paříži (S04E01) | znamení v jeskyni (S04E05); posednutí (S04E08); Genevieve (S04E09); rodová vina (S04E14) | Isobel zabije Genevieve (S04E22) | znamení je pryč, vztah skončil, Lanu spojuje s Lexem utajená smrt |
 | **Lionel** | odsouzení (S04E02) | uzdravení (S04E06); propuštění (S04E10); vystupuje jako kajícník (S04E09, S04E11) | návrat starého já (S04E17), otrava Genevieve (S04E20) | katatonie s kryptonskými symboly v hlavě (S04E22) |
 | **Fotbal a budoucnost** | Clark jde do týmu (S04E03) | quarterback (S04E04); titul a stipendium (S04E07) | odmítnutí stipendia (S04E13) | Clark volí Central Kansas University (S04E21) |
@@ -166,7 +166,7 @@ Genevieve přepadne Lanu, probudí se Isobel a kamenem ji probodne. Rodová msta
 - **Magie** jako skutečná síla a další Clarkova slabina (S04E08, S04E15).
 - **Znamení přenosu** a krevní msta mezi Isobel a rodem vévodkyně Gertrude (S04E01, S04E09, S04E14).
 - **Schopnosti bez meteoritů:** Bart Allen (S04E05) a dědičná moc Mikhaila Mxyzptlka (S04E07).
-- **Level 33.1** jako fungující zařízení (S04E07; název padl už v S03E11).
+- **Level 33.1** jako fungující zařízení (S04E07; název podle wiki padl už v S03E11).
 - **Kryptonitový prsten** v ruce Lexovy temné poloviny (S04E17).
 - **Lionel jako nositel kryptonských symbolů** a **černá loď** (S04E22).
 
@@ -186,7 +186,7 @@ Genevieve přepadne Lanu, probudí se Isobel a kamenem ji probodne. Rodová msta
 12. Bridgette Crosby je mrtvá, její kámen mají Teagueovi (S04E18).
 13. Lionel otráví Genevieve a získá cestu ke Crystal of Water (S04E20).
 14. Lionel prozradí Lanu a postřelí Jasona dřív, než promluví o Clarkovi (S04E21).
-15. Lana v moci Isobel zabije Genevieve a krev na kameni přivolá déšť (S04E22).
+15. Lana v moci Isobel zabije Genevieve a krev na kameni přivolá roj (S04E22).
 
 ## Finále a cliffhanger
 
@@ -218,7 +218,7 @@ Pak začnou meteory dopadat. Epizoda nechá otevřené téměř všechny osudy:
 - `[I]` Kameny jsou nejdůležitější linie, ale mezi S04E08 a S04E15 stojí skoro celé stranou. Naléhavost, kterou Clarkovi vyčítá Jor-El v S04E22, divák z děje necítí.
 - `[I]` Pohyb kamenů se často odehrává mimo obraz nebo telefonicky: předání Crosby (S04E06), její smrt (S04E18), získání Water Lionelem (mezi S04E20 a S04E21). Bez poznámek se ztrácí přehled, kdo co má.
 - `[I]` Lionelův proces, na který mířila celá třetí sezona, se vyřeší jednou větou (S04E02).
-- `[I]` Alicia zemře v S04E12 a hned v S04E13 na Clarkovi není zármutek znát. Fan wiki to vysvětluje možným časovým odstupem.
+- `[I]` Alicia zemře v S04E12 a hned v S04E13 na Clarkovi není zármutek znát. Fan-wiki to vysvětluje možným časovým odstupem.
 - `[I]` Jasonův pád od milujícího partnera k únosci má příčiny, ale poslední kroky jsou uspěchané. Souvisí to s Acklesovým odchodem na jiný pilot; v S04E17 a S04E20 Jason úplně chybí.
 - `[I]` Lionelova několikaměsíční náprava se vypne během jednoho souboje (S04E17).
 
@@ -227,9 +227,9 @@ Pak začnou meteory dopadat. Epizoda nechá otevřené téměř všechny osudy:
 - Lexovo pravidelné čištění krve (S04E01) se už nikdy nezmíní.
 - Isobel v S04E08 bez knihy čarovat nemůže, v S04E15 ano.
 - Kdo přeplatil vojáky v Šanghaji, se nedozvíme (S04E15).
-- Lionelovo označení Lany za „vyvolenou" zůstane bez vysvětlení (S04E21).
-- `[R]` Podle recapu S04E21 Lionel prozradí skutečnost, protože Lana kámen opravdu má. Heslo fan wiki o Genevieve mluví o lži.
-- Chloin náhrobek uvádí rok 1987 (S04E01), ale v S04E08 slaví osmnáctiny.
+- Lionelovo označení Lany za „vyvolenou“ zůstane bez vysvětlení (S04E21).
+- `[R]` Podle souhrnu S04E21 Lionel prozradí skutečnost, protože Lana kámen opravdu má. Heslo fan-wiki o Genevieve mluví o lži.
+- Chloein náhrobek uvádí rok 1987 (S04E01), ale v S04E08 slaví osmnáctiny.
 - Jonathan v S04E21 tvrdí, že na vysokou nešel; v S01E15 se s Marthou poznali na Metropolis University.
 - Zranění mizí mezi díly: Jonathan je zdravý po psím kousnutí (S04E14, S04E15) i po průstřelu nohy (S04E17, S04E18).
 
@@ -266,7 +266,7 @@ Důležitost 1–5 podle standardu: 1 = samostatná výplň, 5 = klíčová pro 
 | [S04E19](./S04E19_Blank.md) | Blank | Clark ztratí paměť a Chloe ho musí naučit, kým je. | 3 |
 | [S04E20](./S04E20_Ageless.md) | Ageless | Clark a Lana vychovávají chlapce, který během krátké doby zestárne a zemře. | 3 |
 | [S04E21](./S04E21_Forever.md) | Forever | Fotograf vězní spolužáky ve falešné škole a Teagueovi mučí Luthory kvůli kameni. | 4 |
-| [S04E22](./S04E22_Commencement.md) | Commencement | Krev na kameni přivolá druhý meteorický déšť a Clark spojí všechny tři kameny. | 5 |
+| [S04E22](./S04E22_Commencement.md) | Commencement | Krev na kameni přivolá druhý meteorický roj a Clark spojí všechny tři kameny. | 5 |
 
 ## Zdroje
 

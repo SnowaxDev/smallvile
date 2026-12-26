@@ -9,7 +9,7 @@ rezie: "Kevin Fair"
 postavy: [Clark Kent, Chloe Sullivan, Lois Lane, Oliver Queen, Victoria Sinclair, Alia]
 lokace: [Roulette Club, ulice Metropolis, vrakoviště, Kent Farm, LuthorCorp Plaza, Watchtower, Metro Coffee Stop, střecha Daily Planet]
 temata: [hra, manipulace, vina, znovuzrození hrdiny, účel a prostředky]
-linie: [Oliverův pád a návrat, Chloina tajemství, Lois a Clark, Zod a Kandořané]
+linie: [Oliverův pád a návrat, Chloeina tajemství, Lois a Clark, Zod a Kandořané]
 protivnik: "Victoria Sinclair / Roulette (z pověření Chloe Sullivan)"
 dulezitost: 4
 ---

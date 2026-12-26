@@ -81,11 +81,11 @@ Rodinný dům z roku 1995 střídá laboratoř 33.1, kde se matka s dcerou znovu
 
 ## Problémy a nelogičnosti
 
-- Uprchlík z Belle Reve používá v sídle schopnost, kterou recap nepopisuje; poznámka wiki ji přirovnává k lasu ze vzduchu.
+- Uprchlík z Belle Reve používá v sídle schopnost, kterou souhrn nepopisuje; poznámka wiki ji přirovnává k lasu ze vzduchu.
 - [R] Odchod Moiry: v úvodu ji odvádějí muži v oblecích, ale poznámky wiki mluví o dobrovolné hospitalizaci, když bylo Chloe osm. V S02E07 Chloe tvrdila, že matka odešla, když jí bylo pět, a S05E14 klade hospitalizaci do jejích dvanácti.
 - Nákaza Chloe předpokládá pobyt ve Smallville už v dětství, ačkoli se podle dřívějších dílů přistěhovala až ve třinácti.
 - V S05E14 byla Moira blondýna.
-- [R] Zbraň, z níž Chloe střílí na Lexe, je v recapu běžná střelná zbraň, v poznámkách téže stránky plynová.
+- [R] Zbraň, z níž Chloe střílí na Lexe, je v souhrnu běžná střelná zbraň, v poznámkách téže stránky plynová.
 - Není ukázáno, jak se Moira dostala ze zařízení, když ji strážní chytili. Zřejmě ji Clark odnesl spolu s Chloe.
 - [I] Lex ví, že Chloe je vůči Moiře bezbranná, a přesto obě umístí do jedné cely.
 - [I] Clark se dozví o potratu a ví, že Laně hrozí u Lexe nebezpečí, ale o Moiře ani o 33.1 jí v nemocnici nic neřekne.

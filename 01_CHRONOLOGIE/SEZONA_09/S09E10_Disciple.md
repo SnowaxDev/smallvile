@@ -18,7 +18,7 @@ dulezitost: 3
 **Logline:** Lukostřelec v podobě Green Arrowa útočí na ženy kolem Olivera, aby ho donutil dokončit starý výcvik zabijáka. Zod mezitím navštíví zraněnou Lois a Clark mu poprvé pohrozí zničením.
 
 ## Výchozí situace
-Clark a Lois spolu na konci S09E09 začali chodit. Clark se podle vidiny budoucnosti rozhodl Zoda nepřemáhat bojem a Kandořané před ním poklekli. Oliver se po osobním pádu vrátil k hrdinství díky „hře", kterou proti němu tajně nastražila Chloe (S09E05), a vzal si pod křídla Miu Dearden (S09E06). Mia zatím neví, že je Green Arrow.
+Clark a Lois spolu na konci S09E09 začali chodit. Clark se podle vidiny budoucnosti rozhodl Zoda nepřemáhat bojem a Kandořané před ním poklekli. Oliver se po osobním pádu vrátil k hrdinství díky „hře“, kterou proti němu tajně nastražila Chloe (S09E05), a vzal si pod křídla Miu Dearden (S09E06). Mia zatím neví, že je Green Arrow.
 
 ## Děj
 
@@ -35,7 +35,7 @@ Clark a Lois spolu na konci S09E09 začali chodit. Clark se podle vidiny budoucn
 6. V nemocnici se Clark Lois omlouvá, že ji nechal samotnou. Lois to odmítá a útočníka považuje za napodobitele Green Arrowa, který touží po titulcích.
 7. Na chodbě Chloe Oliverovi řekne, že centimetr vedle by Lois do několika minut vykrvácela. Oliver ví, že to není štěstí. Takový zásah má protivníka vyřadit, ne zabít, a umí ho na světě jen pár lidí. Na fotografii pozná typ šípu, ale před Chloe mlčí. Ve své kanceláři vytáhne z tajné schránky stejný šíp zabalený v látce s keltským znakem a vysloví jméno Vordigan.
 8. Jinde si zjizvený muž se stejným znakem na krku ovazuje tělo, obléká černou kůži a před zrcadlem si zakrývá tvář kapucí.
-9. Lois hledá na počítači původ šípu, když jí Zod přinese květiny. Představí se jako Clarkův přítel, skládá jí poklony a slibuje, že jí někdy poví o skutečném Clarkovi. Když se zmíní o „adoptivních" rodičích, z její reakce pozná, že o Clarkově původu nic neví. Dá jí kryptonský přívěsek, údajně z výprodeje v nemocnici, a vzkáže Clarkovi, že má štěstí. Lois ho podezírá, ale hraje s ním.
+9. Lois hledá na počítači původ šípu, když jí Zod přinese květiny. Představí se jako Clarkův přítel, skládá jí poklony a slibuje, že jí někdy poví o skutečném Clarkovi. Když se zmíní o „adoptivních“ rodičích, z její reakce pozná, že o Clarkově původu nic neví. Dá jí kryptonský přívěsek, údajně z výprodeje v nemocnici, a vzkáže Clarkovi, že má štěstí. Lois ho podezírá, ale hraje s ním.
 
 ### Žádní milenci, spojenci ani žáci
 10. Mia najde u Olivera nástěnku se snímky ze sledovacích kamer a chce pomoci. Oliver ji odmítne: učit ji dál nemůže a má odejít.
@@ -74,24 +74,24 @@ Vordigan vystřelí na Miu tři šípy. Oliver ji odstrčí a postaví se jim do
 Hlavní souboj se odehrává v bludišti z živých plotů na soukromém sídle v Coast City, ostatní scény v noční Metropolis, v nemocnici a na farmě. Watchtower se ukáže jako zranitelná: útočník se dostane až ke Chloe.
 
 ## Mytologie, schopnosti, předměty
-- **Bratrstvo Sion:** Přísaha „žádní milenci, žádní spojenci, žádní žáci" určuje i pořadí obětí.
+- **Bratrstvo Sion:** Přísaha „žádní milenci, žádní spojenci, žádní žáci“ určuje i pořadí obětí.
 - **Raův přívěsek:** Symbol dobra, který Zod použije jako vzkaz.
 - **Book of Rao:** Cíl Zodova hledání. Clark ji uvidí až v S09E20.
 - **Vordigan** je obdoba komiksového Merlyna.
 
 ## Důsledky a návaznosti
 - S09E07: Zodovo popření vraždy se ukáže jako pravdivé v S09E13, kde se přizná Alia.
-- S09E05 a S09E06: Zdroj Chloina tajemství a začátek Miina výcviku.
+- S09E05 a S09E06: Zdroj Chloeina tajemství a začátek Miina výcviku.
 - S09E13: Clark zničí solární věž, na kterou se Zod na konci dívá.
 - S09E20: Book of Rao je z úkrytu pryč.
 - Podle wiki jde o poslední vystoupení Mii.
 - S10E20: Vordigan je znovu uveden mezi postavami a v pasti, kterou hrdinové řeší, se objeví symbol lukostřelce.
 
 ## Problémy a nelogičnosti
-- [R] Wikipedie uvádí, že Oliver nechal zraněného Vordigana policii. Recap wiki jeho další osud nezmiňuje.
+- [R] Wikipedie uvádí, že Oliver nechal zraněného Vordigana policii. Souhrn na wiki jeho další osud nezmiňuje.
 - Dark Archer pronikne do Watchtower bez vysvětlení, odkud o ní ví.
-- [I] Lois má krátce po průstřelu ramene oblečené večerní šaty a recap ji označuje za plně zotavenou.
-- [I] Faora mluví o „znovuzískání" sil přes Book of Rao, S09E20 a S09E21 z ní však dělají prostředek k odchodu Kryptoňanů ze Země. Význam knihy se mezi díly posunul, nebo ji Kandořané špatně odhadli.
+- [I] Lois má krátce po průstřelu ramene oblečené večerní šaty a souhrn ji označuje za plně zotavenou.
+- [I] Faora mluví o „znovuzískání“ sil přes Book of Rao, S09E20 a S09E21 z ní však dělají prostředek k odchodu Kryptoňanů ze Země. Význam knihy se mezi díly posunul, nebo ji Kandořané špatně odhadli.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Disciple

@@ -25,13 +25,13 @@ Lois byla v S04E13 vyloučena z Metropolis University a stěhuje se zpět ke Ken
 2. Lois na cestě ke Kentovým srazí v noci psa. Zděšená ho naloží a odveze na farmu, kde se zdá být v pořádku.
 3. Kentovi se v noci probudí: pes přetrhl řetěz, vnikl do domu a dostal se do lednice. Ve stodole navíc najdou roztříštěný dřevěný sloup. Lois, která je na psy silně alergická, jde spát. Clark využije toho, že ho nevidí, a sloup opraví superrychlostí. Pes ho pozoruje.
 4. Ráno Chloe přiveze Lois poštu. Clark si postěžuje, že před Lois nemůže být sám sebou. Chloe poznamená, že před psem ano, a připomene, že tu je i ona. Je to další nenápadná výzva, aby se svěřil.
-5. Clark psa přiváže k traktoru, ale zvíře traktor protáhne plotem až před dům. Rentgenovým pohledem pak Clark najde pod kůží identifikační čip. Lois je v šoku; Chloe překvapení jen hraje, aby Clarka kryla.
+5. Clark psa přiváže k traktoru, ale zvíře traktor protáhne plotem až před dům. Rentgenovým zrakem pak Clark najde pod kůží identifikační čip. Lois je v šoku; Chloe překvapení jen hraje, aby Clarka kryla.
 6. Clark a Lois vezmou psa do útulku, který vedou právě Greenfieldovi. Pes na Zacka vrčí. Čip ukáže jako vlastníka LuthorCorp. Zack nabídne, že psa vrátí, ale Clark mu ho nenechá a pošle ho s Lois domů. Zanechá však jméno a telefon, takže bratři vědí, kde pes je.
 7. Vyjde najevo, že Josh pracoval v laboratoři LuthorCorp a pomocí kryptonitové injekce vytváří silné psy. Bratři plánují, jak dostat Einsteina zpět.
 8. Clark se ptá Lexe. Rozhovor je napjatý. Lex potvrdí, že jeden z nevydařených vedlejších projektů jeho otce skutečně tvořil psy s mimořádnou silou pomocí meteorické horniny, ale zvířata nechal utratit. Naznačí, že pokud se Clarkův pes chová neobvykle, představuje pro něj riziko. Clark zalže, že je pes úplně normální.
 9. Doma se Martha a Jonathan přou, zda psa nechat, zvlášť když rozlomí jídelní stůl. Večer Jonathana napadne Hercules. Retrívr ho ubrání a oba psi na sebe vrčí, dokud Hercula neodvolá píšťalka.
 10. V nemocnici si Clark s Marthou spojí útok s přepadením obchodu. Lois upozorní, že o psovi na farmě věděli jen Lex a bratři z útulku. Jonathan Clarka varuje: jestli se retrívr na loupeži podílel, bude muset být utracen. Clark trvá na tom, že je to dobrý pes a potřebuje šanci.
-11. Clark a Lois prohledají útulek a najdou mapu a rozvrh převozu výplat LuthorCorp. Clark chce Lois odbýt a vyrazit superrychlostí, ale ona trvá na tom, že bude řídit, a jede pomalu a opatrně. Clark proto bratry vyhledá superslyšením.
+11. Clark a Lois prohledají útulek a najdou mapu a rozvrh převozu výplat LuthorCorp. Clark chce Lois odbýt a vyrazit superrychlostí, ale ona trvá na tom, že bude řídit, a jede pomalu a opatrně. Clark proto bratry vyhledá supersluchem.
 12. Bratři právě přepadli obrněný vůz. Psy mají v dodávce v klecích, nad nimiž jsou ampulky s tekutým kryptonitem. Lois pomáhá strážím, Clark vleze do dodávky a otevře Einsteinovi klec. Pes vyskočí, ampulky se rozbijí a oslabený Clark s Herculem odjíždí v dodávce s lupiči.
 13. Bratři zastaví, aby vyměnili auto, objeví Clarka, zavřou ho do klece a chystají se vůz vyhodit do povětří. Einstein, který vůz pronásledoval, skočí dovnitř a vytáhne Clarka. Clark bratry omráčí. Pes pomůže ven i Herculovi, jeden z nich ale uvázne v plamenech (zdroj výslovně neříká který; podle kontextu nejspíš Einstein [N]). Clark proto navzdory kryptonitu skočí zpět, psa vynese a superrychlostí unikne těsně před výbuchem.
 14. Veterinář prohlásí retrívra za zdravého. Lex si ho přijde odvézt, ale Clark oznámí, že mu pes zachránil život a že si ho nechá. Jonathan souhlasí a Martha navrhne jméno Shelby podle psa, kterého měla jako dítě.
@@ -61,7 +61,7 @@ Farma je znovu přeplněný domov: dům, stodola a dvorek se stávají místem k
 - **Shelby:** tím vzniká seriálová obdoba Krypta, komiksového Supermanova psa; odkazuje na něj i název dílu.
 - **Rukopis** s mapou ke Kamenům moci; jeho kopii má Jason od Lionela.
 - **Isobelina kletba** se vztahuje na dědice vévodkyně Gertrude, tedy na Teagueovy.
-- **Clark** použije sílu, rychlost, rentgenový pohled a superslyšení.
+- **Clark** použije sílu, rychlost, rentgenový zrak a supersluch.
 
 ## Důsledky a návaznosti
 - Mapa od Lionela přivede Jasona do Číny v S04E15, kde Lionel Laně příběh Gertrude a Isobel doplní.
@@ -71,10 +71,10 @@ Farma je znovu přeplněný domov: dům, stodola a dvorek se stávají místem k
 - Navazuje na S04E01, kde Lois prohlásila, že má slabost pro toulavé psy a nahé muže.
 
 ## Problémy a nelogičnosti
-- Kryptonit v ampulkách Clarka neovlivní, dokud se nerozlije. Fan wiki navrhuje, že sklo obsahovalo olovo.
+- Kryptonit v ampulkách Clarka neovlivní, dokud se nerozlije. Fan-wiki navrhuje, že sklo obsahovalo olovo.
 - Genevieve řekne, že jsou Gertrudini předci, ačkoli mluví o jejích potomcích.
 - Při nárazu bratrů do stěny je vidět, že se kulisa zhoupne.
-- [R] Wikipedia píše, že psa z projektu ukradli; fan wiki uvádí, že Josh v laboratoři pracoval a injekce používal, zatímco Lex tvrdí, že psi byli utraceni. Odkud přesně Einstein pochází, tedy zůstává nejasné.
+- [R] Wikipedie píše, že psa z projektu ukradli; fan-wiki uvádí, že Josh v laboratoři pracoval a injekce používal, zatímco Lex tvrdí, že psi byli utraceni. Odkud přesně Einstein pochází, tedy zůstává nejasné.
 - [I] Seriál neřekne, co se stalo s Herculem.
 
 ## Zdroje

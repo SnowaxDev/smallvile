@@ -35,7 +35,7 @@ Chloe pracuje od S05E05 v Daily Planet. Byt v Talonu se uvolnil, protože se Lan
 
 7. **Vystoupení.** Clark přijde v obleku a předstírá schůzku s Jenningsem, který tu má údajně svůj stůl. Na pódium vystoupí Lois. Začne trapně, pak se rozjede, a když si všimne Clarka, přitancuje k němu pod záminkou tance na klíně, aby se zeptala, co tu dělá. Hledá důkaz, který Jenningse očistí.
 
-8. **Přeslechnutý obchod.** Clark supersluchem zachytí, jak pan Lyon s majitelem řeší půl milionu dolarů a „dívky".
+8. **Přeslechnutý obchod.** Clark supersluchem zachytí, jak pan Lyon s majitelem řeší půl milionu dolarů a „dívky“.
 
 9. **Razie.** Vtrhne policie. Sawyer vyslýchá hosty. Lyon mezitím Lois odvede ven. Majitel tvrdí, že Jennings byl tehdy opilý a Melissa ho odvezla domů, s vraždou však nemá co dělat. Tanečnice Chloe prozradí, že Lyon si z klubu bere dívky, které se už nevrátí, a že Lois odešla s ním. Clarka a Chloe pustí až po hodinách, a to díky Lexovým telefonátům.
 
@@ -95,7 +95,7 @@ Lyon odlétá z heliportu s omráčenou Lois. Clark vyběhne na střechu, zachyt
 - Maggie Sawyer je v S02E12 poručík (Lieutenant), v S03E01 podle wiki kapitán a zde detektiv. Hodnosti spolu nesouhlasí.
 - Výpis hovorů uvádí pro Kansas City, Topeku i Wichitu stejnou předvolbu 206, která patří Seattlu.
 - `[R]` Souhrn wiki označuje Lyona přímo za vraha Melissy, její podrobný přehled děje ale jeho přiznání ani důkaz neuvádí. Wikipedie o vraždě v souvislosti s ním nemluví a píše jen o únosu Lois a záměru prodat ji.
-- `[R]` Wikipedie jednou mluví o zatčení „diplomata", jinde o jeho synovi. Podle wiki byl zatčen syn, pan Lyon.
+- `[R]` Wikipedie jednou mluví o zatčení „diplomata“, jinde o jeho synovi. Podle wiki byl zatčen syn, pan Lyon.
 - `[I]` Lois v převleku stráví večer v klubu a Lyon ji unese během razie, aniž by ho policie zastavila.
 - Erica Durance uvedla, že scéna s tancem byla zamýšlena komediálně a po úpravách působí objektivizujícím dojmem.
 

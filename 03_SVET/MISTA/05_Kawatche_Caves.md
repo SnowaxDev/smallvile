@@ -1,6 +1,6 @@
 # Kawatche Caves
 
-Podzemní síně pod pozemkem Miller's Bend u Smallville, posvátné místo kmene Kawatche a zároveň funkční kryptonské zařízení. Na stěnách je namalovaný příběh, který Clark teprve prožije: muž z hvězd, bratr, který se obrátí proti němu, a žena, jež je mu souzena (S02E10). Ve druhé sezoně jsou jeskyně učebnicí, ve třetí ústy Jor-Ela, ve čtvrté trezorem na kameny moci a od páté dveřmi do Fortress of Solitude. Kdo jejich zařízení spustí, něco získá a něco za to zaplatí: Clark se naučí kryptonsky a skončí v bezvědomí, Walden v katatonii (S02E17) `[I]`.
+Podzemní síně pod pozemkem Miller's Bend u Smallville, posvátné místo kmene Kawatche a zároveň funkční kryptonské zařízení. Na stěnách je namalovaný příběh, který Clark teprve prožije: muž z hvězd, bratr, který se obrátí proti němu, a žena, jež je mu souzena (S02E10). Ve druhé sezoně jsou jeskyně učebnicí, ve třetí ústy Jor-Ela, ve čtvrté trezorem na Kameny moci a od páté dveřmi do Fortress of Solitude. Kdo jejich zařízení spustí, něco získá a něco za to zaplatí: Clark se naučí kryptonsky a skončí v bezvědomí, Walden v katatonii (S02E17) `[I]`.
 
 ## Základní údaje
 
@@ -47,7 +47,7 @@ Prohlubeň přesně ve tvaru klíče, obklopená kruhem symbolů (S02E10, S02E17
 
 ### Vnitřní komora s oltářem
 
-Leží za stěnou s otvorem. Otevře ji Kal-El aktivací tří symbolů (S04E01). Uvnitř stojí kamenný oltář s otvory pro tři kameny moci, kolem nich kryptonské znaky. Oltář kameny drží a spojí je (S04E22), s klíčem pak přenáší do Pevnosti (S05E08, S05E12). Podle wiki zůstala komora od té doby otevřená; Lex v ní najde klíč (S05E01) a Chloe tu zkoumá oltář s baterkou (S05E02), stálé světlo tedy nejspíš chybí `[I]`.
+Leží za stěnou s otvorem. Otevře ji Kal-El aktivací tří symbolů (S04E01). Uvnitř stojí kamenný oltář s otvory pro tři Kameny moci, kolem nich kryptonské znaky. Oltář kameny drží a spojí je (S04E22), s klíčem pak přenáší do Pevnosti (S05E08, S05E12). Podle wiki zůstala komora od té doby otevřená; Lex v ní najde klíč (S05E01) a Chloe tu zkoumá oltář s baterkou (S05E02), stálé světlo tedy nejspíš chybí `[I]`.
 
 ### Prázdnota za stěnou
 
@@ -72,8 +72,8 @@ Trvale tu nežije nikdo; nejblíž obyvateli má [Jor-El](../../02_POSTAVY/15_Jo
 | Kdo | Proč přichází |
 |---|---|
 | [Clark](../../02_POSTAVY/01_Clark_Kent.md) | hledá původ, truchlí, mluví s otcem, později prochází do Pevnosti |
-| Kyla Willowbrook | zkoumá malby pro dědečka a stavbu brání i jako bílý vlk; zemře při útoku na Lionela (S02E10) |
-| Joseph Willowbrook | profesor, který stěnu podle Kyly hledal celý život, znaky ale číst neumí (S02E10); později před Lionelem zapře čepel (S03E20) |
+| [Kyla Willowbrook](../../02_POSTAVY/24_Vedlejsi_postavy.md#kyla-willowbrook) | zkoumá malby pro dědečka a stavbu brání i jako bílý vlk; zemře při útoku na Lionela (S02E10) |
+| [Joseph Willowbrook](../../02_POSTAVY/24_Vedlejsi_postavy.md#joseph-willowbrook) | profesor, který stěnu podle Kyly hledal celý život, znaky ale číst neumí (S02E10); později před Lionelem zapře čepel (S03E20) |
 | Jeremiah Holdsclaw | Josephův student a budoucí vůdce kmene; čepel si vezme jako vyvolený (S03E20) |
 | [Lex](../../02_POSTAVY/02_Lex_Luthor.md) | správce, pak vetřelec; zajímá ho víc Clark než malby `[I]` |
 | Dr. Frederick Walden | Lexem najatý odborník na písmo (S02E14–S02E22) |
@@ -129,7 +129,7 @@ Trvale tu nežije nikdo; nejblíž obyvateli má [Jor-El](../../02_POSTAVY/15_Jo
 | [S09E17](../../01_CHRONOLOGIE/SEZONA_09/S09E17_Upgrade.md) | Branou projde Corben a klíčem se zase přenese pryč | napadne Clarka i Zoda, pak Clarka zbaví vlivu červeného kryptonitu |
 | [S10E08](../../01_CHRONOLOGIE/SEZONA_10/S10E08_Abandoned.md) | Lois podle Swannova deníku a mapy jeskyní pochopí, kde je brána, a s klíčem se vydá do Pevnosti; průchod popisuje jen článek o Pevnosti | smíření s Jor-Elem a Larou |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
 | Sezona | Stav |
 |---|---|
@@ -159,7 +159,7 @@ Trvale tu nežije nikdo; nejblíž obyvateli má [Jor-El](../../02_POSTAVY/15_Jo
 - **`[R]` Kam patří klíč.** Epizody mluví o otvoru ve stěně (S02E17, S04E15), od páté sezony klíč přenáší z oltáře. Článek o oltáři klade k oltáři i rozhovor ze S04E15.
 - **`[R]` Kdo je Sageeth.** Lex, Lionel (S03E20), nebo Davis (S08E18). Viz [mytologie](../07_Mytologie_a_proroctvi.md).
 - **`[N]` Klíč u Swanna.** Jak se dostal ze stěny k němu, zdroje nevysvětlují (S03E17). Článek o jeskyních to jen spojuje s jeho dohodou s Lionelem.
-- **`[N]` Kara v jeskyni.** Tvrdí, že tu čekala od meteorického deště. Je to pozemská dívka Lindsay Harrison, která v ten den zmizela (S03E22). Zda těch patnáct let opravdu strávila v jeskyni, zdroje neříkají.
+- **`[N]` Kara v jeskyni.** Tvrdí, že tu čekala od meteorického roje. Je to pozemská dívka Lindsay Harrison, která v ten den zmizela (S03E22). Zda těch patnáct let opravdu strávila v jeskyni, zdroje neříkají.
 - **`[N]` Ezra Small.** Článek o kmeni uvádí jeho útěk do jeskyní roku 1831 bez epizody. Nepoužívat jako fakt seriálu.
 
 ## Zásady pro další psaní

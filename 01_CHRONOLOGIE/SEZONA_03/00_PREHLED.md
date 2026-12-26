@@ -1,4 +1,4 @@
-# Sezóna 3 – přehled
+# Sezona 3 – přehled
 
 **Jednou větou:** Clark se vrátí z útěku před osudem, ale za návrat zaplatil otec tajným slibem Jor-Elovi, a než si ho Jor-El vyzvedne, přijde Clark o Peta, Lanu i Lexe, zatímco Lex o paměť, přítele a nakonec skoro i o život ve válce s Lionelem.
 
@@ -12,10 +12,10 @@
 | Hlavní obsazení (počet epizod) | Tom Welling – Clark Kent (22), Kristin Kreuk – Lana Lang (22), Michael Rosenbaum – Lex Luthor (22), Sam Jones III – Pete Ross (17), Allison Mack – Chloe Sullivan (20), John Glover – Lionel Luthor (16), Annette O'Toole – Martha Kent (22), John Schneider – Jonathan Kent (20) |
 | Významné vedlejší role | Camille Mitchell – Nancy Adams, Ian Somerhalder – Adam Knight, Françoise Yip – Lia Teng, Gary Hudson – Frank Loder, Rutger Hauer a Patrick Bergin – Morgan Edge, Lorena Gale – Claire Foster, Terence Stamp – hlas Jor-Ela, Christopher Reeve – Virgil Swann |
 | Doba děje | třetí ročník střední školy; hrdinům je 16 až 17 let |
-| Sledovanost v USA | nejvíc 6,92 mil. (S03E04), nejméně 4,32 mil. (S03E19), finále 5,92 mil. [R] Wikipedia uvádí průměr 4,9 mil., prostý průměr hodnot z její vlastní tabulky epizod je však asi 5,6 mil. |
+| Sledovanost v USA | nejvíc 6,92 mil. (S03E04), nejméně 4,32 mil. (S03E19), finále 5,92 mil. [R] Wikipedie uvádí průměr 4,9 mil., prostý průměr hodnot z její vlastní tabulky epizod je však asi 5,6 mil. |
 | Ocenění | DVD vydání získalo cenu Saturn; nominace na Golden Reel (S03E01) a VES Award (S03E16) |
 
-## O čem sezóna je
+## O čem sezona je
 
 **Dramatická otázka:** Může si Clark zvolit vlastní život, když jeho svoboda byla koupena slibem, o němž neví?
 
@@ -38,7 +38,7 @@ Vzorec se opakuje i v mytologii. Jor-El kdysi miloval pozemšťanku, kterou jeho
 - **Chloe Sullivan:** ze zraněné lásky slíbila Lionelovi informace o Clarkovi výměnou za sloupek v Daily Planet (S02E23). O Clarkově úkrytu ví, ale mlčí.
 - **Pete Ross:** jediný vrstevník, který zná Clarkovo tajemství.
 
-## Příběh sezóny po fázích
+## Příběh sezony po fázích
 
 ### 1. Vyhnanství a cena návratu (S03E01–S03E02)
 
@@ -195,7 +195,7 @@ Finále (S03E22) nestaví na velkém souboji, ale na postupném odebírání dů
 
 Montáž nechá otevřené všechny osudy: Clark se vznáší v prázdnotě a má se „znovu narodit“, Jonathan leží v jeskyni, Martha stojí nad vypáleným symbolem, dům s Chloe a Gabem vybuchne, Lex se dusí po sklenici brandy a Lionelovi holí ve vězení hlavu. Lana je v letadle, Pete ve Wichitě.
 
-## Co přechází do další sezóny
+## Co přechází do další sezony
 
 - **Clark jako Kal-El:** vrátí se bez paměti a symbol na poli dostane význam „crusade“ (S04E01).
 - **Jonathan** je po střetu v kómatu (S04E01).
@@ -209,7 +209,7 @@ Montáž nechá otevřené všechny osudy: Clark se vznáší v prázdnotě a m�
 - **Skutečná Kara** přichází až mnohem později (S07E01, S07E02).
 - **Dlouhodobé dluhy:** Jonathanovo srdce (S05E12), Clarkova krev a původ Connera (S10E16), Sageeth (S07E19, S08E18).
 
-## Problémy sezóny
+## Problémy sezony
 
 - **Rozpor ve svědectví.** Clark chce u soudu vypovídat o tom, že Lionel nařídil zvýšit napětí (S03E22), ale k Lexovi se dostal až po zákroku (S03E09).
 - **Pete bez funkce.** Tvůrci uznali, že znalost tajemství z něj nosnou postavu neudělala a naopak ho oddělila od ostatních; proto odešel. V závěru už dostává dobré scény, jenže příliš pozdě `[I]`.
@@ -220,7 +220,7 @@ Montáž nechá otevřené všechny osudy: Clark se vznáší v prázdnotě a m�
 - **Uzavřená mytologie.** Alfred Gough litoval, že S03E20 nenabízí novému divákovi žádný vstup.
 - **Příliš pohodlná amnézie.** Výmaz v S03E09 zachrání status quo ohledně Clarkova tajemství. Příběh to ospravedlňuje tím, že z něj udělá vinu, ale jde o opakovaný trik (srov. S01E11) `[I]`.
 - **Edgeův osud.** Po nárazu auta (S03E08) se jeho stopa ztrácí `[I]`.
-- **Rozpory zdrojů** `[R]`: Wikipedia nechává Edge zemřít v S03E02, ačkoli žije v S03E08; v S03E16 umisťuje závěr na ragbyové hřiště a tvrdí, že je Lana postřelena, zatímco wiki popisuje zachycenou kulku; k S03E17 tvrdí, že Jonathan dohodu vysvětlil, což vyvrací S03E22.
+- **Rozpory zdrojů** `[R]`: Wikipedie nechává Edge zemřít v S03E02, ačkoli žije v S03E08; v S03E16 umisťuje závěr na ragbyové hřiště a tvrdí, že je Lana postřelena, zatímco wiki popisuje zachycenou kulku; k S03E17 tvrdí, že Jonathan dohodu vysvětlil, což vyvrací S03E22.
 
 **Co naopak funguje** `[I]`: S03E08 a S03E09 tvoří nejsilnější dvojici řady, protože Clarkovo tajemství zůstane v bezpečí jen za cenu Lexovy paměti. S03E19 přepíše vztah otce a syna, aniž by ho usmířila. Finále splácí dluh z první epizody.
 

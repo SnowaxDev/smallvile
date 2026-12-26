@@ -29,7 +29,7 @@ dulezitost: 5
 4. **Černá skříňka.** Chloe získala záznam z letadla. Clark v šumu rozezná Kařin hlas, jak hrozí pádem, a z dalšího úseku pozná, že další na řadě je Lex. Nechce uvěřit, že by Kara vraždila.
 5. **Konfrontace ve stodole.** Kara najde kouli v Lexově trezoru, ta je ale chráněná tak, že ji smí použít jen člověk. Clark ji přistihne a odnese domů. Kara přizná Teagueovu smrt a tvrdí, že tím Clarka chránila. Clark se ptá, zda nepřišla do styku s červeným kryptonitem nebo se nezměnila cestou v čase. Ona trvá na svém: když Clarka někdo ovládne, zemřou nevinní. Odkopne ho přes stodolu a odletí.
 6. **Lest na Lois.** Jimmy v Ace of Clubs předá Lois snímky a namluví jí, že Lex hledá v Arktidě ropu. Lois mu nakonec uvěří.
-7. **Lexův osud.** Kara Lexovi předvede tepelný pohled a řekne, že je s Poutníkem ze stejné planety. Lex v ní pozná tu, která ho zachránila u Reevesovy přehrady (S07E01). Ona mu vysvětlí, že ho zachránila, protože má Poutníka porazit, a že zařízení může ovládat jen člověk. Poutník má podle ní vyhladit lidstvo. Na otázku, kdo to je, odpoví, že to Lex už ví.
+7. **Lexův osud.** Kara Lexovi předvede tepelný zrak a řekne, že je s Poutníkem ze stejné planety. Lex v ní pozná tu, která ho zachránila u Reevesovy přehrady (S07E01). Ona mu vysvětlí, že ho zachránila, protože má Poutníka porazit, a že zařízení může ovládat jen člověk. Poutník má podle ní vyhladit lidstvo. Na otázku, kdo to je, odpoví, že to Lex už ví.
 8. **Kryptonitová past.** Clark se bojí, že má Kara pravdu a proti Veritas nedělal dost. Chce proti ní použít zelený kryptonit, který by ale oslabil i jeho. Chloe se nabídne, že to zařídí sama.
 9. **Jimmyho odmítnutí.** Lex chystá let a říká posádce, že čeká dalšího cestujícího. Jimmy věří, že je dluh splacen. Lex chce, aby Lois sledoval dál. Jimmy odmítne lhát a slíbí mlčet. Lex zdánlivě souhlasí.
 10. **Pravá tvář.** Chloe naláká Karu do svého bytu, kryptonit ale nefunguje. Bytost zahradí dveře a odhalí se: je to Brainiac. Vezme na sebe podobu Miltona Finea a pokusí se jí vniknout do mozku. Její schopnost mu vzdoruje. Chloe padne, Brainiac však vyjde ze střetu silně oslaben.
@@ -60,7 +60,7 @@ Pevnost, místo Clarkova dědictví, se mění v hrob přátelství. Bílá prá
 
 ## Mytologie, schopnosti, předměty
 - **Koule:** použitelná pouze člověkem. Aktivovaná v konzoli zboří Pevnost.
-- **Brainiac:** mění podobu, létá, má tepelný i rentgenový pohled a čerpá elektřinu. Kryptonit na něj neúčinkuje.
+- **Brainiac:** mění podobu, létá, má tepelný i rentgenový zrak a čerpá elektřinu. Kryptonit na něj neúčinkuje.
 - **Clark:** použije supersluch, superrychlost a nezranitelnost.
 - **Chloe:** její schopnost brání Brainiacovi v průniku, ale stopa po něm v ní zůstane.
 

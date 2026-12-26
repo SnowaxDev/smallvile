@@ -1,6 +1,6 @@
 # LuthorCorp a laboratoře
 
-Šest míst patří Luthorům, dvě s nimi spolupracují. V LuthorCorp Plaza v Metropolis se rozhoduje, ve zbytku se rozhodnutí provádějí na lidech. Pod továrnou na hnojiva leží Level Three, na který navazuje Level 33.1 s pobočkami po světě. V Cadmus Labs nechal Lex klonovat vlastní tělo na náhradní díly, pod Reeves Dam vzniká supervoják. Summerholt Institute, který maže a vyvolává vzpomínky, a ústav Belle Reve, odkud mizejí pacienti do 33.1, LuthorCorpu nepatří, jejich lékaři však od Luthorů berou peníze nebo ustupují nátlaku. Společný rys: zařízení tají, co se uvnitř děje, nebo se vydávají za něco jiného `[I]`. Soubor popisuje prostory; dějiny firem a projektů shrnují [Organizace](../04_Organizace.md).
+Šest míst patří Luthorům, dvě s nimi spolupracují. V LuthorCorp Plaza v Metropolis se rozhoduje, ve zbytku se rozhodnutí provádějí na lidech. Pod továrnou na hnojiva leží Level Three, na který navazuje Level 33.1 s pobočkami po světě. V Cadmus Labs nechal Lex klonovat vlastní tělo na náhradní díly, pod Reeves Dam vzniká supervoják. Summerholt Institute, který maže a vyvolává vzpomínky, a ústav Belle Reve, odkud mizejí pacienti do 33.1, LuthorCorpu nepatří, jejich lékaři však od Luthorů berou peníze nebo ustupují nátlaku. Společný rys: zařízení tají, co se uvnitř děje, nebo se vydávají za něco jiného `[I]`. Kapitola popisuje prostory; dějiny firem a projektů shrnují [Organizace](../04_Organizace.md).
 
 ## Základní údaje
 
@@ -163,7 +163,7 @@ Chodby s pacienty v poutech, vypolstrované cely se skleněnou stěnou nebo okne
 | S08E01 | Clark, Oliver a Lois proniknou do Black Creeku, sérem ovládaný Oliver Clarka smrtelně postřelí | Martian Manhunter ho odnese ke Slunci, vrátí se mu síly |
 | S08E02 | propuštění vězni, Tess verbuje Bette | vlastní tým Tess |
 | S08E14 | bomba v zasedací síni | rada mrtvá, firma Oliverova |
-| S08E21 | Tessin tým z Black Creeku zjistí, že mu v Black Creeku implantovali výbušné čipy; jeden zabil Livewire | členové se vzbouří, Tess svádí čipy na Lexe |
+| S08E21 | Tessin tým zjistí, že jeho členům v Black Creeku implantovali výbušné čipy; jeden zabil Livewire | členové se vzbouří, Tess svádí čipy na Lexe |
 | S09E09 | tajný přístroj v Belle Reve čte Loisinu paměť | Clark spatří budoucnost |
 | S09E16 | pacienti určení pro Belle Reve mizejí v Checkmate | Chloe stopu sleduje a padne do pasti |
 | S10E01 | LX-13 zničí ostatní klony a zapálí Cadmus | přežije Alexander, Tess ho ukryje |
@@ -174,7 +174,7 @@ Chodby s pacienty v poutech, vypolstrované cely se skleněnou stěnou nebo okne
 | S10E17 | Clark Luthor prorazí okno Tessinou hlavou a chce ji shodit | zachrání ji Clark |
 | S10E22 | Lex Tess probodne, ona mu neurotoxinem ze Summerholtu vymaže paměť | nápis LXCORP |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
 - **1.** Továrna je hlavní dějiště firmy, Plaza jen vzdálená hrozba.
 - **2.–3.** Těžiště se stěhuje do Lionelovy kanceláře. Přibývají ústavy, které pracují s myslí.
@@ -219,7 +219,7 @@ Chodby s pacienty v poutech, vypolstrované cely se skleněnou stěnou nebo okne
 7. Okno v Plaze šetřit pro zlom v rodině Luthorů.
 8. Chybějící vizuální detaily označit jako vlastní návrh.
 
-**Poznámka mimo televizní děj:** román *Strange Visitors* a webové *Vengeance Chronicles* přidávají úklidovou jednotku pro Level Three, resp. uprchlíky z 33.1. Komiksová Season Eleven není zdrojem tohoto souboru.
+**Poznámka mimo televizní děj:** román *Strange Visitors* a webové *Vengeance Chronicles* přidávají úklidovou jednotku pro Level Three, resp. uprchlíky z 33.1. Komiksová Season Eleven se zde nezohledňuje.
 
 ## Zdroje
 

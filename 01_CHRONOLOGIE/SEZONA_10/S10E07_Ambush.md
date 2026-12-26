@@ -75,7 +75,7 @@ V závěru Flag čte v novinách, že zákon prošel. Bere to jako vyhlášení 
 - Starší vazby: Sam se s rodinou Kentových seznámil v S04E02, Lucy se naposledy ukázala v S04E16.
 
 ## Problémy a nelogičnosti
-- [R] Příjmení teleportéra uvádí fanouškovská wiki jako LaSalle, Wikipedia jako LeSalle.
+- [R] Příjmení teleportéra uvádí fanouškovská wiki jako LaSalle, Wikipedie jako LeSalle.
 - [I] Generál a poradce pro citlivý zákon odjíždí na venkov, aniž by zdroje zmiňovaly jakoukoli ochranku.
 - [I] Zničení Talonu raketou se odbude smířením sester, přestože jde o jedno z nejdéle používaných míst seriálu.
 - [I] Flag chce zákon zastavit, ale atentátem i bombou mu dodává argumenty. Epizoda na to upozorní ústy Clarka.

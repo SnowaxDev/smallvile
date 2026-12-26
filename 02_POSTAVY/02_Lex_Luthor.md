@@ -16,7 +16,7 @@ Lex Luthor je syn miliardáře, kterého otec za trest pošle řídit továrnu n
 | Status na konci | naživu, bez vzpomínek na dosavadní život, zvolený prezident USA (epilog roku 2018, S10E22) |
 | Věk | devět let při roji v roce 1989, na začátku seriálu jednadvacet (S01E01) |
 | Rodiče | Lionel Luthor a Lillian Luthor |
-| Sourozenci | Julian (zemřel jako nemluvně, S03E19), nevlastní bratr Lucas (S02E15), nevlastní sestra Tess Mercer, rodným jménem Lutessa (S10E08) |
+| Sourozenci | Julian (zemřel jako nemluvně, S03E19), polorodý bratr Lucas (S02E15), polorodá sestra Tess Mercer, rodným jménem Lutessa (S10E08) |
 | Manželky | Desirée Atkins (S02E02), Helen Bryce (S02E23), Lana Lang (S06E16; po jejím návratu z falešné smrti rozvod, S07E04) |
 | Povolání | ředitel továrny č. 3 ve Smallville, majitel LexCorpu, šéf LuthorCorpu, neúspěšný kandidát do státního senátu Kansasu (S05E12), majitel Daily Planet (od S07E09), prezident (S10E22) |
 
@@ -24,7 +24,7 @@ Lex Luthor je syn miliardáře, kterého otec za trest pošle řídit továrnu n
 
 ### Vzhled a styl
 
-**Tělo a tvář.** Lex měří podle fan wiki šest stop (asi 183 cm), má modré oči a od devíti let holou hlavu. Předtím měl rudé kudrnaté vlasy; poslední prameny mu padají z hlavy ještě v kukuřici, kde ho otec najde a zděšeně couvne (S01E01). Pleš je první, co o něm lidé vidí. Kvůli ní ho šikanují na internátu (S06E05), kvůli ní a kvůli příjmení nikdo nepřijde na jeho dvanácté narozeniny (S03E19). Dospělý Lex o ní mluví s chladnou samozřejmostí, ale postřelený a otupělý se Lany zeptá, jestli by mu to slušelo s vlasy, a dodá, že Clark je má opravdu hezké (S05E11). Je levák; levou rukou maluje i v ústavu (S03E09).
+**Tělo a tvář.** Lex měří podle fan-wiki šest stop (asi 183 cm), má modré oči a od devíti let holou hlavu. Předtím měl rudé kudrnaté vlasy; poslední prameny mu padají z hlavy ještě v kukuřici, kde ho otec najde a zděšeně couvne (S01E01). Pleš je první, co o něm lidé vidí. Kvůli ní ho šikanují na internátu (S06E05), kvůli ní a kvůli příjmení nikdo nepřijde na jeho dvanácté narozeniny (S03E19). Dospělý Lex o ní mluví s chladnou samozřejmostí, ale postřelený a otupělý se Lany zeptá, jestli by mu to slušelo s vlasy, a dodá, že Clark je má opravdu hezké (S05E11). Je levák; levou rukou maluje i v ústavu (S03E09).
 
 **Jizvy.** Kolekce ran neodpovídá tomu, jak hladce vypadá: bodnutí do ramene z klubu Zero (S01E14), kulka v boku (S05E09), zranění z přestřelky s Oliverem (S06E07), střela do hlavy (S07E12), bodnutí do boku a znaky vyřezané do hrudi (S07E19). Když se Kara diví, že po Detroitu nemá ani jizvu, svede to na šikovné lékaře (S07E12). `[I]` Povrch je opravený, příčina nikdy. Teprve v S10E22 je škoda konečně vidět: tělo sešité z klonů a popálená pravá ruka, kterou zakrývá rukavicí.
 
@@ -52,7 +52,7 @@ Věty označené *Rozpor* jsou výklad `[I]`, epizody v nich jsou doklady.
 
 **Sebelítost a ostrý vhled zároveň.** V tunelu obviní Clarka, že se k němu obrátil zády (S06E19), nad Lionelovou smrtí viní oba otce i jejich lásku k jinému synovi (S07E16). *Rozpor:* o sobě ví víc, než komu přizná. Clarkovi řekne o temnotě, kterou neumí vždy zkrotit (S04E04), a poté, co ho Shannon Bell obviněním z vraždy donutí ohlédnout se za více než tuctem žen na jednu noc, uzná, že se k nim choval hrozně (S04E09). Vhled ho ale nezavazuje.
 
-**Velikášství v roli ochránce.** Už v první sezoně mluví o prezidentství (S01E18). Pokusy na lidech hájí jako obranu před teroristy (S06E11), Clarkovi vykládá, že svět musí někdo chránit (S07E16). *Rozpor:* skutečná obava z mimozemské hrozby splývá s potřebou být tím vyvoleným. Alternativní prezident Lex kvůli „novému začátku" svět rovnou spálí (S07E18).
+**Velikášství v roli ochránce.** Už v první sezoně mluví o prezidentství (S01E18). Pokusy na lidech hájí jako obranu před teroristy (S06E11), Clarkovi vykládá, že svět musí někdo chránit (S07E16). *Rozpor:* skutečná obava z mimozemské hrozby splývá s potřebou být tím vyvoleným. Alternativní prezident Lex kvůli „novému začátku“ svět rovnou spálí (S07E18).
 
 ### Psychologie
 
@@ -77,16 +77,16 @@ Věty označené *Rozpor* jsou výklad `[I]`, epizody v nich jsou doklady.
 
 Mluví vzdělaně a v obrazech. Přirovnání bere z mytologie (Pandora v S02E06, Zeus v S07E17), z Bible (Abrahám a Izák nad Lionelem v S03E02), z Kmotra (S01E18) i z dějin; na výstavě o Alexandru Velikém ho zajímají lidé, kteří ovládli svět před třicítkou (S01E09). Radu podává jako příběh o někom slavném, vyhrůžku jako zdvořilou předpověď: Paulu Haydenovi nehrozí, jen by nerad viděl, kdyby se mu zkomplikoval život (S02E19). Zdroje nepopisují barvu ani tempo hlasu `[N]`.
 
-**Humor** je suchý a zprvu míří na vlastní pověst: ujišťuje, že není zločinný génius (S01E04), a továrnu nazývá mnohem méně uctivě než její nápis (S01E03). Nemizí ani později, jen ztvrdne. Clarkovi posměšně „přizná" plán zaplavit svět rostlinami (S06E03) a vězněnému Bartovi na žádost o advokáta odpoví, že on by zase chtěl culík (S06E11).
+**Humor** je suchý a zprvu míří na vlastní pověst: ujišťuje, že není zločinný génius (S01E04), a továrnu nazývá mnohem méně uctivě než její nápis (S01E03). Nemizí ani později, jen ztvrdne. Clarkovi posměšně „přizná“ plán zaplavit svět rostlinami (S06E03) a vězněnému Bartovi na žádost o advokáta odpoví, že on by zase chtěl culík (S06E11).
 
-**Čemu se vyhýbá.** Přímé prosbě, slovu „bojím se" a přiznání bez vysvětlení. Místo tvrzení se ptá: jestlipak před ním Clark nemá tajemství (S02E14)? Odpověď často zná. Výjimky proto váží víc: přizná krádež krve (S02E23), Clarka prosí, aby to s ním nevzdával (S04E09).
+**Čemu se vyhýbá.** Přímé prosbě, slovu „bojím se“ a přiznání bez vysvětlení. Místo tvrzení se ptá: jestlipak před ním Clark nemá tajemství (S02E14)? Odpověď často zná. Výjimky proto váží víc: přizná krádež krve (S02E23), Clarka prosí, aby to s ním nevzdával (S04E09).
 
 **Sebeobhajoba** má stálý postup: připomene, co pro druhého udělal, pojmenuje zradu a teprve pak zdůvodní, proč musel jednat (S03E22, S06E19, S07E16, S07E20). Zvýšený hlas znamená, že ztratil kontrolu (S03E08, S06E22). Slova, k nimž se vrací `[I]`: přítel, pravda, osud, otec, zrada, chránit.
 
-- „Dad, games are all we have." (hry jsou všechno, co máme) – Lex Lionelovi, S01E16
-- „The road to darkness is a journey, not a light switch." (cesta do tmy není vypínač) – Lex Ryanovi, S02E08
-- „I want him to love me." (chci, aby mě měl rád) – Lex Chloe o otci, S03E18
-- „Every villain is only as great as his hero." (padouch je jen tak velký jako jeho hrdina) – Lex Clarkovi, S10E22
+- „Dad, games are all we have.“ (hry jsou všechno, co máme) – Lex Lionelovi, S01E16
+- „The road to darkness is a journey, not a light switch.“ (cesta do tmy není vypínač) – Lex Ryanovi, S02E08
+- „I want him to love me.“ (chci, aby mě měl rád) – Lex Chloe o otci, S03E18
+- „Every villain is only as great as his hero.“ (padouch je jen tak velký jako jeho hrdina) – Lex Clarkovi, S10E22
 
 ### Chování v situacích
 
@@ -128,11 +128,11 @@ Mluví vzdělaně a v obrazech. Přirovnání bere z mytologie (Pandora v S02E06
 
 ### Jeho místa
 
-- **[Luthor Mansion](../03_SVET/01_Smallville_mesto.md).** Hrad přenesený ze Skotska je domov bez rodiny. V pracovně má za stolem vitráž s rodovým erbem a písmenem L, krb, knihovnu, bar, kulečník, občas klavír a bustu císaře Augusta. `[I]` Lex tedy sedí pod otcovým jménem i ve vlastním domě. Všechno důležité je tu skryté: zamčená místnost o Clarkovi (S02E18, S03E22), trezory, tunely, kamery (S06E02) i koule v krbu, u něhož celé roky seděl (S07E19). O samotě tu hraje kulečník, i ve chvíli, kdy na jeho příkaz umírá Grant (S07E10).
-- **Kent Farm a loft.** Přichází s dárkem nebo omluvou, tedy se záminkou. Jen v S02E15 si místo u stolu odpracuje. Poslední klidné návštěvy střídají vyšetřování, rvačka a výhrůžky (S05E22).
+- **[Luthor Mansion](../03_SVET/MISTA/02_Luthor_Mansion.md).** Hrad přenesený ze Skotska je domov bez rodiny. V pracovně má za stolem vitráž s rodovým erbem a písmenem L, krb, knihovnu, bar, kulečník, občas klavír a bustu císaře Augusta. `[I]` Lex tedy sedí pod otcovým jménem i ve vlastním domě. Všechno důležité je tu skryté: zamčená místnost o Clarkovi (S02E18, S03E22), trezory, tunely, kamery (S06E02) i koule v krbu, u něhož celé roky seděl (S07E19). O samotě tu hraje kulečník, i ve chvíli, kdy na jeho příkaz umírá Grant (S07E10).
+- **[Kent Farm a loft](../03_SVET/MISTA/01_Kent_Farm.md).** Přichází s dárkem nebo omluvou, tedy se záminkou. Jen v S02E15 si místo u stolu odpracuje. Poslední klidné návštěvy střídají vyšetřování, rvačka a výhrůžky (S05E22).
 - **Továrna č. 3.** Otcův trest, z něhož udělá první vlastní úspěch (S01E16, S01E21). Tady je nejblíž muži, jakým chtěl být.
-- **[LuthorCorp Plaza](../03_SVET/02_Metropolis_a_svet.md).** Studené modré, černé a kovové tóny, výhled shora. V S06E16 Lionelovi vypráví, jak si z té výšky představoval auta jako hračky, kterými může hýbat. Odtud shodí otce (S07E16), tady ztratí paměť (S10E22).
-- **Level 33.1.** Patro, které na plánech není. Prostor jeho hesla „chráním svět" i toho, co opravdu znamená (S04E07, S06E11).
+- **[LuthorCorp Plaza](../03_SVET/MISTA/09_LuthorCorp_a_laboratore.md).** Studené modré, černé a kovové tóny, výhled shora. V S06E16 Lionelovi vypráví, jak si z té výšky představoval auta jako hračky, kterými může hýbat. Odtud shodí otce (S07E16), tady ztratí paměť (S10E22).
+- **Level 33.1.** Patro, které na plánech není. Prostor jeho hesla „chráním svět“ i toho, co opravdu znamená (S04E07, S06E11).
 - **Belle Reve.** Nejdřív jeho vězení, později otcovo a skladiště nepohodlných lidí (S03E09, S05E02, S07E05).
 - **Loeb Bridge a pole.** Tam ho Clark zachránil a tam on zachránil Clarka (S01E01). Klon si za místo pomsty vybere právě pole (S10E01).
 - **Auta.** Rychlý vůz je jeho soukromé území; ve chvílích krize v něm riskuje život svůj i cizí (S01E01, S05E12, S05E22).
@@ -146,7 +146,7 @@ Vše v této části je doporučení odvozené z výše uvedeného `[I]`.
 - Dát každé scéně upřímný úmysl a skrytou pojistku. Bez upřímnosti je to jen padouch, bez pojistky jen smutný přítel.
 - Nechat ho mít zčásti pravdu. Clark mu opravdu lže a otec ho opravdu ohrožuje.
 - Stupňovat přes volbu: ukázat okamžik, kdy mohl jednat jinak, a důvod, proč se mu zdálo, že nemohl.
-- Rozbít jeho klid matkou, bratrem nebo slovem „otec". Tam se z manipulátora stává dítě.
+- Rozbít jeho klid matkou, bratrem nebo slovem „otec“. Tam se z manipulátora stává dítě.
 - Držet vtip suchý a krátký, přirovnání přesná a dary konkrétní.
 
 **Ne**
@@ -154,7 +154,7 @@ Vše v této části je doporučení odvozené z výše uvedeného `[I]`.
 - Nepsat ho jako šílence od začátku ani jako nevinnou oběť. Obojí ruší volbu z S05E09.
 - Nenechat ho vysvětlovat plán lidem, kteří ho neznají. Pravdu říká hlavně Clarkovi, Lionelovi a Laně, zbytku jen verzi.
 - Nezapomínat, co v dané chvíli ví: Clarkovo tajemství několikrát zjistí a ztratí (viz Tajemství).
-- Neopakovat omráčení jako východisko. Podle fan wiki byl do konce 7. sezony v bezvědomí devětačtyřicetkrát.
+- Neopakovat omráčení jako východisko. Podle fan-wiki byl do konce 7. sezony v bezvědomí devětačtyřicetkrát.
 - Po S10E22 mu nedávat vzpomínky ani city vázané na Smallville. Zůstala mu inteligence a ctižádost.
 
 ## Kdo to je a co chce
@@ -167,7 +167,7 @@ Vše v této části je doporučení odvozené z výše uvedeného `[I]`.
 
 ### Dětství: dům, kde se láska platí (před S01E01)
 
-V den meteorického roje roku 1989 bere Lionel devítiletého syna na jednání do Smallville a cestou se mu posmívá za strach z výšky. Chlapec se zatoulá do kukuřice, najde ukřižovaného Jeremyho Creeka a tlaková vlna ho připraví o vlasy (S01E01). Do nemocnice ho s Lionelem odveze Jonathan Kent, který si tím vyslouží otcovu „vděčnost", o niž nestál (S02E07). Roj má i druhý účinek: Lexovi zmizí astma a krev se mu změní tak, že prakticky nestůně (S01E07). O mnoho let později zjistí, že do města nejeli náhodou. Lionel patřil ke spolku Veritas, který čekal na příchod Poutníka (S07E15, S07E16).
+V den meteorického roje roku 1989 bere Lionel devítiletého syna na jednání do Smallville a cestou se mu posmívá za strach z výšky. Chlapec se zatoulá do kukuřice, najde ukřižovaného Jeremyho Creeka a tlaková vlna ho připraví o vlasy (S01E01). Do nemocnice ho s Lionelem odveze Jonathan Kent, který si tím vyslouží otcovu „vděčnost“, o niž nestál (S02E07). Roj má i druhý účinek: Lexovi zmizí astma a krev se mu změní tak, že prakticky nestůně (S01E07). O mnoho let později zjistí, že do města nejeli náhodou. Lionel patřil ke spolku Veritas, který čekal na příchod Poutníka (S07E15, S07E16).
 
 Doma vládne násilí. Lionel chlapce obviní, že se mu hrabal v aktovce, a hodí ho na stůl; když se ozve matka, srazí i ji (S07E12). Nejhorší rána přijde s bratrem Julianem. Lillian v poporodní depresi nemluvně udusí, aby nevyrostlo v Lionelově moci, a Lex vezme vinu na sebe. Otec ho za to srazí k zemi a roky mu smrt bratra předhazuje (S03E19). Lex sám na pravdu zapomene; zbude mu jen pocit viny a obraz deky, které na internátu zpíval ukolébavky (S03E08). Prázdná je i oslava jeho dvanáctých narozenin, na niž nikdo nepřišel (S03E19).
 
@@ -191,7 +191,7 @@ Lex otce zachrání. Zároveň zastřelí Nixona, který chce zabít Jonathana, 
 
 Potom se pokusí o normální život. Sňatek s Desirée Atkins vznikne jen díky jejím feromonům a skončí pokusem o vraždu (S02E02). Skutečný vztah začne s lékařkou Helen Bryce, kterou pozná na kurzu zvládání hněvu (S02E09). U ní hledá oporu, jenže nedokáže přestat kontrolovat: nechá ji prověřit (S02E11). Chlapce Ryana, který mu čte myšlenky, naopak nezištně pomáhá osvobodit a sedí s ním nad komiksy o Warrior Angelovi. Přátelství hrdiny a jeho pozdějšího nepřítele v nich čte jako varování: temnota je podle něj cesta, ne vypínač (S02E08).
 
-Pracovně prohrává. Když stát Kansas vykoupí pozemek s jeskyněmi Kawatche, získá Lex jejich správu pro svůj LexCorp (S02E10), ale Lionel ho odposlouchává (S02E12), LexCorp pohltí (S02E13) a nakonec mu vezme i jeskyně (S02E21). Do hry vpadne i nevlastní bratr Lucas. Lionel ho použije jako zbraň, Lex přijde o práci i o dům a nějaký čas bydlí u Kentových. Tam zažije běžnou rodinu, vyzná se v ní a málem se v ní udrží; zároveň přijde na to, že otec zase vidí, a s Lucasem na něj sehraje past se slepými náboji. Firmu a sídlo dostane zpět výměnou za mlčení (S02E15).
+Pracovně prohrává. Když stát Kansas vykoupí pozemek s jeskyněmi Kawatche, získá Lex jejich správu pro svůj LexCorp (S02E10), ale Lionel ho odposlouchává (S02E12), LexCorp pohltí (S02E13) a nakonec mu vezme i jeskyně (S02E21). Do hry vpadne i polorodý bratr Lucas. Lionel ho použije jako zbraň, Lex přijde o práci i o dům a nějaký čas bydlí u Kentových. Tam zažije běžnou rodinu, vyzná se v ní a málem se v ní udrží; zároveň přijde na to, že otec zase vidí, a s Lucasem na něj sehraje past se slepými náboji. Firmu a sídlo dostane zpět výměnou za mlčení (S02E15).
 
 Vyšetřování přitom neustalo, jen se přestěhovalo. Sleduje Clarka v jeskyních (S02E14), koupí Marthinu lékařskou složku (S02E16) a zjistí, že jazyk na stěnách je mimozemský (S02E17). V sídle má zamčenou místnost plnou důkazů, kterou ukáže Helen jako důkaz důvěry (S02E18). Podle ní by to měla být výstraha. Další zlom přijde, když Helen surově zbije její bývalý přítel Paul Hayden: Lex si připraví vraždu tak, aby vypadala jako sebeobrana, a z připraveného plánu nakonec ucukne. Tutéž noc požádá Helen o ruku ([S02E19](../01_CHRONOLOGIE/SEZONA_02/S02E19_Precipice.md)).
 
@@ -215,7 +215,7 @@ Lex přežije, musí si však pravidelně nechávat čistit krev a z cest po sv�
 
 Slib přitom Lex dodržuje jen v něčem. Jasona Teaguea nechá vyhodit udáním a vinu ponechá na Clarkovi (S04E07). Mikhaila Mxyzptlka si odváží do tajného patra Level 33.1 (S04E07), kde vzniká jeho sbírka lidí s mimořádnými schopnostmi. Hledá kameny proti Lionelovi i proti Teagueovým a chová se přitom jako jeden z nich (S04E08, S04E12 až S04E15). Otrávený toxinem se vidí jako prezident, který dá odpálit jaderné střely a zůstane stát v poli kostí (S04E10). Clarkovi v téže sezoně řekne bratře (S04E16).
 
-**Alexander.** Rozhodující epizoda přijde vzápětí ([S04E17](../01_CHRONOLOGIE/SEZONA_04/S04E17_Onyx.md)). Pokus s přehřátým kryptonitem Lexe rozdělí na dva lidi. První chce šlechtit plodiny pro hladové kraje, druhý, jemuž fan wiki říká Alexander, je Lex bez zábran. Zabije doktora Sinclaira, protože by mohl proces vrátit, a svou lepší polovinu zavře do vinného sklepa v železné masce. Lanu políbí a nabídne jí, že bude jeho královnou. Lionela, který se od S04E06 tváří jako kajícník, šermem vydráždí tak dlouho, až se v něm ozve staré já. A z rozhovoru dobrého Lexe s Clarkem si odvodí, že Clarka oslabuje kryptonit. Nechá na něj s Chloe spadnout betonový blok, uvidí jeho sílu a nabídne mu společnou vládu nad světem. Clark odmítne, Alexander mu ukáže prsten s kryptonitem a před odchodem postřelí Jonathana do nohy.
+**Alexander.** Rozhodující epizoda přijde vzápětí ([S04E17](../01_CHRONOLOGIE/SEZONA_04/S04E17_Onyx.md)). Pokus s přehřátým kryptonitem Lexe rozdělí na dva lidi. První chce šlechtit plodiny pro hladové kraje, druhý, jemuž fan-wiki říká Alexander, je Lex bez zábran. Zabije doktora Sinclaira, protože by mohl proces vrátit, a svou lepší polovinu zavře do vinného sklepa v železné masce. Lanu políbí a nabídne jí, že bude jeho královnou. Lionela, který se od S04E06 tváří jako kajícník, šermem vydráždí tak dlouho, až se v něm ozve staré já. A z rozhovoru dobrého Lexe s Clarkem si odvodí, že Clarka oslabuje kryptonit. Nechá na něj s Chloe spadnout betonový blok, uvidí jeho sílu a nabídne mu společnou vládu nad světem. Clark odmítne, Alexander mu ukáže prsten s kryptonitem a před odchodem postřelí Jonathana do nohy.
 
 Dobrý Lex se Alexanderovi ve sklepě postaví sám. Clark mezitím tepelným zrakem promění kámen v prstenu v černý a energie obě poloviny spojí. Lex si z Alexanderových činů nic nepamatuje, ani tajemství. Clark ho ujistí, že ten druhý nebyl on; Lex si tím jistý není. V závěru mu znovu tvrdý Lionel řekne, že svou povahu popřít nelze, a Lex se usměje. `[I]` Alexander nic nepřinesl, jen dokázal, že všechno potřebné je už uvnitř.
 
@@ -261,7 +261,7 @@ Zbytek sezony je závod o ovládací zařízení. V curyšské schránce získá
 
 ### 8. a 9. sezona: nepřítomný protivník
 
-Clarka hledají přátelé, Lexe Tess Mercer, kterou určil za nástupkyni (S08E01). Ta v něm vidí zachránce, dokud nezjistí, že jí dal do oka vysílač a díval se jejíma očima. Odřízne ho rušičkou, Oliverovi nabídne spojení firem (`[R]`: podle fan wiki fúzi, podle Wikipedie prodej LuthorCorpu) a Lexe téhož dne noviny ohlásí jako úředně mrtvého (S08E12). Lex žije, zničený a připojený na přístroje, a Clarkův svět pozoruje přes svatební video (S08E10). Diváci tehdy vidí jen dvojníka.
+Clarka hledají přátelé, Lexe Tess Mercer, kterou určil za nástupkyni (S08E01). Ta v něm vidí zachránce, dokud nezjistí, že jí dal do oka vysílač a díval se jejíma očima. Odřízne ho rušičkou, Oliverovi nabídne spojení firem (`[R]`: podle fan-wiki fúzi, podle Wikipedie prodej LuthorCorpu) a Lexe téhož dne noviny ohlásí jako úředně mrtvého (S08E12). Lex žije, zničený a připojený na přístroje, a Clarkův svět pozoruje přes svatební video (S08E10). Diváci tehdy vidí jen dvojníka.
 
 Odtud také vede svou nejkrutější operaci. Kdysi Lanu pod hrozbou zbraně donutil natočit Clarkovi rozloučení (S08E13). Teď ví, že si nechala implantovat oblek Prometheus, a prostřednictvím Hračkáře Schotta jí s Clarkem nastraží bombu z kryptonitu na střeše Daily Planet. Lana může zachránit město jen tak, že do sebe záření vstřebá, a tím se od Clarka navždy oddělí. Clark je připraven Lexe zabít, Lana ho zastaví. Kamion, v němž má Lex být, vyhodí do vzduchu Oliver a ostatky jsou určeny jako Lexovy ([S08E14](../01_CHRONOLOGIE/SEZONA_08/S08E14_Requiem.md)). Pravda o vraždě pak rozloží tým hrdinů (S08E21, S08E22).
 
@@ -295,12 +295,14 @@ Do minulosti vloží 8. sezona ještě jednu scénu: malý Lex v sídle najde be
 | S06E16 | ubije Langstona, ožení se s Lanou | vražda jako cena za štěstí |
 | S06E22 | udeří Lanu, přijde o ni | poslední blízký člověk je pryč |
 | S07E14 | dá zabít Patricii Swann | cestu k Poutníkovi začne dláždit vraždami |
-| S07E16 | zabije Lionela, „spálí" Alexandera | konec vnitřního boje |
+| S07E16 | zabije Lionela, „spálí“ Alexandera | konec vnitřního boje |
 | S07E20 | zjistí, kdo je Poutník, zničí Pevnost | z posedlosti je poslání |
 | S08E14 | oddělí Lanu od Clarka, vybuchne s kamionem | mstí se na dálku, zmizí z příběhu |
 | S10E22 | návrat, smrt Tess, ztráta paměti | začíná Lex Luthor známý z legendy |
 
 ## Vztahy
+
+*Profily druhých stran: [Clark](01_Clark_Kent.md), [Lana](03_Lana_Lang.md), [Chloe](04_Chloe_Sullivan.md), [Lionel](06_Lionel_Luthor.md), [Jonathan](07_Jonathan_Kent.md), [Oliver](09_Oliver_Queen.md), [Tess](10_Tess_Mercer.md). Vývoj po sezonách ukazuje [mapa vztahů](27_Vztahy_a_mapa_postav.md).*
 
 **Clark Kent.** Vztah má čtyři fáze. V první je Lex starší bratr s penězi: radí, kryje, zachraňuje (S01E01, S01E09, S02E08). Ve druhé podezření sílí a obě strany se omlouvají a zase lžou, až Clark vztah ukončí (S03E22). Třetí je příměří, v němž si říkají bratři (S04E16), aniž si věří; skončí pěstí (S05E02). Ve čtvrté bojují o Lanu, o rodinu a o Clarkův osud (S05E12 až S07E20). Clark přitom Lexe několikrát zachrání i poté, co ho nesnáší (S06E07, S07E12). Závěrečný rozhovor v S10E22 je omluva i vyhlášení války. `[I]` Oba mají pravdu: Clark ho nechal ve lži ve chvílích, kdy mohl pomoci, Lex by zase pravdu jen těžko nechal nepoužitou.
 
@@ -325,7 +327,7 @@ Do minulosti vloží 8. sezona ještě jednu scénu: malý Lex v sídle najde be
 ## Schopnosti, zdroje a předměty
 
 - **Tělo.** Roj mu dal výjimečnou odolnost vůči nemocem (S01E07) a rychlejší hojení. Nadlidské síly měl jen jako Zodova nádoba (S05E22).
-- **Intelekt a výcvik.** Šerm (S01E03, S04E17, S07E09), střelba, dlouhodobé plánování, výborná znalost dějin a vědy. Podle fan wiki ovládá i více jazyků a bojová umění.
+- **Intelekt a výcvik.** Šerm (S01E03, S04E17, S07E09), střelba, dlouhodobé plánování, výborná znalost dějin a vědy. Podle fan-wiki ovládá i více jazyků a bojová umění.
 - **Peníze a firma.** LuthorCorp, LexCorp, síť laboratoří Level 33.1 (S04E07, S06E08, S06E11), Belle Reve jako odkladiště (S05E02), později Daily Planet jako umlčovadlo (S07E09).
 - **Projekty.** Project 1138 (S05E05), Project Ares (S06E21), Project Scion (S07E07), Project Gemini (S07E09), Prometheus (S08E13), klony v Cadmus Labs (S10E01).
 - **Předměty.** Osmihranný klíč (S01E20), kompas od Jonathana (S02E23), kryptonitový prsten (S04E17, S08E14), kryptograf a koule ovládající Poutníka (S07E17 až S07E20), hodinky od matky s ciferníkem z napoleonské mince (S01E10) a vojáčci jako připomínka dětství. Černá rukavice z vidění Cassandry se vrátí až v S10E22.
@@ -346,7 +348,7 @@ Do minulosti vloží 8. sezona ještě jednu scénu: malý Lex v sídle najde be
 | S07E20 | zjistí, že Poutník je Clark | tentokrát si ho ponechá |
 | S10E22 | mluví s ním otevřeně | neurotoxin vymaže všechno |
 
-Fan wiki počítá i snového Lexe z S03E04 a dochází k osmi případům. Od S07E20 do S10E22 Lex tajemství zná a Clarka se jím nepokusí veřejně odhalit. `[I]` Možná proto, že by tím přišel o soupeře, který patří jen jemu.
+Fan-wiki počítá i snového Lexe z S03E04 a dochází k osmi případům. Od S07E20 do S10E22 Lex tajemství zná a Clarka se jím nepokusí veřejně odhalit. `[I]` Možná proto, že by tím přišel o soupeře, který patří jen jemu.
 
 ## Konec postavy
 
@@ -354,7 +356,7 @@ Lex skončí ve dvou obrazech. V prvním stojí nad mrtvou sestrou a z hlavy mu 
 
 Tím je oblouk uzavřen dvojznačně. Clark se omluví, že ho nedokázal zachránit; Lex mu dá najevo, že být poraženým nepřítelem je pro něj lepší než být nikým. Vymazaná paměť mu bere vinu, nenávist i lásku, neodebere mu však ctižádost. `[I]` Z tragické postavy se tak stane protivník známý z jiných verzí Supermana: bez společné minulosti, zato s mocí.
 
-**Poznámka ke komiksům (mimo seriál):** pokračování Smallville Season 11 Lexe zachycuje jako majitele LexCorpu, který v Supermanovi vidí hrozbu a v mysli nosí vědomí Tess. Události komiksu do této bible nepatří a s epilogem S10E22 se nemusejí shodovat.
+**Poznámka ke komiksům (mimo seriál):** pokračování Smallville Season Eleven Lexe zachycuje jako majitele LexCorpu, který v Supermanovi vidí hrozbu a v mysli nosí vědomí Tess. Události komiksu do této bible nepatří a s epilogem S10E22 se nemusejí shodovat.
 
 ## Rozpory a slabiny psaní
 
@@ -362,8 +364,8 @@ Tím je oblouk uzavřen dvojznačně. Clark se omluví, že ho nedokázal zachr�
 - **Odchod herce.** Michael Rosenbaum po 7. sezoně skončil, a Lex proto v 8. sezoně existuje jen jako dvojník s hadicemi, hlas a důsledky. Poslední střet s Lanou i vlastní smrt tak proběhnou bez tváře, která jim měla dát váhu.
 - **Opakovaná ztráta paměti.** Rickman, elektrošoky, černý kryptonit, vrácený čas, Zod a neurotoxin. Každá má zdůvodnění, dohromady působí jako mechanismus, který chrání status quo.
 - **Prezident bez vzpomínek.** Finále neukáže, jak muž bez minulosti získá zpět firmu a zvítězí ve volbách. Rok 2018 navíc neodpovídá skutečnému volebnímu kalendáři USA (S10E22).
-- `[R]` **Alexander v S04E17.** Fan wiki tak nazývá zlou polovinu, Wikipedia a podle fan wiki i produkce tu dobrou. S07E12 jméno dá dobrému dítěti. Rozchází se i výsledek šermířského souboje: recap ho přisuzuje Lionelovi, poznámky téhož článku Alexanderovi.
-- `[R]` **Nápis LXCORP.** Děj na fan wiki mluví o výbuchu, poznámky o blesku (S10E22).
+- `[R]` **Alexander v S04E17.** Fan-wiki tak nazývá zlou polovinu, Wikipedie a podle fan-wiki i produkce tu dobrou. S07E12 jméno dá dobrému dítěti. Rozchází se i výsledek šermířského souboje: souhrn ho přisuzuje Lionelovi, poznámky téhož článku Alexanderovi.
+- `[R]` **Nápis LXCORP.** Děj na fan-wiki mluví o výbuchu, poznámky o blesku (S10E22).
 - `[R]` **Motiv vraždy prarodičů.** V S03E08 jde podle Edge o pojištění domu, v S03E18 mluví Lionel o životní pojistce.
 - **Kolísavé tempo pádu.** Po S04E17 a S05E09 by měl být Lex rozhodnut, přesto se vracejí epizody, kde je znovu zranitelný (S06E19, S07E01). `[I]` Někdy to postavu prohlubuje, jindy jen vrací figurky na výchozí místo.
 - **Falešné těhotenství.** Přesný Lexův motiv seriál nevyjasní. Nejlépe sedí snaha Lanu udržet; podvod by se ale za několik měsíců musel prozradit sám `[I]`.

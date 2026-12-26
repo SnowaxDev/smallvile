@@ -22,7 +22,7 @@ Clark u sebe nosí prsten od S10E08. Zákon o registraci vigilantů (VRA) platí
 
 ## Děj
 1. Clark čeká před klenotnictvím a chce Lois vzít do vyhlášené restaurace, kde ji u stolu požádá o ruku. Lois vidí na ulici plakáty proti vigilantům, chce ho dostat z davu a navrhuje jít domů. Clark předstírá, že musí někoho zachránit, a zavolá jí z blízké telefonní budky, jejich budky. Řekne jí, ať se podívá nahoru. Na ulici začnou padat bílé růžové lístky. Clark jí vyzná lásku, poklekne a ona bez váhání řekne ano.
-2. V Daily Planet platí přísná kontrola. Lois ukazuje prsten, ale nikdo si ho nevšimne. Na stole najde dopis od Chloe s blahopřáním a náhrdelník jako „něco půjčeného" na svatbu.
+2. V Daily Planet platí přísná kontrola. Lois ukazuje prsten, ale nikdo si ho nevšimne. Na stole najde dopis od Chloe s blahopřáním a náhrdelník jako „něco půjčeného“ na svatbu.
 3. Vzpomene si na rozhovor s Chloe v Talonu, ještě před odjezdem do Egypta. Ptala se jí, proč to mezi Lanou a Clarkem nevyšlo. Chloe odpověděla, že Lana nebyla ta, kterou má Clark v životě souzenou.
 4. Cat Grant si prstenu všimne a usoudí, že Lois je těhotná. Zneváží její domácí dovednosti a všechno vyzradí Tess. Ta před ostatními předstírá chlad a pozve Lois do Watchtower, prý kvůli skenu oční sítnice.
 5. Ve skutečnosti ji i Clarka čeká zásnubní večírek. Jsou tu Tess, Oliver, Carter Hall, Courtney Whitmore a Emil. Oliver chce kvůli své pověsti na svatbě chybět, Clark ho ale požádá, aby šel za svědka. Carter Oliverovi v soukromí projeví účast nad ztrátou Chloe. Oliver při přípitku řekne, že o jejich osudu věděli všichni dřív než oni.
@@ -76,7 +76,7 @@ V Egyptě hrdinové pohřbí Cartera vedle Shayery. U hrobu stojí Clark, Lois, 
 ## Problémy a nelogičnosti
 - [R] Kolikrát Blur Cat zachránil: v ději wiki Lois říká dvakrát, v poznámkách wiki k návaznostem jsou uvedeny tři případy.
 - [R] Hodnost Sladea se liší mezi zdroji, viz S10E09.
-- [I] Slade bez pomoci přežije explozi a pohybuje se po městě. Jeho věta „I'm beyond death's stroke now" slouží jako náznak přízviska Deathstroke, ne jako vysvětlení.
+- [I] Slade bez pomoci přežije explozi a pohybuje se po městě. Jeho věta „I'm beyond death's stroke now“ slouží jako náznak přízviska Deathstroke, ne jako vysvětlení.
 - [I] Hrdinové, které stát hledá, se v plném počtu sejdou na jednom místě. To odporuje jejich vlastnímu rozhodnutí zmizet v podzemí.
 - Hledací plakáty ukazují nezakryté tváře několika hrdinů, ačkoli dialogy naznačují, že identity Hawkmana a Stargirl jsou stále tajné. Wiki to považuje za možnou chybu rekvizitářů.
 - Na pohřbu chybějí starší členové Justice Society, které Carter podle S09E11 zmiňoval jako žijící. Wiki to uvádí jako otevřenou otázku.

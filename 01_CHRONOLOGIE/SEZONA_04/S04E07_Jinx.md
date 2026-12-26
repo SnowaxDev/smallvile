@@ -38,7 +38,7 @@ Clark hraje za Smallville Crows, od S04E04 na postu quarterbacka, přestože Jon
 15. **Finále.** Chloe přepojí stadionové reproduktory tak, že Mikhail uslyší pronikavý vysokofrekvenční tón. Mikhail si drží uši a jeho příkazy selhávají. Crows dotahují, Mikhail jde po zdroji zvuku a Chloe přemůže. Během oddechového času ukáže Clarkovi její novinářský průkaz: padne-li další touchdown, zabije ji.
 
 ## Vyvrcholení
-Těsně před rozehrávkou Clark rentgenovým zrakem uvidí skrz zeď šatny Mikhaila s nožem u Chloina krku. Odehraje poslední přihrávku, v superrychlosti opustí hřiště, vrazí Mikhaila do skříňky, přeřízne Chloina pouta a vrátí se na totéž místo, aniž si toho kdokoli všimne. Míč je chycen a Crows získávají státní titul. Clark tak poprvé v jediném okamžiku spojí veřejný úspěch se skrytým hrdinstvím `[I]`.
+Těsně před rozehrávkou Clark rentgenovým zrakem uvidí skrz zeď šatny Mikhaila s nožem u Chloeina krku. Odehraje poslední přihrávku, v superrychlosti opustí hřiště, vrazí Mikhaila do skříňky, přeřízne Chloeina pouta a vrátí se na totéž místo, aniž si toho kdokoli všimne. Míč je chycen a Crows získávají státní titul. Clark tak poprvé v jediném okamžiku spojí veřejný úspěch se skrytým hrdinstvím `[I]`.
 
 ## Vedlejší linie
 - **Rodiče ustupují.** Po oslavě Clark přijde domů pozdě, ale trest nedostane. Jonathan uzná, kolik ohledů musí syn při hře brát, a oba rodiče mu řeknou, že jsou na něj pyšní. Dozví se také o Mikhailově zatčení.
@@ -60,7 +60,7 @@ Sportovní svět Smallville High (stadion, šatny, redakce Torch) stojí proti s
 - **Mikhailova moc:** vyslovený příkaz ovládne cizí tělo; působí i na Clarka. Ruší ji vysokofrekvenční zvuk. Rod si před sto lety obrátil příjmení Kltpzyxm na Mxyzptlk. Jeho schopnost je dědičná a zdroje ji nespojují s meteority.
 - **Zelený kryptonit** v malém množství zhorší Clarkovu přesnost.
 - **Clarkovy schopnosti:** superrychlost, supersíla, rentgenový a zrychlený zrak, mimořádná obratnost.
-- **Level 33.1:** tajné zařízení LuthorCorp pro lidi se schopnostmi. Název poprvé padl v S03E11.
+- **Level 33.1:** tajné zařízení LuthorCorp pro lidi se schopnostmi. Název podle wiki poprvé padl v S03E11.
 - **Předobraz:** Mister Mxyzptlk, komiksový skřítek z páté dimenze; vyslovené Kltpzyxm ho tam vrací.
 
 ## Důsledky a návaznosti
@@ -73,7 +73,7 @@ Sportovní svět Smallville High (stadion, šatny, redakce Torch) stojí proti s
 - Mikhail se v ději znovu neobjeví. Podle průvodce *Smallville: The Visual Guide*, jak ho cituje fanouškovská wiki, schopnosti získal zpět.
 
 ## Problémy a nelogičnosti
-- `[R]` Wikipedia popisuje sázku tak, že si Mikhail chce udržet občanství, a tvrdí, že se Lexovi po ztrátě moci vzdal. Podle fanouškovské wiki má občanství teprve získat (plus milion dolarů) a je zatčen; jak se od policie dostal k Lexovi, nevysvětluje.
+- `[R]` Wikipedie popisuje sázku tak, že si Mikhail chce udržet občanství, a tvrdí, že se Lexovi po ztrátě moci vzdal. Podle fanouškovské wiki má občanství teprve získat (plus milion dolarů) a je zatčen; jak se od policie dostal k Lexovi, nevysvětluje.
 - `[R]` Jonathan naznačuje, že hrával quarterbacka, zatímco v S01E03 se mluví o jeho postu running backa.
 - `[I]` Mikhail umí Clarka zadusit slovem, přesto ho ve finále vydírá nožem. Vysvětluje to jen puštěná rušička, jejíž dosah děj nepopisuje.
 - `[I]` Clark před plným stadionem zmizí a vrátí se uprostřed akce. Epizoda žádá, abychom uvěřili, že si toho nikdo ani na záznamu nevšiml.

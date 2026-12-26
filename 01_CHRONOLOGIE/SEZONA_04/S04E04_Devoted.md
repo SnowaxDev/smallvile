@@ -31,7 +31,7 @@ Clark je od S04E03 členem Crows, ale tým ho nebere za svého. Lois si dodělá
 
 5. **Chloe se napije.** Přijde za Jasonem kvůli Dannymu, ten ji odbude. Z nudy ochutná zelený nápoj hráčů, pohlédne na Clarka a uvědomí si, že pro ni nikdo jiný neexistuje. Lana sleduje trénink kvůli Jasonovi, Clark si její přítomnost vyloží jako podporu sobě. Jason, který pil také, je vidí spolu a zaplaví ho majetnická žárlivost.
 
-6. **Konec Zdi podivností.** Lois najde Chloe, jak strhává Wall of Weird. Vzdává se novin, protože se hodlá věnovat jen Clarkovi, a vedení předává Lois. Ta se bojí, že si koleduje o zlomené srdce. Kvůli kreditům přesto převezme rozhovor s roztleskávačkami a všimne si u jedné z nich práce z chemie o „molekulách lásky".
+6. **Konec Zdi podivností.** Lois najde Chloe, jak strhává Wall of Weird. Vzdává se novin, protože se hodlá věnovat jen Clarkovi, a vedení předává Lois. Ta se bojí, že si koleduje o zlomené srdce. Kvůli kreditům přesto převezme rozhovor s roztleskávačkami a všimne si u jedné z nich práce z chemie o „molekulách lásky“.
 
 7. **Chloe v lofu.** V noci čeká na Clarka oblečená jen v jeho dresu, oznámí mu, že je její jedinou prioritou, a vášnivě ho líbá. Zmatený Clark se brání. Ráno se ptá Marthy na radu; ta doporučí upřímnost. Jonathan mu k týmu řekne, že důvěru si musí zasloužit.
 
@@ -46,7 +46,7 @@ Clark je od S04E03 členem Crows, ale tým ho nebere za svého. Lois si dodělá
 ## Vyvrcholení
 Lois studuje poznámky, když se na ni vrhne Chloe, stále pod vlivem nápoje. Při rvačce ji Lois srazí na rozpálenou pec a Chloe se rázem probere: účinek ruší teplo. Obě vpadnou do posilovny. Mandy pochopí, že Clark oddanost jen hrál, a pošle na ně hráče. Jednoho vyřídí Lois kopem, Clark tepelným zrakem roztrhne parní potrubí a horká pára vyléčí zbytek týmu.
 
-Lex ukáže Clarkovi, že tajnou místnost vyklidil a nechal zničit i vrak svého Porsche, a slíbí, že už nikdy nebude slídit kolem Kentových. Clark gesto ocení a požádá ho o laskavost, která se týká Lois. Jason se Clarkovi omluví. Clark se nezlobí, jen se ptá, kdo je ta „jeho dívka"; Jason zapře, že by to věděl.
+Lex ukáže Clarkovi, že tajnou místnost vyklidil a nechal zničit i vrak svého Porsche, a slíbí, že už nikdy nebude slídit kolem Kentových. Clark gesto ocení a požádá ho o laskavost, která se týká Lois. Jason se Clarkovi omluví. Clark se nezlobí, jen se ptá, kdo je ta „jeho dívka“; Jason zapře, že by to věděl.
 
 V zápase už tým hraje s Clarkem a vyhraje. Chloe se pak s Clarkem trapně pokouší promluvit o tom, co se stalo. Clark jí po Marthině radě poctivě řekne, že ji má rád jen jako kamarádku. Chloe to věděla a vezme to statečně. Clark dodá, že svůj závazek k Torchi dodrží, a políbí ji na tvář. Nakonec přijde Lois: Lex splnil slib a dostal ji na univerzitu. Než odejde, Clarka varuje, ať Chloe nikdy nezlomí srdce.
 
@@ -83,9 +83,9 @@ Těžiště tvoří hřiště, šatna a posilovna. Zápas se podle wiki natáče
 - **Protichůdné motivace:** nápoj má dělat hráče oddané, u Dannyho a Jasona však vyvolává vražednou žárlivost, u ostatních jen poslušnost; rozdíl se nevysvětluje. `[I]`
 - **Beztrestnost:** Danny střílel ve škole a roztleskávačky spoluhráče intoxikovaly; zdroje žádné následky nezmiňují. `[I]`
 - **Pára na lidi:** vyléčení proudem horké páry bez opařenin je dost velkorysé. `[I]`
-- **Mandy, nebo Amanda:** recap wiki používá obě jména pro tutéž postavu; Wikipedia uvádí Mandy v podání Amandy Walsh.
+- **Mandy, nebo Amanda:** souhrn na wiki používá obě jména pro tutéž postavu; Wikipedie uvádí Mandy v podání Amandy Walsh.
 - **Rhonda a Felice:** herečka Chelan Simmons hrála v S01E18 roztleskávačku Felice Chandler; podle wiki jde pravděpodobně o tutéž postavu přejmenovanou proto, aby se nemuselo platit autorům původní epizody.
-- **Produkční kód:** wiki 2T5204, Wikipedia 2T5203. `[R]`
+- **Produkční kód:** wiki 2T5204, Wikipedie 2T5203. `[R]`
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Devoted

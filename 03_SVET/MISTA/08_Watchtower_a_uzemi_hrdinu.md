@@ -8,7 +8,7 @@ Názvosloví: *Watchtower* je nejdřív krycí jméno [Chloe](../../02_POSTAVY/0
 
 | Údaj | Queen Tower | Isis Foundation | Watchtower | JSA Brownstone |
 |---|---|---|---|---|
-| Poloha | Metropolis, s výhledem na Daily Planet (S06E02); adresu wiki uvádí jako neznámou | Metropolis, podle wiki 618 3rd St., pronajatá budova | střed Metropolis, nárožní budova přes celý blok | `[R]` článek wiki o Justice Society i soubor S09E11 ji kladou do Metropolis, článek o domě tvrdí, že poloha nikdy nezazní |
+| Poloha | Metropolis, s výhledem na Daily Planet (S06E02); adresu wiki uvádí jako neznámou | Metropolis, podle wiki 618 3rd St., pronajatá budova | střed Metropolis, nárožní budova přes celý blok | `[R]` článek wiki o Justice Society i popis S09E11 ji kladou do Metropolis, článek o domě tvrdí, že poloha nikdy nezazní |
 | Vlastník a správci | rodina Queenových, Oliver | Lana (zakladatelka), od S07E16 ji zastupuje Chloe | Jimmy (kupec) → Chloe → Tess (od S10E05); mezi S10E12 a S10E15 ji užívají obě | Justice Society, později Carter Hall |
 | První výskyt | S06E02 | S07E04, ještě zavřená | S08E22 | S09E11 |
 | Poslední výskyt | S07E11, potom jen zmínka v S09E05 | S08E21 | S10E22 | S10E01 |
@@ -21,7 +21,7 @@ Názvosloví: *Watchtower* je nejdřív krycí jméno [Chloe](../../02_POSTAVY/0
 
 **Isis Foundation.** V 8. sezoně jednopatrová budova (wiki mluví o dvou podlažích) s hlavním vchodem a vlajkou nadace nad ním. V 7. sezoně jde o jiný, vícepodlažní dům oválného tvaru s kavárnou v přízemí.
 
-**Queen Tower.** Metropolské ústředí Queen Industries. Zdroje popisují interiér, vzhled fasády nikoli `[N]`. K bytu patří balkon, na němž se objeví Black Canary (S07E11). Ben odtud shodí Lanu přes okraj věže (S07E05) a Kal na ni v S06E13 přeskočí s Lois v náručí ze střechy Daily Planet. Wiki přitom vzdálenost obou budov odhaduje skoro na míli (S06E02).
+**Queen Tower.** Ústředí Queen Industries. Zdroje popisují interiér, vzhled fasády nikoli `[N]`. K bytu patří balkon, na němž se objeví Black Canary (S07E11). Ben odtud shodí Lanu přes okraj věže (S07E05) a Kal na ni v S06E13 přeskočí s Lois v náručí ze střechy Daily Planet. Wiki přitom vzdálenost obou budov odhaduje skoro na míli (S06E02).
 
 **JSA Brownstone.** Název označuje řadový dům z hnědého pískovce, epizody však exteriér nepopisují `[N]`. Doložené jsou jen přední dveře, u nichž Clark zaslechne Lois (S09E11).
 
@@ -30,7 +30,7 @@ Názvosloví: *Watchtower* je nejdřív krycí jméno [Chloe](../../02_POSTAVY/0
 ### Watchtower
 
 - **Vstup.** Nahoru vede výtah. Po posílení ochrany chce otisk prstu, hlas a heslo (S09E19); v S10E11 Tess mluví i o skenu sítnice. Z výtahu se vchází půlkruhovými dveřmi s vitráží. Vpravo jsou další dveře do chodby; kam chodba vede, zdroje neříkají `[N]`.
-- **Spodní podlaží.** Hlavní sál a místo porad. Moderní pracovní stůl s dotykovou plochou uprostřed je napojený na velké monitory, obrazovky visí po stěnách. K tomu pohovka, zásuvkové skříně, knihy a kávovar. Od S09E13 je doložen i dobře zásobený kuchyňský kout s pivem. Na Chloině stole stojí Jimmyho fotografie (S09E02). Pohovka je rozkládací, nebo je tu uložené jiné lůžko (podle wiki S10E16).
+- **Spodní podlaží.** Hlavní sál a místo porad. Moderní pracovní stůl s dotykovou plochou uprostřed je napojený na velké monitory, obrazovky visí po stěnách. K tomu pohovka, zásuvkové skříně, knihy a kávovar. Od S09E13 je doložen i dobře zásobený kuchyňský kout s pivem. Na Chloeině stole stojí Jimmyho fotografie (S09E02). Pohovka je rozkládací, nebo je tu uložené jiné lůžko (podle wiki S10E16).
 - **Hlavní okno.** Velká vitráž, převážně zelená, žlutá a červená, tak vysoká, že se v ní dá stát. Je z ní vidět celé město. V nouzi se zavře kovovými pláty podobně jako clona fotoaparátu.
 - **Schody a ochoz.** Schodiště po obou stranách sálu stoupají k vnitřnímu balkonu se zábradlím. Odtud Chloe seběhne ke Clarkovi (S08E22) a míří na příchozího Emila (S09E01).
 - **Horní podlaží.** Zdravotní laboratoř s lehátky, přístroji a dalšími monitory, sklad dokumentů a nářadí. Pracuje tu hlavně Emil Hamilton.
@@ -113,19 +113,19 @@ Barvy, nábytek a světlo kanceláře zdroje nepopisují `[N]`.
 | S07E15 | Brainiac v Isis napadne Lanu | katatonie; Lois a Jimmy najdou sál i Lionelovu obálku |
 | S07E16 | Gina omráčí Chloe a smaže snímek vraždy | důkaz proti Lexovi ztracen |
 | S07E17 | Jimmy do počítačů nahraje sledovací program | zjistí, že někdo překonal vládní ochrany |
-| S08E01 | hrdinové v Isis hledají v Chloině počítači stopu po Clarkovi | najdou ho v Rusku |
+| S08E01 | hrdinové v Isis hledají v Chloeině počítači stopu po Clarkovi | najdou ho v Rusku |
 | S08E02 | Davis povzbudí Chloe | nadace se znovu otevře |
 | S08E03 | otrávený Oliver odmítne nemocnici, Chloe ho dá do Isis a přivolá Davise | z poradny je ošetřovna |
 | S08E06 | Clark si vezme jména klientů | roztržka s Chloe |
 | S08E08 | Chloe s Brainiacovou silou otevře cestu z Phantom Zone | Clark a Kara se vrátí |
-| S08E09 | Clark násilím otevře počítačovou místnost | Chloina ztráta paměti vyjde najevo |
+| S08E09 | Clark násilím otevře počítačovou místnost | Chloeina ztráta paměti vyjde najevo |
 | S08E11 | Imra z Legie tu žádá Lanu, aby Clarka přiměla Chloe zabít | Lana odmítne |
 | S08E12 | Tess přistihne Lanu při stahování svých souborů a vytáhne zbraň | Lana ji přemůže a pistoli obrátí proti ní |
 | S08E13 | trezor za radiátorem | Clark se dozví o Prometheu |
 | S08E15 | Davis se před Chloe mění v Doomsdaye | útěk, pronásledování |
 | S08E17 | Chloe se rozhodne být Watchtower naplno | Isis se stane velínem |
 | S08E18 | Davis tu Chloe vyzná lásku a požádá ji, aby mu pomohla zemřít | Clark najde prázdnou, rozházenou kancelář a podle počítače odběhne za nimi |
-| S08E21 | Eva Greer v Chloině podobě prozradí Clarkovi tým Tess a zemře mu v náručí | Clark chvíli věří, že ztratil Chloe; poslední scéna v Isis |
+| S08E21 | Eva Greer v Chloeině podobě prozradí Clarkovi tým Tess a zemře mu v náručí | Clark chvíli věří, že ztratil Chloe; poslední scéna v Isis |
 | S08E22 | Jimmy sem přiveze Chloe a Davise a prozradí svatební dar; Davis ho probodne, Jimmy ho s posledními silami srazí na bodec | oba mrtví; Chloe chce mít z místa základnu, Clark se rozloučí a odejde |
 | S09E01 | Emil místo vybaví za Oliverovy peníze | z bytu je operační středisko |
 | S09E02 | omluva u okna | přátelství Clarka a Chloe obnoveno |
@@ -161,10 +161,10 @@ Barvy, nábytek a světlo kanceláře zdroje nepopisují `[N]`.
 | S10E21 | Tess z bezpečnostního záznamu zjistí, že satelity vypnul Oliver | obraz z nové stanice Johna Jonese ukáže ohnivou planetu, která míří k Zemi |
 | S10E22 | Oliver zapne počítače a najde Darkseidovy proroky | tři šípy je zničí |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
 - **6. sezona.** Queen Tower je Oliverův domov i štáb.
-- **7. sezona.** Oliver většinou chybí a věž slouží jako prázdný úkryt. Těžiště přebírá Isis, nejdřív jako Lanina zástěrka, od S07E16 v Chloiných rukou.
+- **7. sezona.** Oliver většinou chybí a věž slouží jako prázdný úkryt. Těžiště přebírá Isis, nejdřív jako Lanina zástěrka, od S07E16 v Chloeiných rukou.
 - **8. sezona.** Isis je poradna, ošetřovna a nakonec velín. V posledním díle zadní místnost v Isis vystřídá věž.
 - **9. sezona.** Oliverův byt už ve hře není: Clark ho v S09E05 jen zmíní mezi prohledanými místy a Oliver pracuje v kanceláři v LuthorCorp Plaza. Watchtower přijme stroje, pak i trochu domova. Vrcholí jako past (S09E19) a vrací se jako svobodná volba (S09E20).
 - **10. sezona.** Pro Olivera svatyně nepřítomné Chloe, pro Tess první místo, kde jí někdo věří `[I]`. Systém mezitím běží jen zpola, protože Clark ani Oliver s počítači neumějí tolik co Chloe (S10E05). Wiki počítá tři odstávky: S09E19–S09E20, S10E02 a S10E11–S10E13.
@@ -174,7 +174,7 @@ Barvy, nábytek a světlo kanceláře zdroje nepopisují `[N]`.
 - Zbrojnice za hodinami (S06E04), sledovací sál a trezor v Isis (S07E07, S08E13).
 - **Uzamčení Watchtower.** Při průniku se zavřou neprůstřelné dveře, přeruší se přívod vzduchu i spojení. Chloe je nedokáže zrušit, rozhoduje systém: „Watchtower is in control now“ (S09E19). Ochrana nepočítá s tím, že uvnitř zůstane vlastní člověk.
 - **Heslo 051409** (S09E19) odpovídá datu vysílání S08E22, tedy dílu, v němž Jimmy zemřel.
-- **Chloiny tajné soubory.** Přepíná obrazovku před Emilem (S09E03), zatají záznam o Jor-Elovi a Book of Rao (S09E20).
+- **Chloeiny tajné soubory.** Přepíná obrazovku před Emilem (S09E03), zatají záznam o Jor-Elovi a Book of Rao (S09E20).
 - **Dohledatelná poloha.** Pemberton Chloe vysvětlí, že kdo se napojuje na tolik sítí, toho jde po signálu vystopovat (S09E11). Checkmate podle wiki zúží hledání na dvacet bloků (S09E19).
 - **Satelit**, o němž Chloe neví, dokud jí to Oliver neřekne (S09E21).
 
@@ -185,7 +185,7 @@ Barvy, nábytek a světlo kanceláře zdroje nepopisují `[N]`.
 - `[R]` **Založení Isis.** Článek nadace uvádí konec roku 2008, nadace se však objevuje už v S07E04 a pracuje v S07E06, tedy na začátku 7. sezony.
 - `[R]` **Nefunkční sál.** V S07E09 je technika v Isis mimo provoz, ale už v S07E10 tu Lana dohledá Brainiacův úkryt a pátrá se i v S07E11 a S07E12. Opravu zdroje nezmiňují.
 - `[R]` **Zabezpečení.** Epizoda S09E19 uvádí otisk, hlas a heslo, článek o budově otisk, digitální sken a heslo, S10E11 sken sítnice.
-- `[R]` **Fotografie.** Courtney v S09E11 ve Watchtower žádné nevidí, na Chloině stole však v S09E02 stojí Jimmyho snímek.
+- `[R]` **Fotografie.** Courtney v S09E11 ve Watchtower žádné nevidí, na Chloeině stole však v S09E02 stojí Jimmyho snímek.
 - `[R]` **Kdo o ní ví.** Tess pronikne do systémů už v S09E13, ale v S09E16 tvrdí, že neví, co Watchtower je. U Dark Archera není zdroj informace vysvětlen vůbec (S09E10).
 - `[R]` **Zničení.** Poznámky wiki ke snu v S09E21 počítají s koncem budovy v roce 2012, v televizním ději však k němu nedojde.
 - `[I]` Oliver v S10E07 oznámí, že sem kvůli bezpečnosti nebude chodit, a od S10E09 se vrací. V S10E09 k tomu má důvod (odstranění tetování), další návštěvy se nevysvětlují.
@@ -206,6 +206,6 @@ Barvy, nábytek a světlo kanceláře zdroje nepopisují `[N]`.
 ## Zdroje
 
 - Smallville Wiki (Fandom): Watchtower, Isis Foundation, Queen Tower, JSA Brownstone, Queen Industries, Watchtower Outpost, Justice Society of America, Carter Hall, Emil Hamilton a články jednotlivých epizod.
-- Wikipedia: přehledy 6. až 10. sezony.
+- Wikipedie: přehledy 6. až 10. sezony.
 - Soubory epizod v tomto projektu, hlavně [S06E04](../../01_CHRONOLOGIE/SEZONA_06/S06E04_Arrow.md), [S06E11](../../01_CHRONOLOGIE/SEZONA_06/S06E11_Justice.md), [S07E07](../../01_CHRONOLOGIE/SEZONA_07/S07E07_Wrath.md), [S08E22](../../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md), [S09E11](../../01_CHRONOLOGIE/SEZONA_09/S09E11_Absolute_Justice.md), [S09E19](../../01_CHRONOLOGIE/SEZONA_09/S09E19_Sacrifice.md) a [S10E11](../../01_CHRONOLOGIE/SEZONA_10/S10E11_Icarus.md).
 - Související: [Metropolis a svět](../02_Metropolis_a_svet.md), [Organizace](../04_Organizace.md), [Justice League](../../02_POSTAVY/21_Justice_League.md).

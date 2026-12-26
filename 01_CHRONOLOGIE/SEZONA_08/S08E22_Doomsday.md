@@ -71,14 +71,14 @@ Epizoda má dva vrcholy a druhý popírá první. V souboji s Doomsdayem Clark u
 - **Prsten Legie** přenáší v čase. Lois jej aktivuje nechtěně.
 - **Orb** vytvoří vypálený Mark of Zod a vypustí majora Zoda. Postavu v závěrečném záběru hrál bez uvedení v titulcích Sam Witwer, představitel Davise.
 - **Clark:** síla, rychlost, nezranitelnost, hojení a superskok. Létat stále neumí.
-- **Doomsday:** síla, drápy, obří skoky a schopnost vycítit Kryptonians. Není zabit, jen pohřben.
+- **Doomsday:** síla, drápy, obří skoky a schopnost vycítit Kryptoňany. Není zabit, jen pohřben.
 
 ## Důsledky a návaznosti
 - **Předchozí díly:** S08E07 (Jimmyho podezření o Clarkovi), S08E11 (Legie a prsten), S08E14 (Lexova smrt), S08E18, S08E19, S08E20, S08E21; pro Orb také S07E19.
 - **S09E01:** Lois se po třech týdnech vrací a s ní vražedkyně z budoucnosti. Clark trénuje ve Fortress a nosí černý oděv, tým je rozprášený. Clark odmítne pomocí prstenu vrátit Jimmyho k životu.
 - **S09E02:** Clark se Chloe omluví, že s ní po Jimmyho smrti nebyl.
 - **S09E03:** Oliver na dně spálí kostým Green Arrowa. Obnovovat identitu začne v S09E05.
-- **S09E09:** Vzpomínky Lois odhalí, že ji prsten přenesl o rok dopředu do světa ovládaného Kandorians.
+- **S09E09:** Vzpomínky Lois odhalí, že ji prsten přenesl o rok dopředu do světa ovládaného Kandořany.
 - **S10E04:** Budoucnost roku 2017 ukazuje mladšího bratra jako fotografa Jimmyho Olsena.
 
 ## Problémy a nelogičnosti
@@ -89,7 +89,7 @@ Epizoda má dva vrcholy a druhý popírá první. V souboji s Doomsdayem Clark u
 - **Chloeino léčení:** Jimmyho nedokáže zachránit. Schopnost léčit ztratila už dříve, neúspěch je vidět v S08E01.
 - **Mladší bratr:** Jimmy se o něm v S08E05 při řeči o rodině nezmínil a na svatbě v S08E10 bratr chyběl.
 - **Čas:** `[R]` S09E01 uvádí odstup tří týdnů od Doomsdayova řádění, poznámky wiki k téže epizodě hovoří o době kratší než tři týdny.
-- `[R]` **Kam prsten Lois přenesl:** Wikipedia mluví jen obecně o jiném období v historii, S09E09 upřesňuje budoucnost vzdálenou jeden rok.
+- `[R]` **Kam prsten Lois přenesl:** Wikipedie mluví jen obecně o jiném období v historii, S09E09 upřesňuje budoucnost vzdálenou jeden rok.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Doomsday_(episode)

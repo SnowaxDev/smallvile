@@ -27,11 +27,11 @@ Clark od začátku ročníku hraje fotbal za Smallville High (S04E03, S04E04) a 
 4. Na školu dorazí i Lois propuštěná na kauci. Chce se vrátit na univerzitu a očistit se; Chloe jede s ní, protože se chce informovat o finanční podpoře. Chloe překvapí, že Clark chce stipendium přijmout, ačkoli má nad ostatními neférovou výhodu. Protože ale nesmí prozradit, co ví, z poznámky vycouvá s tím, že fotbalu nerozumí.
 5. V Luthor Mansion se Jason ptá, co má Lexova nabídka znamenat. Vadí mu, že se Lex podílel na snaze rozbít jeho vztah s Lanou. Lex tvrdí, že skutečnou hrozbou je Genevieve: zkoumá rodové předky obou mladých lidí a může stát i za tím, že Lanu posedla hraběnka Margaret Isobel Thoreaux. Jasonovým úkolem má být zjistit, kolik toho Genevieve a Lana o hraběnce vědí. Jason argumentu uvěří, ale příčí se mu špehovat matku i přítelkyni.
 6. Lois a Chloe v nemocnici ochrnutého Coopa nevyslechnou. Z přání u květin zjistí jméno jeho přítelkyně Monique ze sesterstva Tri-Alpha.
-7. V domě Tri-Alpha se koná uvítací večírek na Clarkovu počest. Dvě dívky ho odvedou do ložnice a snaží se ho svést, aby podepsal. Clark uslyší hluk, rentgenovým pohledem spatří někoho ve skříni a dívky pošle pro jídlo a pití. Ve skříni je Lois s deníkem Monique. Vyplývá z něj, že fotbalový tým něco skrývá a Coop se kvůli tomu sešel s novinářem.
+7. V domě Tri-Alpha se koná uvítací večírek na Clarkovu počest. Dvě dívky ho odvedou do ložnice a snaží se ho svést, aby podepsal. Clark uslyší hluk, rentgenovým zrakem spatří někoho ve skříni a dívky pošle pro jídlo a pití. Ve skříni je Lois s deníkem Monique. Vyplývá z něj, že fotbalový tým něco skrývá a Coop se kvůli tomu sešel s novinářem.
 8. Coopovi mezitím ochrnutí odeznívá. Geoff se bojí, že promluví, a proto ho znovu ochromí a udusí.
 9. Clark a Lois přijdou za Geoffem na kolej. Ten se slzami v očích oznámí, že Coop zemřel. Lois se děsí, že teď půjde do vězení, a prozradí Geoffovi, že ví o Coopově schůzce s novinami. Tím se sama stane terčem. Po ostré výměně Geoff Clarkovi řekne, že Lois už nadělala dost škody.
 10. V bytě nad Talonem se Lana zlobí, že Jason místo u Lexe přijal. Jason to vysvětluje jako příležitost dozvědět se víc o Lexovi i o hraběnce. Lana se bojí, že je Lex a Genevieve chtějí rozdělit, a rozhodne se promluvit s Lexem osobně.
-11. Na rozloučení s Coopem Geoff řeční, pije a svěří se Clarkovi, že splněný sen znamená i obrovský tlak. Clark superslyšením odhalí, že student Marcus Geoffovi za peníze dodává vzorky moči na prohlídky, a vidí, jak ho Geoff na okamžik ochromí dotykem.
+11. Na rozloučení s Coopem Geoff řeční, pije a svěří se Clarkovi, že splněný sen znamená i obrovský tlak. Clark supersluchem odhalí, že student Marcus Geoffovi za peníze dodává vzorky moči na prohlídky, a vidí, jak ho Geoff na okamžik ochromí dotykem.
 12. Clark to řekne Lois a Chloe. Lois upozorní, že mimo Smallville nikdo neuvěří, že má metropolská hvězda nadlidské schopnosti. Zkusí proto Marcuse vyprovokovat otázkou na čistý vzorek. Zezadu ale přijde Geoff a ochromí ji. Vysvětlí jí, že na střední hrál poctivě a teprve vysokoškolský tlak ho dohnal k podvodu. Pak ji naloží do auta.
 13. Chloe zahlédne odjíždějící vůz a najde rozbité sluneční brýle Lois. S Clarkem využijí navigační systém TripStar: Clark se do telefonu vydává za Geoffa, aby zjistil polohu auta. Pak superrychlostí zmizí a Chloe zůstane v pokoji sama.
 14. Geoff složí Lois v kanalizaci, omluví se jí, otočí ventilem a nechá prostor zaplavovat. U auta ho zadrží Clark, na něhož ochromení neúčinkuje. Geoff přizná, že soupeře na hřišti lehce ochromoval a Coopa zabil, aby ho neprozradil. Řekne také, kde Lois je.
@@ -60,7 +60,7 @@ Děj se z velké části odehrává na Metropolis University: koleje, sesterstvo
 
 ## Mytologie, schopnosti, předměty
 - **Geoff Johns** ochromuje dotykem, slabě i trvaleji; Clark jeho schopnost přičítá vlivu meteoritů. Na Clarka nepůsobí.
-- **Clark** použije sílu, rychlost, tepelný zrak, rentgenový pohled a superslyšení.
+- **Clark** použije sílu, rychlost, tepelný zrak, rentgenový zrak a supersluch.
 - **Isobel Thoreaux:** Lex Jasonovi otevřeně spojuje Lanino posednutí s rodovou historií.
 - Postava nese jméno komiksového scenáristy, který pro seriál později napsal mimo jiné S08E11 a S09E11.
 
@@ -72,9 +72,9 @@ Děj se z velké části odehrává na Metropolis University: koleje, sesterstvo
 - Chloe se dozví o Clarkově slabosti na kryptonit v S04E18; že o jeho schopnostech ví, mu přizná až v S05E01.
 
 ## Problémy a nelogičnosti
-- [R] Wikipedia uvádí, že Lois zatkli za Coopovu vraždu. Podle fan wiki ji zatkli už za jeho ochrnutí, tedy dřív, než zemřel.
+- [R] Wikipedie uvádí, že Lois zatkli za Coopovu vraždu. Podle fan-wiki ji zatkli už za jeho ochrnutí, tedy dřív, než zemřel.
 - Geoff chce navštívit bývalého trenéra Wayna Quigleyho, ačkoli by v jeho době měl tým vést Walt Arnold.
-- Clark nedává najevo zármutek nad Alicií, která zemřela v předchozím díle. Fan wiki to vysvětluje možným časovým odstupem.
+- Clark nedává najevo zármutek nad Alicií, která zemřela v předchozím díle. Fan-wiki to vysvětluje možným časovým odstupem.
 - [I] Není ukázáno, jak se úřadům vysvětlí Geoffova schopnost a jak přesně byla Lois očištěna.
 
 ## Zdroje

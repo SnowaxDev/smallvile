@@ -18,7 +18,7 @@ dulezitost: 5
 **Logline:** Clark dá v Arktidě vzniknout Fortress of Solitude a začne výcvik, ale kvůli Chloe a kvůli napadenému Smallville z něj odejde, nestihne slíbený návrat a přijde o schopnosti.
 
 ## Výchozí situace
-Díl navazuje bez časového odstupu na S04E22. Smallville zasáhl druhý meteorický déšť, protože na jednom z kamenů moci ulpěla lidská krev. Clark kameny v jeskyni spojil v Crystal of Knowledge a ten ho přenesl do Arktidy. Netuší, že se s ním přenesla i Chloe.
+Díl navazuje bez časového odstupu na S04E22. Smallville zasáhl druhý meteorický roj, protože na jednom z Kamenů moci ulpěla lidská krev. Clark kameny v jeskyni spojil v Crystal of Knowledge a ten ho přenesl do Arktidy. Netuší, že se s ním přenesla i Chloe.
 
 Ostatní zůstali v troskách:
 - Lana havarovala s vrtulníkem a doplazila se ke kráteru s obrovskou černou lodí.
@@ -57,7 +57,7 @@ Ostatní zůstali v troskách:
 
 15. **Lex u Chloe.** Lex přijede do yukonské nemocnice, aby Chloe odvezl domů a zjistil, co se stalo v jeskyni. Chloe si ho v první chvíli splete s Clarkem, což Lexovo podezření ještě posílí.
 
-16. **Nový začátek s Lanou.** Lana si v nemocnici čte článek, podle něhož Jason Teague a jeho matka Genevieve zahynuli při meteorickém dešti. Lex k němu přiložil vzkaz, že je mu Lana něco dlužná. Ve skutečnosti Genevieve v S04E22 zabila Isobel, která ovládala Lanino tělo. Clark se Lany zeptá, zda myslela vážně, že ho miluje. Potvrdí to a oba se rozhodnou vztah obnovit.
+16. **Nový začátek s Lanou.** Lana si v nemocnici čte článek, podle něhož Jason Teague a jeho matka Genevieve zahynuli při meteorickém roji. Lex k němu přiložil vzkaz, že je mu Lana něco dlužná. Ve skutečnosti Genevieve v S04E22 zabila Isobel, která ovládala Lanino tělo. Clark se Lany zeptá, zda myslela vážně, že ho miluje. Potvrdí to a oba se rozhodnou vztah obnovit.
 
 17. **Clark jako člověk.** Clark ujistí rodiče, že mu ztráta sil nevadí a že si obyčejný život užije. Jonathan a Martha o tom pochybují.
 
@@ -82,11 +82,11 @@ Aethyr hodí v sídle Luthorových náramek, který otevře vír do Phantom Zone
 ## Prostředí
 - **Fortress of Solitude** se objevuje poprvé v hotové podobě: krystalická, ledová, napodobující Krypton.
 - **Yukon** slouží jako nejbližší civilizace. Clark tam nechá Chloe v péči lékařů a později si pro ni přijede Lex.
-- **Smallville** je po meteorickém dešti poničené a přeplněná nemocnice se stává bojištěm.
+- **Smallville** je po meteorickém roji poničené a přeplněná nemocnice se stává bojištěm.
 - **Warehouse 15** je Lexův tajný sklad, kde bude loď ležet až do S05E08.
 
 ## Mytologie, schopnosti, předměty
-- **Crystal of Knowledge** vznikl spojením kamenů moci a dal vzniknout Pevnosti.
+- **Crystal of Knowledge** vznikl spojením Kamenů moci a dal vzniknout Pevnosti.
 - **Phantom Zone** se otevírá náramkem. Zajatci zmizí ve víru, který se promění v krystal.
 - **Disciples of Zod:** používají superrychlost, sílu, tepelný a rentgenový zrak, nezranitelnost a podle wiki i telekinezi. Jména Aethyr a Nam-Ek v tomto dílu nezazní, uvádí je scénář. Nahlas padnou až v S06E01.
 - **Clark** před ztrátou sil použije sílu, rychlost, nezranitelnost a supersluch. Podle wiki jde o jeho šestou ztrátu schopností.
@@ -106,7 +106,7 @@ Aethyr hodí v sídle Luthorových náramek, který otevře vír do Phantom Zone
 
 ## Problémy a nelogičnosti
 - Chloe mluví o severním pólu, záběry však ukazují hory, které tam nejsou. Wiki připouští, že to nemyslela doslova.
-- Lhůta „do západu slunce" nedává na pólu smysl. Wiki ji proto vztahuje ke Smallville.
+- Lhůta „do západu slunce“ nedává na pólu smysl. Wiki ji proto vztahuje ke Smallville.
 - Jason byl v domě Kentových, když do něj narazil meteor, ale Kentovi o něm nemluví a nikdo nevysvětlí, jak se našlo jeho tělo.
 - Televizní záběr farmy neodpovídá skutečným škodám: chybí kráter na příjezdové cestě a poškození dvora.
 - `[R]` Wiki uvádí cenu Emmy za střih zvuku (Sound Editing), Wikipedie jen obecně za střih (Editing).

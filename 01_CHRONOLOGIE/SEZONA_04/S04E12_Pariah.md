@@ -42,13 +42,13 @@ Clark přijde do Aliciiny stodoly a najde ji oběšenou. Sundá ji, je ale mrtv�
 ## Vedlejší linie
 - **Lexova nabídka.** Lex nabídne Jasonovi místo za sto tisíc dolarů ročně. Jason hned vytuší matku. Lex to potvrdí a navrhne, aby se proti Genevieve spojili.
 - **Dva dny v loftu.** Clark dokola háže míček o zeď. Rodičům řekne, že si neodpustí, že se odmítl odhalit, když ho o to Alicia žádala, a cítí za její smrt vinu. Rodiče se ho snaží utěšit.
-- **Chloina volba.** Chloe se bez jmen ptá Lois, zda má příteli říct, že zná jeho tajemství. Lois poradí počkat, pokud tajemství nikomu neškodí, až se svěří sám. Chloe začne ze Zdi podivností sundávat články o Clarkovi.
+- **Chloeina volba.** Chloe se bez jmen ptá Lois, zda má příteli říct, že zná jeho tajemství. Lois poradí počkat, pokud tajemství nikomu neškodí, až se svěří sám. Chloe začne ze Zdi podivností sundávat články o Clarkovi.
 - **Poslední scéna.** U Aliciina hrobu Chloe Clarkovi jemně naznačí, že jeho situaci rozumí, a nabídne mu pomoc, kdykoli bude chtít mluvit. Clark se nesvěří a ona ho netlačí.
 
 ## Vývoj postav a vztahů
 - **Clark** selže v okamžiku, kdy na něm Aliciina důvěra závisela. Viní se z mlčení, a přesto po její smrti mlčí dál. Téměř zabije a poznává, kam až ho může zavést žal.
 - **Alicia** je tentokrát nevinná, ale minulost ji předem odsoudila. Umírá jako titulní vyvrženec, který útoky nespáchal. Proviní se jinak: zamlčí, že náramek nenosila, unese Chloe a proti Clarkově vůli prozradí jeho tajemství.
-- **Chloe** se mění z reportérky, která mimořádné lidi odhaluje, ve strážkyni cizího tajemství. Je to jeden z nejdůležitějších obratů jejího oblouku `[I]`.
+- **Chloe** se mění z reportérky, která mimořádné lidi odhaluje, ve strážkyni cizího tajemství. Je to jeden z nejdůležitějších obratů jejího vývoje `[I]`.
 - **Lois** prokáže úsudek i odvahu: vraha rozpozná a Clarka zastaví, aniž zná jeho tajemství.
 - **Lex a Jason** vstupují do účelového spojenectví.
 
@@ -64,7 +64,7 @@ Talon se z přátelského podniku mění v soudní síň veřejného mínění. 
 ## Důsledky a návaznosti
 - **S04E11, S03E14:** příčina veřejného odsudku i vztahu.
 - **S04E13:** Jason nabídku přijme, aby se dozvěděl víc o Isobel. Chloe už ví o Clarkových schopnostech a dává mu to jen naznačit.
-- **S04E14:** Genevieve Lexovi vytkne, že Jasona využívá k hledání kamenů moci.
+- **S04E14:** Genevieve Lexovi vytkne, že Jasona využívá k hledání Kamenů moci.
 - **S04E18:** Chloe se dozví i o Clarkově slabosti vůči kryptonitu.
 - **S04E19:** Chloe Clarkovi po ztrátě paměti sama vysvětluje, co umí.
 - **S04E20:** ukáže se, že Lionela dostala z vězení právě Genevieve.
@@ -77,7 +77,7 @@ Talon se z přátelského podniku mění v soudní síň veřejného mínění. 
 - Postavy tvrdí, že do zamčených místností umí jen Alicia. V S01E13 však bývalí sportovci procházeli zdmi, stejně jako Emily Dinsmore ze S02E21.
 - `[I]` Clark před šerifkou uvádí, že Alicia měla náramek, ačkoli to neověřil. Když se ukáže, že náramek neměla, jeho výpověď ztrácí na věrohodnosti.
 - Clark nepoužije sluch ani rentgenový zrak, aby zjistil, zda v autě někdo je.
-- Alicia je v záznamu Chloiny vzpomínky v S08E09 vynechána, přestože stála vedle ní.
+- Alicia je v záznamu Chloeiny vzpomínky v S08E09 vynechána, přestože stála vedle ní.
 - V následující epizodě S04E13 na Clarkovi není zármutek znát; wiki to vysvětluje možným časovým odstupem.
 - Ve Velké Británii a Austrálii byl záběr oběšené Alicie vystřižen.
 - `[I]` Aliciin plán s prázdným autem ohrožoval Clarka odhalením před kýmkoli, kdo by byl u staveniště.

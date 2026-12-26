@@ -9,23 +9,23 @@ rezie: "Whitney Ransick"
 postavy: [Clark Kent, Lana Lang, Lex Luthor, Lois Lane, Chloe Sullivan, Lionel Luthor, Martha Kent, Gretchen Winters, Michael Westmore, Dr. Sydell, Moira Sullivan]
 lokace: [Talon, byt nad Talonem, nemocnice ve Smallville, Luthor Mansion, Kent Farm, kolej Metropolis University, dům Michaela Westmorea, Daily Planet, léčebna Moiry Sullivan]
 temata: [strach z dědičné nemoci, důvěra, posmrtná spravedlnost, matky a dcery]
-linie: [Chloina matka, senátní křeslo, Lexovo sbližování s Lanou, Clark a Lana]
+linie: [Chloeina matka, senátní křeslo, Lexovo sbližování s Lanou, Clark a Lana]
 protivnik: "Michael Westmore"
 dulezitost: 3
 ---
 # S05E14 – Tomb
 
-**Logline:** Chloe pronásleduje přízrak zavražděné dívky a okolí ji pokládá za sebevražednou pacientku. Clark najde ve zdi Talonu kostru a duch využije Chloino tělo, aby dopadl svého vraha.
+**Logline:** Chloe pronásleduje přízrak zavražděné dívky a okolí ji pokládá za sebevražednou pacientku. Clark najde ve zdi Talonu kostru a duch využije Chloeino tělo, aby dopadl svého vraha.
 
 ## Výchozí situace
-Lois bydlí v bytě nad Talonem a Chloe je u ní na návštěvě. Martha zvažuje, zda převzít senátní křeslo po Jonathanovi, který zemřel v S05E12. Clark a Lana po rozchodu v S05E12 znovu udržují křehký vztah, ale Lana čím dál častěji hledá oporu u Lexe. Chloina matka je v ústavu s duševní chorobou a Chloe se bojí, že ji čeká totéž. Clarkovi se s tím svěřila v S04E10, Lois o tom neví.
+Lois bydlí v bytě nad Talonem a Chloe je u ní na návštěvě. Martha zvažuje, zda převzít senátní křeslo po Jonathanovi, který zemřel v S05E12. Clark a Lana po rozchodu v S05E12 znovu udržují křehký vztah, ale Lana čím dál častěji hledá oporu u Lexe. Chloeina matka je v ústavu s duševní chorobou a Chloe se bojí, že ji čeká totéž. Clarkovi se s tím svěřila v S04E10, Lois o tom neví.
 
 ## Děj
 1. **Bouře v Talonu.** Za bouřky vypadne proud, zatímco se Chloe sprchuje. Při svíčce uvidí zakrvácenou dívku, která prosí o pomoc. Na její křik přiběhne Lois. Nikoho cizího nevidí, zato najde Chloe schoulenou v koutě s pořezanými zápěstími.
 
 2. **Podezření na sebevraždu.** Psychiatr Dr. Sydell v nemocnici Clarkovi a Lois vyloží, že Chloe mohl zlomit stres, tajemství, o kterém nemůže mluvit, nebo rodinná zátěž. Lois duševní nemoc v rodině popře. Lékař plánuje razantní léčbu.
 
-3. **Chloino tajemství.** Chloe Clarkovi tvrdí, že si nic neudělala, a popíše mu dívku. Clark se jí ptá, jestli chce lékaři říct o matčině nemoci. Chloe to rozhodně odmítne.
+3. **Chloeino tajemství.** Chloe Clarkovi tvrdí, že si nic neudělala, a popíše mu dívku. Clark se jí ptá, jestli chce lékaři říct o matčině nemoci. Chloe to rozhodně odmítne.
 
 4. **Lionel u zadních dveří.** Martha studuje rozpočtové zprávy a Lionel vejde bez ohlášení zadem. Požádá ho, aby příště použil hlavní vchod nebo zavolal. Jeho otázky na senátní křeslo ji znervózní. Lionel vyjádří soustrast a odejde.
 
@@ -43,7 +43,7 @@ Lois bydlí v bytě nad Talonem a Chloe je u ní na návštěvě. Martha zvažuj
 
 11. **Ošetřovatel u dveří.** U Lois zazvoní nemocniční zřízenec Michael Westmore a předstírá starost o Chloe. Prozradí, že jeho otec vedl Talon v době, kdy byl ještě kinem. Lois pojme podezření, vyprovodí ho a chce volat šerifa. Michael se vrátí násilím a omámí ji.
 
-12. **Konfrontace s vrahem.** Gretchen v Chloině těle dojde k Michaelovi domů. Před deseti lety si získal její důvěru a pak ji zabil. Omráčí ho, ale rozptýlí ji křik Lois přivázané ve sklepě a Michael ji přemůže.
+12. **Konfrontace s vrahem.** Gretchen v Chloeině těle dojde k Michaelovi domů. Před deseti lety si získal její důvěru a pak ji zabil. Omráčí ho, ale rozptýlí ji křik Lois přivázané ve sklepě a Michael ji přemůže.
 
 13. **Vrahův rituál.** Michael vypráví, že otec vyráběl náramky se zelenými kameny. Jeden Chloe nasadí. Lois dá nůž a poručí jí, aby si podřezala zápěstí, jinak Chloe zastřelí. Lois nůž hodí po něm, on ji však srazí do bezvědomí.
 
@@ -53,12 +53,12 @@ Lois bydlí v bytě nad Talonem a Chloe je u ní na návštěvě. Martha zvažuj
 
 16. **Senátní křeslo.** Clark matce řekne, aby místo přijala, protože by si to Jonathan přál.
 
-17. **Chloina otázka.** V redakci Chloe přemítá, proč si Gretchen vybrala právě ji. Clark soudí, že proto, jak jí záleží na druhých. Chloe se bojí, že je prostě blázen jako matka. Přizná, že neví, co přesně matce je. Ví jen, kde je, a bojí se za ní jít. Clark, který právě ztratil otce, ji pobídne, ať to neodkládá.
+17. **Chloeina otázka.** V redakci Chloe přemítá, proč si Gretchen vybrala právě ji. Clark soudí, že proto, jak jí záleží na druhých. Chloe se bojí, že je prostě blázen jako matka. Přizná, že neví, co přesně matce je. Ví jen, kde je, a bojí se za ní jít. Clark, který právě ztratil otce, ji pobídne, ať to neodkládá.
 
 18. **Závěrečná scéna.** Chloe navštíví léčebnu a s matkou Moirou se beze slova obejme.
 
 ## Vyvrcholení
-Clark vtrhne do sklepa v okamžiku, kdy chce Michael bodnout Lois. Kryptonitový náramek na Chloině ruce ho ale oslabí a Michael ho omráčí. Vraha tak nezastaví síla, ale oběť. Gretchen ho ústy Chloe osloví „Mikey", uklidní ho a přiměje, aby přišel blíž. Jakmile se dotkne náramku, duch přejde do jeho těla a jeho vlastní rukou ho probodne. Michael zemře a Gretchen je volná. Noviny jeho smrt uvádějí jako sebevraždu.
+Clark vtrhne do sklepa v okamžiku, kdy chce Michael bodnout Lois. Kryptonitový náramek na Chloeině ruce ho ale oslabí a Michael ho omráčí. Vraha tak nezastaví síla, ale oběť. Gretchen ho ústy Chloe osloví „Mikey“, uklidní ho a přiměje, aby přišel blíž. Jakmile se dotkne náramku, duch přejde do jeho těla a jeho vlastní rukou ho probodne. Michael zemře a Gretchen je volná. Noviny jeho smrt uvádějí jako sebevraždu.
 
 ## Vedlejší linie
 - **Lionel a Martha:** Lionel se dál zajímá o její politickou budoucnost a překračuje při tom hranice soukromí.
@@ -92,7 +92,7 @@ Clark vtrhne do sklepa v okamžiku, kdy chce Michael bodnout Lois. Kryptonitový
 ## Problémy a nelogičnosti
 - [R] Příčina probuzení: podle Wikipedie ducha uvolní blesk, který zasáhne náramek. Wiki v popisu děje zmiňuje jen bouřku a výpadek proudu.
 - [R] Podle Wikipedie Michaela přemůže Lois. Podle wiki na něj hodí nůž, ale sama skončí v bezvědomí.
-- [R] Kdy Chloe přišla o matku: zde mluví o dvanácti letech, v S02E07 o pěti a S06E18 ukazuje odchod v osmi. Průvodce seriálem to vysvětloval tak, že matka odešla v Chloiných pěti letech a v ústavu je od jejích dvanácti.
+- [R] Kdy Chloe přišla o matku: zde mluví o dvanácti letech, v S02E07 o pěti a S06E18 ukazuje odchod v osmi. Průvodce seriálem to vysvětloval tak, že matka odešla v Chloeiných pěti letech a v ústavu je od jejích dvanácti.
 - [R] V S04E10 Chloe mluví o dědičné duševní nemoci, tady tvrdí, že neví, co matce je, a Clark se ptá, jako by o tom slyšel poprvé.
 - Po Michaelově smrti se Clark k Chloe bez potíží přiblíží, ačkoli má náramek stále na ruce.
 - Chloe Michaela omráčí ve chvíli, kdy se jí dotýká, a sama výboj nepocítí.

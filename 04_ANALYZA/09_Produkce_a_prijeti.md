@@ -1,10 +1,10 @@
 # Produkce a přijetí
 
-Dokument popisuje, jak Smallville vznikal, kdo ho vedl, kdy se vysílal, kolik lidí ho v USA sledovalo a jak ho přijala kritika. Opírá se o deset stránek anglické Wikipedie k jednotlivým sezónám. Jejich podrobnost je velmi nerovná: o natáčení a tricích píšou obšírně jen u prvních tří řad, u 4. až 6. řady prakticky vůbec. Kde stránky důvod nějaké změny neuvádějí, je to zde výslovně řečeno. Údaj odjinud je označen přímo v textu.
+Dokument popisuje, jak Smallville vznikal, kdo ho vedl, kdy se vysílal, kolik lidí ho v USA sledovalo a jak ho přijala kritika. Opírá se o deset stránek anglické Wikipedie k jednotlivým sezonám. Jejich podrobnost je velmi nerovná: o natáčení a tricích píšou obšírně jen u prvních tří řad, u 4. až 6. řady prakticky vůbec. Kde stránky důvod nějaké změny neuvádějí, je to zde výslovně řečeno. Údaj odjinud je označen přímo v textu.
 
 ## 1. Základní přehled
 
-| Sezóna | Vysílání v USA | Stanice a čas | Dílů | Vedení |
+| Sezona | Vysílání v USA | Stanice a čas | Dílů | Vedení |
 |---|---|---|---|---|
 | [1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md) | 16. 10. 2001 – 21. 5. 2002 | The WB, úterý 21:00 | 21 | Gough, Millar |
 | [2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md) | 24. 9. 2002 – 20. 5. 2003 | The WB, úterý 21:00 | 23 | Gough, Millar |
@@ -21,9 +21,9 @@ Celkem jde o 217 epizod. `[R]` Číslování na Wikipedii končí číslem 218, 
 
 ## 2. Tvůrci a pravidla hry
 
-Seriál vyvinuli Alfred Gough a Miles Millar a sedm sezón ho vedli jako showrunneři. Síti ho prodávali heslem „no flights, no tights": Clark nebude létat a nebude nosit kostým. K tomu přibylo druhé pravidlo, že Clark nesmí nikoho přímo zabít. Kam s poraženými protivníky, vyřešil až ústav Belle Reve.
+Seriál vyvinuli Alfred Gough a Miles Millar a sedm sezon ho vedli jako showrunneři. Síti ho prodávali heslem „no flights, no tights“: Clark nebude létat a nebude nosit kostým. K tomu přibylo druhé pravidlo, že Clark nesmí nikoho přímo zabít. Kam s poraženými protivníky, vyřešil až ústav Belle Reve.
 
-První řadu si oba tvůrci drželi pevně v rukou a obvykle psali konečnou verzi každého scénáře, protože ještě hledali tón seriálu. Zápletky stavěli na otázkách „co kdyby". Co kdyby byl někdo Lanou posedlý (S01E02), co kdyby někdo odhalil Clarkovo tajemství (S01E09), co kdyby jeho schopnosti získal jiný člověk (S01E12).
+První řadu si oba tvůrci drželi pevně v rukou a obvykle psali konečnou verzi každého scénáře, protože ještě hledali tón seriálu. Zápletky stavěli na otázkách „co kdyby“. Co kdyby byl někdo Lanou posedlý (S01E02), co kdyby někdo odhalil Clarkovo tajemství (S01E09), co kdyby jeho schopnosti získal jiný člověk (S01E12).
 
 Před druhou řadou vznikl skutečný scenáristický tým. Vedl ho Ken Biller a přišel do něj i Jeph Loeb. Tým rozhodl, že se tajemství dozví Pete (S02E03), aby postava měla v ději úlohu a Clark důvěrníka mimo rodiče. Nápad na S02E10, díl, který uvedl jeskyně Kawatche, přinesl Mark Warshaw z internetového týmu seriálu. Scénář podle něj napsali Kelly Souders a Brian Peterson, budoucí vedoucí seriálu.
 
@@ -31,9 +31,9 @@ Do obsahu mluvila i síť. Po úspěchu S02E04 žádala další díly s červen�
 
 ## 3. Střídání ve vedení
 
-**Odchod tvůrců.** Gough a Millar seriál opustili po sedmé sezóně. Důvod stránky Wikipedie neuvádějí. Vedení převzala čtveřice Kelly Souders, Brian Peterson, Todd Slavkin a Darren Swimmer, vesměs autoři, kteří pro seriál psali už od druhé řady (S02E03, S02E05). Zároveň přišel seriál o představitele Lexe, Lany, Lionela a Kary ve stálém obsazení. Souders popsala situaci jako příležitost začít s čistým listem a znovu seriál vymyslet. Swimmer označil za téma osmé sezóny dvojí identitu: Clark přestává jen reagovat a potíže sám vyhledává.
+**Odchod tvůrců.** Gough a Millar seriál opustili po sedmé sezoně. Důvod stránky Wikipedie neuvádějí. Vedení převzala čtveřice Kelly Souders, Brian Peterson, Todd Slavkin a Darren Swimmer, vesměs autoři, kteří pro seriál psali už od druhé řady (S02E03, S02E05). Zároveň přišel seriál o představitele Lexe, Lany, Lionela a Kary ve stálém obsazení. Souders popsala situaci jako příležitost začít s čistým listem a znovu seriál vymyslet. Swimmer označil za téma osmé sezony dvojí identitu: Clark přestává jen reagovat a potíže sám vyhledává.
 
-**Dvojice pro závěr.** V deváté a desáté řadě už za výkonné producenty mluví Souders a Peterson. Slavkin a Swimmer po osmé sezóně skončili, důvod ale prostudované stránky neuvádějí. Tom Welling byl v deváté řadě producentem na částečný úvazek a v desáté se stal plnohodnotným výkonným producentem.
+**Dvojice pro závěr.** V deváté a desáté řadě už za výkonné producenty mluví Souders a Peterson. Slavkin a Swimmer po osmé sezoně skončili, důvod ale prostudované stránky neuvádějí. Tom Welling byl v deváté řadě producentem na částečný úvazek a v desáté se stal plnohodnotným výkonným producentem.
 
 **Čí je finále.** Gough a Millar předali týmu během let svou představu o konci, noví producenti měli vlastní. Podle Petersona je S10E22 kombinací obou. Pro případ, že by seriál skončil už po deváté řadě, měli producenti připravené finále i tehdy.
 
@@ -46,12 +46,12 @@ Do obsahu mluvila i síť. Po úspěchu S02E04 žádala další díly s červen�
 | Eric Johnson (Whitney) | stálý jen v 1. řadě, návrat v S02E11 | u odchodu neuveden; návrat vznikl spojením dvou oblíbených postav z 1. řady, Whitneyho a Tiny |
 | John Glover (Lionel) | host v 1. řadě, stálý od 2. do 7., host v 10. | postava byla zabita (S07E16); od S10E10 hraje Lionela z Earth-2 |
 | Sam Jones III (Pete) | stálý do 3. řady, host v S07E13 | znalost tajemství postavu nepřiblížila středu děje, naopak ji od ostatních odcizila |
-| Jensen Ackles (Jason) | stálý jen ve 4. řadě | na stránkách sezón neuveden; `[R]` podle fanouškovské wiki uvádí Ackles závazky k seriálu Supernatural (smlouvu měl i na 5. řadu), kdežto Gough tvrdí, že Jason byl od začátku postavou na jedinou sezónu |
+| Jensen Ackles (Jason) | stálý jen ve 4. řadě | na stránkách sezon neuveden; `[R]` podle fanouškovské wiki uvádí Ackles závazky k seriálu Supernatural (smlouvu měl i na 5. řadu), kdežto Gough tvrdí, že Jason byl od začátku postavou na jedinou sezonu |
 | Erica Durance (Lois) | 13 dílů ve 4. řadě, od 5. řady stálá | povýšení po vedlejší roli |
 | John Schneider (Jonathan) | stálý do 5. řady, návraty v 10. (S10E01, S10E17, S10E21, S10E22) | postava zemřela (S05E12), výrobní důvod neuveden |
 | Annette O'Toole (Martha) | stálá do 6. řady, návraty v S09E20, S10E13 a S10E21 | postava odešla do Senátu (S06E22), výrobní důvod neuveden |
 | Aaron Ashmore (Jimmy) | host v 6. řadě, stálý v 7. a 8., návrat v S10E22 | postava byla zabita (S08E22); ve finále hraje jejího mladšího bratra |
-| Laura Vandervoort (Kara) | stálá v 7. řadě, host v S08E08, S10E03 a S10E20 | postavu po jedné sezóně vyřadili z děje, bližší důvod neuveden |
+| Laura Vandervoort (Kara) | stálá v 7. řadě, host v S08E08, S10E03 a S10E20 | postavu po jedné sezoně vyřadili z děje, bližší důvod neuveden |
 | Kristin Kreuk (Lana) | stálá do 7. řady, v 8. host (S08E10 až S08E14) | důvod odchodu neuveden; návrat měl uzavřít Lanin příběh, podle fanouškovské wiki šlo o smlouvu na pět dílů, která nahrazovala předčasný odchod v závěru 7. řady |
 | Michael Rosenbaum (Lex) | stálý do 7. řady, návrat v S10E22 | důvod odchodu neuveden; návrat zdůvodnil fanoušky |
 | Sam Witwer (Davis) | stálý jen v 8. řadě | postava byla zabita (S08E22) |
@@ -72,22 +72,22 @@ Celou dobu vydržel mezi stálými herci bez omezení jen Tom Welling.
 
 ## 5. Stanice a vysílací čas
 
-Seriál začal na The WB. Po dvou úterních sezónách se přesunul na středu a od páté řady na čtvrtek. Pátá řada byla poslední na The WB. Ta se spojila s UPN a z fúze vznikla The CW, kde Smallville pokračoval od S06E01 až do konce. Čtvrteční čas si udržel čtyři sezóny. Na podzim 2009 musel uvolnit místo seriálu The Vampire Diaries a přešel na pátek.
+Seriál začal na The WB. Po dvou úterních sezonách se přesunul na středu a od páté řady na čtvrtek. Pátá řada byla poslední na The WB. Ta se spojila s UPN a z fúze vznikla The CW, kde Smallville pokračoval od S06E01 až do konce. Čtvrteční čas si udržel čtyři sezony. Na podzim 2009 musel uvolnit místo seriálu The Vampire Diaries a přešel na pátek.
 
 Druhým velkým zásahem byla **stávka scenáristů**, která trvala od 5. listopadu 2007 do 12. února 2008. Důsledky pro sedmou řadu:
 
-- Hotových bylo patnáct scénářů a studio je hodlalo natočit všechny. Kdyby se spor protáhl, skončila by sezóna S07E15, který měl mít otevřený konec.
+- Hotových bylo patnáct scénářů a studio je hodlalo natočit všechny. Kdyby se spor protáhl, skončila by sezona S07E15, který měl mít otevřený konec.
 - S07E11 se z 10. ledna 2008 posunul na 7. února.
-- Po dohodě se dotočilo pět dílů, vysílaných od 17. dubna (S07E16 až S07E20). Sezóna skončila na dvaceti epizodách místo obvyklých 22.
+- Po dohodě se dotočilo pět dílů, vysílaných od 17. dubna (S07E16 až S07E20). Sezona skončila na dvaceti epizodách místo obvyklých 22.
 - Allison Mack přišla o plánovanou režii posledního dílu. Debutovala až S08E13.
 
 Desátou, závěrečnou řadu The CW objednala v březnu 2010. Páteční čas seriálu zůstal. Finále S10E21 a S10E22 se vysílalo v jediný večer. Kulaté milníky připadly na S05E12 (stá epizoda) a S10E04 (dvoustá).
 
 ## 6. Sledovanost
 
-Údaje jsou v milionech amerických diváků. Sloupec „z tabulky" je prostý průměr hodnot, které tatáž stránka Wikipedie uvádí u jednotlivých epizod. Vlastní výpočet.
+Údaje jsou v milionech amerických diváků. Sloupec „z tabulky“ je prostý průměr hodnot, které tatáž stránka Wikipedie uvádí u jednotlivých epizod. Vlastní výpočet.
 
-| Sezóna | Uváděný průměr | Průměr z tabulky | Premiéra | Finále | Maximum | Minimum | Pořadí Nielsen |
+| Sezona | Uváděný průměr | Průměr z tabulky | Premiéra | Finále | Maximum | Minimum | Pořadí Nielsen |
 |---|---|---|---|---|---|---|---|
 | 1 | 5,9 `[R]` | 6,41 | 8,35 | 5,96 | 8,35 (S01E01) | 5,48 (S01E17) | 115. |
 | 2 | 6,3 `[R]` | 7,77 | 8,66 | 7,53 | 9,38 (S02E07) | 5,91 (S02E18) | 113. |
@@ -102,8 +102,8 @@ Desátou, závěrečnou řadu The CW objednala v březnu 2010. Páteční čas s
 
 ### Jak číst rozpory `[R]`
 
-- **Průměry nesedí.** U prvních osmi sezón je uváděný průměr nižší než průměr spočítaný z epizod, nejvíc u druhé (o téměř 1,5 milionu). U deváté je naopak nepatrně vyšší. Stránky rozdíl nevysvětlují. Možnou příčinou je, že celosezónní statistika zahrnuje i reprízy `[I]`, doložené to ale není.
-- **Růst druhé sezóny.** Text mluví o nárůstu o 23 % proti stejnému období předchozího roku. Uváděné průměry 5,9 a 6,3 však dávají asi 7 %. Tabulkové průměry vycházejí na 21 %, což je tvrzení mnohem blíž.
+- **Průměry nesedí.** U prvních osmi sezon je uváděný průměr nižší než průměr spočítaný z epizod, nejvíc u druhé (o téměř 1,5 milionu). U deváté je naopak nepatrně vyšší. Stránky rozdíl nevysvětlují. Možnou příčinou je, že celosezonní statistika zahrnuje i reprízy `[I]`, doložené to ale není.
+- **Růst druhé sezony.** Text mluví o nárůstu o 23 % proti stejnému období předchozího roku. Uváděné průměry 5,9 a 6,3 však dávají asi 7 %. Tabulkové průměry vycházejí na 21 %, což je tvrzení mnohem blíž.
 - **Premiéra deváté řady.** Tabulka má 2,57 milionu, text 2,58.
 - **S09E11.** Fanouškovská wiki rozlišuje první hodinu (2,6) a druhou (2,94). Hodnota 2,77 z Wikipedie odpovídá jejich průměru, ne součtu.
 - **S10E21 a S10E22.** Wikipedie má pro oba díly společné číslo 3,02. V průměru je započteno jednou.
@@ -111,15 +111,15 @@ Desátou, závěrečnou řadu The CW objednala v březnu 2010. Páteční čas s
 
 ### Co křivka ukazuje
 
-Pilot překonal rekord The WB pro premiéru seriálu a předcházející pořad Gilmore Girls porazil o 39 %. Po dvou dílech stanice objednala celou řadu. Koncem sezóny byl Smallville ve svém čase první mezi diváky do 35 let, před Frasierem, Scrubs i 24. Ve druhé řadě sesadil 7th Heaven z místa nejsledovanějšího pořadu stanice a v S02E07 dosáhl historického maxima.
+Pilot překonal rekord The WB pro premiéru seriálu a předcházející pořad Gilmore Girls porazil o 39 %. Po dvou dílech stanice objednala celou řadu. Koncem sezony byl Smallville ve svém čase první mezi diváky do 35 let, před Frasierem, Scrubs i 24. Ve druhé řadě sesadil 7th Heaven z místa nejsledovanějšího pořadu stanice a v S02E07 dosáhl historického maxima.
 
 Největší propady přišly současně s velkými přesuny. Při přechodu z úterka na středu ztratil seriál podle tabulky asi 27 % diváků, při přechodu ze čtvrtka na pátek kolem 40 %. Změna stanice stála přibližně 15 %. Jediný růst po druhé řadě představují pátá a desátá řada. Souběh s přesunem ovšem není důkaz příčiny. `[I]`
 
-Pokles navíc neznamenal neúspěch v rámci sítě. Osmá sezóna předstihla na The CW Reaper i Gossip Girl. S09E01 překonal vše, co stanice v pátek od 20:00 za víc než rok uvedla. V březnu 2010 zvedl seriál v tomto čase celkovou sledovanost sítě o 74 %. S10E01 dosáhl v daném čase nejvyššího čísla stanice za víc než dva roky a finále bylo ještě o něco silnější.
+Pokles navíc neznamenal neúspěch v rámci sítě. Osmá sezona předstihla na The CW Reaper i Gossip Girl. S09E01 překonal vše, co stanice v pátek od 20:00 za víc než rok uvedla. V březnu 2010 zvedl seriál v tomto čase celkovou sledovanost sítě o 74 %. S10E01 dosáhl v daném čase nejvyššího čísla stanice za víc než dva roky a finále bylo ještě o něco silnější.
 
 ## 7. Natáčení
 
-**Kansas u Vancouveru.** Točilo se v okolí Vancouveru, dokončovací práce probíhaly v Los Angeles. Farma Kentových patří skutečné rodině Andaliniových. Pro pilot stačila její stodola, od S01E02 stála kopie ve studiu v Burnaby. Sídlo LuthorCorp zahrála dosud neobsazená novostavba, stojící vedle budovy Marine Building, v níž tvůrci viděli Daily Planet. Více o místech v [souboru o Metropolis](../03_SVET/02_Metropolis_a_svet.md).
+**Kansas u Vancouveru.** Točilo se v okolí Vancouveru, dokončovací práce probíhaly v Los Angeles. Farma Kentových patří skutečné rodině Andaliniových. Pro pilot stačila její stodola, od S01E02 stála kopie ve studiu v Burnaby. Sídlo LuthorCorp zahrála dosud neobsazená novostavba, stojící vedle budovy Marine Building, v níž tvůrci viděli Daily Planet. Více o místech v [kapitole o Metropolis](../03_SVET/02_Metropolis_a_svet.md).
 
 **Pořadí výroby.** Díly nevznikaly tak, jak se vysílaly, což vysvětluje část nesrovnalostí v ději.
 
@@ -140,16 +140,16 @@ Pokles navíc neznamenal neúspěch v rámci sítě. Osmá sezóna předstihla n
 - **Kukuřice.** Deset tisíc stvolů pěstovaných pro S01E01 vyrostlo jen asi do 60 centimetrů, takže pole většinou doplnil počítač.
 - **Viditelný kryptonit.** Tvůrci zjistili, že zejména divačky netuší, co se s Clarkem u zeleného kryptonitu děje. Od S01E02 mu proto zelenají a vystupují žíly.
 - **Tepelný zrak** (S02E02) nemá podobu červených paprsků, ale chvějícího se vzduchu, aby ho Clark mohl nenápadně použít mezi lidmi.
-- **Déšť.** Běh kapkami v S02E21 si tvůrci přáli od první řady. Firma Entity FX, hlavní dodavatel triků od druhé sezóny, za něj získala cenu oboru.
+- **Déšť.** Běh kapkami v S02E21 si tvůrci přáli od první řady. Firma Entity FX, hlavní dodavatel triků od druhé sezony, za něj získala cenu oboru.
 - **Supersluch** (S03E10) byl odložen, protože stejnou schopnost měl hrdina Tarzana na téže stanici.
 
 **Rozpočet.** První řada ho pravidelně překračovala. V S01E10 stálo 50 000 dolarů sedmnáct záběrů se západem slunce, přičemž na triky v celém díle bylo vyhrazeno 65 000 až 100 000. Od S01E13 studio přitvrdilo a škrtaly se i naplánované scény. V S02E22 zmizela kvůli ceně kometa a s ní celý rozhovor Clarka a Lany.
 
-Od osmé sezóny se místo na film točilo digitálně ve vysokém rozlišení. **Kostým Supermana** v závěru pochází z filmu Superman Returns.
+Od osmé sezony se místo na film točilo digitálně ve vysokém rozlišení. **Kostým Supermana** v závěru pochází z filmu Superman Returns.
 
 ## 9. Ocenění
 
-| Sezóna | Nejdůležitější ceny a nominace |
+| Sezona | Nejdůležitější ceny a nominace |
 |---|---|
 | 1 | **Emmy** za střih zvuku; nominace na Emmy za vizuální efekty (S01E01); Leo za efekty; **Saturn** pro Michaela Rosenbauma; Teen Choice pro Toma Wellinga |
 | 2 | ceny Visual Effects Society za S02E21 a S02E12; nominace na Hugo za S02E17; Saturn za DVD |
@@ -185,13 +185,13 @@ U 3. až 8. řady stránky žádné recenze neshrnují. Nelze z nich tedy vyvodi
 
 ## 11. Doprovodné projekty a nosiče
 
-Internetové *Chloe Chronicles* (první série na jaře 2003, exkluzivně pro AOL) sledují Chloino pátrání po příčinách smrti Earla Jenkinse, únosce z S01E08. Navázala druhá série s Petem a v páté řadě *Vengeance Chronicles* k S05E13. Se Sprintem vznikly minisérie o Oliverovi a Kaře, s Toyotou interaktivní komiks *Justice & Doom* k S06E11. Partnerství s Verizonem přineslo ve třetí řadě novinky a kvízy pro zákazníky, výměnou se firma objevila přímo v epizodách. Reklama pronikla i do děje: v S07E13 dá Peteovi pružnost žvýkačka Stride napuštěná kryptonitem.
+Internetové *Chloe Chronicles* (první série na jaře 2003, exkluzivně pro AOL) sledují Chloeino pátrání po příčinách smrti Earla Jenkinse, únosce z S01E08. Navázala druhá série s Petem a v páté řadě *Vengeance Chronicles* k S05E13. Se Sprintem vznikly minisérie o Oliverovi a Kaře, s Toyotou interaktivní komiks *Justice & Doom* k S06E11. Partnerství s Verizonem přineslo ve třetí řadě novinky a kvízy pro zákazníky, výměnou se firma objevila přímo v epizodách. Reklama pronikla i do děje: v S07E13 dá Petovi pružnost žvýkačka Stride napuštěná kryptonitem.
 
 Šestá řada byla první na Blu-ray, pátá předtím vyšla na HD DVD. Osmá prodala na DVD za první týden asi 183 000 kusů za 6,7 milionu dolarů, sedmá rok předtím přes 212 000 za zhruba 8 milionů. Celý seriál vyšel na Blu-ray 16. října 2021, dvacet let po pilotu. První řada je v něm jen převzorkovaná, protože jako jediná vznikla ve standardním rozlišení.
 
 ## 12. Význam
 
-Desátá sezóna přinesla zápis do Guinnessovy knihy: Smallville překonal Stargate SG-1 jako nejdéle běžící sci-fi seriál. `[R]` Táž stránka jednou mluví o Severní Americe, podruhé o Spojených státech.
+Desátá sezona přinesla zápis do Guinnessovy knihy: Smallville překonal Stargate SG-1 jako nejdéle běžící sci-fi seriál. `[R]` Táž stránka jednou mluví o Severní Americe, podruhé o Spojených státech.
 
 `[I]` Za výdrží je vidět schopnost měnit se, kdykoli to bylo nutné. Seriál přežil zánik své stanice, stávku, tři přesuny ve vysílacím plánu, odchod tvůrců i dvou nejdůležitějších Clarkových partnerů. Zaplatil za to nesourodostí mezi začátkem a koncem. Prodejní heslo z počátku přitom vydrželo jako dramatický závazek: v S04E01 sice Clark letí, ale bez vlastní paměti jako Kal-El. Vědomý let i oblek Supermana přicházejí až v S10E22.
 
@@ -200,6 +200,6 @@ Desátá sezóna přinesla zápis do Guinnessovy knihy: Smallville překonal Sta
 ## Zdroje
 
 - Anglická Wikipedie, stránky jednotlivých řad: `https://en.wikipedia.org/wiki/Smallville_season_1` až `https://en.wikipedia.org/wiki/Smallville_season_10` (úvody, tabulky epizod, oddíly o výrobě, efektech, přijetí, cenách a nosičích).
-- Průměry „z tabulky", procentní změny a součet epizod: vlastní výpočet z tabulek týchž stránek a ze souboru `data/epizody.csv`.
+- Průměry „z tabulky“, procentní změny a součet epizod: vlastní výpočet z tabulek týchž stránek a ze souboru `data/epizody.csv`.
 - Fanouškovská Smallville Wiki: články Jason Teague (vznik postavy, spor o důvod odchodu Acklese), Absolute Justice (sledovanost obou hodin S09E11), Abandoned, Lara a Bridgette Crosby (hostující herečky), Bride (smlouva Kristin Kreuk), Arrival (Emmy).
-- Přehledy sezón `00_PREHLED.md` ve složkách `01_CHRONOLOGIE/SEZONA_01` až `SEZONA_10`, zejména odchod Slavkina a Swimmera po osmé řadě, a tamní soubory epizod.
+- Přehledy sezon `00_PREHLED.md` ve složkách `01_CHRONOLOGIE/SEZONA_01` až `SEZONA_10`, zejména odchod Slavkina a Swimmera po osmé řadě, a tamní soubory epizod.

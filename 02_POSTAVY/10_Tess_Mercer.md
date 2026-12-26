@@ -171,7 +171,7 @@ Zod se vrátí jako obchodní partner v projektu sluneční věže. Chce znát t
 
 Skrývá se v podzemní laboratoři, kde upravuje Corbena na osobního strážce (S09E17), a Chloe jí poví, že jí dochází lidé, které by ještě mohla zradit (S09E18). O chvíli později jsou obě zavřené ve Watchtower: Checkmate má v Tessině těle vysílač, který se vypne jen se zastaveným srdcem. Tess nechá Chloe, aby ji v nemocnici zabila. Chloe zaváhá, zda ji má oživit, a nakonec to udělá (S09E19). Pak ji unese Maxwell Lord a mučí iluzí, v níž jí Oliver vyznává lásku. Právě podle toho Tess pozná, že nic není skutečné. Book of Rao jí vzápětí vezme Red Queen (S09E20).
 
-**Pokus o nápravu.** Do Fortress přijde za Zodem s kryptonitovým boxerem. Hledá vykoupení, o jeho odpuštění nestojí. Zod jí připomene Ikara a spálí jí tvář tepelným pohledem. V nemocnici ještě prozradí Clarkovi, že z trosek věže zachránila krystaly, bez nichž by Book of Rao nefungovala. Potom se jí zastaví srdce. Do pokoje vejde zahalená žena (S09E21).
+**Pokus o nápravu.** Do Fortress přijde za Zodem s kryptonitovým boxerem. Hledá vykoupení, o jeho odpuštění nestojí. Zod jí připomene Ikara a spálí jí tvář tepelným zrakem. V nemocnici ještě prozradí Clarkovi, že z trosek věže zachránila krystaly, bez nichž by Book of Rao nefungovala. Potom se jí zastaví srdce. Do pokoje vejde zahalená žena (S09E21).
 
 ### 10. sezona: Watchtower a krev Luthorů
 
@@ -181,7 +181,7 @@ Oliver jí nevěří a místo Chloe ji nechce. Důvěru získá prací: pozná r
 
 **Matka.** Místo ústavu vybere pro Alexandera domov a na radu Cat Grant mu čte Petra Pana (S10E05). Chlapec však stárne po letech během dnů a vracejí se mu Lexovy vzpomínky. Když ji zraní výsměchem, dá mu facku a okamžitě se omlouvá. Lék, který jeho růst měl zastavit, spálí a chlapce zamkne (S10E06). Je to první Luthor, kterého chtěla zachránit, a chová se k němu jako k vězni. `[I]`
 
-**Lutessa.** Hrací skříňka s melodií z Louskáčka ji přivede zpět k Granny. Ta přizná, že ji po Zodově útoku odnesla z nemocnice, protože ji chce ve válce mít na své straně. Tess uteče svým dětským klíčem a Clark ji zachrání před oběšením. V sídle pak najde rodný list se jmény Lionela a Pameley a popřeje Lutesse k narozeninám ([S10E08](../01_CHRONOLOGIE/SEZONA_10/S10E08_Abandoned.md)).
+**Lutessa.** Hrací skříňka s melodií z Louskáčka ji přivede zpět ke Granny. Ta přizná, že ji po Zodově útoku odnesla z nemocnice, protože ji chce ve válce mít na své straně. Tess uteče svým dětským klíčem a Clark ji zachrání před oběšením. V sídle pak najde rodný list se jmény Lionela a Pameley a popřeje Lutesse k narozeninám ([S10E08](../01_CHRONOLOGIE/SEZONA_10/S10E08_Abandoned.md)).
 
 Krátce nato si s Lois přiznají, že obě znají Clarkovo tajemství. Rozborem slitiny a seznamem tajných vládních vězení pak Tess pomáhá v pátrání po zajatých hrdinech (S10E09).
 
@@ -282,8 +282,8 @@ Volba uzavírá i její vztah ke Clarkovu tajemství: v S08E16 riskovala život,
 - **George.** Strážného prohlásí v S08E13 za mrtvého, v S08E18 pro ni pracuje. Fan-wiki to vysvětluje lží.
 - **Neprůhledný motiv.** Davise se pokusí roztrhat a vzápětí ho potřebuje živého (S08E18); proč nechala unést Jimmyho, epizoda jasně nevysvětlí (S08E07). `[I]`
 - **Chybějící následky.** Z jejích obětí se jí mstí jen vězni z Black Creeku (S08E21) a postřelený Stuart (S09E19), za únosy a vraždy ji nikdo nežene k odpovědnosti. Přesto do týmu vstoupí rychle, jen s Oliverovou nevolí (S10E05). `[I]`
-- **Smrt Livewire.** Wikipedia i fan-wiki ji připisují Tess, ta v S08E21 vinu popírá a mluví o Lexových čipech a poruše. `[R]`
-- **Proč zničila krystal.** Podle Wikipedie a přepisu dialogu na přání hlasu z Orbu, recap fan-wiki uvádí jen snahu dovést Clarka k osudu (S08E21). `[R]`
+- **Smrt Livewire.** Wikipedie i fan-wiki ji připisují Tess, ta v S08E21 vinu popírá a mluví o Lexových čipech a poruše. `[R]`
+- **Proč zničila krystal.** Podle Wikipedie a přepisu dialogu na přání hlasu z Orbu, souhrn na fan-wiki uvádí jen snahu dovést Clarka k osudu (S08E21). `[R]`
 - **Kde vzala Orb a Book of Rao,** seriál neukáže. Fan-wiki u Orbu předpokládá, že ho její lidé našli v Arktidě (S08E18). `[N]`
 - **Láska a stříkačka.** Ujištění o lásce a stříkačka s jedem se vejdou do jediného dílu (S10E13). Fan-wiki to vykládá jako vraždu z milosti, číst se to dá i jako strach z dalšího Lexe. `[I]`
 - **Finále bez rozloučení.** V posledním díle nemá scénu s nikým z hlavních postav té sezony a přátelé se s ní nerozloučí (S10E22). Na její smrt není kdy zareagovat. `[I]`

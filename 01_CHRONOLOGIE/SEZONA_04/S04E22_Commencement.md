@@ -9,30 +9,30 @@ rezie: "Greg Beeman"
 postavy: [Clark Kent, Lana Lang, Lex Luthor, Lionel Luthor, Chloe Sullivan, Lois Lane, Jonathan Kent, Martha Kent, Jason Teague, Genevieve Teague, Jor-El, Terrence Reynolds, Henry, Shelby]
 lokace: [Lanin byt nad Talonem, Smallville High School, Kent Farm, Luthor Mansion, Kawatche Caves, silnice ze Smallville, kráter s černou lodí, Arktida]
 temata: [osud a odmítnuté poslání, dospělost, oběť, otcové a synové, loučení]
-linie: [kameny moci, Clark a Jor-El, Isobel a rod Teagueových, druhý meteorický déšť, Clark a Lana, Lex a Lionel, Chloe ví o Clarkovi]
+linie: [Kameny moci, Clark a Jor-El, Isobel a rod Teagueových, druhý meteorický roj, Clark a Lana, Lex a Lionel, Chloe ví o Clarkovi]
 protivnik: "Genevieve a Jason Teagueovi"
 dulezitost: 5
 ---
 # S04E22 – Commencement
 
-**Logline:** V den slavnostního vyřazení ulpí krev na jednom z kryptonských kamenů, ke Smallville se řítí druhý meteorický déšť a Clark musí spojit všechny tři kameny dřív, než Země zanikne.
+**Logline:** V den slavnostního vyřazení ulpí krev na jednom z kryptonských kamenů, ke Smallville se řítí druhý meteorický roj a Clark musí spojit všechny tři kameny dřív, než Země zanikne.
 
 ## Výchozí situace
 - **Kde jsou kameny:** Crystal of Fire je v oltáři v jeskyních Kawatche (S04E15). Crystal of Air drží Lana, která v S04E16 předstírala jeho krádež. Crystal of Water má Lionel, jenž z Genevieve v S04E20 vynutil informaci o jeho umístění.
 - Genevieve se v S04E21 od Lionela dozvěděla, kdo má Air. Jason po výstřelu spadl z útesu do řeky a je považován za mrtvého.
 - Lana nese od S04E01 na zádech znamení Isobel Thoreaux; čarodějnice její tělo ovládla v S04E08 a znovu v S04E15. Isobel přísahala pomstu potomkům vévodkyně Gertrude, tedy rodu Teagueových (S04E14, S04E15).
 - Jor-El v S04E15 Clarka varoval, že pokud kameny spojí lidé, může být svět zničen. Clark přesto hledání nedokončil a věnoval se škole a Laně.
-- Vizi druhého meteorického deště měl Clark už v halucinaci v S04E10.
+- Vizi druhého meteorického roje měl Clark už v halucinaci v S04E10.
 
 ## Děj
 1. **Genevieve proti Laně.** Lana se vrátí do bytu, kde na ni čeká Genevieve a žádá Crystal of Air. Dojde k zápasu. V Lanině těle se probudí Isobel a Genevieve kamenem probodne. Pomsta je dokonána a Znamení přenosu z Laniných zad zmizí.
 2. **Sen.** Clark ve snu vidí, jak se červené, žluté a modré světlo spojí v meteor. Rodiče ho vzbudí, protože ze spaní křičel, že „to přichází“. Ve vesmíru se zatím meteory vydají k Zemi.
 3. **Lex a mrtvola.** Lex vejde do bytu bezprostředně po vraždě. Přesvědčí Lanu, že šlo o sebeobranu, a nabídne jí špičkového obhájce. Má zůstat v Luthor Mansion a do jeho příjezdu s nikým nemluvit.
 4. **Lionelovo vydírání.** Lionel z bytu odveze tělo. Lexovi dá ultimátum: pokud do poledne nezíská od Lany kámen, předá tělo a důkazy proti Laně šerifce.
-5. **Slavnostní vyřazení.** Clark a Chloe si všimnou, že si Lana nepřišla pro talár, a když chybí i na obřadu, začnou se bát. Sotva Clark převezme diplom, přijedou vojenská vozidla a armáda oznámí, že za tři hodiny Smallville zasáhne meteorický déšť. Začne evakuace. Clark naléhá na Chloe a Lois, aby město opustily.
+5. **Slavnostní vyřazení.** Clark a Chloe si všimnou, že si Lana nepřišla pro talár, a když chybí i na obřadu, začnou se bát. Sotva Clark převezme diplom, přijedou vojenská vozidla a armáda oznámí, že za tři hodiny Smallville zasáhne meteorický roj. Začne evakuace. Clark naléhá na Chloe a Lois, aby město opustily.
 6. **Lexova nabídka.** Lex Kentovým nabídne místo v letadle LuthorCorpu. Clark odmítne.
-7. **Jor-El.** Clark jde do jeskyní a žádá vysvětlení. Jor-El mu řekne, že si neštěstí zavinil sám, protože kameny neshromáždil a zapřel svůj původ. Na jednom z kamenů ulpěla lidská krev, a to přivolalo déšť a temnou sílu z Kryptonu. Pokud Clark kameny neprodleně nespojí, Země zanikne a nepřežije ani on.
-8. **Loučení s rodiči.** Na farmě Kentovi nakládají auto. Clark jim oznámí, že s nimi nepojede. Martha a Jonathan se bojí, protože minulý déšť přinesl kryptonit, který syna může zabít. Clark si sám příliš nevěří, ale ví, že nikdo jiný to nedokáže. Jonathan nakonec řekne, že ho na to připravily všechny dosavadní zkoušky, a pošle ho, ať jim udělá čest.
+7. **Jor-El.** Clark jde do jeskyní a žádá vysvětlení. Jor-El mu řekne, že si neštěstí zavinil sám, protože kameny neshromáždil a zapřel svůj původ. Na jednom z kamenů ulpěla lidská krev, a to přivolalo roj a temnou sílu z Kryptonu. Pokud Clark kameny neprodleně nespojí, Země zanikne a nepřežije ani on.
+8. **Loučení s rodiči.** Na farmě Kentovi nakládají auto. Clark jim oznámí, že s nimi nepojede. Martha a Jonathan se bojí, protože minulý roj přinesl kryptonit, který syna může zabít. Clark si sám příliš nevěří, ale ví, že nikdo jiný to nedokáže. Jonathan nakonec řekne, že ho na to připravily všechny dosavadní zkoušky, a pošle ho, ať jim udělá čest.
 9. **Lana předá kámen.** Ve stodole na Clarka čeká Lana. Dá mu Crystal of Air, protože má pocit, že patří jemu. Vyznají si lásku a políbí se pro případ, že se už neuvidí. Lana se vrátí do Luthor Mansion a nechá Chloe krátký vzkaz, než jí Lex vezme telefon. Na jeho dotaz odpoví jen, že kámen je v bezpečí.
 10. **Jason se vrací.** Zkrvavený Jason, který pád do řeky přežil, zastaví Kentovy při odjezdu. Míří na ně brokovnicí a chce vědět, kde je Clark.
 11. **Chloe a Lois.** Uvíznou v koloně. Lois odláká vojáka u zátarasu, aby se Chloe mohla proplížit k Luthor Mansion a hledat Lanu.
@@ -44,7 +44,7 @@ dulezitost: 5
 17. **Farma.** Jason Kentovy sváže. Pokusí se bránit, ale po potyčce získá znovu navrch.
 
 ## Vyvrcholení
-Meteory dopadají na celé Smallville. Lois, která stále stojí v koloně, uteče z Chloina auta na vyvýšeninu a s pláčem sleduje zkázu města. Meteor zasáhne dům Kentových s Jasonem, Jonathanem a Marthou uvnitř. Clark ještě na poslední chvíli zachrání chlapce Henryho a kryje ho vlastním tělem. V sídle leží Lionel v katatonii a hlavou mu probíhají kryptonské symboly. Vrtulník s Lanou zasáhne meteor a zřítí se. Těžce zraněná Lana se doplazí na okraj kráteru a uvidí v něm obrovskou černou kosmickou loď.
+Meteory dopadají na celé Smallville. Lois, která stále stojí v koloně, uteče z Chloeina auta na vyvýšeninu a s pláčem sleduje zkázu města. Meteor zasáhne dům Kentových s Jasonem, Jonathanem a Marthou uvnitř. Clark ještě na poslední chvíli zachrání chlapce Henryho a kryje ho vlastním tělem. V sídle leží Lionel v katatonii a hlavou mu probíhají kryptonské symboly. Vrtulník s Lanou zasáhne meteor a zřítí se. Těžce zraněná Lana se doplazí na okraj kráteru a uvidí v něm obrovskou černou kosmickou loď.
 
 V jeskyních Lex a Chloe zahlédnou světlo z tajné komory. Chloe Lexe zezadu srazí na stěnu, ale do bezvědomí ho neuvede. Clark spojí všechny tři kameny a vznikne Crystal of Knowledge. Když ho uchopí, přenese ho do Arktidy. Netuší, že Chloe se přenesla s ním.
 
@@ -73,10 +73,10 @@ V jeskyních Lex a Chloe zahlédnou světlo z tajné komory. Chloe Lexe zezadu s
 - **Arktida:** poprvé místo budoucí Fortress of Solitude.
 
 ## Mytologie, schopnosti, předměty
-- **Kameny moci:** Fire, Water a Air se spojí v Crystal of Knowledge. Lidská krev prolitá na jednom z nich přivolá meteorický déšť a temnou sílu. Po vložení dvou kamenů třetí vydává signál.
+- **Kameny moci:** Fire, Water a Air se spojí v Crystal of Knowledge. Lidská krev prolitá na jednom z nich přivolá meteorický roj a temnou sílu. Po vložení dvou kamenů třetí vydává signál.
 - **Znamení přenosu (Mark of Transference):** po smrti Genevieve zmizí.
-- **Druhý meteorický déšť:** datum 18. května 2005 potvrzuje S07E07 (heslo k Lexovu trezoru 51805).
-- **Černá loď:** přiletí s deštěm a přiváží temnou sílu, o které mluvil Jor-El.
+- **Druhý meteorický roj:** datum 18. května 2005 potvrzuje S07E07 (heslo k Lexovu trezoru 51805).
+- **Černá loď:** přiletí s rojem a přiváží temnou sílu, o které mluvil Jor-El.
 - **Crystal of Water** zasáhl Lionela energií a zaplavil jeho mysl symboly.
 - **Clark použije:** sílu, rychlost a nezranitelnost. V trezoru ho vyřadí kryptonit.
 
@@ -84,19 +84,19 @@ V jeskyních Lex a Chloe zahlédnou světlo z tajné komory. Chloe Lexe zezadu s
 - **S05E01:** přímé pokračování. Z odhozeného křišťálu vznikne Fortress of Solitude, z lodi vystoupí Aethyr a Nam-Ek, Clark ztratí schopnosti, protože nestihne termín Jor-Ela. Lana čte v nemocnici článek, který smrt Jasona a Genevieve líčí jako nehodu. Lex k němu přiložil vzkaz, že je mu Lana zavázána. Jonathan a Martha zásah domu přežijí.
 - **S05E01:** černý sliz z lodi na sebe vezme podobu Miltona Finea (Brainiac).
 - **S05E03:** Lionel je zpočátku dál v transu. Jeho ústy promluví Jor-El a vysvětlí, že se Lionel po aktivaci Crystal of Water stal jeho schránkou. Když se Lionel probere, naposledy si pamatuje hádku s Lexem v knihovně. Gabrielův otec podle poznámek k epizodě získal schopnosti právě při tomto dešti.
-- **S05E13 a S06E15:** další oběti deště, Andrea po transplantaci srdce oběti a Tobias, který oslepl.
+- **S05E13 a S06E15:** další oběti roje, Andrea po transplantaci srdce oběti a Tobias, který oslepl.
 - **S05E19:** Lionel přizná, že Clarkovo tajemství zná od chvíle, kdy držel křišťál. `[R]` Podle S08E18 ho znal už od Clarkovy adopce.
 - **S05E21:** Lionel znovu upadá do transu a zapisuje kryptonské symboly, což je další projev téhož spojení s Jor-Elem.
-- **S06E09:** farmář Jed označí druhý déšť za požehnání pro svou farmu.
+- **S06E09:** farmář Jed označí druhý roj za požehnání pro svou farmu.
 - **S07E15:** retrospektiva doloží, že Edward a Genevieve Teagueovi hledali kameny ve světě dávno předtím.
 - **S07E13:** Kara se Lany ptá na její někdejší tetování.
 
 ## Problémy a nelogičnosti
-- **Druh meteoritů:** není jasné, jaký kryptonit druhý déšť přinesl.
+- **Druh meteoritů:** není jasné, jaký kryptonit druhý roj přinesl.
 - **Čas dopadu:** odpočet ukazuje 45 minut ve chvíli, kdy meteory vstupují do atmosféry. Ve skutečnosti průchod trvá vteřiny.
 - **Kontinuita:** Clarkova košile se mezi záběry mění z mokré na suchou.
-- **Ředitel školy:** hraje ho jiný herec a není jmenován. Fan wiki ho ztotožňuje s Terrencem Reynoldsem na základě S04E07 `[N]`.
-- **Lionel a tajemství:** kámen podle fan wiki držel už v S04E06, tehdy ale k odhalení nedošlo. Vysvětlení, že se musel nejdřív aktivovat, je dodatečné.
+- **Ředitel školy:** hraje ho jiný herec a není jmenován. Fan-wiki ho ztotožňuje s Terrencem Reynoldsem na základě S04E07 `[N]`.
+- **Lionel a tajemství:** kámen podle fan-wiki držel už v S04E06, tehdy ale k odhalení nedošlo. Vysvětlení, že se musel nejdřív aktivovat, je dodatečné.
 - **Krev na kameni:** `[I]` proč lidská krev na kameni přivolá černou loď, tady vysvětluje jen Jor-Elův výrok.
 - **Jason:** kde byl od pádu do řeky a proč ho Kentovi v S05E01 nezmíní, zůstává nevyřešeno.
 - **Produkce:** podle tvůrců nejdražší epizoda od pilotu, asi o deset minut delší než běžný díl. Byla nominována na Emmy za střih zvuku. V Británii a Austrálii se vysílala ve zkrácené podobě.

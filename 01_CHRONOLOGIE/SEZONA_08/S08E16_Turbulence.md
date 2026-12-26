@@ -64,7 +64,7 @@ Uzavřené a tísnivé prostory: nemocniční chodby, sanitka, letadlo Queen Ind
 - **Superdech** uvádí wiki mezi použitými schopnostmi.
 
 ## Důsledky a návaznosti
-- Navazuje na S08E10 (útok), S08E12 (nanovysílač), S08E13 (pokus o Laninu smrt), S08E15 (Davisovo „řešení").
+- Navazuje na S08E10 (útok), S08E12 (nanovysílač), S08E13 (pokus o Laninu smrt), S08E15 (Davisovo „řešení“).
 - S08E17: Chloe truchlí nad manželstvím; o rozchodu mluví i Clark.
 - S08E18: Tess, kterou na Davise upozornila Jimmyho složka, po něm jde a Chloe pozná, že Jimmy mluvil pravdu.
 - S08E19: Jimmy pracuje jako barman a kupuje si morfium. S08E20: žádá Olivera o peníze, krade je u Chloe a tváří v tvář Davisovi se dozví, že ji Davis chce odvézt.

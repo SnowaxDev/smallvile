@@ -61,7 +61,7 @@ Posvátné místo Kawatche se mění v taneční parket. Talon je dějištěm ra
 
 ## Mytologie, schopnosti, předměty
 - **Paraziti:** žili za glyfem, bodají do krku a vyvolávají touhu po adrenalinu, která hostitele zabíjí. Laboratoř připouští mimozemský původ.
-- Produkční text Wikipedie k tomu dodává, že díl rozšiřuje mytologii o informaci, že Kryptoňané byli ve Smallvillu už před Clarkem.
+- Produkční text Wikipedie k tomu dodává, že díl rozšiřuje mytologii o informaci, že Kryptoňané byli ve Smallville už před Clarkem.
 - **Červený kryptonit:** úlomek od Peta znovu uvolní Kala, účinek končí s odložením košile.
 - **Zelený kryptonit:** Pete jím Clarka dvakrát vyřadí.
 - Schopnosti: síla, rychlost, rentgen, tepelný zrak. Na otázku, zda umí létat, Clark odpoví, že ne.
@@ -77,7 +77,7 @@ Posvátné místo Kawatche se mění v taneční parket. Talon je dějištěm ra
 - **S01E15:** starší obdoba, květina Nicodemus, která rovněž odstraňovala zábrany a postihla i Peta.
 
 ## Problémy a nelogičnosti
-- `[R]` Shrnutí na wiki tvrdí, že Clark před Lanou políbí Chloe ještě jako Kal. Podrobný recap i Wikipedie uvádějí, že byl kámen už pryč a polibek před Lanou si vynutila Chloe.
+- `[R]` Shrnutí na wiki tvrdí, že Clark před Lanou políbí Chloe ještě jako Kal. Podrobný souhrn i Wikipedie uvádějí, že byl kámen už pryč a polibek před Lanou si vynutila Chloe.
 - Clark si po odložení kamene dvakrát zapne tutéž bundu (chyba střihu podle wiki).
 - Pete pod vlivem parazita neprojevuje žárlivost, ačkoli v S01E15 city k Chloe dával najevo.
 - Zdroj neříká, jak byli paraziti z Peta a Chloe odstraněni.

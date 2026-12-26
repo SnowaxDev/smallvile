@@ -24,7 +24,7 @@ Walden upadl do kómatu v S02E17, když v jeskyni použil Clarkův klíč. Clark
 2. **Půlnoční narozeniny.** Lana přinese Clarkovi do loftu dort. Přát si nic nepotřebuje, říká, protože to, co chce od pěti let, stojí před ním. Políbí se.
 3. **Pozvání.** Lex požádá Jonathana a Marthu, aby na slavnostní večeři po zkoušce svatby seděli u jeho stolu místo jeho rodičů. Jonathan to přijme jako čest. Clark v Talonu Lanu rozpačitě pozve ven po večeři, ona však bez vysvětlení ucukne.
 4. **Zmizelá krev.** Někdo se vloupal do Heleniny ordinace. Helen Jonathanovi řekne, že chybí zkumavka s Clarkovou krví, a naznačí, že ji mohl vzít on. Jonathan obviní Lexe.
-5. **Překážka jménem Chloe.** Na Lexovu radu, ať to risknou, to Clark zkusí znovu. Lana přizná, že se bojí o Chloiny city: kdyby jim to nevyšlo, padnou tři přátelství najednou. Clark v tu chvíli zaslechne hlas opakující Waldenova slova a uteče.
+5. **Překážka jménem Chloe.** Na Lexovu radu, ať to risknou, to Clark zkusí znovu. Lana přizná, že se bojí o Chloeiny city: kdyby jim to nevyšlo, padnou tři přátelství najednou. Clark v tu chvíli zaslechne hlas opakující Waldenova slova a uteče.
 6. **Waldenův útěk.** Zákal v očích mu za jediný den zmizel, chodí a mluví jen o přicházejícím dni. Když má dostat sedativa, vystřelí z dlaně energii, roztříští okno a zmizí. Strop pokoje je popsaný kryptonskými znaky. Lex se na ně zeptá Clarka, ten zapře, že je umí číst, a Lex předstírá, že mu věří.
 7. **V jeskyni.** Walden energií z dlaně aktivuje kruh symbolů a získá další poznání.
 8. **Dvě ženy, stejný problém.** Helen a Lana si v Talonu přiznají, že jejich partneři k nim nejsou upřímní. Lionel později přistihne Helen, jak prohledává Lexovu pracovnu, a zeptá se jí, proč si bere muže, kterému nevěří.

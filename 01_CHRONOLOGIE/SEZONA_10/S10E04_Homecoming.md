@@ -35,7 +35,7 @@ Dvoustá epizoda. Jor-El Clarka odepsal (S10E01), Kara ho označila za nepřipra
 12. **Dva Clarkové.** Ve výtahu ho čeká jeho budoucí já, neohrabaný obrýlený reportér. Vzpomíná si na tento den: vybuchne odstavený reaktor za městem a Lois ve stejnou chvíli spadne s vrtulníkem ze střechy. Proto si mladší verzi počkal. Sám odletí zkrotit reaktor a ta mladší má zachránit Lois.
 
 ## Vyvrcholení
-Clark z okna sleduje červenomodrou šmouhu, která výbuch pohltí. Pak zachytí nouzové volání vrtulníku, vyběhne na střechu a stroj dostrká zpět na plošinu. Lois si všimne, že Clark nemá kostým, omráčí pilota a vyhubuje Clarkovi za neopatrnost. Přitom ho políbí a řekne, že pro něj udělá cokoli. Clark poprvé vidí život, v němž mu láska dvojí existenci neničí, ale umožňuje ji `[I]`. Brainiac se vrátí z „temného středověku", kam ho prsten podle jeho slov zanesl, a přizná, že mu tuto budoucnost stejně chtěl ukázat, aby se jí přestal bát.
+Clark z okna sleduje červenomodrou šmouhu, která výbuch pohltí. Pak zachytí nouzové volání vrtulníku, vyběhne na střechu a stroj dostrká zpět na plošinu. Lois si všimne, že Clark nemá kostým, omráčí pilota a vyhubuje Clarkovi za neopatrnost. Přitom ho políbí a řekne, že pro něj udělá cokoli. Clark poprvé vidí život, v němž mu láska dvojí existenci neničí, ale umožňuje ji `[I]`. Brainiac se vrátí z „temného středověku“, kam ho prsten podle jeho slov zanesl, a přizná, že mu tuto budoucnost stejně chtěl ukázat, aby se jí přestal bát.
 
 Zpátky na srazu slyší, co chtěl Greg doopravdy: poděkovat Clarkovi, že tolika z nich pomohl. Brainiac se rozloučí s tím, že hrdina vzniká v přítomném okamžiku, ne zpytováním minulosti a strachem z příštího. Clark jde za Lois a začne s ní tančit, jenže sraz vzápětí skončí. Ona to odbude mávnutím ruky, on ale ví, jak jí na tom záleželo.
 
@@ -46,7 +46,7 @@ Zpátky na srazu slyší, co chtěl Greg doopravdy: poděkovat Clarkovi, že tol
 - Clark ve stodole zavěsí diskokouli a tanec Lois dopřeje. Nejdřív jí šlape na nohy, pak si ona stoupne na jeho. Řekne jí, že ji miluje, a ona totéž jemu. Chce mu říct, že zná jeho tajemství, on to odloží na zítřek. Ani jeden si zřejmě nevšimne, že se vznášejí nad zemí.
 
 ## Vedlejší linie
-- **Greg Arkin:** „hmyzí" protivník z S01E02 se vrací jako vděčný člověk a vyvrací poradkynin pohled na Clarka.
+- **Greg Arkin:** „hmyzí“ protivník z S01E02 se vrací jako vděčný člověk a vyvrací poradkynin pohled na Clarka.
 - **Chloe:** SMS s iniciálami CS je první kontakt od zmizení.
 
 ## Vývoj postav a vztahů
@@ -66,7 +66,7 @@ Smallville High se objevuje poprvé od S04E22 a funguje jako muzeum prvních let
 - **Brýle a neohrabanost:** budoucí Clark jimi kryje totožnost Supermana. V S09E08 a S09E21 už brýle krátce měl.
 
 ## Důsledky a návaznosti
-- „Výročí", o němž mluví budoucí Lois, naplní Clarkovo přiznání v S10E05.
+- „Výročí“, o němž mluví budoucí Lois, naplní Clarkovo přiznání v S10E05.
 - Převlek s brýlemi začne Clark budovat v S10E14 a dál v S10E18.
 - Oliver zůstává veřejným Green Arrowem, za což v S10E09 zaplatí.
 - S prstenem do budoucnosti odchází Kara v S10E20.
@@ -76,7 +76,7 @@ Smallville High se objevuje poprvé od S04E22 a funguje jako muzeum prvních let
 ## Problémy a nelogičnosti
 - Brainiac se označuje za vynálezce Legionářských prstenů, které však Legie měla ještě před jeho vyléčením (S08E11). Vzniká kruh bez počátku.
 - Clark vyčítá Brainiacovi zničená města, jenže taková zkáza se na obrazovce neodehrála, leda by se počítal Temný čtvrtek (S05E22, S06E01).
-- Mluví se o „nanobytu", což je nesmysl. Asi mělo jít o nanoboty.
+- Mluví se o „nanobytu“, což je nesmysl. Asi mělo jít o nanoboty.
 - Clark nechá v budoucnosti bundu.
 - Lois tvrdí, že k primátorovi pojede autem, a za okamžik sedí ve vrtulníku.
 - Gregova dlouhá nepřítomnost a jeho proměna nejsou vysvětleny.

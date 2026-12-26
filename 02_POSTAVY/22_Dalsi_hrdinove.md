@@ -1,6 +1,6 @@
 # Další hrdinové: Justice Society, Legie, Booster Gold, Jaime Reyes a hosté
 
-Od osmé sezóny do seriálu vstupují hrdinové, kteří nepatří k Oliverovu týmu ani ke Clarkově nejbližší rodině. Přicházejí ze tří směrů. **Justice Society of America (JSA)** ukazuje, co se s hrdiny stalo dřív, **Legie** z 31. století, co z Clarkova příkladu vzejde, a **Booster Gold s Jaimem Reyesem**, co znamená být hrdinou na veřejnosti těsně předtím, než se jím otevřeně stane Clark. Menší hosté (Zatanna, dvojčata Zan a Jayna, Mia Dearden, policista Dan Turpin) zkoušejí stejné otázky v malém. Všechny tři velké vstupy, S08E11, S09E11 a S10E18, napsal komiksový scenárista Geoff Johns.
+Od osmé sezony do seriálu vstupují hrdinové, kteří nepatří k Oliverovu týmu ani ke Clarkově nejbližší rodině. Přicházejí ze tří směrů. **Justice Society of America (JSA)** ukazuje, co se s hrdiny stalo dřív, **Legie** z 31. století, co z Clarkova příkladu vzejde, a **Booster Gold s Jaimem Reyesem**, co znamená být hrdinou na veřejnosti těsně předtím, než se jím otevřeně stane Clark. Menší hosté (Zatanna, dvojčata Zan a Jayna, Mia Dearden, policista Dan Turpin) zkoušejí stejné otázky v malém. Všechny tři velké vstupy, S08E11, S09E11 a S10E18, napsal komiksový scenárista Geoff Johns.
 
 | Postava | Herec / herečka | Výskyt | Stav na konci seriálu |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Od osmé sezóny do seriálu vstupují hrdinové, kteří nepatří k Oliverovu 
 | Brainiac 5 | James Marsters | S10E04 | aktivní, 31. století |
 | Dan Turpin | David Paetkau | S08E12 | naživu, detektiv v Metropolis |
 
-**K portrétům.** Podoby a kostýmy vycházejí z popisů ve fanouškovské wiki a z recapů epizod. Kde zdroje vzhled nepopisují, je to u postavy výslovně řečeno.
+**K portrétům.** Podoby a kostýmy vycházejí z popisů ve fanouškovské wiki a ze souhrnů epizod. Kde zdroje vzhled nepopisují, je to u postavy výslovně řečeno.
 
 ## Justice Society of America
 
@@ -35,7 +35,7 @@ Do hry ho o mnoho let později vrátí vraždění. Icicleův syn Cameron zabije
 
 **Konec.** Carter slibuje, že s Courtney obnoví JSA z přeživších a jejich dětí (S09E11). V seriálu to už neuvidíme. V S09E21 se do krize s Kandořany zapojí jen on a Stargirl, a to přes videohovor. Carterova smrt (S10E11) plán bere vůdci i učiteli.
 
-**Význam pro celek.** JSA je varování i vzor zároveň. Varuje, že stát dokáže hrdiny rozebrat bez jediného rozsudku, což zákon o registraci vigilantů v 10. sezóně zopakuje ve velkém (S10E09, S10E11). Vzorem je v tom, že tým byl rodinou. Brownstone má portrét a památky, Watchtower jen techniku, čehož si Courtney hned všimne (S09E11). Dopad je hned vidět: po Courtneyině radě a po varování Johna Jonese Oliver na konci dílu navrhne Johnovi a Chloe společnou večeři (S09E11) a v dalším díle už Chloe učí střílet z luku (S09E12).
+**Význam pro celek.** JSA je varování i vzor zároveň. Varuje, že stát dokáže hrdiny rozebrat bez jediného rozsudku, což zákon o registraci vigilantů v 10. sezoně zopakuje ve velkém (S10E09, S10E11). Vzorem je v tom, že tým byl rodinou. Brownstone má portrét a památky, Watchtower jen techniku, čehož si Courtney hned všimne (S09E11). Dopad je hned vidět: po Courtneyině radě a po varování Johna Jonese Oliver na konci dílu navrhne Johnovi a Chloe společnou večeři (S09E11) a v dalším díle už Chloe učí střílet z luku (S09E12).
 
 #### Portrét týmu
 
@@ -70,7 +70,7 @@ Do hry ho o mnoho let později vrátí vraždění. Icicleův syn Cameron zabije
 - **Povaha.** *Příkrý:* varování o vraždách odbyde tím, že muzeum je zavřené (S09E11). *Prchlivý:* za zmařenou past hodí Olivera oknem (S09E11). *Věrný:* léta se stará o pomateného Nelsona a udržuje sídlo mrtvého týmu (S09E11). *Schopný uznat chybu:* Clarkův tým po bitvě pochválí a za polibek se Lois omluví (S09E11, S10E02). *Citlivý, když se nedívá dav:* s Oliverem o ztrátě Chloe mluví jen v soukromí (S10E11).
 - **Mluva a projev.** Krátké věty, rozkazy a suché rány. Chloe má za sekretářku, Courtney za malou holku (S09E11). O lásce mluví jako o rozsudku, o smrti jako o řemesle: „I'm a pro at dying, remember?“ (S10E11). S Oliverem si vyměňují urážky na věk a techniku, až z nich je přátelská hra (S10E11). U whisky se z něj stane vypravěč, který Lois podá vlastní život jako starou báji; omluva a řeč o Nietzscheho nadčlověku přijdou až později, před stanem (S10E02).
 - **Motiv a slabina.** Chce spravedlnost a shledání se Shayerou. Smrt pro něj není hrozba, a proto snadno riskuje. Clark mu musí připomenout, že ostatní se nevrátí (S09E21). Pomsta na prvním Icicleovi ho stála tým (S09E11).
-- **Funkce v příběhu** `[I]`. Zatrpklý veterán, který se vrátí k víře. Je Clarkovým varovným zrcadlem, Oliverovým sparingpartnerem a zároveň obětí, která ukazuje, že v desáté sezóně se už umírá.
+- **Funkce v příběhu** `[I]`. Zatrpklý veterán, který se vrátí k víře. Je Clarkovým varovným zrcadlem, Oliverovým sparingpartnerem a zároveň obětí, která ukazuje, že v desáté sezoně se už umírá.
 
 ### Courtney Whitmore (Stargirl)
 
@@ -100,7 +100,7 @@ Do hry ho o mnoho let později vrátí vraždění. Icicleův syn Cameron zabije
 
 **Konec.** Ve skladu dusíku pošle Johna Jonese na Mars a navrátí mu tak schopnosti (viz rozpory). Vzápětí ho Icicle probodne a helmu si vezme (S09E11).
 
-**Význam pro celek.** Jeho proroctví spojuje poslední dvě sezóny. V S09E21 zazní znovu v Clarkově snu, přilba v S10E01 prozradí Chloe, kde je Oliver, a přiměje ji zmizet, a Lexův návrat ve finále dá Fateovi za pravdu (S10E22). Je také varováním pro Chloe: vědět všechno znamená zůstat sám (S09E11).
+**Význam pro celek.** Jeho proroctví spojuje poslední dvě sezony. V S09E21 zazní znovu v Clarkově snu, přilba v S10E01 prozradí Chloe, kde je Oliver, a přiměje ji zmizet, a Lexův návrat ve finále dá Fateovi za pravdu (S10E22). Je také varováním pro Chloe: vědět všechno znamená zůstat sám (S09E11).
 
 #### Portrét
 
@@ -114,7 +114,7 @@ Do hry ho o mnoho let později vrátí vraždění. Icicleův syn Cameron zabije
 
 **Pemberton (Star-Spangled Kid)** přežil JSA s přesvědčením, že svět nový tým potřebuje. Osloví Chloe s návrhem spojit staré i mladé, ale Icicle ho při tom zabije. Stačí vyslovit „Check“, první stopu k Checkmate (S09E11), jejíž smysl si Chloe s Oliverem spojí až v S09E16. **Dodds (Sandman)** měl prorocké sny. Vidí v nich Pembertonovu smrt, nasadí si masku, a přesto zemře. Na zemi po sobě nechá krví napsané „JSA“ (S09E11).
 
-**Shayera (Hawkgirl)** je postava, kterou skoro nevidíme, a přesto kvůli ní se JSA začala rozpadat a Carter nakonec umírá smířený. Na obrazovce se objeví jen v Carterově vidině (S10E02). Od ní pochází milostný lístek, který Lois vrátí Carterovi (S10E02). `[R]` Knihu o jejich lásce připisuje článek o Shayeře jí samé, recap S10E02 v ní ale vidí Carterovu autobiografii. `[I]` Je to zrcadlo Lois: žena po boku hrdiny, jejíž ztráta ho rozbije.
+**Shayera (Hawkgirl)** je postava, kterou skoro nevidíme, a přesto kvůli ní se JSA začala rozpadat a Carter nakonec umírá smířený. Na obrazovce se objeví jen v Carterově vidině (S10E02). Od ní pochází milostný lístek, který Lois vrátí Carterovi (S10E02). `[R]` Knihu o jejich lásce připisuje článek o Shayeře jí samé, souhrn S10E02 v ní ale vidí Carterovu autobiografii. `[I]` Je to zrcadlo Lois: žena po boku hrdiny, jejíž ztráta ho rozbije.
 
 #### Portréty
 
@@ -186,7 +186,7 @@ Všichni tři nosí prsten Legie a bundu či košili se znakem, který odkazuje 
 
 ### Význam Legie pro celek
 
-Legie obrací obvyklé pořadí: Clark nedostává rady od minulosti, ale od těch, které teprve inspiruje. Poučuje je on, a přísaha chránit každý život tak v jejich podání pochází z tohoto večera `[I]`. Trvalým darem je **prsten Legie**, rekvizita, která od osmé sezóny opakovaně hýbe dějem. Clark s ním vrátí čas a prsten potom zničí (S08E15), druhý odnese Lois do roku, v němž vládnou Kandořané (S08E22, S09E09), Brainiac 5 s ním vodí Clarka časem (S10E04), Booster ho má ukradený (S10E18) a Kara s ním odejde do budoucnosti (S10E20).
+Legie obrací obvyklé pořadí: Clark nedostává rady od minulosti, ale od těch, které teprve inspiruje. Poučuje je on, a přísaha chránit každý život tak v jejich podání pochází z tohoto večera `[I]`. Trvalým darem je **prsten Legie**, rekvizita, která od osmé sezony opakovaně hýbe dějem. Clark s ním vrátí čas a prsten potom zničí (S08E15), druhý odnese Lois do roku, v němž vládnou Kandořané (S08E22, S09E09), Brainiac 5 s ním vodí Clarka časem (S10E04), Booster ho má ukradený (S10E18) a Kara s ním odejde do budoucnosti (S10E20).
 
 ## Booster Gold
 
@@ -230,7 +230,7 @@ Legie obrací obvyklé pořadí: Clark nedostává rady od minulosti, ale od tě
 
 **Konec.** Odchází jako Boosterův chráněnec. Zda zbroj ovládl natrvalo, seriál neřekne. Jméno Blue Beetle v dílu nikdo nevysloví; podle wiki měl sloužit jako skrytý pilot seriálu, který nevznikl.
 
-**Význam pro celek.** Zkrácené opakování Clarkova dospívání: cizí síla v těle kluka, strach, že ublíží, a volba, co s ní. Na rozdíl od Clarka v první sezóně však hned dostane učitele, který také nosí oblek `[I]`.
+**Význam pro celek.** Zkrácené opakování Clarkova dospívání: cizí síla v těle kluka, strach, že ublíží, a volba, co s ní. Na rozdíl od Clarka v první sezoně však hned dostane učitele, který také nosí oblek `[I]`.
 
 ### Portrét
 
@@ -257,7 +257,7 @@ Legie obrací obvyklé pořadí: Clark nedostává rady od minulosti, ale od tě
 - **Vzhled a styl.** Dlouhé rovné černé vlasy a modrošedé oči, které při kouzlení zazáří jasně modře. Na jevišti nosí cylindr, černé smokingové sako, bílý top a bílého motýlka, síťované punčochy a vysoké černé boty na podpatku. V civilu volí černou koženou bundu, k ní tmavě červenou nebo černou košili. Na pohřbu oba styly spojí: kabaretní úbor bez klobouku, pod koženou bundou (S10E11).
 - **Povaha.** *Svůdná a hravá:* Clarkovi vyčaruje pokoj plný svíček (S09E12). *Posedlá ztrátou:* za otcův návrat nabízí vlastní život (S08E17). *Nerespektuje souhlas:* lidem plní i nevyslovená přání a Clarka očaruje (S08E17, S09E12). *Odpovědná:* už několik měsíců napravuje otcovy kletby a shání prokleté předměty (S09E12). *Umí prohrát:* odmítnutí přijme a Lois vzkáže, jaké má štěstí (S09E12).
 - **Mluva a projev.** Kouzla vyslovuje pozpátku, jinak mluví svůdně, s dvojsmysly a jevištní pauzou. Její nabídka zní prostě „Make a wish.“ (S08E17). Ráda zmizí uprostřed rozhovoru. Vedle toho má suchý humor: Oliver považuje její vizitku za vyvolávací kouzlo a ona ho uzemní, že je to telefonní číslo (S08E17).
-- **Motiv a slabina.** Vina, že otec zemřel kvůli ní. Plní touhy všem, jen sobě ne. Podle wiki ji lze vyřadit roubíkem, protože její magie stojí na slově; recapy televizních epizod takovou situaci nezmiňují.
+- **Motiv a slabina.** Vina, že otec zemřel kvůli ní. Plní touhy všem, jen sobě ne. Podle wiki ji lze vyřadit roubíkem, protože její magie stojí na slově; souhrny televizních epizod takovou situaci nezmiňují.
 - **Funkce v příběhu** `[I]`. Pokušitelka bez zlé vůle. Její kouzla fungují jako rentgen: ukážou, co kdo doopravdy chce, Chloe místo ve Watchtower a Clark Lois.
 
 ### Zan a Jayna
@@ -311,8 +311,8 @@ Policista z okrsku Johna Jonese, hrdina bez masky a zpočátku odpůrce všech, 
 ## Rozpory a slabiny psaní
 
 - `[R]` **Kdy JSA působila.** Wiki i Wikipedie mluví o 70. letech. Poznámky wiki ale upozorňují, že Pembertonovi je podle ohledání 36 let, že Icicleův otec leží v bezvědomí asi deset let a že bonusový tisk k DVD klade rozpad do roku 1997. Rekvizity na archivním filmu míchají několik desetiletí.
-- `[R]` **Kletba.** V recapu S09E11 jsou Hallovi staří „přes tisíc let“, článek o Carterovi píše o tisících let a o egyptském princi.
-- `[R]` **Johnovy schopnosti.** Podle Wikipedie mu je vrátil Fate, recap S09E11 spojení nechává na divákovi.
+- `[R]` **Kletba.** V souhrnu S09E11 jsou Hallovi staří „přes tisíc let“, článek o Carterovi píše o tisících let a o egyptském princi.
+- `[R]` **Johnovy schopnosti.** Podle Wikipedie mu je vrátil Fate, souhrn S09E11 spojení nechává na divákovi.
 - **Pohřeb bez veteránů.** Přeživší členové JSA na Carterově pohřbu chybějí (S10E11), ačkoli je podle S09E11 sháněl. Seriál to nevysvětlí.
 - **Zapomenutí zajatci.** Osvobození Stargirl a Zatanny z virtuálního vězení se neukáže (S10E12).
 - `[I]` **Kruh s Brainiacem.** Brainiac 5 se hlásí k vynálezu prstenů (S10E04), které Legie nosila dřív, než ho vyléčila (S08E11).
@@ -324,4 +324,4 @@ Policista z okrsku Johna Jonese, hrdina bez masky a zpočátku odpůrce všech, 
 
 - České soubory epizod: [S08E11](../01_CHRONOLOGIE/SEZONA_08/S08E11_Legion.md), [S08E12](../01_CHRONOLOGIE/SEZONA_08/S08E12_Bulletproof.md), [S08E15](../01_CHRONOLOGIE/SEZONA_08/S08E15_Infamous.md), [S08E17](../01_CHRONOLOGIE/SEZONA_08/S08E17_Hex.md), [S08E22](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md), [S09E04](../01_CHRONOLOGIE/SEZONA_09/S09E04_Echo.md), [S09E06](../01_CHRONOLOGIE/SEZONA_09/S09E06_Crossfire.md), [S09E08](../01_CHRONOLOGIE/SEZONA_09/S09E08_Idol.md), [S09E09](../01_CHRONOLOGIE/SEZONA_09/S09E09_Pandora.md), [S09E10](../01_CHRONOLOGIE/SEZONA_09/S09E10_Disciple.md), [S09E11](../01_CHRONOLOGIE/SEZONA_09/S09E11_Absolute_Justice.md), [S09E12](../01_CHRONOLOGIE/SEZONA_09/S09E12_Warrior.md), [S09E16](../01_CHRONOLOGIE/SEZONA_09/S09E16_Checkmate.md), [S09E21](../01_CHRONOLOGIE/SEZONA_09/S09E21_Salvation.md), [S10E01](../01_CHRONOLOGIE/SEZONA_10/S10E01_Lazarus.md), [S10E02](../01_CHRONOLOGIE/SEZONA_10/S10E02_Shield.md), [S10E04](../01_CHRONOLOGIE/SEZONA_10/S10E04_Homecoming.md), [S10E05](../01_CHRONOLOGIE/SEZONA_10/S10E05_Isis.md), [S10E09](../01_CHRONOLOGIE/SEZONA_10/S10E09_Patriot.md), [S10E11](../01_CHRONOLOGIE/SEZONA_10/S10E11_Icarus.md), [S10E12](../01_CHRONOLOGIE/SEZONA_10/S10E12_Collateral.md), [S10E15](../01_CHRONOLOGIE/SEZONA_10/S10E15_Fortune.md), [S10E18](../01_CHRONOLOGIE/SEZONA_10/S10E18_Booster.md), [S10E19](../01_CHRONOLOGIE/SEZONA_10/S10E19_Dominion.md), [S10E20](../01_CHRONOLOGIE/SEZONA_10/S10E20_Prophecy.md), [S10E22](../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md).
 - Fanouškovská wiki (smallville.fandom.com): Justice Society of America, Carter Hall, Courtney Whitmore, Legion of Super-Heroes, Rokk Krinn, Booster Gold, Jaime Reyes, Zatanna Zatara, Kent Nelson, Shayera Hall, Imra Ardeen, Garth Ranzz, Brainiac, Dan Turpin, JSA Brownstone a články uvedených epizod.
-- Wikipedie: stránky 8., 9. a 10. sezóny (obsazení, tvůrci, výroba).
+- Wikipedie: stránky 8., 9. a 10. sezony (obsazení, tvůrci, výroba).

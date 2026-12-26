@@ -75,7 +75,7 @@ Metropolis je tu noční, luxusní a anonymní: autosalon, klub Atlantis, pentho
 - Clarkův průzkum Metropolis v zrcadlovém světě v S10E10 opakuje úvodní sekvenci, která tady představila Kala.
 
 ## Problémy a nelogičnosti
-- [R] Úvod recapu na fanouškovské encyklopedii mluví o třech měsících od Clarkova odchodu, její poznámky uvádějí méně než tři měsíce.
+- [R] Úvod souhrnu na fanouškovské encyklopedii mluví o třech měsících od Clarkova odchodu, její poznámky uvádějí méně než tři měsíce.
 - [R] Tatáž encyklopedie označuje Maggie Sawyer v ději jako kapitánku, v oddílu kontinuity jako poručici.
 - [R] Wikipedie v produkční části řadí zmizení znamení na Clarkově hrudi na konec „Exile“; podle dějového souhrnu encyklopedie k němu dojde až v S03E02.
 - V S02E23 je Clark po zničení lodi vidět s holou hrudí bez znamení, zde ho má znovu.

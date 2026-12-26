@@ -30,7 +30,7 @@ Děj navazuje přímo na S03E16. Lionel umírá na nemoc jater a má v ústech h
 10. **Lexova rada Laně.** Při účtování Talonu Lana Lexovi řekne o polibku. Chce věřit, že se Clark změní. Lex jí poradí, ať ho soudí podle všeho, co s ním zažila, ne podle posledního gesta.
 11. **Kde je klíč.** Doma je po razii spoušť a podle Marthy chybí jediná věc, klíč. Clark zpanikaří, ale Jonathan přizná, že ho má u sebe.
 12. **Lexovo přiznání.** Clark se na razii ptá Lexe. Ten ji ověří u Lodera, který ho ujistí, že o Kentovy FBI nestojí. Clark část rozhovoru vyslechne a obviní Lexe, že vyšetřuje jeho rodinu. Lex přizná Lionelův pokus hodit na něj vraždy v Metronu i svou spolupráci s FBI. Usoudí, že prohlídku provedli Lionelovi lidé v přestrojení, a prozradí, že otec byl nedávno u Swanna.
-13. **Výčitky Swannovi.** Clark obviní Swanna, že jeho rodinu vystavuje Lionelovi. Swann popře zradu. Myslel si, že je Clark připraven dozvědět se o svém původu víc, ale nedávné činy v něm probudily pochybnosti. Mluví o jeho osudu a ukáže mu nový vzkaz: „I am waiting." Podle Swanna nepřišel z vesmíru a není určen Clarkovi.
+13. **Výčitky Swannovi.** Clark obviní Swanna, že jeho rodinu vystavuje Lionelovi. Swann popře zradu. Myslel si, že je Clark připraven dozvědět se o svém původu víc, ale nedávné činy v něm probudily pochybnosti. Mluví o jeho osudu a ukáže mu nový vzkaz: „I am waiting.“ Podle Swanna nepřišel z vesmíru a není určen Clarkovi.
 14. **Klíč volá.** Na farmě Jonathan uvidí, jak klíč září, vyndá ho ze skrýše a odjede. Clark se vrátí a řekne Marthě, že se Jor-El zřejmě snaží spojit právě s otcem.
 15. **Dva otcové.** Jonathan vejde do jeskyní s brokovnicí a vyžene všechny kromě Lionela. Varuje ho, ať nechá Clarka na pokoji. Pobijí se. Klíč v Jonathanově kapse se rozzáří, Lionel ho vytáhne a přetahují se o něj, dokud nevletí do stěny a nezmizí. Jonathan začne Lionela škrtit a Clark ho odtrhne. Lionel ohromeně hledí na stěnu, protože věří, že klíč zůstal uvnitř.
 16. **Lana znovu ustupuje.** Clark jí řekne, že se jeho city nikdy nezměnily, a že chtějí-li oba být spolu, mají spolu být. Lana odpoví, že kvůli soustředění na jejich vztah přichází o jiné věci v životě. Odejde.
@@ -52,20 +52,20 @@ Kawatche Caves se mění ze starobylého místa v Lionelovo staveniště. Jonath
 ## Mytologie, schopnosti, předměty
 - **Osmihranný klíč:** Zvoní, září červeně, žlutě a modře, reaguje na Jonathana a sám se přesune ke Swannovi.
 - **Osmihranná prohlubeň:** Po Clarkově útěku na konci S02E23 zmizela, nyní je zpět.
-- **Jor-El:** Volá Jonathana, protože „čeká"; na co přesně, epizoda neprozradí.
-- **Schopnosti:** Superrychlost, rentgenový zrak, superslyšení, teleskopický zrak.
+- **Jor-El:** Volá Jonathana, protože „čeká“; na co přesně, epizoda neprozradí.
+- **Schopnosti:** Superrychlost, rentgenový zrak, supersluch, teleskopický zrak.
 - **Lionel a Swann:** Podle wiki je to jejich jediné společné setkání na obrazovce; oba patří k organizaci Veritas, kterou seriál odhalí až později.
 ## Důsledky a návaznosti
 - **Zpět:** Dohoda ze S03E01, Swann ze S02E17, konec S03E16.
 - **S03E18:** Lionel nosí na tváři škrábanec z rvačky a pátrá dál; Lana se rozhodne pro Paříž.
 - **S03E20:** Lionel chce z čepele z jeskyní vyrobit náhradu za ztracený klíč.
-- **S03E21:** Loder se ukáže jako Lionelův podplacený člověk a mučí Petea kvůli Clarkovi.
+- **S03E21:** Loder se ukáže jako Lionelův podplacený člověk a mučí Peta kvůli Clarkovi.
 - **S03E22:** Vyjde najevo, že Jonathan slíbil vrátit syna Jor-Elovi.
 - **S04E15:** Po Swannově smrti se Clarkovi klíč vrátí.
 - Pro Christophera Reevea šlo podle wiki o poslední hereckou roli.
 ## Problémy a nelogičnosti
 - **[R]** Podle Wikipedie Jonathan nakonec Clarkovi řekne, co s Jor-Elem v jeskyních dělal. Fanouškovská wiki uvádí, že podmínky dohody odmítne sdělit. Tomu odpovídá i to, že je Clark v S03E22 teprve odhalí.
-- **[R]** Wikipedia popisuje, že do jeskyní přijdou otec se synem společně, otevře se portál a Lionel zastaví ochranku. Podle wiki dorazí Jonathan první, klíč vletí do stěny a Clark přispěchá později.
+- **[R]** Wikipedie popisuje, že do jeskyní přijdou otec se synem společně, otevře se portál a Lionel zastaví ochranku. Podle wiki dorazí Jonathan první, klíč vletí do stěny a Clark přispěchá později.
 - Kdo Lionelovi zavolal, zdroje neuvádějí `[N]`.
 - Proč Swann Clarkovi mlčí o klíči a jak se k němu přesunul, epizoda nevysvětluje `[I]`.
 - Wiki upozorňuje, že záběr, jak Jonathan vyndává klíč z krabice, pochází ze S03E01.

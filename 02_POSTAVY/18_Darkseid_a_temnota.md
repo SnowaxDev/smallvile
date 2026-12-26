@@ -199,7 +199,7 @@ Desaad prohraje dvakrát, a přece pánovi kořist získá. Oliverovi zalže, ž
 
 - **Clark Kent.** Nejdřív vytoužená schránka (S10E03), po S10E14 nedosažitelný cíl, nakonec jediný rovnocenný soupeř (S10E22). Darkseid mu v S10E03 řekne pravdu, kterou Clark neumí vyslovit sám. Ve finále mu ji říká znovu, ale už nemá, čeho se chytit. Víc v profilu [Clark Kent](01_Clark_Kent.md).
 - **Oliver Queen.** Nákaza hněvem (S10E14), hrozba od Zoda (S10E19), podmanění (S10E20), nástroj a osvobození (S10E21), kat proroků (S10E22). Viz [Oliver Queen](09_Oliver_Queen.md).
-- **Lois Lane.** Darkseid lituje, že ji nemůže mít (S10E03). Desaad říká, že Clark je nedosažitelný, protože má v srdci víc lásky; že jde o lásku k Lois, dodává Wikipedia (S10E14).
+- **Lois Lane.** Darkseid lituje, že ji nemůže mít (S10E03). Desaad říká, že Clark je nedosažitelný, protože má v srdci víc lásky; že jde o lásku k Lois, dodává Wikipedie (S10E14).
 - **Tess Mercer a Granny.** Pěstounka a věznitelka v jednom, která Tess opravdu zachránila život (S09E21, S10E08). Nabízí jí domov výměnou za vůli. Tess odmítne v S10E08 i S10E21. Viz [Tess Mercer](10_Tess_Mercer.md).
 - **Kara.** Vyžene ho z Godfreyho (S10E03) a jde po luku (S10E20). Jor-El ji však z boje odvolá, protože patří Clarkovi (S10E20).
 - **Lionel z Earth-2.** U hrobu mluví o tom, že by s Lexem ovládli svět (S10E16), nakonec ale zemře, aby žil Lex, a sám z toho nemá nic (S10E22). Darkseid tak paradoxně umožní jediný nesobecký čin tohoto Lionela. `[I]`

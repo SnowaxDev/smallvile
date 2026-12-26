@@ -20,7 +20,7 @@ dulezitost: 3
 - Blíží se narozeniny Lany Lang. Teta Nell chystá velkou oslavu v Luthor Mansion, o kterou Lana sama nestojí.
 - Clark už Laně jednou slíbil doprovod a nepřišel. Lana chodí s Whitneym Fordmanem.
 - Jodi Melville, studentka s nadváhou, čelí ve škole posměchu a na oslavě chce vypadat co nejlépe.
-- Lex Luthor od nehody na mostě (S01E01) zjišťuje, jak ji mohl přežít (S01E04). Chloe Sullivan má svou teorii: za všechno může meteorický déšť. S Lexem se dosud nesetkala.
+- Lex Luthor od nehody na mostě (S01E01) zjišťuje, jak ji mohl přežít (S01E04). Chloe Sullivan má svou teorii: za všechno může meteorický roj. S Lexem se dosud nesetkala.
 
 ## Děj
 1. **Skleník.** Jodi sklízí v rodinném zahradnictví mrkev. V záhonu leží zářivě zelené kusy meteoritu. Odmítne otcovy špagety, protože podle nové diety jí jen zeleninu. Otec Jim se bojí, že se na Laninu oslavu upíná až příliš.
@@ -30,7 +30,7 @@ dulezitost: 3
 5. **Whitney odpadá.** Lana se s Clarkem učí na pololetní písemku z matematiky. Whitney oznámí, že dostal šanci předvést se týmu Kansas State, a oslavu proto vynechá.
 6. **Dva doprovody.** Jodi sebere odvahu a pozve Peta. Clark se nabídne Laně, když přijede na farmu s objednávkou potravin. Lana souhlasí pod podmínkou, že tentokrát opravdu přijde.
 7. **Hlad.** Po další dávce Jodi ztratí za pár vteřin 27 liber. Radost vystřídá nezvladatelná chuť k jídlu. Vyjí kuchyni, pochopí, že za to může koktejl, a rozbije ho o zeď.
-8. **Srna na silnici.** V lijáku jí Jodi za jízdy hamburgery a srazí srnu či jelena (zdroj píše jen „deer"). Vyjde bez zranění, ale u mrtvého zvířete ji hlad ovládne, tvář se jí zdeformuje a vrhne se na něj.
+8. **Srna na silnici.** V lijáku jí Jodi za jízdy hamburgery a srazí srnu či jelena (zdroj píše jen „deer“). Vyjde bez zranění, ale u mrtvého zvířete ji hlad ovládne, tvář se jí zdeformuje a vrhne se na něj.
 9. **Pátrání.** Chloe přistihne Clarka, jak z půdy pozoruje Lanu, které Whitney právě dává dárek, a odvede ho na odchytovou službu. Ze zprávy vyplývá, že zvíře přišlo o osmdesát procent tělesného tuku. Oba žertují o upírovi, který saje tuk. Jodi se mezitím doma zamyká před otcem v koupelně plné obalů od jídla.
 10. **Lex a Wall of Weird.** Lex přijde do školy kvůli nové počítačové učebně a zastaví se v redakci. Od Clarka si nechá vyložit Chloeinu teorii a jí samotné pak řekne, že se mu líbí. Chloe zmíní jediného odborníka, který s ní souhlasí: mineraloga Dr. Hamiltona, jenž dnes prodává turistům plastové úlomky meteoritů. Lex mu nabídne financování, Hamilton odmítne.
 11. **Útok na Dustina.** Jodi je ve škole špatně. Když si Dustin znovu rýpne, svede ho, zavede do tmavé místnosti na stadionu a napadne ho.
@@ -75,7 +75,7 @@ Skleník Melvilleových ukazuje, že meteority leží i v půdě, z níž se mí
 ## Problémy a nelogičnosti
 - Clark je ve skleníku obklopen meteority, a přesto stihne Jodi ochránit před výbuchem. Wiki nabízí jen spekulaci, že žár kameny zničil.
 - Rána lopatou a pád do skla nezanechají na oslabeném Clarkovi stopu, ačkoli v pozdějších sezonách ho v podobném stavu zraní i méně.
-- [I] Dustin přežil útok a může Jodi označit. Zdroje neuvádějí, zda nese právní následky ani jak se léčí. Wikipedia jen obecně říká, že jí Clark zajistil pomoc.
+- [I] Dustin přežil útok a může Jodi označit. Zdroje neuvádějí, zda nese právní následky ani jak se léčí. Wikipedie jen obecně říká, že jí Clark zajistil pomoc.
 - [I] Meteoritovou zeleninu rodina pěstuje v zahradnictví, epizoda ale neřeší, zda ji jedl i někdo jiný.
 - Obsazení: Jodi hraje Amy Adams, která později ztvárnila Lois Lane ve filmu *Man of Steel*.
 

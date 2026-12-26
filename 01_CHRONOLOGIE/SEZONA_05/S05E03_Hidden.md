@@ -31,9 +31,9 @@ Clark je od S05E01 bez schopností a od S05E02 tvoří s Lanou skutečný pár. 
 
 5. **Nástraha.** Chloe zavolá Gabrielovi, že jí na cestě vypovědělo auto a nestihne utéct. Počítá s tím, že mu na ní záleží, a má pravdu: přijede. Clark se mu postaví do cesty a Gabriel ho střelí do břicha. Chloe odvleče s sebou a Clark zůstane krvácet na silnici.
 
-6. **Gabrielův důvod.** V silu se Chloe marně snaží Gabriela obměkčit. Sbírka článků patřila otci. Toho poslední meteorický déšť změnil v to, čeho se děsil, a prosil syna, aby ho zabil. Gabriel vyhověl a teď chce s mutanty skoncovat naráz i za cenu celého města.
+6. **Gabrielův důvod.** V silu se Chloe marně snaží Gabriela obměkčit. Sbírka článků patřila otci. Toho poslední meteorický roj změnil v to, čeho se děsil, a prosil syna, aby ho zabil. Gabriel vyhověl a teď chce s meteoritem nakaženými skoncovat naráz i za cenu celého města.
 
-7. **Znak na lodi.** Lex je ve Warehouse 15 naštvaný, protože vědci loď neotevřeli. Na trupu objeví nový symbol a jede za otcem do Belle Reve. Lionel mezitím pokreslil stěny cely znaky. Na Lexovo naléhání odpoví jen, že loď může otevřít jedině „on". Jméno neřekne.
+7. **Znak na lodi.** Lex je ve Warehouse 15 naštvaný, protože vědci loď neotevřeli. Na trupu objeví nový symbol a jede za otcem do Belle Reve. Lionel mezitím pokreslil stěny cely znaky. Na Lexovo naléhání odpoví jen, že loď může otevřít jedině „on“. Jméno neřekne.
 
 8. **Clark umírá.** V nemocnici Clarka stabilizují. Lana u něj v slzách mluví o tom, že si pořád hraje na hrdinu. Clark se na okamžik probere a usměje se na ni, pak se mu zastaví srdce. Dr. Harden ho s týmem oživuje.
 
@@ -61,9 +61,9 @@ Díl má dva vrcholy. V Pevnosti Jor-El vysvětlí, že Lionela proměnil Crysta
 Hned poté přijde akční vrchol: Clark s vrácenou silou osedlá jadernou střelu a zachrání město, které ho před chvílí stálo život.
 
 ## Vedlejší linie
-- **Lex a loď:** technika nestačí a jedinou stopu mu dává otec. Lex netuší, koho Lionel myslí tím „on".
+- **Lex a loď:** technika nestačí a jedinou stopu mu dává otec. Lex netuší, koho Lionel myslí tím „on“.
 - **Rodina a dospívání:** ranní scéna v kuchyni nutí Kentovy přijmout, že syn má dospělý vztah.
-- **Chloe a Gabriel:** bývalý spolupracovník z Torche ukazuje, kam může dojít posedlost mutanty, kterou Chloe zkoumala jako novinářka.
+- **Chloe a Gabriel:** bývalý spolupracovník z Torche ukazuje, kam může dojít posedlost meteoritem nakaženými, kterou Chloe zkoumala jako novinářka.
 
 ## Vývoj postav a vztahů
 - **Clark** ztratí iluzi, že může být jen člověkem. Přijímá sílu s pocitem viny, ne s úlevou.
@@ -96,9 +96,9 @@ Hned poté přijde akční vrchol: Clark s vrácenou silou osedlá jadernou stř
 
 ## Problémy a nelogičnosti
 - Clark mění oblečení bez vysvětlení: umírá v modrém tričku, v Pevnosti se probudí v modré košili a červené bundě.
-- `[I]` Zmizelé tělo a následný návrat „mrtvého" do města by musely vyvolat vyšetřování. Zdroje řeší jen Lexovo podezření a Laninu důvěru v papíry.
+- `[I]` Zmizelé tělo a následný návrat „mrtvého“ do města by musely vyvolat vyšetřování. Zdroje řeší jen Lexovo podezření a Laninu důvěru v papíry.
 - `[I]` Výsledky vyšetření jsou v pořádku proto, že byl Clark v době přijetí smrtelný. Lana i Lex je čtou jako důkaz pro opačné závěry a oba mají kus pravdy.
-- `[I]` Gabriel nabídne záchranu jen Chloe a chce vyhladit celé město, přestože sám tvrdí, že mu jde o mutanty.
+- `[I]` Gabriel nabídne záchranu jen Chloe a chce vyhladit celé město, přestože sám tvrdí, že mu jde o nakažené.
 - John Schneider prosadil úpravu ranní scény. Podle něj by Jonathan byl na syna tvrdší, proto otázku o ochraně pokládá Martha.
 
 ## Zdroje

@@ -30,7 +30,7 @@ Aféra z Club Zero visí nad Lexem od začátku sezony: novinář Roger Nixon ho
 7. Pete Chloe prozradí, že Clark v šesti letech prohodil dveřmi devítiletého tyrana. Chloe Clarkovi oznámí, že jeho adopci vyřizovala organizace Metropolis United Charities, která fungovala jen půl roku a žádnou jinou adopci neměla. Clark o tom nevěděl a rozzuří se, že mu slídí v soukromí.
 8. Šéf Lexovy ochranky Raines hlásí, že Max do Metropolis nedorazil, Royce neměl rodiče ani sourozence a Amandu se zatím nepodařilo najít.
 9. Lex si při tréninku vybavuje další vrstvu té noci. Phelanovi tehdy řekl, že zbraň svírali on i Max, když vyšla rána. Phelan slíbil udržet jeho jméno mimo spisy a noviny a poslal ho k doktoru Tobymu. Ze vzpomínky Lexe vytrhne pistole u hlavy: před ním stojí Jude. Clarkův příchod ho zažene, ale o Club Zero Lex mluvit odmítne.
-10. Clark se na farmě ptá na Metropolis United Charities. Jonathan odpoví vyhýbavě, že by k tomu bylo třeba „vyššího přístupu". Vzápětí najdou v poli celé stádo mrtvé. Pracovníci Center for Environmental Protection v ochranných oblecích objeví sudy s logem LuthorCorp.
+10. Clark se na farmě ptá na Metropolis United Charities. Jonathan odpoví vyhýbavě, že by k tomu bylo třeba „vyššího přístupu“. Vzápětí najdou v poli celé stádo mrtvé. Pracovníci Center for Environmental Protection v ochranných oblecích objeví sudy s logem LuthorCorp.
 11. Na úklid dohlíží Lex. Jeden z mužů v obleku je Jude; omráčí ho paralyzérem, odveze do Metropolis a v zavřeném Club Zero ho pověsí hlavou dolů.
 12. Chloe se přijde omluvit a slíbí, že pátrání zanechá, protože jí na přátelství záleží víc. U Clarka uvidí výstřižky o vraždě a pozná v mrtvém muži jednoho z techniků, které fotila. V databázi řidičů najde jeho průkaz na jméno John Smith i s adresou. Clark ji požádá, ať tam pošle policii, a odběhne.
 13. Na místě už koroner vynáší tělo. Clark rentgenem vidí, že nemá ruku, a pochopí, že je to Max. Policista mu poradí, kde klub, zavřený před půl rokem, stál.
@@ -72,8 +72,8 @@ Club Zero je v retrospektivách hlučný a naleštěný, v přítomnosti opušt�
 
 ## Problémy a nelogičnosti
 - `[R]` Wikipedie mluví o Royceovi zčásti jako o muži považovaném za mrtvého, který se vrátil, a teprve pak o dvojníkovi; únos i mučení připisuje jemu a řízení Royovi. Wiki uvádí dvojníka jako samostatnou postavu.
-- Recap neříká, proč se kuchař nechal k únosu a vraždě Maxe použít ani kdo Maxe zabil `[N]`.
-- Dodavatel nalezený v bezvědomí je sám Roy; přepadení tedy zřejmě jen předstíral, recap to ale nerozebírá `[I]`.
+- Souhrn neříká, proč se kuchař nechal k únosu a vraždě Maxe použít ani kdo Maxe zabil `[N]`.
+- Dodavatel nalezený v bezvědomí je sám Roy; přepadení tedy zřejmě jen předstíral, souhrn to ale nerozebírá `[I]`.
 - Ani třetí Lexovu verzi nikdo nepotvrdí a na Clarkovu otázku po pravdě Lex odpoví vyhýbavě `[I]`.
 - Lana během příprav Talonu zjevně vynechává mnoho dní školy, na což upozorňuje wiki.
 - Není výslovně řečeno, kdo sudy na pole dopravil a zda je Roy nastražil jako past na Lexe `[N]`.

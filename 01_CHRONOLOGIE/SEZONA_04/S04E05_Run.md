@@ -29,11 +29,11 @@ Jonathan se po kómatu (S04E01) léčí a chodí na kontroly ke kardiologovi. Ma
 
 4. **Dva rychlíci.** Bart vypráví, že běhá několik let, od nehody s bleskem. Nikdy nepotkal nikoho, kdo by se mu téměř vyrovnal. Od rodičů utekl, protože se k němu začali chovat jinak. Clarkovi nabídne společný život na cestách. Krade prý jen bohatým a jen proto, aby nespal venku; Clark mu odpoví, že krádež je krádež. Bart bleskově prohledá loft, odhalí Clarkovu lásku k Laně a otevře olověnou krabičku s meteoritem. Clarkovi se udělá zle a svou reakci vysvětlí jako alergii. Bart krabičku zavře a přemluví ho k výletu na Floridu.
 
-5. **Kouzelník v Talonu.** Po návratu Clark představí Barta Chloe. Ten s ní flirtuje a „kouzelnickým trikem" jí nadlidskou rychlostí vykouzlí tulipán.
+5. **Kouzelník v Talonu.** Po návratu Clark představí Barta Chloe. Ten s ní flirtuje a „kouzelnickým trikem“ jí nadlidskou rychlostí vykouzlí tulipán.
 
 6. **Rukopis.** Lex ukáže Clarkovi poslední list rukopisu ze 14. století, jehož okraj lemují kryptonské symboly, a chce, aby po jeho významu pátrali spolu. Clark rentgenovým zrakem spatří pod obrazem ukrytou mapu. Když Lex odejde telefonovat, objeví se v sídle Bart, rukopis si prohlédne a zmizí dřív, než ho Lex uvidí.
 
-7. **Spor o smysl schopností.** Clark otci prozradí, že symboly dokola opakují jedinou větu „Look deeper" („dívej se hlouběji"). Mapa podle něj ukazuje k něčemu mocnému, co nesmí získat nesprávní lidé. Bart mu ze vděčnosti přinese MP3 přehrávač. Clark se ptá, zda ho ukradl, a pohádají se: Bart tvrdí, že nikomu neškodí, Clark, že by svým darem měl pomáhat. Bart uteče.
+7. **Spor o smysl schopností.** Clark otci prozradí, že symboly dokola opakují jedinou větu „Look deeper“ („dívej se hlouběji“). Mapa podle něj ukazuje k něčemu mocnému, co nesmí získat nesprávní lidé. Bart mu ze vděčnosti přinese MP3 přehrávač. Clark se ptá, zda ho ukradl, a pohádají se: Bart tvrdí, že nikomu neškodí, Clark, že by svým darem měl pomáhat. Bart uteče.
 
 8. **Krádež pod rukama.** Clark se do sídla vrátí, aby si mapu prohlédl. Bart mu ji vytrhne před nosem, spustí alarm a nechá ho v knihovně samotného. Clark Lexovi zalže, že zloděje neviděl. Lex se neznepokojuje, zná všechny překupníky v kraji a počká si.
 
@@ -61,12 +61,12 @@ Druhý den Clark navštíví zotavujícího se Lexe. Rukopis ležel po jeho náv
 Metropolis zastupují ulice před ordinací kardiologa, hotel a chudinské Suicide Slums s překupníky. Proti nim stojí otevřené silnice kolem Smallville, na nichž se odehraje závěrečný závod. V sídle Luthorů se artefakt vystavuje v knihovně.
 
 ## Mytologie, schopnosti, předměty
-- **Rukopis ze 14. století:** kryptonské písmo a skrytá mapa. Wiki popisuje pět zakreslených míst (strom, hory, ruiny, pustina, pláně); Wikipedia mluví o mapě k jednomu z kamenů.
+- **Rukopis ze 14. století:** kryptonské písmo a skrytá mapa. Wiki popisuje pět zakreslených míst (strom, hory, ruiny, pustina, pláně); Wikipedie mluví o mapě k jednomu z kamenů.
 - **Bart Allen:** běh, čtení i vnímání v extrémní rychlosti; podle wiki nejrychlejší pohyb v celém seriálu. Schopnosti nemá z meteoritů.
 - **Jména na dokladech:** v komiksech postupní nositelé jména Flash.
 - **Zelený kryptonit v olověné krabičce:** Bart zjistí Clarkovu slabinu.
-- **„Liga":** Bart žertem navrhne založit klub nebo ligu lidí, jako jsou oni, což odkazuje k Justice League.
-- Bartův vtip, že je z budoucnosti, potvrzuje podle wiki až komiksová Season 11.
+- **„Liga“:** Bart žertem navrhne založit klub nebo ligu lidí, jako jsou oni, což odkazuje k Justice League.
+- Bartův vtip, že je z budoucnosti, potvrzuje podle wiki až komiksová Season Eleven.
 
 ## Důsledky a návaznosti
 - Bart se vrací v S06E11, kde pracuje pro Olivera Queena v první sestavě budoucí Justice League; Lex ho tam vězní.
@@ -77,10 +77,10 @@ Metropolis zastupují ulice před ordinací kardiologa, hotel a chudinské Suici
 - Metahumáni bez vazby na meteority se stávají trvalou součástí světa seriálu.
 
 ## Problémy a nelogičnosti
-- **„První člověk s mocí odjinud":** Clark tvrdí, že nikoho se schopnostmi mimo Smallville nepotkal. Wiki připomíná Ryana Jamese (telepatie z mozkového nádoru, S01E16 a S02E08) a Chrissy Parker (S02E06), která měla svou moc desítky let před meteorickým deštěm.
+- **„První člověk s mocí odjinud“:** Clark tvrdí, že nikoho se schopnostmi mimo Smallville nepotkal. Wiki připomíná Ryana Jamese (telepatie z mozkového nádoru, S01E16 a S02E08) a Chrissy Parker (S02E06), která měla svou moc desítky let před meteorickým rojem.
 - **Alibi v knihovně:** Clark stojí sám u prázdného rámu při spuštěném alarmu a Lex mu uvěří. `[I]`
 - **Tulipán** má podle wiki Bart v ruce ještě před trikem.
-- **Bedna s rukopisem** nese v azbuce nápis „FRAGYL", tedy zkomolenou angličtinu.
+- **Bedna s rukopisem** nese v azbuce nápis „FRAGYL“, tedy zkomolenou angličtinu.
 - **Zákeřný obrat:** Bart zaútočí na Clarka jen chvíli poté, co mu zachránil život; zdroje jeho důvod nevysvětlují. `[I]`
 
 ## Zdroje

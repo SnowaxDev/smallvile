@@ -1,12 +1,12 @@
 # Vedlejší postavy
 
-Soubor shrnuje postavy, které se v seriálu mihnou jednou nebo se vracejí po celé sezóny, ale nemají vlastní dokument. Jsou seřazené podle toho, k čemu v příběhu slouží: strážci kryptonské stopy, rodiny hlavních hrdinů, tisk a podsvětí, Kawatchové, lidé se zvláštními schopnostmi, zákon a škola, a nakonec spojenci pozdních sezón.
+Kapitola shrnuje postavy, které se v seriálu mihnou jednou nebo se vracejí po celé sezony, ale nemají vlastní dokument. Jsou seřazené podle toho, k čemu v příběhu slouží: strážci kryptonské stopy, rodiny hlavních hrdinů, tisk a podsvětí, Kawatchové, lidé se zvláštními schopnostmi, zákon a škola, a nakonec spojenci pozdních sezon.
 
 „Výskyt“ uvádí díly, kde je postava na obrazovce. Pouhé zmínky jsou uvedeny jen tehdy, když mají dopad na děj. „Význam pro celek“ je vždy výklad, ne fakt z děje `[I]`.
 
 „Portrét“ popisuje, jak postava vypadá, jak se chová a mluví, co ji žene a k čemu ji příběh potřebuje. Vzhled vychází jen z použitých zdrojů. Kde ho nepopisují, je to výslovně uvedeno a označeno `[N]`; nic se nedoplňuje od oka. Popis mluvy se opírá o citáty a scény v uvedených dílech, celkový dojem z nich je výklad `[I]`.
 
-Další vracející se postavy mají portrét jinde: Greg Arkin, Sam Phelan, Regan Matthews, Eva Greer, Vala, Basqat a Alia v souboru [Další protivníci](25_Dalsi_protivnici.md), klon Emily Dinsmore v souboru [Dvojníci a klony](20_Dvojnici_a_klony.md). Victorii Hardwick, Desirée Atkins, Helen Bryce a Pamelu Jenkins popisuje soubor [Rodina Luthorů](23_Rodina_Luthoru.md).
+Další vracející se postavy mají portrét jinde: Greg Arkin, Sam Phelan, Regan Matthews, Eva Greer, Vala, Basqat a Alia v kapitole [Další protivníci](25_Dalsi_protivnici.md), klon Emily Dinsmore v kapitole [Dvojníci a klony](20_Dvojnici_a_klony.md). Victorii Hardwick, Desirée Atkins, Helen Bryce a Pamelu Jenkins popisuje kapitola [Rodina Luthorů](23_Rodina_Luthoru.md).
 
 ## Strážci kryptonské stopy
 
@@ -24,7 +24,7 @@ Druhé setkání je chladnější. Swanna navštíví umírající Lionel a nab�
 
 Když Martha volá o pomoc, aby získala zpět syna, místo něj se ozve Bridgette Crosby (S04E01). Později kurýr přinese Clarkovi balíček s klíčem a výzvou, ať najde svého otce. Vzápětí televize oznámí Swannovu smrt (S04E15).
 
-**Po smrti.** Teprve sedmá sezóna ukáže, že patřil ke skupině Veritas, kde se Swannovi, Queenovi, Teagueovi a Lionel chystali na příchod Poutníka (S07E14). V retrospektivě ho Lionel obviní, že před ostatními něco tají (S07E15). Swannův deník s přepisy Jor-Elových zpráv pak pomáhá Clarkovi zpátky na Krypton (S07E18), Lois v něm najde kresbu Book of Rao (S09E21) a cestu do Pevnosti (S10E08).
+**Po smrti.** Teprve sedmá sezona ukáže, že patřil ke skupině Veritas, kde se Swannovi, Queenovi, Teagueovi a Lionel chystali na příchod Poutníka (S07E14). V retrospektivě ho Lionel obviní, že před ostatními něco tají (S07E15). Swannův deník s přepisy Jor-Elových zpráv pak pomáhá Clarkovi zpátky na Krypton (S07E18), Lois v něm najde kresbu Book of Rao (S09E21) a cestu do Pevnosti (S10E08).
 
 **Vztahy.** Clarkovi je první učitel, který ví, kdo je. Lionel je jeho protějšek: oba sledují Poutníka, jeden ho chce chránit, druhý ovládat `[I]`.
 
@@ -86,7 +86,7 @@ V medailonu je jeden ze dvou klíčů ke schránce v Curychu. Clark z její smrt
 - **Povaha.** *Odvážná:* Lionela obviní z vražd přímo a dá mu ultimátum (S07E14). *Zásadová:* chtěla vyměnit důkazy za Poutníka, ale jakmile vidí Clarka v kleci, dohodu odmítne dodržet (S07E14). *Důvěřivá:* otevře se Lexovi kvůli společnému dětství a právě tím ho přivede na svou stopu (S07E14).
 - **Mluva a projev.** Jasná, vzdělaná, s lehkým humorem. Pobaví ji, že poslední syn Kryptonu vaří kávu. S Lionelem naopak mluví jako žalobkyně: jména, důkazy, podmínka.
 - **Motiv a slabina.** Chce dokončit otcovu práci a splatit jeho smrt. Podceňuje, že z hodného chlapce z dětství může být větší hrozba než jeho otec.
-- **Funkce v příběhu `[I]`.** Dědička, která přinese klíče k mytologii sedmé sezóny a zaplatí za ně dřív, než je stihne použít.
+- **Funkce v příběhu `[I]`.** Dědička, která přinese klíče k mytologii sedmé sezony a zaplatí za ně dřív, než je stihne použít.
 
 **Význam pro celek.** Je na scéně jediný díl, a přesto spustí události, které vedou k Lionelově smrti. Ukazuje, kam dospěl Lex: kamarádku z dětství nechá zabít kvůli šperku.
 
@@ -132,7 +132,7 @@ V medailonu je jeden ze dvou klíčů ke schránce v Curychu. Clark z její smrt
 - **Motiv a slabina.** Chce, aby Kal-El dokončil, co jeho otec začal. V Jor-Ela věří bez výhrad a jeho chyby nevidí `[I]`.
 - **Funkce v příběhu `[I]`.** Svědkyně, která z chladného hlasu v Pevnosti udělá otce, a oběť, jež hrdinovi vrátí směr.
 
-**Význam pro celek.** Kvůli ní Clark slíbí, že se k výcviku vrátí, ale nejdřív pochytá všechny uprchlé vězně (S06E06). Tím určí osu šesté sezóny. Jak unikla z Phantom Zone po probodnutí, epizody nevysvětlují.
+**Význam pro celek.** Kvůli ní Clark slíbí, že se k výcviku vrátí, ale nejdřív pochytá všechny uprchlé vězně (S06E06). Tím určí osu šesté sezony. Jak unikla z Phantom Zone po probodnutí, epizody nevysvětlují.
 
 ## Rodiny hlavních hrdinů
 
@@ -158,7 +158,7 @@ Dál je přítomen jen v řeči svých dcer: Lois mu musí vysvětlit, co proved
 - **Motiv a slabina.** Chce ochránit rodinu a pokládá to za své právo. Neumí ale dát najevo lásku jinak než kontrolou, a tak si nevšimne, že sledovač nosí v kapse z ruky vlastní dcery.
 - **Funkce v příběhu `[I]`.** Zkouška snoubence i protivník s čestnými úmysly. Skrze něj se politický spor o vigilanty odehraje u rodinného stolu.
 
-**Význam pro celek.** Vysvětluje, proč Lois těžko dává najevo slabost, a v desáté sezóně dává strachu z hrdinů poctivou tvář. Kdyby zákon hájili jen padouši, spor by nestál za řeč.
+**Význam pro celek.** Vysvětluje, proč Lois těžko dává najevo slabost, a v desáté sezoně dává strachu z hrdinů poctivou tvář. Kdyby zákon hájili jen padouši, spor by nestál za řeč.
 
 ### Lucy Lane
 
@@ -176,7 +176,7 @@ Po letech dorazí s otcem na Díkůvzdání, schválně políbí Clarka před Lo
 
 **Portrét**
 
-- **Vzhled a styl.** Zelenooká brunetka, na první pohled klidná a vychovaná (S04E16). V desáté sezóně je z ní dospělá žena; víc zdroje k jejímu vzhledu neříkají.
+- **Vzhled a styl.** Zelenooká brunetka, na první pohled klidná a vychovaná (S04E16). V desáté sezoně je z ní dospělá žena; víc zdroje k jejímu vzhledu neříkají.
 - **Povaha.** *Nadaná:* houslistka, jedničkářka, podle wiki mluví německy, španělsky a mandarínsky. *Manipulativní:* Clarkovi, který ji přistihne u pokladny, naservíruje přesně takové přiznání, aby jí chtěl pomoct (S04E16). *Bezohledná:* únos, při němž bijí Lexe a vezou Lois v kamionu, si domluvila sama (S04E16). *Žárlivá:* políbí Clarka ve chvíli, kdy vchází sestra (S10E07). *Ne úplně ztracená:* po výbuchu se omluví a závist přizná nahlas (S10E07).
 - **Mluva a projev.** Umí hrát bezbrannou i svůdnou. V dopise, který sestře nechá v Lexově autě, používá po otcově vzoru vojenské přirovnání (S04E16). Lois její příjezdy komentuje s jízlivou zkušeností někoho, kdo ty triky zná.
 - **Motiv a slabina.** Touží po otcově pozornosti, kterou podle ní měla Lois. Kvůli tomu naletí Flagovi: stačí naznačit, že otce zachrání ona (S10E07).
@@ -332,7 +332,7 @@ Po letech přijede střízlivý jako Marthin přítel. S Lois píše o Red Queen
 
 **Portrét**
 
-- **Vzhled a styl.** Ve třetí sezóně neoholený chlap s hnědoblond vlasy, v obleku a zpravidla opilý; do příběhu vstoupí nabouraným autem poté, co ho vyhodili z podniku Wild Coyote (S03E05). Po letech je oholený, šedivý a pořád v obleku. Když si nevědomky oblékne Jonathanovu bundu, vypadá na okamžik jako mrtvý hospodář (S09E20).
+- **Vzhled a styl.** Ve třetí sezoně neoholený chlap s hnědoblond vlasy, v obleku a zpravidla opilý; do příběhu vstoupí nabouraným autem poté, co ho vyhodili z podniku Wild Coyote (S03E05). Po letech je oholený, šedivý a pořád v obleku. Když si nevědomky oblékne Jonathanovu bundu, vypadá na okamžik jako mrtvý hospodář (S09E20).
 - **Povaha.** *Vlezlý:* z trosek vlastního auta udělá záminku k vydírání svých zachránců (S03E05). *Bystrý i opilý:* z policejních spisů a starých novin složí skoro přesný seznam Clarkových schopností (S03E05). *Sebezničující:* kvůli důkazu skočí do propasti (S03E05). *Schopný studu:* odřené Clarkovy ruce ho přimějí omluvit se a odejít (S03E05). *Čestný:* nejdřív se s Clarkem poradí, že chce Marthu požádat o ruku, a dluh splatí dvěma pracovními místy (S09E20).
 - **Mluva a projev.** Nálepkuje a přezdívá: z města je Littleville, z Clarka „kid“. Hlášky střílí rychle, sám se představuje po vzoru Jamese Bonda, příjmením a pak celým jménem (S03E05). O sobě mluví ve třetí osobě a ve vypjaté chvíli zakleje „Great Caesar's ghost“ (S09E20).
 - **Motiv a slabina.** Potřebuje být zase novinářem, kterého se mocní bojí. Slabinou je alkohol a přesvědčení, že pravda omlouvá všechno, čím se získá.
@@ -594,7 +594,7 @@ Přežije v zajetí v Black Creek a začne Clarka vydírat. On ji předběhne a 
 
 **Kdo to je a co chce.** Ethanova nástupkyně, suchá, tvrdá a neúplatná. Chce, aby zákon platil pro každého, i pro hodného syna Kentových.
 
-**Příběh.** Uvede se tím, že Clarkovi za rvačku uloží veřejně prospěšné práce a rovnou poznamená, že se nějak často objevuje na místech činu (S02E19). Ve třetí sezóně je u většiny případů a Clark jí nosí důkazy, které nedokáže vysvětlit (S03E03, S03E13). Alicii sama potvrdí alibi (S04E12). Když jednou Clarkovu sílu opravdu uvidí, mladík Kevin jí i Lois vzpomínku vymaže (S04E19). Zasahuje i na farmě, kterou obsadili uprchlíci z Belle Reve (S05E02).
+**Příběh.** Uvede se tím, že Clarkovi za rvačku uloží veřejně prospěšné práce a rovnou poznamená, že se nějak často objevuje na místech činu (S02E19). Ve třetí sezoně je u většiny případů a Clark jí nosí důkazy, které nedokáže vysvětlit (S03E03, S03E13). Alicii sama potvrdí alibi (S04E12). Když jednou Clarkovu sílu opravdu uvidí, mladík Kevin jí i Lois vzpomínku vymaže (S04E19). Zasahuje i na farmě, kterou obsadili uprchlíci z Belle Reve (S05E02).
 
 Zahyne při poplachu v Lexově sídle, kam jede sama: zástupkyně Harris, které věří, ji zastřelí zezadu ([S05E11](../01_CHRONOLOGIE/SEZONA_05/S05E11_Lockdown.md)). V alternativním světě, kam Clark nikdy nepřišel, žije jako vládní agentka a zdroj Lois (S07E18).
 
@@ -650,9 +650,9 @@ Zahyne při poplachu v Lexově sídle, kam jede sama: zástupkyně Harris, kter�
 - **Povaha.** *Rodinný:* nového parťáka hned pozve na grilování (S08E12). *Zásadový v nesprávnou chvíli:* synovi zakazuje hrát si na Blura, protože vigilanti nemají pravidla, a sám je pak poruší (S08E12). *Schopný obratu:* skloní zbraň, když mu Oliver dá šanci (S08E12).
 - **Mluva a projev.** Kamarádský, přímý, mluví o rodině. Clarka se zeptá, zda má i on někoho, kvůli komu to stojí za to.
 - **Motiv a slabina.** Ztráta parťáka a tlak party, v níž se nesouhlas neodpouští.
-- **Funkce v příběhu `[I]`.** Slušný člověk ve špatném týmu. V malém přehrává spor o vigilanty, který v desáté sezóně přeroste v zákon.
+- **Funkce v příběhu `[I]`.** Slušný člověk ve špatném týmu. V malém přehrává spor o vigilanty, který v desáté sezoně přeroste v zákon.
 
-## Spojenci pozdních sezón
+## Spojenci pozdních sezon
 
 ### Emil Hamilton
 
@@ -664,7 +664,7 @@ Zahyne při poplachu v Lexově sídle, kam jede sama: zástupkyně Harris, kter�
 
 **Příběh.** Podle wiki poprvé pomůže po postřelení Johna Jonese, jehož marťanské tělo je třeba před ostatními utajit (S08E12). Chloe k němu později tajně chodí pro lék na Davise a on zjistí, že každá zabitá buňka Doomsdaye bestii posiluje (S08E20). Pomáhá pak Clarkovi hledat Chloe a půjčí mu Lamborghini (S08E21). Vybaví Watchtower technikou za Oliverovy peníze (S09E01), Corbenovi vysvětlí, že bez kryptonitu v hrudi zemře (S09E02), a s Chloe vyrobí z Clarkovy krve lék na nákazu. Zároveň odhalí, že Chloe hrdiny tajně sleduje, a nechá ji s nejistotou, jestli to prozradí (S09E03). V Belle Reve na její příkaz neodpojí Clarka od zraňující vzpomínky, ač jako lékař nesouhlasí (S09E09). Při vraždách ve Společnosti spravedlnosti určí, že oběti zabil led s lidskou DNA (S09E11).
 
-V poslední sezóně hrdinům odstraní sledovací značky (S10E09) a když ho i s Tess zatknou agenti, zřejmě kvůli popravě, osvobodí je Clark (S10E11). Po začarované rozlučce se svobodou zpívá v kasinu jako Elvis a skončí s Tess v choulostivém záznamu (S10E15). Naposledy opraví s Lois zrcadlovou skříňku. Tess upozorní na zlatý kryptonit, který by Clarkovi vzal schopnosti natrvalo a před svatbou se skutečně objeví (S10E20, S10E21), a řekne jí, že její pravé já zná, i když mu sama nevěří (S10E17).
+V poslední sezoně hrdinům odstraní sledovací značky (S10E09) a když ho i s Tess zatknou agenti, zřejmě kvůli popravě, osvobodí je Clark (S10E11). Po začarované rozlučce se svobodou zpívá v kasinu jako Elvis a skončí s Tess v choulostivém záznamu (S10E15). Naposledy opraví s Lois zrcadlovou skříňku. Tess upozorní na zlatý kryptonit, který by Clarkovi vzal schopnosti natrvalo a před svatbou se skutečně objeví (S10E20, S10E21), a řekne jí, že její pravé já zná, i když mu sama nevěří (S10E17).
 
 **Vztahy.** Chloe je partnerkou v práci, Tess možností něčeho víc.
 
@@ -709,10 +709,10 @@ Obrat přijde při lovu na vigilanty: Lois ji poprosí, ať pomyslí na syna a n
 - **Pocta filmům.** Reeve, Kidder a McClure hráli ve filmech o Supermanovi, Lynda Carter byla televizní Wonder Woman. Jejich postavy obvykle něco předávají: jméno, kryptonit, varování, dar.
 - **Návrat po letech.** Perry, Linda, Sam a Lucy se vracejí se změněnou úlohou a měří, jak daleko se Clark dostal.
 
-**Poznámka ke komiksům (mimo seriál):** pokračování Season 11 vrací na scénu Sama Lanea, Perryho Whitea i Emila Hamiltona a Swannovi připisuje založení S.T.A.R. Labs. V běžných komiksech je Morgan Edge mediální magnát napojený na Intergang a Lucy Lane letuška. Pro děj seriálu nic z toho neplatí.
+**Poznámka ke komiksům (mimo seriál):** pokračování Season Eleven vrací na scénu Sama Lanea, Perryho Whitea i Emila Hamiltona a Swannovi připisuje založení S.T.A.R. Labs. V běžných komiksech je Morgan Edge mediální magnát napojený na Intergang a Lucy Lane letuška. Pro děj seriálu nic z toho neplatí.
 
 ## Zdroje
 
 - České soubory epizod v `01_CHRONOLOGIE`: S01E01, S01E03, S01E04, S01E06 až S01E10, S01E12 až S01E16, S01E18 až S01E21, S02E01 až S02E03, S02E05 až S02E10, S02E12, S02E13, S02E17 až S02E21, S03E01 až S03E03, S03E05 až S03E18, S03E20 až S03E22, S04E01 až S04E04, S04E06, S04E10 až S04E12, S04E15, S04E16, S04E18 až S04E20, S04E22, S05E02, S05E03, S05E11, S05E14, S05E17, S06E01, S06E05, S06E06, S06E10, S06E12, S06E16, S06E18, S07E03, S07E10, S07E14 až S07E16, S07E18, S07E19, S08E01, S08E10, S08E12, S08E15, S08E20, S08E21, S09E01 až S09E03, S09E06, S09E07, S09E09, S09E11, S09E13, S09E20, S09E21, S10E01, S10E02, S10E05, S10E07 až S10E09, S10E11, S10E13, S10E15, S10E17, S10E18, S10E20 až S10E22.
 - Fanouškovská wiki: články (včetně oddílů o vzhledu a povaze) Virgil Swann, Bridgette Crosby, Patricia Swann, Dax-Ur, Raya, Sam Lane, Lucy Lane, Nell Potter, Gabe Sullivan, Perry White, Morgan Edge, Roger Nixon, Joseph Willowbrook, Kyla Willowbrook, Ryan James, Alicia Baker, Adam Knight, Ethan Miller, Linda Lake, Henry Small, Moira Sullivan, Steven Hamilton, Nancy Adams, James Kwan, Terrence Reynolds, Emil Hamilton, Cat Grant, Laura Lang, Lewis Lang, Hiram Kent, Dan Turpin, Genevieve Teague; citáty u jednotlivých epizod; seznamy postav a poznámky u jednotlivých epizod.
-- Wikipedie: stránky 1. až 10. sezóny (obsazení).
+- Wikipedie: stránky 1. až 10. sezony (obsazení).

@@ -70,10 +70,10 @@ Kent Farm v karanténě a pod prohlídkou úřadů. Bouřkový sklep ztrácí ro
 - **S03E02:** Jonathan ampuli zničí.
 - **S08E04:** dopis Chloe se po letech znovu objeví a najde ho Jimmy.
 - **S02E08:** těhotenství zpětně vysvětluje tajemství, které Marthě vyčetl z mysli Ryan.
-- **S02E03:** podle wiki první případ otravy kryptonitem, tento díl je druhý a poslední. `[R]` Podobnou „otravu minerály" se třesem měl ale už Earl Jenkins v S01E08.
+- **S02E03:** podle wiki první případ otravy kryptonitem, tento díl je druhý a poslední. `[R]` Podobnou „otravu minerály“ se třesem měl ale už Earl Jenkins v S01E08.
 
 ## Problémy a nelogičnosti
-- `[R]` Wikipedie řadí odhalení těhotenství až za uzdravení lodí. Podle podrobného recapu na wiki ho Helen oznámí Jonathanovi už na začátku.
+- `[R]` Wikipedie řadí odhalení těhotenství až za uzdravení lodí. Podle podrobného souhrnu na wiki ho Helen oznámí Jonathanovi už na začátku.
 - `[R]` Wikipedie mluví o prachu ze zeleného meteoritu, wiki o spórách.
 - Záblesk uzdravující v celé nemocnici by měl vyvolat otázky. Zdroje žádné vyšetřování nezmiňují `[I]`.
 - Loupež v zabezpečeném zařízení DCA zůstává bez uvedených následků `[I]`.

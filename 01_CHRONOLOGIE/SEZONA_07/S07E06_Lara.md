@@ -27,7 +27,7 @@ dulezitost: 4
 1. **Loučení na Kryptonu.** *(Vzpomínka.)* Za války prosí Kara otce, aby ji neposílal na tříletou cestu na Zemi. Zor-El jí dá krystal s pokyny pro chvíli, kdy najde Kal-Ela, a zůstane doma.
 2. **Nad Washingtonem.** Kara letí nad městem a jen taktak se vyhne letadlu.
 3. **Hledání Kary.** Chloe si prohlíží web Isis Foundation, která pomáhá zasaženým meteoritem. Clarkovi vyřídí hlášení pilota o předmětu, který popsal jako červenomodrou šmouhu. Jimmy přizná, že Kaře pomohl s Loisiným záznamem a že na snímku byla vládní technika. Clark odvodí, že krystal má vláda.
-4. **Lionelovy informace.** Clark se ptá Lionela na laboratoř pod silem v Granville. Karu vydává za příbuznou z otcovy strany. Lionel řekne, že laboratoř patří DDS, a popíše program Starhawk, který sleduje hrozby z vesmíru. Do Smallville přijel po druhém meteorickém dešti a chystal se odejít, protože nic nenašel.
+4. **Lionelovy informace.** Clark se ptá Lionela na laboratoř pod silem v Granville. Karu vydává za příbuznou z otcovy strany. Lionel řekne, že laboratoř patří DDS, a popíše program Starhawk, který sleduje hrozby z vesmíru. Do Smallville přijel po druhém meteorickém roji a chystal se odejít, protože nic nenašel.
 5. **Krystal pod zkoumáním.** Technici v krystalu najdou sedm procent neznámé hmoty. Lex Carterovi vyčte, že mu zatajil, co z lodi vzal. Carter se odvolá na utajení a Lex slíbí, že to stejně zjistí.
 6. **Kara svádí technika.** Supersluchem vyhledá člověka z Carterovy laboratoře. Flirtem z něj dostane, že krystal je tam, a ukradne mu peněženku.
 7. **Prázdná schránka.** S jeho kartou projde do laboratoře, rozbije schránku a krystal v ní není.
@@ -78,7 +78,7 @@ Krypton je v seriálu poprvé vidět v plné podobě. Oproti němu stojí prázd
 - S07E14: Kara připomene, že je Lionel kdysi zachránil. Wiki to vztahuje k této epizodě.
 - S07E17: DDS se vrací a jde po Chloe. Padne i zmínka o programu Starhawk.
 - S09E07: děj se vrátí do Kandoru, který se na obrazovce poprvé objevil zde.
-- Hlášení o „červenomodré šmouze“ předjímá Clarkovu pozdější přezdívku z osmé sezóny.
+- Hlášení o „červenomodré šmouze“ předjímá Clarkovu pozdější přezdívku z osmé sezony.
 
 ## Problémy a nelogičnosti
 - `[N]` Zdroje neříkají, kdy a jak Clark získal krystal. Z laboratoře zmizel ještě předtím, než tam Kara vnikla.

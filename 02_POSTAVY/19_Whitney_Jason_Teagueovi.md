@@ -1,22 +1,22 @@
 # Whitney Fordman, Jason Teague, rod Teague a hraběnka Isobel
 
-Soubor spojuje dva Laniny partnery z let na střední škole a rodinu, kterou druhý z nich přivedl do děje. Whitney Fordman a Jason Teague začínají na stejném místě, totiž jako kluk od fotbalu, který stojí mezi Clarkem a Lanou. Whitney odchází jako čestný člověk, Jason končí s brokovnicí v ruce. Jeho matka Genevieve, otec Edward a dávno mrtvá hraběnka Isobel patří k příběhu o Kamenech moci a o tajné společnosti Veritas.
+Kapitola spojuje dva Laniny partnery z let na střední škole a rodinu, kterou druhý z nich přivedl do děje. Whitney Fordman a Jason Teague začínají na stejném místě, totiž jako kluk od fotbalu, který stojí mezi Clarkem a Lanou. Whitney odchází jako čestný člověk, Jason končí s brokovnicí v ruce. Jeho matka Genevieve, otec Edward a dávno mrtvá hraběnka Isobel patří k příběhu o Kamenech moci a o tajné společnosti Veritas.
 
 | Postava | Herec | Děj | Konec |
 |---|---|---|---|
-| Whitney Fordman | Eric Johnson | 1. sezóna, dohra ve 2. a 4. | padl v Indonésii (S02E11) |
-| Jason Teague | Jensen Ackles, jako dítě Owen Best | 4. sezóna, vzpomínka v 7. | zahynul při druhém meteorickém roji (S04E22, S05E01) |
-| Genevieve Teague | Jane Seymour | 4. sezóna | zabila ji Isobel v Lanině těle (S04E22) |
-| Edward Teague | Robert Picardo, mladší Rick Ravanello | 7. sezóna | pád letadla, který způsobil Brainiac (S07E20) |
-| Margaret Isobel Thoreaux | Kristin Kreuk | 4. sezóna | upálena 1604 (S04E08), duch odchází po pomstě (S04E22) |
+| Whitney Fordman | Eric Johnson | 1. sezona, dohra ve 2. a 4. | padl v Indonésii (S02E11) |
+| Jason Teague | Jensen Ackles, jako dítě Owen Best | 4. sezona, vzpomínka v 7. | zahynul při druhém meteorickém roji (S04E22, S05E01) |
+| Genevieve Teague | Jane Seymour | 4. sezona | zabila ji Isobel v Lanině těle (S04E22) |
+| Edward Teague | Robert Picardo, mladší Rick Ravanello | 7. sezona | pád letadla, který způsobil Brainiac (S07E20) |
+| Margaret Isobel Thoreaux | Kristin Kreuk | 4. sezona | upálena 1604 (S04E08), duch odchází po pomstě (S04E22) |
 
 ---
 
 ## Whitney Fordman
 
-**Herec:** Eric Johnson, v první sezóně člen hlavního obsazení.
+**Herec:** Eric Johnson, v první sezoně člen hlavního obsazení.
 
-**Výskyt:** S01E01 až S01E21 kromě S01E06 a S01E16; v S01E09, S01E14 a S01E18 podle fan-wiki beze slov. Potom S02E11, kde je pravý Whitney jen v bojových scénách a zbytek dílu jeho tvář nosí Tina Greer, a flashback v S04E03. Celkem 21 epizod, poslední zmínka v S06E12.
+**Výskyt:** S01E01 až S01E21 kromě S01E06 a S01E16; v S01E09, S01E14 a S01E18 podle fan-wiki beze slov. Potom S02E11, kde je pravý Whitney jen v bojových scénách a zbytek dílu jeho tvář nosí Tina Greer, a vzpomínkové scény v S04E03. Celkem 21 epizod, poslední zmínka v S06E12.
 
 ### Kdo to je a co chce
 Whitney je hvězdný quarterback Smallville Crows, syn majitele obchodního domu Fordman's a Lanin přítel; na podzimním plese je z nich král a královna (S01E01). Navenek má všechno, po čem Clark touží. Chce fotbalové stipendium, tedy cestu z města, a chce si udržet Lanu. Bojí se, že z něj bude další místní hrdina, na kterého se jen vzpomíná; v pilotu to sám řekne (S01E01).
@@ -67,7 +67,7 @@ Lana ho oplakává v jeskyni a říká, že od ní všichni odcházejí (S02E11)
 
 ## Jason Teague
 
-**Herec:** Jensen Ackles, hlavní obsazení 4. sezóny; v dětské vzpomínce Owen Best (S07E15).
+**Herec:** Jensen Ackles, hlavní obsazení 4. sezony; v dětské vzpomínce Owen Best (S07E15).
 
 **Výskyt:** S04E01 až S04E16, S04E18, S04E19, S04E21, S04E22; jako dítě S07E15. Dohromady 21 epizod. V S04E20 chybí, protože Ackles točil pilot Supernatural.
 
@@ -147,7 +147,7 @@ Genevieve je bohatá, sebejistá žena a potomek vévodkyně Gertrude. Chce Kame
 
 **Motiv a slabina.** Kameny jí mají dát moc i ochranu před Isobelinou kletbou `[I]`. Slepá je k tomu, že právě hon na ně kletbu přivolá.
 
-**Funkce v příběhu.** `[I]` Ženská obdoba Lionela: rodič, který z dítěte dělá nástroj. Je lidskou protivnicí 4. sezóny a tajemstvím z jejího rodu dostává Lanin románek podobu krevní msty.
+**Funkce v příběhu.** `[I]` Ženská obdoba Lionela: rodič, který z dítěte dělá nástroj. Je lidskou protivnicí 4. sezony a tajemstvím z jejího rodu dostává Lanin románek podobu krevní msty.
 
 ### Příběh
 Přijede do Smallville s tím, že se jí po synovi stýská. Lana ji pozná ze sna o Isobelině popravě. Genevieve si její reakce všimne a prohlásí, že jí a Jasonovi bylo souzeno se setkat (S04E09). Že setkání zosnovala, nepřizná. Synově teorii se před Lanou vysměje a zároveň žádá Lexe, aby mladé rozdělil prací pro Jasona (S04E12).
@@ -158,7 +158,7 @@ Mezitím vede druhou hru. Tajný dobrodinec, který dostal Lionela z vězení (S
 
 `[R]` Kdo Crosby zabil: podle S04E20 vraždu Genevieve zadala, heslo o ní na fan-wiki připisuje čin přímo Jasonovi. Epizody dokládají jen to, že o vraždě věděl a pomáhal ji zakrýt (S04E18).
 
-`[R]` Lionelovo přiznání: recap S04E21 ho podává jako pravdu, a Crystal of Air Lana skutečně má. Heslo Genevieve Teague mluví o lži, protože Teagueovi chtěli zpět Crystal of Water.
+`[R]` Lionelovo přiznání: souhrn S04E21 ho podává jako pravdu, a Crystal of Air Lana skutečně má. Heslo Genevieve Teague mluví o lži, protože Teagueovi chtěli zpět Crystal of Water.
 
 ### Vztah k hlavním postavám
 - **Lana a Lex:** Lana je pro ni cesta ke kameni i hrozba, Lex protihráč, kterého se pokusí najmout.
@@ -305,7 +305,7 @@ Whitney i Jason vznikli pro televizi. Fan-wiki uvádí, že Whitneyho reakci na 
 
 ## Zdroje
 
-- Soubory epizod v `01_CHRONOLOGIE`: S01E01 až S01E21, S02E02, S02E10, S02E11, S02E18, S03E03, S04E01 až S04E22, S05E01, S05E12, S06E12, S07E14 až S07E17, S07E19, S07E20, S09E21; [přehled 4. sezóny](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md).
+- Soubory epizod v `01_CHRONOLOGIE`: S01E01 až S01E21, S02E02, S02E10, S02E11, S02E18, S03E03, S04E01 až S04E22, S05E01, S05E12, S06E12, S07E14 až S07E17, S07E19, S07E20, S09E21; [přehled 4. sezony](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md).
 - Smallville Wiki (Fandom): hesla *Whitney Fordman*, *Jason Teague*, *Genevieve Teague*, *Edward Teague*, *Margaret Isobel Thoreaux*, *Fordman's Department Store*, *Lionel Luthor*, *Veritas*; články k uvedeným epizodám.
-- Wikipedie: přehledy 1., 2. a 4. sezóny.
+- Wikipedie: přehledy 1., 2. a 4. sezony.
 - Související profil: [Lana Lang](./03_Lana_Lang.md).

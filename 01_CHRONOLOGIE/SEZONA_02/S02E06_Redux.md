@@ -49,13 +49,13 @@ Reynolds znovu žádá papíry a Chrissy slíbí, že je předá večer při př
 - **Jonathan a Martha:** jejich verze o křivdě kvůli sňatku byla pravdivá, ale neúplná. Zatajili synovi část, která se ho týká.
 - **William:** pomůže penězi, ne blízkostí.
 - **Lana:** idealizovaný obraz rodičů se láme.
-- Motiv názvu (lat. „navrácený") spojuje všechny linie: starý spor, stará fotografie, opakovaná školní léta.
+- Motiv názvu (lat. „navrácený“) spojuje všechny linie: starý spor, stará fotografie, opakovaná školní léta.
 
 ## Prostředí
 Bazén, chodby, ředitelna a divadelní sál Talonu. Týden školní hrdosti (spirit week) dává Chrissy ideální kulisu, protože žije z věčného opakování téže slavnosti `[I]`.
 
 ## Mytologie, schopnosti, předměty
-- **Chrissy Parker** saje mládí polibkem. Její schopnost předchází meteorickému dešti z roku 1989, protože ji užívá už od dvacátých let. Původ její moci zdroje nevysvětlují.
+- **Chrissy Parker** saje mládí polibkem. Její schopnost předchází meteorickému roji z roku 1989, protože ji užívá už od dvacátých let. Původ její moci zdroje nevysvětlují.
 - Clark užívá sílu, rychlost a rentgenový zrak.
 
 ## Důsledky a návaznosti
@@ -68,7 +68,7 @@ Bazén, chodby, ředitelna a divadelní sál Talonu. Týden školní hrdosti (sp
 ## Problémy a nelogičnosti
 - Clark před zásahem posílá Peta pryč, ačkoli mu tajemství prozradil v S02E03. Příčinou je pořadí natáčení: Redux vznikl před tímto odhalením.
 - Úvod se podle wiki odehrává 20. června 2002, přestože školní rok začal už v S02E02 a díl následuje po něm.
-- `[R]` Recap wiki uvádí, že Williama tajně pozvala Martha. Úvodní souhrn téže stránky připisuje zprostředkování setkání Clarkovi. Lze to smířit tak, že první schůzku domluvila Martha a druhou Clark.
+- `[R]` Souhrn na wiki uvádí, že Williama tajně pozvala Martha. Úvodní souhrn téže stránky připisuje zprostředkování setkání Clarkovi. Lze to smířit tak, že první schůzku domluvila Martha a druhou Clark.
 - Zdroje neříkají, jak přesně se Lana o odloučení rodičů dozvěděla. Uvádějí jen, že o pátrání požádala Lexe a pravdu nakonec zjistila.
 - `[R]` Poznámky wiki tvrdí, že se v díle neobjeví sídlo Luthorů, seznam lokací téže stránky ho však uvádí.
 - Dva studenti zemřou během pár dní na náhlé zestárnutí, a škola přesto dál chystá představení `[I]`.

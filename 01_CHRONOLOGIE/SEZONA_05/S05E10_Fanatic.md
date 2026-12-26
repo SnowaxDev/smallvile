@@ -51,7 +51,7 @@ Clark a Lana jsou spolu, ale od Clarkova vzkříšení v S05E03 spolu nespali. L
 
 14. **Otec a syn.** Lex uhodne, že Griffa podplatil Lionel, a vyčte mu, že ho nikdy v ničem nepodpořil.
 
-15. **Pomaleji.** Clark a Lana se ve stodole dohodnou, že vztah zpomalí a budou ho stavět znovu. Lana mu řekne, na čem pracuje. Meteorické deště podle ní nebyly náhodné, už s prvním zřejmě přiletěla loď a někdo z ní po celou dobu žije ve Smallville. Clark se vyděsí a mlčí.
+15. **Pomaleji.** Clark a Lana se ve stodole dohodnou, že vztah zpomalí a budou ho stavět znovu. Lana mu řekne, na čem pracuje. Meteorické roje podle ní nebyly náhodné, už s prvním zřejmě přiletěla loď a někdo z ní po celou dobu žije ve Smallville. Clark se vyděsí a mlčí.
 
 16. **Závěrečná scéna.** Lois oznámí, že Jonathan vede, ale pokladna je prázdná. Martha se rozhodne Lionelovu nabídku přijmout a sejde se s ním v jeho autě.
 

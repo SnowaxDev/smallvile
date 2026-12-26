@@ -24,7 +24,7 @@ Po světě zároveň chodí dva nebezpeční Luthorové. Alexander, urychleně r
 
 ## Děj
 1. Tess přichází do Daily Planet, kde na ni polovina redakce zírá a šeptá si. Lois jí vyčte, že někdo přepisuje její články o hrdinech do podoby příznivé pro VRA. Tess tvrdí, že takové texty neschválila.
-2. Vysvětlení sedí za stolem v její kanceláři: Lionel Luthor. Tess rychle pochopí, že jde o Lionela z Earth-2. Světu namluvil, že svou smrt kdysi jen předstíral a vrátil se postarat o rodinu, k níž počítá i „dceru Lutessu". Ví o Alexanderovi, obviní Tess, že ho opustila, a chce znát jeho úkryt. Ona ho nezná, a tak Lionel slíbí, že si syna najde sám.
+2. Vysvětlení sedí za stolem v její kanceláři: Lionel Luthor. Tess rychle pochopí, že jde o Lionela z Earth-2. Světu namluvil, že svou smrt kdysi jen předstíral a vrátil se postarat o rodinu, k níž počítá i „dceru Lutessu“. Ví o Alexanderovi, obviní Tess, že ho opustila, a chce znát jeho úkryt. Ona ho nezná, a tak Lionel slíbí, že si syna najde sám.
 3. Ve Watchtower se po společné noci probouzejí Chloe a Oliver. Oliver chce ven, Chloe mu připomene, že při poslední procházce zastavil loupež a málem ho chytili. Na počítači narazí na přímý přenos mítinku na podporu hrdinů, který vede Martha Kent.
 4. Na farmě mezitím Lois hlásí Clarkovi třicet nových hlasů proti VRA. Clark o politiku nestojí, raději by zachraňoval lidi. Pak v televizi uvidí matku, jak vyzývá veřejnost, aby se nepoddala strachu. Do projevu zazní výstřel a Clark vyrazí nadzvukovou rychlostí pryč.
 5. V nemocnici zjistí, že Martha vyvázla. Jednu kulku zastavila neprůstřelná vesta, druhá jí jen škrábla rameno. Clark se zlobí, že mu o své cestě neřekla a nemohl ji chránit. Martha odpoví, že by ho předčasně vystavila pozornosti, a chce hned zpátky do kampaně: s Jonathanem si slíbili, že pro syna obětují i život. Clark není připravený přijít i o ni a jde hledat střelce. Marthu poté navštíví Chloe; vysvětlí jí, že kdysi odešla ze stejného důvodu, proč Martha drží odstup – aby se Clark naučil stát na vlastních nohou.
@@ -43,7 +43,7 @@ Po světě zároveň chodí dva nebezpeční Luthorové. Alexander, urychleně r
 16. Clark Alexandera přesvědčuje, že není vrah a může se vrátit. Mladík oponuje, že je posledním Lexem Luthorem a pro něj cesta zpět nevede. Tess mu řekne, že zná pocit člověka, který byl příliš dlouho ve tmě, než aby se odvážil na světlo. Clark dodá, že Alexander má něco, co skutečný Lex neměl: Tess. Ta ho ujistí, že ho stále miluje. Alexander zbraň vydá, Tess ji odhodí a Clark se vzpamatuje.
 17. Clark vynese z hořícího sídla Marthu. Pak zaváhá, ale vrátí se i pro Lionela. Hodí ho na zem a varuje, že tím nic nekončí. Lionel sleduje, jak sídlo hoří.
 18. V Daily Planet Clark čeká, že po hlasování zůstane psancem. Lois a Chloe mu ukážou stovky videí, v nichž lidé děkují Blurovi. Chloe k tomu řekne, že příznivci existovali vždy, jen neměli místo, kde by byli slyšet.
-19. Druhý den sledují Clark, Lois, Martha, Oliver a Chloe na farmě zprávy: zákon je zrušen. Clark matce vypráví o své cestě do budoucnosti (S10E04), v níž se skrýval za nešikovným „šprtem", a ptá se, zda přestrojení nezrazuje výchovu rodičů. Martha ho ujistí, že by na něj byl otec hrdý. Clark, Lois a Chloe znovu zapnou Watchtower.
+19. Druhý den sledují Clark, Lois, Martha, Oliver a Chloe na farmě zprávy: zákon je zrušen. Clark matce vypráví o své cestě do budoucnosti (S10E04), v níž se skrýval za nešikovným „šprtem“, a ptá se, zda přestrojení nezrazuje výchovu rodičů. Martha ho ujistí, že by na něj byl otec hrdý. Clark, Lois a Chloe znovu zapnou Watchtower.
 20. **Poslední scéna:** Tess v podkroví stodoly drží stříkačku s kyanidem. Přijde Alexander; je mu špatně, ztrácí paměť, neví, co udělal předešlého večera, a bojí se, že zapomene i na ni. Tess ho obejme, slíbí, že všechno spraví, a pokusí se mu jed vpíchnout. Jehla se o jeho kůži ohne.
 
 ## Vedlejší linie
@@ -84,8 +84,7 @@ Po světě zároveň chodí dva nebezpeční Luthorové. Alexander, urychleně r
 - Zdroje kolísají mezi hlasováním voličů (Wikipedie i poznámky wiki) a schválením zákona o zrušení (děj na wiki). [R]
 - Clark nezkusí požár uhasit superdechem a nechá sídlo shořet.
 - Clark chce problém s Lionelem konzultovat s Jor-Elem, ale výsledek návštěvy Pevnosti zdroje neuvádějí. [I]
-- Lionelův „návrat z mrtvých" i převzetí firmy projdou bez vážnějšího ověřování totožnosti; tuto slabinu využije až S10E16. [I]
-- Wikipedie označuje střelce obecně za diváka mítinku a teprve pak ho ztotožní s Alexanderem; faktický rozpor to není.
+- Lionelův „návrat z mrtvých“ i převzetí firmy projdou bez vážnějšího ověřování totožnosti; tuto slabinu využije až S10E16. [I]
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Beacon

@@ -30,7 +30,7 @@ dulezitost: 4
 
 3. **Martha pochybuje.** Podle ní může jít o přelud ze zármutku. Clark namítne, že otce viděl už dřív (S05E17), a uvažuje, co má Lionel v plánu.
 
-4. **Vloupání do kanceláře.** Clark připomene Chloe, jak ochotně Lionel pomohl Martě s vyděračem. Chloe příběh o duchovi žádajícím pomstu připadá jako z Hamleta, s pátráním ale pomůže. V Lionelově diáři najdou schůzku s novinářem a jednání v Pentagonu o „zbrani". Clark si domyslí, že tou zbraní má být on.
+4. **Vloupání do kanceláře.** Clark připomene Chloe, jak ochotně Lionel pomohl Martě s vyděračem. Chloe příběh o duchovi žádajícím pomstu připadá jako z Hamleta, s pátráním ale pomůže. V Lionelově diáři najdou schůzku s novinářem a jednání v Pentagonu o „zbrani“. Clark si domyslí, že tou zbraní má být on.
 
 5. **Lionelovo varování a trans.** Lionel upozorní Lexe, že Fine je zapletený do něčeho mnohem nebezpečnějšího, než Lex tuší. Lex ho odbude. O samotě Lionel znehybní a začne horečně psát kryptonské symboly.
 
@@ -58,7 +58,7 @@ dulezitost: 4
 
 17. **Zahojený prst.** Lana navrhne, aby s Lexem přestali probírat Clarka, a ptá se, proč Fine dal vakcínu zničit. Lex si všimne místa po vpichu, řízne se vývrtkou a rána se mu okamžitě zacelí.
 
-18. **Závěrečná scéna.** Lois v loftu poradí Clarkovi, ať dá Laně prostor, a nadhodí, že možná není ta pravá. Pak dorazí Chloe. Clark přizná, jak mu otec chyběl, ona ho utěší tím, co mu Jonathan předal výchovou. Potom mu ukáže vzorec, který se v zápiscích opakuje. Clark ho přečte: „Zod is coming."
+18. **Závěrečná scéna.** Lois v loftu poradí Clarkovi, ať dá Laně prostor, a nadhodí, že možná není ta pravá. Pak dorazí Chloe. Clark přizná, jak mu otec chyběl, ona ho utěší tím, co mu Jonathan předal výchovou. Potom mu ukáže vzorec, který se v zápiscích opakuje. Clark ho přečte: „Zod is coming.“
 
 ## Vyvrcholení
 Clark ve stodole nedá Lionelovi prostor k vysvětlování. Je přesvědčený, že Jonathana zabil, aby získal jeho syna jako zbraň, a bije ho. Vedle něj stojí Jonathan a pobízí ho, aby to dokončil. Lionel namítne, že skutečný Jonathan by po něm vraždu nikdy nechtěl. To Clarka zastaví. Tepelným zrakem zjevení odmrští a začne boj, v němž má falešný Jonathan brzy navrch. Tehdy k nim přistoupí Lionel v transu, dotkne se ho a postava se změní ve Finea a zmizí. Lionel si po probuzení nic nepamatuje. Clark se nerozhodl podle důkazů, ale podle hodnot, které mu Jonathan vštípil.
@@ -78,22 +78,22 @@ Farma a hřbitov nesou osobní rovinu ztráty, laboratoř a kancelář tu mytolo
 
 ## Mytologie, schopnosti, předměty
 - **Fine** mění podobu, tvoří z těla čepel, má supersílu a superrychlost. Kryptonit na něj nepůsobí.
-- **Lionel** je „věštec" z názvu: píše vzkazy, kterým nerozumí, a v transu dokáže Finea zahnat.
+- **Lionel** je „věštec“ z názvu: píše vzkazy, kterým nerozumí, a v transu dokáže Finea zahnat.
 - **Lex** po injekci získává rychlé hojení, první z nových schopností.
 - **Project Mercury** je Lexův utajovaný projekt. Podle souvislostí jde o vývoj vakcíny, zdroje to ale výslovně neuvádějí `[I]`.
 
 ## Důsledky a návaznosti
 - **S05E22:** děj pokračuje bezprostředně. Fine Lexe dokončí jako nádobu pro Zoda. S06E01 trojdílný oblouk uzavře.
-- **S05E08:** porážka v Pevnosti je zřejmě jedním ze dvou „zničení" Finea, o nichž Clark mluví `[I]`. Které je to druhé, zdroje neurčují `[N]`.
+- **S05E08:** porážka v Pevnosti je zřejmě jedním ze dvou „zničení“ Finea, o nichž Clark mluví `[I]`. Které je to druhé, zdroje neurčují `[N]`.
 - **S05E12 a S05E13:** záhada poslední Jonathanovy schůzky se Martě konečně vysvětlí, aspoň podle Lionelovy verze. Právě hrozbou, že jí o schůzce řekne, Lex v S05E13 Lionela vydíral.
 - **S10E01:** po tomto dílu se John Schneider (Jonathan) v seriálu objeví až tady.
 - **S10E04:** Clark uloží do hrobu otcovy hodinky podobně, jako tu k němu položil lístky na baseball.
 
 ## Problémy a nelogičnosti
-- `[R]` Děj na wiki popisuje, že Fine spojil virus s vlastní hmotou a vpíchl ho Lexovi. Shrnutí na wiki i Wikipedia mluví o vakcíně. Shodují se na tom, že látka vyvolala Lexovu proměnu.
-- `[R]` Wiki uvádí produkční kód 2T6421, Wikipedia 2T6420.
+- `[R]` Děj na wiki popisuje, že Fine spojil virus s vlastní hmotou a vpíchl ho Lexovi. Shrnutí na wiki i Wikipedie mluví o vakcíně. Shodují se na tom, že látka vyvolala Lexovu proměnu.
+- `[R]` Wiki uvádí produkční kód 2T6421, Wikipedie 2T6420.
 - `[R]` Fineova údajná služba: zde Lex mluví o CIA, v S05E16 ho měl za agenta tajné složky ministerstva zahraničí. Zdroje změnu nevysvětlují.
-- Lionelovo jednání v Pentagonu o „zbrani" dostane v ději jen Clarkovo vlastní, chybné vysvětlení `[I]`.
+- Lionelovo jednání v Pentagonu o „zbrani“ dostane v ději jen Clarkovo vlastní, chybné vysvětlení `[I]`.
 - Fine se umí proměnit v Jonathana a mohl by Lionela zabít sám. Proč potřebuje Clarka, díl neříká `[I]`.
 - Podle poznámek wiki připadají Clarkovy narozeniny na 3. května, k datování Dark Thursday viz S05E22.
 

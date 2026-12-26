@@ -18,16 +18,16 @@ dulezitost: 5
 **Logline:** Vrah vládnoucí mrazu likviduje vysloužilé hrdiny z Justice Society of America. Clark a jeho roztříštění přátelé se kvůli tomu setkají s legendami, u nichž poznají, čím by se tým mohl stát, a nevědomky nastoupí na šachovnici Checkmate.
 
 ## Výchozí situace
-Oliver se vrátil k roli Green Arrowa a Chloe chce znovu poskládat tým. Clark tráví čas pomocí Kandořanům, i když se Zodem v S09E10 tvrdě narazil. John Jones pracuje jako detektiv bez schopností, o které přišel v S08E01. Zod v dílu nevystupuje. Dvě části, natočené pod názvy „Society" a „Legends", se vysílaly jako jeden celovečerní díl.
+Oliver se vrátil k roli Green Arrowa a Chloe chce znovu poskládat tým. Clark tráví čas pomocí Kandořanům, i když se Zodem v S09E10 tvrdě narazil. John Jones pracuje jako detektiv bez schopností, o které přišel v S08E01. Zod v dílu nevystupuje. Dvě části, natočené pod názvy „Society“ a „Legends“, se vysílaly jako jeden celovečerní díl.
 
 ## Děj
 
 ### Část 1: Society
 
 **Mrtví veteráni**
-1. Chloe volá Clarkovi kvůli svolání týmu, když ve čtvrti vypadne proud. V uličce ji osloví Sylvester Pemberton. Ví o Watchtower a říká, že on i ona skládají dohromady svůj tým, jen jeho parta tu byla dřív. Náhle se ochladí. Pemberton ji hodí do kontejneru a bojuje s útočníkem, jehož rampouchy prorazí i stěny kontejneru. Smrtelně zraněný Chloe varuje, že vrah půjde po ostatních, a opakuje slovo „Check".
+1. Chloe volá Clarkovi kvůli svolání týmu, když ve čtvrti vypadne proud. V uličce ji osloví Sylvester Pemberton. Ví o Watchtower a říká, že on i ona skládají dohromady svůj tým, jen jeho parta tu byla dřív. Náhle se ochladí. Pemberton ji hodí do kontejneru a bojuje s útočníkem, jehož rampouchy prorazí i stěny kontejneru. Smrtelně zraněný Chloe varuje, že vrah půjde po ostatních, a opakuje slovo „Check“.
 2. V nemocnici léčí Chloe omrzliny. Clark přiznává, že ho zaměstnávají Kandořané, čemuž Chloe příliš nevěří. Zkopíruje data z Pembertonova telefonu: poslední hovor patřil Wesleymu Doddsovi. Clark osloví zdrcenou dívku, Courtney Whitmore, ta ho však jako reportéra odbude.
-3. Dodds ve snu vidí Pembertonův souboj. Probudí se, nasadí starou plynovou masku a ve dveřích stojí vrah, který ho nazve Sandmanem. Skla masky zamrznou a prasknou. Clark později najde tělo a vedle něj krví napsané „JSA".
+3. Dodds ve snu vidí Pembertonův souboj. Probudí se, nasadí starou plynovou masku a ve dveřích stojí vrah, který ho nazve Sandmanem. Skla masky zamrznou a prasknou. Clark později najde tělo a vedle něj krví napsané „JSA“.
 4. Chloe z nemocničních kamer zjistí Courtneyino jméno a pošle Olivera pro Pembertonovu hůl. Emil potvrdí, že oba muže zabil led s lidskou DNA, vrahem je tedy metahuman. Vrah si mezitím odškrtává fotografie obětí a chystá se na Courtney.
 
 **Archiv a muzeum**
@@ -54,7 +54,7 @@ Oliver se vrátil k roli Green Arrowa a Chloe chce znovu poskládat tým. Clark 
 **Dvojice**
 18. Courtney ve Watchtower obdivuje techniku, ale všimne si, že tu nejsou fotografie ani stůl. Její nevlastní otec Pat byl pomocníkem Star-Spangled Kida a rodina podle ní není jen krev. Doporučuje Chloe, aby se tým scházel i bez krize.
 19. Oliver a Hawkman hlídají nemocnici a hádají se. John a Fate hlídají sklad dusíku.
-20. Fate Clarkovi předpovídá, že povede svou generaci hrdinů, jako vedl svou Hawkman. Začne nový věk hrdinů a až se ukáže lidstvu, bude nést symbol naděje. Zvítězí i nad svým největším soupeřem Lexem Luthorem. Clark namítne, že Lex je mrtvý. U dveří se objeví Lois, kterou Fate označí za „klíč", řekne jí, že ji bude Clark potřebovat, a poté ji mocí vykáže ven.
+20. Fate Clarkovi předpovídá, že povede svou generaci hrdinů, jako vedl svou Hawkman. Začne nový věk hrdinů a až se ukáže lidstvu, bude nést symbol naděje. Zvítězí i nad svým největším soupeřem Lexem Luthorem. Clark namítne, že Lex je mrtvý. U dveří se objeví Lois, kterou Fate označí za „klíč“, řekne jí, že ji bude Clark potřebovat, a poté ji mocí vykáže ven.
 21. V ústředí Checkmate vyčítá Amanda Waller Icicleovi, že si úkol bere osobně. Ten jí pohrozí, že ji udusí ledovým dotekem, ona se však chladu nebojí. Dostala ho z nápravného zařízení a on úkol přijal jen kvůli pomstě za otce. Pro ni jde o práci, kterou měla Checkmate dokončit už před lety. Žádá od ní za to, co mu dluží, možnost pokračovat.
 22. Clark přistihne Tess u Loisina stolu se spisy. Lois mu pak řekne, že existoval skutečný tým hrdinů, že Icicleova syna někdo z vládních kruhů nechal propustit a že jeho otce zranil právě Carter.
 
@@ -69,7 +69,7 @@ Oliver se vrátil k roli Green Arrowa a Chloe chce znovu poskládat tým. Clark 
 28. Carter připustí, že Clarkův tým ho překvapil. Radí mu, aby přátelům věřil a dovolil jim chyby. Neodchází do penze: Courtney shání staré členy i jejich děti a on je chce učit. Na otázku, jak se jeho tým jmenuje, Clark odpoví, že je to rozpracovaná věc.
 29. John má zpět schopnosti, u policie ale zůstane. Upozorní Chloe, že přemíra vědění Nelsona připravila o rozum a že ona se podobně izoluje. Oliver pozve oba na večeři. Chloe zaváhá, pak souhlasí.
 30. Lois ukáže Clarkovi titulní stranu, která JSA vrací čest. Zmíní i Fateova slova o spasiteli a o tom, že se budou navzájem potřebovat.
-31. Icicle je zavřený v rozpálené kleci a prosí o další šanci. Waller mu oznámí, že splnil účel: vrátil JSA do hry a na veřejnost v dobrém světle. Oba týmy mají být armádou pro blížící se apokalypsu. Přivítá ho v „Suicide Squad" a vystřelí. Venku ji čeká její agentka Tess Mercer.
+31. Icicle je zavřený v rozpálené kleci a prosí o další šanci. Waller mu oznámí, že splnil účel: vrátil JSA do hry a na veřejnost v dobrém světle. Oba týmy mají být armádou pro blížící se apokalypsu. Přivítá ho v „Suicide Squad“ a vystřelí. Venku ji čeká její agentka Tess Mercer.
 
 ## Vyvrcholení
 Hawkman shodí Olivera do Watchtower a uzná, že od teď bojují společně. Icicle v helmě Nabu se objeví uprostřed, Chloe škrtí magickou silou, dokud neztratí vědomí, a společný úder všech ho jen rozkolísá. Magickou vlnou je rozhází po místnosti a míří na Stargirl, která neustoupí. V tu chvíli rozbitým oknem vletí John Jones s obnovenou silou a srazí ho. Hrdinové vraha obklopí a Hawkman mu palcátem helmu srazí z hlavy. Týmy, které se na začátku praly, zvítězí jen dohromady.
@@ -86,7 +86,7 @@ Hawkman shodí Olivera do Watchtower a uzná, že od teď bojují společně. Ic
 - **Lois** získá titulní stranu a vrátí JSA čest. Zároveň si ji Waller vyhlédne jako užitečnou spojku.
 
 ## Prostředí
-Celý děj probíhá v Metropolis, žádná scéna v městečku Smallville. JSA Brownstone je zaprášený, ale zařízený jako domov, zatímco Watchtower připomíná velín. Třetím pólem je ústředí Checkmate, kde Icicle přebývá a nakonec skončí v kleci.
+Celý děj probíhá v Metropolis, žádná scéna v městečku Smallville. JSA Brownstone je zaprášený, ale zařízený jako domov, zatímco Watchtower připomíná velín. Třetím pólem je ústředí Checkmate, kde Icicle přebývá a nakonec skončí v kleci. Soupis míst ho řadí pod Metropolis, článek wiki o Checkmate do Skalnatých hor `[R]`.
 
 ## Mytologie, schopnosti, předměty
 - **Helma Nabu:** Dává jasnozřivost, magii a teleportaci. Cenou je příčetnost nositele.
@@ -98,7 +98,7 @@ Celý děj probíhá v Metropolis, žádná scéna v městečku Smallville. JSA 
 ## Důsledky a návaznosti
 - S08E11: Legie naznačila Clarkovi podobný osud.
 - S08E14: Lex byl považován za mrtvého po výbuchu, který připravil Oliver.
-- S09E16: Pembertonovo „Check" se spojí s Checkmate, Waller a Tess.
+- S09E16: Pembertonovo „Check“ se spojí s Checkmate, Waller a Tess.
 - S09E21: Hawkman a Stargirl se přes videohovor zapojí do příprav proti Kandořanům; zazní i připomínka Fateových slov.
 - S10E01: Chloe si v JSA Brownstone nasadí helmu Nabu, aby našla Olivera.
 - S10E02: Suicide Squad vystoupí jako skutečná skupina.
@@ -107,7 +107,7 @@ Celý děj probíhá v Metropolis, žádná scéna v městečku Smallville. JSA 
 
 ## Problémy a nelogičnosti
 - [R] Číslování: CW a databáze vedou dvojdíl jako jednu epizodu, Wikipedie počítá dvě (celkové číslo 185 a 186) s vlastními výrobními kódy. I na wiki má následující S09E12 pořadové číslo 187. Režii druhé části Wikipedie připisuje Tomu Wellingovi, `data/epizody.csv` uvádí jen Glena Wintera.
-- [R] Johnovy schopnosti: Wikipedie výslovně říká, že Fate mu je vrátil a při záchraně se obětoval. Recap wiki popisuje přenos na Mars a zotavení, spojitost nechává na divákovi.
+- [R] Johnovy schopnosti: Wikipedie výslovně říká, že Fate mu je vrátil a při záchraně se obětoval. Souhrn na wiki popisuje přenos na Mars a zotavení, spojitost nechává na divákovi.
 - [I] Icicle ve službách Waller zabije tři členy JSA (Pembertona, Doddse a Nelsona), přestože je Waller chce vrátit do hry. Tím si sama ničí část budoucí armády.
 - [I] Fate zná osudy ostatních, svůj vlastní však nevidí, přesto ve skladu jedná, jako by věděl, že zemře.
 

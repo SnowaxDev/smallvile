@@ -52,7 +52,7 @@ Poslední scéna patří Tess. V sídle najde rodný list ze sirotčince a vybav
 - **Dívky v sirotčinci:** podle vystřižené scény se Haley, Natasha a další dostaly do domova financovaného společností Queen Industries. V odvysílané verzi to nezazní.
 
 ## Vývoj postav a vztahů
-- **Tess** získává jméno i nejhorší možnou rodinu. Je nevlastní sestrou Lexe a zatím to nikomu neřekne. Narozeniny má podle wiki 12. listopadu.
+- **Tess** získává jméno i nejhorší možnou rodinu. Je polorodou sestrou Lexe a zatím to nikomu neřekne. Narozeniny má podle wiki 12. listopadu.
 - **Clark a Jor-El** se po dlouhém odcizení smíří. Clark v něm přestává vidět pouhý počítač a chápe jeho vinu i lásku.
 - **Lois** se stává rovnocennou partnerkou, protože kvůli němu vstoupí sama do kryptonského prostoru.
 - **Clark a Tess** přecházejí od obezřetné spolupráce k důvěře.
@@ -63,9 +63,9 @@ Poslední scéna patří Tess. V sídle najde rodný list ze sirotčince a vybav
 - **Luthor Mansion:** Tess tu zjistí, že v domě Luthorů není cizí, ale patří k rodině.
 
 ## Mytologie, schopnosti, předměty
-- „Temnota" dostává podle wiki poprvé jméno **Darkseid** a jeho tři proroci stojí poprvé vedle sebe.
+- „Temnota“ dostává podle wiki poprvé jméno **Darkseid** a jeho tři proroci stojí poprvé vedle sebe.
 - **Granny Goodness** ovládá telekinezi, umí zmizet a dívky mění v **Female Furies**.
-- **Zelený kryptonit** se v sezóně objeví poprvé, mimo jiné v Harrietiných drápech.
+- **Zelený kryptonit** se v sezoně objeví poprvé, mimo jiné v Harrietiných drápech.
 - **Klíč a brána v jeskyních Kawatche** se znovu používají k přenosu do Fortress.
 
 ## Důsledky a návaznosti
@@ -77,7 +77,7 @@ Poslední scéna patří Tess. V sídle najde rodný list ze sirotčince a vybav
 - Pes Shelby, kterému se Lois na farmě svěřuje, se tu podle wiki objeví naposledy.
 
 ## Problémy a nelogičnosti
-- [R] Věk Tess v sirotčinci: podle wiki říká Granny, že ji vychovávala prvních pět let života, než ji rodiče odvedli. Wikipedia uvádí, že tam byla v pěti letech teprve zanechána.
+- [R] Věk Tess v sirotčinci: podle wiki říká Granny, že ji vychovávala prvních pět let života, než ji rodiče odvedli. Wikipedie uvádí, že tam byla v pěti letech teprve zanechána.
 - [I] Granny naznačuje, že Tess má v sobě zvláštní sílu. Wiki upozorňuje, že se k tomu seriál už nevrátil.
 - [I] Clark odejde ze sirotčince plného vycvičených dívek a epizoda neukáže, co s nimi a s kovárnou bylo dál.
 - [I] Godfrey tu vystupuje jako hotový Darkseidův prorok, ačkoli z něj Kara temnotu v S10E03 náramkem vyhnala. Jak se k Darkseidovi vrátil, díl nevysvětluje.

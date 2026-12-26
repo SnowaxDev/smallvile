@@ -18,7 +18,7 @@ dulezitost: 4
 **Logline:** Po smrti doktora Swanna se Clark vrací k Jor-Elovu poslání a s Lanou míří do Číny, kde se hon na Kámen moci změní v souboj s čarodějnicí Isobel v Lanině těle.
 
 ## Výchozí situace
-Clark má od začátku sezony jeden kámen, Crystal of Fire, uložený v jeskyních Kawatche. Další, Crystal of Water, vlastnil Lionel, ale v S04E06 ho převzala Swannova asistentka Bridgette Crosby. Osmiboký klíč Clark postrádá od S03E17, kdy ho získal Swann. V S04E08 Lanu poprvé posedla Isobel Thoreaux. V S04E14 Lionel předal Jasonovi kopii mapy a Jason se dozvěděl, že jeho předci dali Isobel upálit.
+Clark má od začátku sezony jeden kámen, Crystal of Fire, uložený v jeskyních Kawatche. Další, Crystal of Water, vlastnil Lionel, ale v S04E06 ho převzala Swannova asistentka Bridgette Crosby. Osmihranný klíč Clark postrádá od S03E17, kdy ho získal Swann. V S04E08 Lanu poprvé posedla Isobel Thoreaux. V S04E14 Lionel předal Jasonovi kopii mapy a Jason se dozvěděl, že jeho předci dali Isobel upálit.
 
 ## Děj
 1. Clark přemýšlí, na kterou školu půjde, když mu kurýr přinese zásilku od doktora Virgila Swanna. Než ji otevře, televize oznámí Swannovu smrt. V balíčku je osmihranný klíč a vzkaz, že Clark musí najít svého otce a dokončit své poslání.
@@ -29,7 +29,7 @@ Clark má od začátku sezony jeden kámen, Crystal of Fire, uložený v jeskyn�
 6. Lana, rozhněvaná Jasonovou lží, chce do Číny a oba konfrontovat. Řekne to Clarkovi, který vyrazí s ní, aniž by to oznámil rodičům.
 7. V Šanghaji policie honí Lexe a Jasona, zažene je do slepé uličky a zatkne. Skončí v cele přímo pod chrámem z mapy. Stráže je střídavě odvádějí k výslechu a Lex Jasonovi radí, ať vše řekne a zachrání se.
 8. Jakmile je Lex sám se strážným, ukáže se, že zatčení sám zařídil, aby z Jasona dostal, co ví. Velitel mu ale oznámí, že někdo jiný zaplatil víc, chce informace od obou a nevadí mu mučení. Lex přestává mít situaci pod kontrolou.
-9. Clark a Lana se setkají s Lionelovým známým, profesorem Senem, který je podle kopie mapy dovede k chrámu. Clark rentgenovým pohledem objeví za stěnou skrytou komnatu. Pošle ostatní hledat jinam a stěnu silou odvalí. Uvnitř jsou obřadní šat, maska a dračí socha s očima ze zeleného kryptonitu, které ho srazí k zemi.
+9. Clark a Lana se setkají s Lionelovým známým, profesorem Senem, který je podle kopie mapy dovede k chrámu. Clark rentgenovým zrakem objeví za stěnou skrytou komnatu. Pošle ostatní hledat jinam a stěnu silou odvalí. Uvnitř jsou obřadní šat, maska a dračí socha s očima ze zeleného kryptonitu, které ho srazí k zemi.
 10. Do chrámu vtrhnou vojáci a zabijí profesora Sena. Lanu ušetří, protože si všimnou jejího tetování, a zajmou ji.
 11. Jason a Lex mučení odolávají, proto vojáci začnou před nimi elektrickým proudem mučit Lanu. Bolest však probudí Isobel. Ta mučitele zasáhne proudem, osvobodí se a oběma mužům se vysměje: mapu celou dobu četli špatně.
 12. Vojáci odtáhnou oslabeného Clarka z komnaty. Mimo dosah kryptonitu se mu vrátí síla a rozhodí je po místnosti. Když jde osvobodit Lexe a Jasona, Isobel ho omráčí a vrátí se do komnaty pro obřadní výstroj.
@@ -62,12 +62,12 @@ Největší změna kulis v sezoně: šanghajské uličky, vězení pod chrámem,
 - **Tři Kameny moci:** Fire má Clark v jeskyni, Air je z Číny a skončí u Jasona a Lany, Water měla Bridgette Crosby.
 - **Isobelina magie:** výboje, ovládání země, levitace, teleportace, očarované zbraně. Clark je vůči magii zranitelný.
 - **Zelený kryptonit** v očích dračí sochy: starověká past, která fakticky zasáhne jen Kryptoňana. [I]
-- **Clark** použije sílu, rychlost a rentgenový pohled.
+- **Clark** použije sílu, rychlost a rentgenový zrak.
 
 ## Důsledky a návaznosti
-- V S04E16 je Crystal of Air ukraden z Lanina bytu; „zlodějkou" je sama Lana.
+- V S04E16 je Crystal of Air ukraden z Lanina bytu; „zlodějkou“ je sama Lana.
 - V S04E18 se najde tělo Bridgette Crosby; S04E20 uvede, že ji dala zabít Genevieve.
-- V S04E22 je krev na kameni důvodem druhého meteorického deště, Isobel zabije Genevieve a Clark kameny spojí.
+- V S04E22 je krev na kameni důvodem druhého meteorického roje, Isobel zabije Genevieve a Clark kameny spojí.
 - Masku s kryptonitovýma očima Clark najde v S04E22 v Lexově trezoru.
 - S07E14 zpětně naznačí, že Swanna zabil Lionel.
 
@@ -75,7 +75,7 @@ Největší změna kulis v sezoně: šanghajské uličky, vězení pod chrámem,
 - Isobel čaruje bez knihy kouzel, ačkoli S04E08 ukázal, že bez ní kouzlit nemůže.
 - Jonathan je po vážném psím kousnutí z S04E14 zcela zdravý.
 - Kdo připlatil vojákům za mučení, díl výslovně neprozradí; Lionel to popírá.
-- Tvrzení S07E14, že Swanna zabil Lionel, se podle fan wiki špatně snáší s touto sezonou, kdy byl Lionel ještě napravený.
+- Tvrzení S07E14, že Swanna zabil Lionel, se podle fan-wiki špatně snáší s touto sezonou, kdy byl Lionel ještě napravený.
 - [I] Clark odjíždí do Šanghaje bez vysvětlení, jak si rychle zařídil cestu.
 
 ## Zdroje

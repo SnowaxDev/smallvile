@@ -83,7 +83,7 @@ Televizní studio s umělou romantikou stojí proti nočnímu nároží a zápas
 ## Problémy a nelogičnosti
 - Wikipedie píše, že Tess o skutečném účelu věže neví. Wiki to v této epizodě výslovně neřeší.
 - Lois Clarkovi řekne, že mluví jako její matka před maturitním plesem, jenže ta zemřela dřív, než Lois nastoupila na střední školu.
-- Obálka v Chloině ruce se mezi záběry otočí.
+- Obálka v Chloeině ruce se mezi záběry otočí.
 - [I] Zod tvrdí, že vzorky Blurovy krve jsou zničené, ale v S09E03 mu Coats lahvičku předal.
 - [I] Není jasné, jak Tess bez schopností zabila trénovaného vojáka. Ukazuje se jen výsledek.
 

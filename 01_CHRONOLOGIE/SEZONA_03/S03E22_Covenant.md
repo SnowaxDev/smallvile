@@ -27,7 +27,7 @@ dulezitost: 5
 1. **Příchod „Kary“.** Z lesa vyjde nahá mladá žena, nadlidskou silou rozdrtí auto a zabije posádku. Zamíří na farmu Kentových, osloví Clarka jménem a představí se jako Kara z Kryptonu. Přišla z jeskyní, aby Kal-Ela odvedla domů, kde se dozví odpovědi na všechno. Jonathanův zásah ji rozzuří a při Lexově příchodu zmizí.
 2. **Nabídka svědectví.** Clark se uvolí před soudem vypovědět, že Lionel nechal v Belle Reve zvýšit napětí, přestože lékař varoval před následky pro Lexe. Lexovi dojde, že mu Clark tajil i to, co věděl o vraždě jeho prarodičů. Clark vysvětlí, že měl strach, co by se Lexovi mohlo stát, a Lex to přijme.
 3. **Loder se odtrhne.** I z vězení Lionel počítá s tím, že agent bude Clarka dál vyšetřovat. Loder odmítne, protože Lionel už podle něj nemá žádnou moc.
-4. **Let do jeskyně.** Kara Clarka vznese do vzduchu a přenese ho do jeskyní Kawatchů. Tvrdí, že v jeskyni čekala od meteorického deště, dokud nenastane správný čas. Nabídne mu průchod, za kterým se dozví vše. Clark odmítne.
+4. **Let do jeskyně.** Kara Clarka vznese do vzduchu a přenese ho do jeskyní Kawatchů. Tvrdí, že v jeskyni čekala od meteorického roje, dokud nenastane správný čas. Nabídne mu průchod, za kterým se dozví vše. Clark odmítne.
 5. **Umírající otec.** Lex navštíví Lionela ve vězení. Ten mu oznámí, že mu před dvěma lety lékaři našli degenerativní onemocnění jater a že mu nic nepomůže. Lex mu nevěří a považuje to za další tah.
 6. **Porušená smlouva.** Druhý den Kara Jonathana před ostatními obviní, že porušil úmluvu. Za sílu, s níž přivedl syna domů, slíbil Clarka jednou vrátit Jor-Elovi. Clark i Martha jsou otřeseni. Jonathan vykoktá, že netušil, že to bude tak brzy. Marthu bolí dohoda i to, že o ní mlčel.
 7. **Smrt Lodera.** Agent celý rozhovor odposlouchává. Kara ho svým sluchem zachytí a jeho auto s ním i se vším uvnitř promění v prach.
@@ -39,7 +39,7 @@ dulezitost: 5
 13. **Zmeškaný odjezd.** Doma se Clark svěří matce a uvažuje o odchodu s Karou. Vtom si vzpomene na Lanu. Ta už odjela kyvadlovou dopravou. Dorazí na letiště ve chvíli, kdy se loučí s Lexem. Lana ho uvidí a jde k němu přes ulici, on však beze slova zmizí. Lana po něm najde jen bílou růži, kterou jí chtěl dát.
 14. **Soud.** Lex se obává, že si to Clark rozmyslel, ale ten dorazí v poslední chvíli. Lionelovi kauci zamítnou. Potom Clark Lexovi oznámí, že jejich přátelství skončilo.
 15. **Clark se podvolí.** Kara ho na farmě utěšuje a láká ho tvrzením, že láska jeho matky Lary žije dál. Zdrcený ztrátou Lany i Lexe jí řekne, že je připraven.
-16. **Pravda o dívce.** Chloe přinese Jonathanovi výsledek: otisky patří Lindsay Harrison, dívce, která zmizela v den meteorického deště. Kara a Clark mezitím v jeskyni spojením rukou otevřou trhlinu ve stěně.
+16. **Pravda o dívce.** Chloe přinese Jonathanovi výsledek: otisky patří Lindsay Harrison, dívce, která zmizela v den meteorického roje. Kara a Clark mezitím v jeskyni spojením rukou otevřou trhlinu ve stěně.
 17. **Odhalení a trest.** Jonathan dorazí a řekne Clarkovi, že Kara je ve skutečnosti zmizelá Lindsay Harrison a Jor-El ho klame. Clark odmítne vstoupit. Jor-El dívku, která splnila svůj účel, rozplyne a Jonathana začne škrtit provazcem energie. Pokud Clark nepůjde, otec zemře. Jonathan ho prosí, aby nešel. Clark vstoupí do světla a zmizí.
 18. **Závěrečná montáž.** Martha najde na poli vypálený kryptonský symbol. Chloe a Gabe dorazí do chráněného domu, který vzápětí po jejich vstupu vyletí do povětří. Lionelovi ve vězení holí hlavu. Lex se napije brandy a začne se dusit. Jonathan leží bez hnutí v jeskyni. Clark se vznáší v prázdnotě a Jor-El mu slibuje, že se znovu narodí.
 
@@ -60,7 +60,7 @@ Jádrem je Clarkova oběť v jeskyni. Celý díl směřoval k tomu, aby odešel 
 - **Jor-El:** ukazuje se jako manipulátor. Cílem je poslušný dědic, prostředkem citové ztráty a hrozba smrtí [I].
 
 ## Prostředí
-- **Jeskyně Kawatchů:** z místa odpovědí se mění v past s průchodem ve stěně.
+- **Jeskyně Kawatche:** z místa odpovědí se mění v past s průchodem ve stěně.
 - **Třetí patro sídla Luthorů:** Lexova zamčená místnost s fotografiemi a předměty z minulých dílů působí jako muzeum přátelství i důkazní skladiště.
 - **Vězení:** Lionel se odtud chová, jako by velel dál.
 - **Pole u farmy:** kryptonský znak vypálený přímo do země Kentových.
@@ -88,8 +88,8 @@ Jádrem je Clarkova oběť v jeskyni. Celý díl směřoval k tomu, aby odešel 
 
 ## Problémy a nelogičnosti
 - Clark tvrdí, že slyšel Lionela poroučet elektrošoky. V S03E09 však dorazil až po jejich skončení, takže svědecká výpověď, kterou nabízí, není přesná.
-- [R] Wiki shrnutí uvádí, že Chloe s otcem při výbuchu zemřeli, Wikipedia jen „zdánlivě“. Pravdu ukáže S04E02: smrt byla zinscenovaná.
-- [I] Jonathan odhalí Karu díky otiskům, přitom zmizela jako dítě při meteorickém dešti. Epizoda nevysvětluje, proč by její otisky měly být v databázi ani odkud je Chloe získala.
+- [R] Wiki shrnutí uvádí, že Chloe s otcem při výbuchu zemřeli, Wikipedie jen „zdánlivě“. Pravdu ukáže S04E02: smrt byla zinscenovaná.
+- [I] Jonathan odhalí Karu díky otiskům, přitom zmizela jako dítě při meteorickém roji. Epizoda nevysvětluje, proč by její otisky měly být v databázi ani odkud je Chloe získala.
 - [I] Lexova zamčená místnost se odemkne klíčem, který má Lionel ve vězení. Jak se k němu dostal, se neřeší.
 - [I] Kara zavraždí náhodné cestující a Lodera. Zdroje neuvádějí, že by se o tom Clark dozvěděl nebo že by to někdo řešil.
 - [I] Lionel v S03E21 podplatil Lodera, a přesto mu podle zdrojů nepohrozí, že úplatky prozradí.

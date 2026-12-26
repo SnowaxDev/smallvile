@@ -24,7 +24,7 @@ Clark vyrůstá jako jedináček, který svou odlišnost sdílí jen s rodiči. 
 1. Ryan James se v zastavárně snaží prodat sošku anděla. Když řekne, že mu zemřela matka, majitel změkne a otevře sejf. Ryan mu přitom v mysli přečte kombinaci a v autě přes ulici ji neochotně předá Jamesi Gibsonovi a Debře Burch, svým nevlastním rodičům. Prosí jen, aby nezapomněli na jeho anděla.
 2. Dvojice jde dovnitř se zbraněmi a James majitele zastřelí. Zděšený Ryan utíká do lesa a na silnici vběhne pod auto Marthy Kent, která ho naloží a odveze do nemocnice právě ve chvíli, kdy ho James s Debrou dobíhají.
 3. Lékařka Harden zjistí jen lehká zranění z nehody, ale i starší, která s ní nesouvisejí. Ryan tvrdí, že si pamatuje pouze jméno. Sociálka přijede až další den a jedinou možností by byla cela pro mladistvé, proto Clark navrhne, aby přespal u nich.
-4. Ráno Ryan připraví snídani a přesně uhodne, jaké lívance mají Martha a Jonathan rádi. U Clarka to nedokáže. Na otázku, co dělal v noci na silnici, reaguje podrážděně. Clark ho najde na traktoru s komiksem Warrior Angel. Ryan se bojí, že ho Kentovi odmítnou, až zjistí, že dělal „zlé věci". Basketbal ho uvolní.
+4. Ráno Ryan připraví snídani a přesně uhodne, jaké lívance mají Martha a Jonathan rádi. U Clarka to nedokáže. Na otázku, co dělal v noci na silnici, reaguje podrážděně. Clark ho najde na traktoru s komiksem Warrior Angel. Ryan se bojí, že ho Kentovi odmítnou, až zjistí, že dělal „zlé věci“. Basketbal ho uvolní.
 5. James se v nemocnici vydává za soukromého detektiva a po chlapci pátrá. Dozví se jen, že už tam není.
 6. Lionel nečekaně navštíví Lexe, pochválí zisky továrny a nabídne mu místo svého zvláštního poradce v Metropolis. Lex si vyžádá čas.
 7. V redakci Torch Chloe přirovná Ryana ke Kasparu Hauserovi. Smutný konec příběhu zamlčí, Ryan ho ale dopoví. Clarkovi pak prozradí, že se Chloe líbí, čeká na pozvání na ples a vybrala si růžové šaty. Clark mu nevěří.
@@ -35,7 +35,7 @@ Clark vyrůstá jako jedináček, který svou odlišnost sdílí jen s rodiči. 
 12. Ryan mezitím zneklidní Marthu příliš přesnými otázkami. Clark ho najde ve sklepě u své lodi a rozzlobí se. Ryan slíbí mlčet, přizná, že čte myšlenky, a s pláčem vypráví o smrti matky, týrání a nucených krádežích. Chtěl u Kentových začít znovu.
 13. Debra přijde na farmu jako pracovnice sociální péče. Ryanovi pohrozí, že Kentovy zabije, a on s ní odejde bez rozloučení s Clarkem.
 14. Lex přinese Clarkovi darem šermířský fleret. Clark to má za rozloučení, Lex však ještě není rozhodnutý. Nasedne do limuzíny, aby jel na večeři s otcem, a za volantem sedí James.
-15. Gibson s Debrou chtějí vyplenit Lexův svěřenský fond. Číslo účtu mají, potřebují heslo. Ryan ho přečte v Lexově mysli a řekne „Julian". Lexe vyhodí u silnice.
+15. Gibson s Debrou chtějí vyplenit Lexův svěřenský fond. Číslo účtu mají, potřebují heslo. Ryan ho přečte v Lexově mysli a řekne „Julian“. Lexe vyhodí u silnice.
 16. Chloe Clarkovi ukáže Jamesův trestní rejstřík. Clark v něm pozná řidiče limuzíny a rozběhne se; najde Lexe, ne však Ryana.
 17. Dvojice zastaví u bowlingové herny, kde chtějí limuzínu spálit a převést peníze. Heslo nefunguje a James Ryanovi vyhrožuje. Ryan Debře řekne, že ji James po získání peněz zabije. James to popírá, jenže Debra ví, že Ryan nikdy nelhal. James Debru zabije a chlapce honí do herny.
 18. Clark je najde rentgenovým zrakem a hodí Jamesovi do hrudi bowlingovou kouli.
@@ -57,7 +57,7 @@ Zločineckou dvojici rozloží schopnost, kterou sama zneužívala: pravdivá v�
 - **Lex:** Je štědrý a zraněný, Ryan v něm ale cítí hrozbu.
 
 ## Prostředí
-Farma funguje jako útočiště. Loď ve sklepě je vidět poprvé od S01E01. Finále se točilo ve skutečné bowlingové herně v Richmondu v Britské Kolumbii, která se shodou okolností jmenovala „Lois Lanes".
+Farma funguje jako útočiště. Loď ve sklepě je vidět poprvé od S01E01. Finále se točilo ve skutečné bowlingové herně v Richmondu v Britské Kolumbii, která se shodou okolností jmenovala „Lois Lanes“.
 
 ## Mytologie, schopnosti, předměty
 - **Telepatie:** Ryan je první postavou, jejíž schopnost nepochází z meteoritu. U Clarka mu lívance uhodnout nejdou; zdroj neříká proč.
@@ -77,7 +77,7 @@ Farma funguje jako útočiště. Loď ve sklepě je vidět poprvé od S01E01. Fi
 - Není jasné, zda Ryan heslo záměrně zfalšoval, nebo je Lex změnil či mylně sdělil `[N]`. Debřina víra, že Ryan nelže, tomu dodává ironii `[I]`.
 - Wiki uvádí Peta a Whitneyho v seznamu postav, ale v poznámkách píše, že se v epizodě neobjeví.
 - Clarkova loď vypadá výrazně jinak než v S01E01.
-- Kentovi pustí dítě s cizí „sociální pracovnicí" bez většího ověření `[I]`.
+- Kentovi pustí dítě s cizí „sociální pracovnicí“ bez většího ověření `[I]`.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Stray

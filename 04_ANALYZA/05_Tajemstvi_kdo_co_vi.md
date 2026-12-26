@@ -1,6 +1,6 @@
 # Tajemství: kdo co ví a odkdy
 
-Přehled sleduje, jak se v seriálu šíří informace: kdo se o Clarkovi dozví pravdu, kdy, jakým způsobem, jak zareaguje a zda si vědomost podrží. Druhá část dělá totéž pro tajemství ostatních postav. Tvrzení bez značky vycházejí z ověřených souborů epizod, `[I]` je výklad, `[R]` rozpor pramenů, `[N]` neověřený údaj.
+Přehled sleduje, jak se v seriálu šíří informace: kdo se o Clarkovi dozví pravdu, kdy, jakým způsobem, jak zareaguje a zda si vědomost podrží. Druhá část dělá totéž pro tajemství ostatních postav. Tvrzení bez značky vycházejí z ověřených rozborů epizod, `[I]` je výklad, `[R]` rozpor pramenů, `[N]` neověřený údaj.
 
 ## Co vlastně Clark tají
 
@@ -68,7 +68,7 @@ Další zločinci nakažení meteority s Clarkem bojují zblízka a jeho sílu p
 | Kevin Grady | [S04E19](../01_CHRONOLOGIE/SEZONA_04/S04E19_Blank.md), Clarkovi vymaže paměť | odejde s tím, že jsou vyrovnaní | ví a mlčí |
 | Lois a šerifka Adams | S04E19, vidí Clarka odhodit elektrické sloupy | úžas | Kevin jim tu chvíli vymaže |
 
-**Chloe** je příběhem postupného dorůstání. Nejdřív Clarka sleduje jako novinářka a Lionelova informátorka (S02E23), pak pravdu dvakrát uvidí a dvakrát ji ztratí (S02E14, S04E08). Když ji v S04E12 konečně zná natrvalo, neřekne nic a začne ho krýt. V S04E19 naučí Clarka bez paměti používat vlastní schopnosti. Teprve v Yukonu mu přizná, že ví, a dozví se o Kryptonu ([S05E01](../01_CHRONOLOGIE/SEZONA_05/S05E01_Arrival.md)). Kentovi zjistí, že je zasvěcená, až v S05E07. O Peteově náskoku se dozví náhodou a dotkne se jí to (S05E02).
+**Chloe** je příběhem postupného dorůstání. Nejdřív Clarka sleduje jako novinářka a Lionelova informátorka (S02E23), pak pravdu dvakrát uvidí a dvakrát ji ztratí (S02E14, S04E08). Když ji v S04E12 konečně zná natrvalo, neřekne nic a začne ho krýt. V S04E19 naučí Clarka bez paměti používat vlastní schopnosti. Teprve v Yukonu mu přizná, že ví, a dozví se o Kryptonu ([S05E01](../01_CHRONOLOGIE/SEZONA_05/S05E01_Arrival.md)). Kentovi zjistí, že je zasvěcená, až v S05E07. O Petově náskoku se dozví náhodou a dotkne se jí to (S05E02).
 
 V [S08E09](../01_CHRONOLOGIE/SEZONA_08/S08E09_Abyss.md) jí Brainiac požírá vzpomínky. Clark požádá Jor-Ela, aby ji uzdravil a zároveň jí jeho tajemství odebral. Lana to rozhodnutí odsoudí (S08E10). Po vyhnání Brainiaca se jí paměť vrátí ([S08E11](../01_CHRONOLOGIE/SEZONA_08/S08E11_Legion.md)).
 
@@ -93,7 +93,7 @@ V [S08E09](../01_CHRONOLOGIE/SEZONA_08/S08E09_Abyss.md) jí Brainiac požírá v
 | Linda Lake | S06E10, v podobě vody odposlechne Clarka a Chloe | chce titulek | Chloe zničí text; Linda se vrací v S08E15 |
 | Lois | [S06E13](../01_CHRONOLOGIE/SEZONA_06/S06E13_Crimson.md), Clark pod červeným kryptonitem s ní skáče po střechách | obdiv ovlivněný rtěnkou | na den zapomene |
 | Lana | [S06E16](../01_CHRONOLOGIE/SEZONA_06/S06E16_Promise.md), zavře Chloe do sklepa a sleduje záchranu | chce Clarka zpět | Lionel ji výhrůžkou donutí ke sňatku s Lexem |
-| John Jones | S06E08 ho zachrání zpovzdálí, v S06E12 ho osloví Kal-El a vysvětlí, že pracoval pro Jor-Ela | strážce | v S08E01 pro něj obětuje schopnosti |
+| John Jones | S06E08 ho zachrání zpovzdálí, v S06E12 ho osloví Kal-El, představí se mu až v S06E22 | strážce | v S08E01 pro něj obětuje schopnosti |
 
 **Lionel** je nejspornější případ. Podle vlastního přiznání ví od okamžiku, kdy ho zasáhne Crystal of Water ([S04E22](../01_CHRONOLOGIE/SEZONA_04/S04E22_Commencement.md)). Divák to zjistí v S05E15: Marthu někdo vydírá záznamem, na němž Clark vychází nezraněný z výbuchu skladu (S05E11), a vyděrače platí sám Lionel, který si pustí kopii a vysloví jméno Kal-El. Clarka před ním varuje Jonathan ve vidění v S05E17. V [S05E19](../01_CHRONOLOGIE/SEZONA_05/S05E19_Mercy.md) Lionel Clarkovi přizná, že mlčí skoro rok, a v S05E21 Martě, že to řekl i Jonathanovi v noci, kdy zemřel. `[R]` Výměna těl v S04E06 mu ale pravdu musela ukázat dřív; přesto se pak chová, jako by ji neznal. V S08E18 se navíc objeví jeho deník o chlapci z meteorického roje a mytologie Veritas (S07E14) naznačuje, že na Poutníka čekal už roku 1989. Rozumné smíření zní: Lionel věděl, že někdo přiletí, ale jistotu, že je to Clark, získal až krystalem `[I]`.
 
@@ -103,11 +103,11 @@ V [S08E09](../01_CHRONOLOGIE/SEZONA_08/S08E09_Abyss.md) jí Brainiac požírá v
 
 | Kdo | Kdy a jak | Reakce | Paměť a osud |
 |---|---|---|---|
-| [Kara](../02_POSTAVY/13_Kara.md) | S07E01, je jeho sestřenice | chce ho chránit po svém | v S07E08 ztratí paměť, v S07E14 se jí vrátí |
+| [Kara](../02_POSTAVY/13_Kara.md) | S07E02, je jeho sestřenice | chce ho chránit po svém | v S07E08 ztratí paměť, v S07E14 se jí vrátí |
 | Bizarro | [S06E22](../01_CHRONOLOGIE/SEZONA_06/S06E22_Phantom.md), fantom, který z jeho DNA vytvoří dokonalou kopii | chce jeho život | zničen v S07E10 |
 | Ben Meyers | S07E05, vidí Clarka chytit kulku | fanoušek Warrior Angela chce hrdinu „zachránit“ před láskou | Lexovi nic neřekne, končí v léčebně |
 | agent Carter | S07E06, vidí, jak Clarka oslabí kryptonit, a pozná jeho původ | hrozba k odstranění | postřelí ho Lionel |
-| Dax-Ur | S07E10, Kryptoňan žijící jako člověk | poradí proti Brainiacovi | zabit Brainiacem |
+| Dax-Ur | S07E10, Kryptoňan žijící jako člověk | poradí proti Brainiacovi | Brainiac mu vysaje mysl; zda přežil, seriál neříká `[N]` |
 | Dinah Lance | S07E11, Clark ji superrychlostí odnese ze střetu s Lexem | z protivnice spojenkyně | členka týmu (S08E01) |
 | Pierce | S07E14, hlídá Clarka v kryptonitové kleci, kterou nechal postavit Lionel | má ho za hrozbu a chce ho zabít | Lionel ho shodí a Pierce zahyne |
 | Patricia Swann | S07E14, hledá Poutníka podle otcových zápisků | předá mu Swannův deník | Lex ji dá zavraždit |
@@ -274,7 +274,7 @@ O výpadcích paměti mluví s Chloe od S08E06, původ mu prozradí Faora (S08E0
 ### Lana Lang
 
 - Vztah s Jasonem odhalí Lex v S04E03 a Clark v S04E06, tetování Isobel se provalí v S04E08.
-- Genevieve Teague zabije Laninýma rukama Isobel (S04E22). Lex to zakryje a připomene Laně, že je jeho dlužnicí (S05E01). Že by to řekla Clarkovi, prameny neuvádějí.
+- Isobel zabije Laninýma rukama Genevieve Teague (S04E22). Lex to zakryje a připomene Laně, že je jeho dlužnicí (S05E01). Že by to řekla Clarkovi, prameny neuvádějí.
 - Předstíraná smrt: Lex ji najde v S07E02, Clark v S07E03.
 - Že věznila Lionela, prozradí Clarkovi sám Lionel; její skrytou sledovací místnost mu ukáže Chloe (S07E07).
 - Vzkaz, kterým v S07E20 opustila Clarka, natočila pod pohrůžkou zbraní; vyjde to najevo v S08E13.
@@ -289,7 +289,7 @@ O výpadcích paměti mluví s Chloe od S08E06, původ mu prozradí Faora (S08E0
 
 ## Co z toho plyne `[I]`
 
-**Přiznání je vzácné.** Nejbližším Clark z vlastní vůle řekne pravdu jen pětkrát: Peteovi (S02E03), Laně (S05E12, S06E22) a Lois (S08E15, S10E05). Později se sám otevře i Zanovi s Jaynou (S09E08) a Connerovi (S10E16). Jinde ho předběhne náhoda, nepřítel nebo jejich vlastní bystrost. Dvakrát navíc přiznání sám smaže časem.
+**Přiznání je vzácné.** Nejbližším Clark z vlastní vůle řekne pravdu jen pětkrát: Petovi (S02E03), Laně (S05E12, S06E22) a Lois (S08E15, S10E05). Později se sám otevře i Zanovi s Jaynou (S09E08) a Connerovi (S10E16). Jinde ho předběhne náhoda, nepřítel nebo jejich vlastní bystrost. Dvakrát navíc přiznání sám smaže časem.
 
 **Vědět je nebezpečné.** Phelan, Nixon, Hamilton, Kyla, Alicia, Adam Knight, Patricia, Gina, Kane, Eva, Jimmy i Lionel umírají, většinou krátce po odhalení nebo přímo kvůli němu. Clarkův argument, že mlčením druhé chrání, má tedy v ději oporu. Pete a Chloe zároveň dokazují, že stejně zraňuje i mlčení.
 
@@ -299,8 +299,8 @@ O výpadcích paměti mluví s Chloe od S08E06, původ mu prozradí Faora (S08E0
 
 ### Nedůslednosti
 
-- V S02E06 Clark odvádí Peteovu pozornost od svých schopností, ačkoli Pete už pravdu zná.
-- V S07E14 Lana tvrdí, že slabinu znají jen ona, Chloe a Lionel. Pomíjí přinejmenším Marthu a Petea, na což upozorňuje i wiki.
+- V S02E06 Clark odvádí Petovu pozornost od svých schopností, ačkoli Pete už pravdu zná.
+- V S07E14 Lana tvrdí, že slabinu znají jen ona, Chloe a Lionel. Pomíjí přinejmenším Marthu a Peta, na což upozorňuje i wiki.
 - Lionelovo chování mezi S04E06 a S04E22 neodpovídá tomu, co v Clarkově těle prožil `[R]`.
 - V S10E20 není vysvětleno, jak Toyman zjistil Clarkovu totožnost.
 
@@ -311,4 +311,4 @@ O výpadcích paměti mluví s Chloe od S08E06, původ mu prozradí Faora (S08E0
 - Soubory epizod a přehledy sezon ve složce `01_CHRONOLOGIE`, zejména díly odkázané v textu.
 - Profily: [Clark Kent](../02_POSTAVY/01_Clark_Kent.md), [Lex Luthor](../02_POSTAVY/02_Lex_Luthor.md), [Lana Lang](../02_POSTAVY/03_Lana_Lang.md), [Chloe Sullivan](../02_POSTAVY/04_Chloe_Sullivan.md), [Lois Lane](../02_POSTAVY/05_Lois_Lane.md), [Lionel Luthor](../02_POSTAVY/06_Lionel_Luthor.md), [Oliver Queen](../02_POSTAVY/09_Oliver_Queen.md), [Tess Mercer](../02_POSTAVY/10_Tess_Mercer.md), [vedlejší postavy](../02_POSTAVY/24_Vedlejsi_postavy.md), [další protivníci](../02_POSTAVY/25_Dalsi_protivnici.md).
 - Fanouškovská wiki Smallville: články epizod a postav (počty odhalení u Lexe a Lois, poznámka o Whitneym a Jasonovi).
-- Wikipedia: přehledy sezon 1 až 10.
+- Wikipedie: přehledy sezon 1 až 10.

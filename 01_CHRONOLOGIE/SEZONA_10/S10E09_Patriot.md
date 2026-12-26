@@ -72,7 +72,7 @@ Clark přivede Lois do Watchtower, kde ji Tess uvítá. Společně s Oliverem si
 - Oliverova oběť odpovídá obavám, které Flag vyslovil v S10E07.
 
 ## Problémy a nelogičnosti
-- [R] Sladeova hodnost kolísá: recap wiki ho v úvodu uvádí jako generálporučíka a dál jako plukovníka, Wikipedia jako plukovníka, v S10E19 je na wiki generálem.
+- [R] Sladeova hodnost kolísá: souhrn na wiki ho v úvodu uvádí jako generálporučíka a dál jako plukovníka, Wikipedie jako plukovníka, v S10E19 je na wiki generálem.
 - [I] Clark přežije výbuch zblízka uvězněn v kryptonitové kleci bez vysvětlení. Wiki to připisuje rostoucí odolnosti.
 - [I] Slade vede tajnou základnu prakticky bez stráží, takže pár hrdinů pronikne dovnitř velmi snadno.
 - [I] Přežití samotného Sladea uprostřed exploze se nevysvětluje. S10E11 jen naznačí, že ho nad smrtí drží temná síla.

@@ -16,7 +16,7 @@ Lois Lane přijede do Smallville vyšetřit smrt sestřenice Chloe a jako první
 | Sestra | Lucy Lane, mladší (S04E16, S10E07) |
 | Další rodina | sestřenice Chloe Sullivan (S04E01) |
 | Domov | farma Kentových (S04E01, znovu S04E13); byt nad Talonem (S05E06), který zničí raketa (S10E07); opět farma, tentokrát s Clarkem (S10E08); společný byt v Metropolis (S10E19) |
-| Přezdívky a krycí jména | Vixen (S06E17), Sadie Blodgett na jmenovce LuthorCorp (S07E05), Stiletto (S08E19), „Burgundy Blur" (S10E20) |
+| Přezdívky a krycí jména | Vixen (S06E17), Sadie Blodgett na jmenovce LuthorCorp (S07E05), Stiletto (S08E19), „Burgundy Blur“ (S10E20) |
 | Drobnosti podle wiki | narozena kolem roku 1986, levačka, mluví také francouzsky a španělsky, alergická na psy (S04E14) |
 
 **Povolání v pořadí:** přispěvatelka školního časopisu Torch (S04E03), studentka Metropolis University (S04E04, vyloučena S04E13), servírka v Talonu (S04E16), manažerka Jonathanovy kampaně (S05E10), vedoucí Marthina štábu (S05E18), reportérka bulvárního Inquisitoru (S06E02), reportérka Daily Planet (S07E02), zahraniční zpravodajka v Egyptě (S10E02), povýšená reportérka s vlastní kanceláří (S10E18, S10E20).
@@ -25,7 +25,7 @@ Lois Lane přijede do Smallville vyšetřit smrt sestřenice Chloe a jako první
 
 ### Vzhled a styl
 
-**Obličej a postava.** Fan wiki ji popisuje jako vysokou, sportovně stavěnou ženu, asi 173 cm, s oříškově zelenýma očima, ofinou a širokým bílým úsměvem. Kondici má z běhu, plavání a bojových umění; wiki jí připisuje třetí dan v karate. Bližší popis rysů ani jizev zdroje neuvádějí [N].
+**Obličej a postava.** Fan-wiki ji popisuje jako vysokou, sportovně stavěnou ženu, asi 173 cm, s oříškově zelenýma očima, ofinou a širokým bílým úsměvem. Kondici má z běhu, plavání a bojových umění; wiki jí připisuje třetí dan v karate. Bližší popis rysů ani jizev zdroje neuvádějí [N].
 
 **Vlasy.** Na začátku světle hnědé s melírem, později tmavě hnědé. Poznámky k S08E01 kladou zřetelnou změnu právě do osmé sezony a výchozí odstín označují za tmavou blond. Střih zůstává dlouhý. Mění se úprava: rovné i vlnité, culík, drdol, cop, ofina rovná nebo sčesaná na stranu.
 
@@ -69,29 +69,29 @@ Lois Lane přijede do Smallville vyšetřit smrt sestřenice Chloe a jako první
 
 **Strach.** Že zmizí ten, koho si pustí k tělu. Psychiatričce řekne, že čím je jí Clark blíž, tím silněji to cítí (S09E08). Po odhalení tajemství se strach otočí: bojí se, že překáží ona jemu (S10E02, S10E20).
 
-**Sebeklam [I].** „Kdo patří světu, nemůže patřit mně." Věta vznikne v rodině vojáka, potvrdí ji Oliver a naplno se vrátí v S10E20. Druhá vrstva zní „ustupuji kvůli němu": oběť je i únik dřív, než by ji mohl opustit. Vyvrátí to až Clarkův napsaný slib (S10E21).
+**Sebeklam [I].** „Kdo patří světu, nemůže patřit mně.“ Věta vznikne v rodině vojáka, potvrdí ji Oliver a naplno se vrátí v S10E20. Druhá vrstva zní „ustupuji kvůli němu“: oběť je i únik dřív, než by ji mohl opustit. Vyvrátí to až Clarkův napsaný slib (S10E21).
 
 **Paradox [I].** Od druhých chce pravdu, vlastní city přikrývá. Nejupřímnější je pod nátlakem: u detektoru lži (S08E05), v budce (S09E03) nebo ve chvíli, kdy visí ze střechy (S09E08).
 
 **Slabina.** Jedná dřív, než myslí. Na nebezpečná místa chodí bez zálohy (S05E06, S06E17, S06E22, S10E11) a věří hlasu v telefonu víc než člověku proti sobě (S09E18, S09E21).
 
-**Morální hranice [I].** Neobětuje blízkého, ani kvůli článku, ani kvůli „vyššímu dobru". Zákon a profesní pravidla tak pevná nejsou: rozešle intimní snímky Godfreyho (S10E03), namíří na Tess pistoli (S10E19), omráčí kolegyni a vezme jí průkaz (S10E22). Hranici překročí jen tehdy, když jde o život nebo o přítele. Vlastní vinu pak neukrývá, spíš ji zesměšní.
+**Morální hranice [I].** Neobětuje blízkého, ani kvůli článku, ani kvůli „vyššímu dobru“. Zákon a profesní pravidla tak pevná nejsou: rozešle intimní snímky Godfreyho (S10E03), namíří na Tess pistoli (S10E19), omráčí kolegyni a vezme jí průkaz (S10E22). Hranici překročí jen tehdy, když jde o život nebo o přítele. Vlastní vinu pak neukrývá, spíš ji zesměšní.
 
 ### Mluva a projev
 
 **Tempo a stavba.** Mluví rychle, v dlouhých větách, které v půli změní směr. Ticho snáší špatně. Nejdřív útok, potom vtip, a teprve když vtip dojde, podstatná věc. V S09E04 divák díky Clarkově dočasné telepatii slyší, že stejně překotně i přemýšlí: v duchu si velí a hned se nechá rozptýlit.
 
-**Slovník.** Filmy, televize a kapely (Tess je Cruella, S09E03; ona sama Watson, S10E08), sport a armáda. Otce nazývá „the General". Dává přezdívky: Clark je „Smallville", zloděj „Green Arrow Bandit" (S06E04), z Übermenscha udělá Supermana (S10E02). Pravidla žurnalistiky má sepsaná i s pravopisnou chybou a Clark si je zarámuje (S08E17). Ve svatebním videu Chloe cituje otcův bonmot, že manželství je jediná válka, v níž se spí s nepřítelem, a vzápětí prosí o vystřižení (S08E10).
+**Slovník.** Filmy, televize a kapely (Tess je Cruella, S09E03; ona sama Watson, S10E08), sport a armáda. Otce nazývá „the General“. Dává přezdívky: Clark je „Smallville“, zloděj „Green Arrow Bandit“ (S06E04), z Übermenscha udělá Supermana (S10E02). Pravidla žurnalistiky má sepsaná i s pravopisnou chybou a Clark si je zarámuje (S08E17). Ve svatebním videu Chloe cituje otcův bonmot, že manželství je jediná válka, v níž se spí s nepřítelem, a vzápětí prosí o vystřižení (S08E10).
 
-**Co neříká.** Že má strach, že jí někdo chybí a že potřebuje pomoc. Poděkuje neochotně (S05E06). Že jí Clark scházel, popře v téže větě, v níž to prozradí (S09E02). „Miluji tě" nahradí detektor (S08E05), plánované vyznání jí překazí vyhazov (S09E18) a při plném vědomí ho Clarkovi řekne až v S10E04. Omlouvá se oklikou, zato poctivě (S08E05).
+**Co neříká.** Že má strach, že jí někdo chybí a že potřebuje pomoc. Poděkuje neochotně (S05E06). Že jí Clark scházel, popře v téže větě, v níž to prozradí (S09E02). „Miluji tě“ nahradí detektor (S08E05), plánované vyznání jí překazí vyhazov (S09E18) a při plném vědomí ho Clarkovi řekne až v S10E04. Omlouvá se oklikou, zato poctivě (S08E05).
 
 **Ukázky.**
-- „I'm just not comfortable with uncomfortable silence." (Lois, S04E01) Vysvětlení celé její výřečnosti v jedné větě.
-- „Give me a nerd with glasses any day of the week." (Lois, S04E01) Odmítá farmáře a nevědomky popíše budoucího muže.
-- „When I want to talk about it, I'll send up a smoke signal." (Lois, S09E08) Vtip v roli zavřených dveří.
-- „Being a hero's wife means never accepting defeat." (Lois, S10E19) Když jde o život, věty se zkrátí a humor zmizí.
+- „I'm just not comfortable with uncomfortable silence.“ (Lois, S04E01) Vysvětlení celé její výřečnosti v jedné větě.
+- „Give me a nerd with glasses any day of the week.“ (Lois, S04E01) Odmítá farmáře a nevědomky popíše budoucího muže.
+- „When I want to talk about it, I'll send up a smoke signal.“ (Lois, S09E08) Vtip v roli zavřených dveří.
+- „Being a hero's wife means never accepting defeat.“ (Lois, S10E19) Když jde o život, věty se zkrátí a humor zmizí.
 
-**Tělo.** Zdroje popisují hlavně rány: dojetí zakončí úderem do ramene (S04E16), nečekaný polibek fackou (S10E02). V S08E17 vynikne naopak to, co chybí: Clark se diví, že ho „Lois" za celý den neurazila a přešla po přechodu. Že má před sebou Chloe v její podobě, mu ale musí dojít až z Chloeiných osobních vzpomínek.
+**Tělo.** Zdroje popisují hlavně rány: dojetí zakončí úderem do ramene (S04E16), nečekaný polibek fackou (S10E02). V S08E17 vynikne naopak to, co chybí: Clark se diví, že ho „Lois“ za celý den neurazila a přešla po přechodu. Že má před sebou Chloe v její podobě, mu ale musí dojít až z Chloeiných osobních vzpomínek.
 
 ### Chování v situacích
 
@@ -134,7 +134,7 @@ Lois Lane přijede do Smallville vyšetřit smrt sestřenice Chloe a jako první
 - **Clarkův pokoj a stodola.** Obsadí mu postel (S04E16) a podle wiki je jediná obyvatelka farmy, která nepomáhala s prací. Ve stodole ale říká nejupřímnější věty (S04E16, S10E04). Dítě vojenských základen tu poprvé něco pokládá za svůj domov [I], i když na zdejší škole byla zapsaná 23 dní a chodila tam pět (S10E04). [Kent Farm](../03_SVET/MISTA/01_Kent_Farm.md)
 - **Byt nad Talonem.** Jediná místnost bez příček, tyrkysové stěny, vitrážová okna, filmové plakáty. První adresa na její jméno (S05E06), brzy plná oblečení a převleků (S09E12). Spí při otevřeném okně (S09E01). Žije tu jako v přechodné ubikaci [I], dokud byt nezničí raketa (S10E07). [Talon](../03_SVET/MISTA/03_Talon.md)
 - **Stůl v suterénu Daily Planet.** Stojí proti Clarkovu a jejich vztah má díky tomu tvar: dívají se na sebe přes práci (S08E01, S08E19). Vlastní kancelář získá až v desáté sezoně (S10E20). [Daily Planet](../03_SVET/MISTA/07_Daily_Planet.md)
-- **Telefonní budka.** Považuje ji za „jejich" místo s Blurem (S09E01). Tady poznává podvodníka (S09E21). Z budky jí Clark zavolá i těsně předtím, než ji požádá o ruku (S10E11).
+- **Telefonní budka.** Považuje ji za „jejich“ místo s Blurem (S09E01). Tady poznává podvodníka (S09E21). Z budky jí Clark zavolá i těsně předtím, než ji požádá o ruku (S10E11).
 - **Střecha Daily Planet.** Místo pádu (S09E08) a plánovaného vyznání (S09E18).
 - **Byt v Metropolis.** Červené cihly i uvnitř, u okna Clarkův dalekohled, polštář Whitesnake z trička z osmé třídy. Lois ho zařizuje tak, aby připomínal farmu (S10E17, S10E19): žena z kufru poprvé vybaluje natrvalo.
 
@@ -153,7 +153,7 @@ Celý oddíl je [I].
 - Nepsat ji jen jako hlučnou, ani jako hloupou. Přehlíží to, co by ji bolelo, ne to, co je složité.
 - Neomračovat ji kvůli pohodlí zápletky a nenechat ji jen čekat na záchranu.
 - Neřešit každý rozhovor hádkou. Po S10E05 je partnerka, která nesouhlasí, ne soupeřka.
-- Nevracet pochybnost „stojím mu v cestě" bez nového důvodu; S10E20 ji už zopakovala jednou navíc.
+- Nevracet pochybnost „stojím mu v cestě“ bez nového důvodu; S10E20 ji už zopakovala jednou navíc.
 - Nedat jí zveřejnit tajemství přítele, ani omylem z touhy po titulku.
 
 ## Příběh po sezonách
@@ -182,7 +182,7 @@ V lásce má smůlu. Graham Garrett je zabiják, který se umí zneviditelnit, a
 
 Letadlo dopadne u Pevnosti. Jor-El Lois a Marthu zachrání a Lois si odnese jen dojem, že viděla nebe (S06E01). Zlom přijde o díl později a vypadá směšně. Vedle ní dopadnou z oblohy vrata stodoly, která Clark odfoukl kýchnutím. Zdravý rozum by je nechal ležet, Lois o nich napíše článek, prodá ho Inquisitoru a zjistí, že tohle chce dělat (S06E02).
 
-Druhá velká věc sezony je Oliver Queen. Splete si ho s poslíčkem a jdou spolu na ples (S06E03). Zároveň loví zloděje, kterého pokřtí „Green Arrow Bandit", a netuší, že honí vlastního přítele. Kvůli článku ji unesou, a když ji lučištník zachrání, namíří na něj jeho vlastní kuši (S06E04). Oliver ji pod vlivem léčivého séra dokonce zraní, ale jako Green Arrow v kostýmu, takže neví, kdo to byl (S06E07). Když ji jizva na paži přivede na správnou stopu, Clark si oblékne Oliverův kostým a zahraje jí divadlo. Lois cizího lučištníka políbí a prohlásí, že líbá lépe než Oliver (S06E10). Vztah pak skončí polopravdou: Oliver odchod vysvětlí svou povahou a o poslání Green Arrowa pomlčí (S06E11).
+Druhá velká věc sezony je Oliver Queen. Splete si ho s poslíčkem a jdou spolu na ples (S06E03). Zároveň loví zloděje, kterého pokřtí „Green Arrow Bandit“, a netuší, že honí vlastního přítele. Kvůli článku ji unesou, a když ji lučištník zachrání, namíří na něj jeho vlastní kuši (S06E04). Oliver ji pod vlivem léčivého séra dokonce zraní, ale jako Green Arrow v kostýmu, takže neví, kdo to byl (S06E07). Když ji jizva na paži přivede na správnou stopu, Clark si oblékne Oliverův kostým a zahraje jí divadlo. Lois cizího lučištníka políbí a prohlásí, že líbá lépe než Oliver (S06E10). Vztah pak skončí polopravdou: Oliver odchod vysvětlí svou povahou a o poslání Green Arrowa pomlčí (S06E11).
 
 Zlomené srdce ji na Valentýna přivede k rtěnce s červeným kryptonitem. Zamiluje se do Clarka, nakazí ho polibkem a Kal jí předvede své schopnosti i to, že v kostýmu Green Arrowa byl on. Protilátka ji probere a celý den jí v paměti chybí (S06E13). Jako reportérka se mezitím zostřuje: kvůli článku pronikne do hangáru, kde se bojuje na smrt, je chycena a pod jménem Vixen přinucena nastoupit do ringu proti Clarkovi (S06E17) a sebere Laně cigaretové pouzdro, v němž je důkaz o Projectu Ares (S06E20).
 
@@ -190,7 +190,7 @@ Tím se její pátrání po Lexovi stane osobní věcí. Kamaráda z dětství W
 
 ### Sezona 7: Daily Planet
 
-Zázračně uzdravená Lois drží v hroutící se přehradě nad vodou bezvládnou Chloe (S07E01). Ta se vrátí a Lois brzy sedí naproti ní: nový šéfredaktor Grant Gabriel její článek o kosmické lodi sice nevydá, ale zaměstná ji (S07E02). Chce psát o Lexových pozemcích u přehrady (S07E05) a o Projectu Scion. Grant její pátrání potají maří a zároveň si s ní začne (S07E07). Lex mu nařídí vztah ukončit, oba se ale scházejí dál (S07E08). Umírající klon Adrian Cross jí pak bombou, kterou Chloe nosí u sebe v dárku od „tajného Santy", vynutí rozhovor s Lexem o Project Gemini. Divák zjistí, že klonem je i Grant; že by se to dozvěděla Lois, zdroje neuvádějí. Lex, aby příběh pohřbil, koupí celé noviny, a Grant se s Lois rozejde (S07E09).
+Zázračně uzdravená Lois drží v hroutící se přehradě nad vodou bezvládnou Chloe (S07E01). Ta se vrátí a Lois brzy sedí naproti ní: nový šéfredaktor Grant Gabriel její článek o kosmické lodi sice nevydá, ale zaměstná ji (S07E02). Chce psát o Lexových pozemcích u přehrady (S07E05) a o Projectu Scion. Grant její pátrání potají maří a zároveň si s ní začne (S07E07). Lex mu nařídí vztah ukončit, oba se ale scházejí dál (S07E08). Umírající klon Adrian Cross jí pak bombou, kterou Chloe nosí u sebe v dárku od „tajného Santy“, vynutí rozhovor s Lexem o Project Gemini. Divák zjistí, že klonem je i Grant; že by se to dozvěděla Lois, zdroje neuvádějí. Lex, aby příběh pohřbil, koupí celé noviny, a Grant se s Lois rozejde (S07E09).
 
 Pak se vrátí Oliver. Při útoku Black Canary se odkryje zeď s výstrojí a Lois konečně vidí, koho kdysi honila. Lež mu odpustí, a přesto nový začátek odmítne. Clarkovi vysvětlí, že být druhá po celém světě už jednou zažila s otcem (S07E11). Clark mlčí a to, co slyší, platí i o něm [I].
 
@@ -204,13 +204,13 @@ První pokus zapomenout na Clarka s kolegou Sebastianem Kanem skončí pistolí 
 
 Na svatbě Chloe a Jimmyho se s Clarkem málem políbí, ve dveřích se však objeví Lana. Oliverovi Lois přizná, že ji city přepadly, a s těžce zraněným Jimmym odjede do Star City (S08E10). Po návratu ji čeká ztráta, o níž se nedozví. Clark jí v S08E15 poprvé dobrovolně řekne všechno, ona napíše jeho příběh a postaví se za něj i ve chvíli, kdy ho veřejnost začne štvát. Když se rozhodne vrátit čas, bolí ji hlavně to, že jí to podruhé nejspíš neřekne. Má pravdu. V nové linii ji nechá sedět nad kávou a dívá se na ni z protějšího chodníku.
 
-Chloe jí mezitím závidí tak, že se kouzlem na den promění v její podobu; Lois po návratu z Mexika Clarkovi navrhne, aby zůstali jen kolegy (S08E17). Vzápětí si ušije kostým „Stiletto", aby Blura jako údajná nová kolegyně vylákala na schůzku. Proskočí světlíkem, zachrání Clarka oslabeného kryptonitem a pomůže přemoci Bruna Mannheima. Když jí Clark poprvé zavolá do budky jako Blur, o rozhovor už nestojí a nabídne, že ho vyslechne. Získá slib, že pravdu se dozví první (S08E19). Chce na něj čekat u téže budky, jenže při rvačce s Tess zvedne prsten Legie a zmizí (S08E22).
+Chloe jí mezitím závidí tak, že se kouzlem na den promění v její podobu; Lois po návratu z Mexika Clarkovi navrhne, aby zůstali jen kolegy (S08E17). Vzápětí si ušije kostým „Stiletto“, aby Blura jako údajná nová kolegyně vylákala na schůzku. Proskočí světlíkem, zachrání Clarka oslabeného kryptonitem a pomůže přemoci Bruna Mannheima. Když jí Clark poprvé zavolá do budky jako Blur, o rozhovor už nestojí a nabídne, že ho vyslechne. Získá slib, že pravdu se dozví první (S08E19). Chce na něj čekat u téže budky, jenže při rvačce s Tess zvedne prsten Legie a zmizí (S08E22).
 
 ### Sezona 9: dva muži, jeden hlas
 
 Vrátí se po třech týdnech s vražedkyní z budoucnosti v patách a s dírou v paměti (S09E01). Práci v Daily Planet si vynutí zpět (S09E02). Pronásledují ji obrazy, kterým nerozumí: rudé slunce a Clark v její posteli. Clarkovi přizná, že chce být s Blurem, protože už nechce být sama (S09E03). Do Blura je zamilovaná jako do ideálu, do Clarka jako do člověka [I]. Na první schůzku s Clarkem přijede marně, najde ho až na Oliverově slavnosti a odejde s pocitem, že o ni nestojí (S09E04). Kvůli Oliverovi, jehož pokus o sebevraždu objeví na videu, se nechá zajmout jako rukojmí (S09E05). Při zkoušce ranní televizní show se hádají před kamerou, Lois pak Oliverovi potvrdí, že její srdce patří Clarkovi, a ten ji v redakci políbí. Je to jejich první polibek, který si oba plně uvědomují (S09E06).
 
-V S09E08 uslyší v telefonu Clarkův nezměněný hlas a dá si dvě a dvě dohromady. Rozhodne se, že na něj nebude tlačit, místo toho Blura veřejně obhájí. Když ji Sacksovi lidé shodí ze střechy, prosí Clarka, aby ji nechal spadnout, protože by se před kamerami prozradil. Odměnou je jí lež: Chloe zavolá jako Blur ve chvíli, kdy Clark stojí před ní, a on „přizná" krátkozrakost.
+V S09E08 uslyší v telefonu Clarkův nezměněný hlas a dá si dvě a dvě dohromady. Rozhodne se, že na něj nebude tlačit, místo toho Blura veřejně obhájí. Když ji Sacksovi lidé shodí ze střechy, prosí Clarka, aby ji nechal spadnout, protože by se před kamerami prozradil. Odměnou je jí lež: Chloe zavolá jako Blur ve chvíli, kdy Clark stojí před ní, a on „přizná“ krátkozrakost.
 
 Tess ji unese a napojí na její ztracené vzpomínky. Lois prožila kus příštího roku, kdy Zemi pod rudým sluncem ovládá Zod, noc s Clarkem i smrt Chloe. Clark ji odpojuje, sám budoucnost uvidí a stanou se párem (S09E09). Štěstí brzy naruší cizí tajemství. Lois střelí do ramene Dark Archer (S09E10) a Amanda Waller jí pošle materiály o JSA (S09E11). Pod vlivem Clarkovy náhodně získané sugestivní moci se promění v poslušnou hospodyňku, dá výpověď a obleče si Marthiny svatební šaty, což je karikatura vztahu, po jaké ve skutečnosti netouží ani jeden [I] (S09E13). Lékař Chisholm ji unese, aby napsala článek o mimozemské invazi, ona však v jeho zajatkyni Vale vidí oběť. Oba si navzájem připustí, že něco tají (S09E14), ale nic z toho neřeknou. Krátce nato jí zavolá Zod, vydávající se za Blura, a začne její důvěru zneužívat (S09E15). Pro něj se Lois vloupe do Tessiny laboratoře a pomůže Corbenovi, který ji kdysi unesl (S09E17).
 
@@ -224,9 +224,9 @@ Najde Clarka mrtvého na ulici, vytrhne z něj dýku z modrého kryptonitu a sch
 
 Vrátí se s jistotou, že svět bez hrdinů je horší než strach. V převleku za dominu nafotí kazatele Godfreyho a Darkseid zjistí, že se jí nemůže zmocnit, protože má čisté srdce (S10E03). Čeká, až se Clark svěří sám. Po srazu pěti let od maturity spolu tančí ve stodole a řeknou si, že se milují (S10E04). V S10E05 ji posedne Isis a Clark své vyznání vychrlí na nesprávnou bytost. Zopakuje ho, když je Lois zpět. Ona ho povalí mezi krabice a zeptá se, proč mu to tak dlouho trvalo. V Meeker Springs ji sekta chystá jako oběť a Lois ho zachrání nápadem, když ho před vesničany prohlásí za Božího posla; tu noc spolu poprvé spí (S10E06).
 
-Od této chvíle se neptá, zda smí k jeho světu patřit, ale jak. Postaví se otci, který Clarka odmítá (S10E07). Pustí si kazety po matce a vydá se sama do Pevnosti vyčíst Jor-Elovi, že syna odepsal. Clark dorazí za ní a obrazy Jor-Ela i Lary mu vysloví důvěru (S10E08). U Slada Wilsona vyfotí plán vězení, díky němuž tým najde Olivera, a prosadí, aby ji Clark přestal držet stranou (S10E09). V S10E11 řekne „ano" pod deštěm bílých růžových lístků. Krátce nato zemře při její záchraně Carter Hall. Ve virtuálním vězení VRA uvěří Chloe dřív než Clark a její důvěra ho přiměje vzlétnout (S10E12). Vede kampaň proti registraci vigilantů a Martha jí předá medailon, který sama dostala v den svatby (S10E13). Zkouší Clarkovi vymyslet masku, až si on sám zvolí brýle (S10E14). Na rozlučce pod vlivem Zatannina šampaňského vsadí zásnubní prsten v kasinu, získá ho zpět a přizná, že má sklon utíkat před závazkem (S10E15). Clarkova a Lexova klona Connera přijme do domácnosti, i když ji pod vlivem červeného kryptonitu unesl a chtěl zabít (S10E16).
+Od této chvíle se neptá, zda smí k jeho světu patřit, ale jak. Postaví se otci, který Clarka odmítá (S10E07). Pustí si kazety po matce a vydá se sama do Pevnosti vyčíst Jor-Elovi, že syna odepsal. Clark dorazí za ní a obrazy Jor-Ela i Lary mu vysloví důvěru (S10E08). U Slada Wilsona vyfotí plán vězení, díky němuž tým najde Olivera, a prosadí, aby ji Clark přestal držet stranou (S10E09). V S10E11 řekne „ano“ pod deštěm bílých růžových lístků. Krátce nato zemře při její záchraně Carter Hall. Ve virtuálním vězení VRA uvěří Chloe dřív než Clark a její důvěra ho přiměje vzlétnout (S10E12). Vede kampaň proti registraci vigilantů a Martha jí předá medailon, který sama dostala v den svatby (S10E13). Zkouší Clarkovi vymyslet masku, až si on sám zvolí brýle (S10E14). Na rozlučce pod vlivem Zatannina šampaňského vsadí zásnubní prsten v kasinu, získá ho zpět a přizná, že má sklon utíkat před závazkem (S10E15). Clarkova a Lexova klona Connera přijme do domácnosti, i když ji pod vlivem červeného kryptonitu unesl a chtěl zabít (S10E16).
 
-V S10E17 pozná, že před ní stojí dvojník z Earth-2, protože pohrdavě srazí dalekohled plný společných vzpomínek. V S10E18 trénuje Clarka v roli nešiky, přes město vyvěsí reklamu na Blura jako „pravého muže z oceli" a získá povýšení. Když Clark uvázne v Phantom Zone, namíří na Tess pistoli, aby nezničila bránu, a tři týdny hledá spojení. Po návratu mu vyčte, že o oběti rozhodl bez ní (S10E19).
+V S10E17 pozná, že před ní stojí dvojník z Earth-2, protože pohrdavě srazí dalekohled plný společných vzpomínek. V S10E18 trénuje Clarka v roli nešiky, přes město vyvěsí reklamu na Blura jako „pravého muže z oceli“ a získá povýšení. Když Clark uvázne ve Phantom Zone, namíří na Tess pistoli, aby nezničila bránu, a tři týdny hledá spojení. Po návratu mu vyčte, že o oběti rozhodl bez ní (S10E19).
 
 Poslední zkoušku dostane od Jor-Ela: do západu slunce má Clarkovy schopnosti. Slyší všechna volání o pomoc naráz a dojde jí, o co by svět připravila každou hodinou, kterou si vezme pro sebe. Svatbu zruší (S10E20). Přečte si Clarkův slib a zase ji obnoví. Obřad přeruší Oliver ve službách Darkseida a snubní prsten ze zlatého kryptonitu (S10E21). Zatímco Clark čelí Apokolips, Lois s cizí novinářskou průkazkou nastoupí na palubu Air Force One a vyjedná hrdinům pět minut před jaderným úderem (S10E22).
 
@@ -235,7 +235,7 @@ Poslední zkoušku dostane od Jor-Ela: do západu slunce má Clarkovy schopnosti
 | Epizoda | Co se stalo | Co to změnilo |
 |---|---|---|
 | S04E01 | Hledá Chloe, najde Clarka | Z cizinky je spolubydlící a spojenec |
-| S04E16 | Lucy ji zradí | Poprvé ukáže Clarkovi zranitelnost, jsou přátelé |
+| S04E16 | Lucy ji zradí | Svěří se Clarkovi, oba přiznají, že jsou přátelé |
 | [S06E02](../01_CHRONOLOGIE/SEZONA_06/S06E02_Sneeze.md) | Píše o vratech z oblohy | Najde povolání |
 | S06E21 | Wes jí zemře v náručí | Lex je osobní nepřítel, ne téma |
 | [S07E11](../01_CHRONOLOGIE/SEZONA_07/S07E11_Siren.md) | Odhalí Olivera a odmítne ho | Pojmenuje svou hranici: nechce být druhá po světě |
@@ -250,6 +250,8 @@ Poslední zkoušku dostane od Jor-Ela: do západu slunce má Clarkovy schopnosti
 | S10E21 | Čte jeho slib | Přestane se pokládat za překážku |
 
 ## Vztahy
+
+*Profily druhých stran: [Clark](01_Clark_Kent.md), [Lex](02_Lex_Luthor.md), [Lana](03_Lana_Lang.md), [Chloe](04_Chloe_Sullivan.md), [Jonathan](07_Jonathan_Kent.md), [Martha](08_Martha_Kent.md), [Oliver](09_Oliver_Queen.md), [Tess](10_Tess_Mercer.md), [Jimmy](12_Jimmy_Olsen.md), [Kara](13_Kara.md). Vývoj po sezonách ukazuje [mapa vztahů](27_Vztahy_a_mapa_postav.md).*
 
 **Clark Kent.** Vztah má pět fází. (1) Posměšné soužití: Clark ji v S04E02 popíše jako panovačnou, nafoukanou a hrubou a Lana namítne, že tak začínají ty nejlepší. (2) Přátelství od S04E16; oba utěšují toho druhého po rozchodech s jinými (S07E11, S07E20). (3) Kolegové, z nichž jeden miluje a druhý mlčí (S08E01–S08E15). (4) Trojúhelník, v němž jsou dva vrcholy tatáž osoba (S08E19–S09E21). (5) Otevřené partnerství od S10E05. Lois mu dává odvahu být vidět: brání Blura na tiskovce (S09E08), podává mu oblečení Blura (S10E11), učí ho civilní roli (S10E18). On jí dává to, co jí chybělo od dětství: vybral si ji a řekl to nahlas (S10E11, S10E21).
 
@@ -316,7 +318,7 @@ V S10E21 vejde Lois s Clarkem do uličky, slib zazní, ale manželi se nestanou.
 
 O sedm let později pracuje v Daily Planet pod Perrym Whitem, popohání Jimmyho mladšího bratra a s Clarkem hraje veřejnou komedii o nešikovném kolegovi. Svatbu mají mít ten den, a zase ji přeruší práce: ve výtahu je bomba. Lois ho pošle za ní a oddávajícímu vyřídí zpoždění (S10E22). Žena, která nesnesla být druhá po světě, teď svého muže světu posílá sama a s úsměvem. V tom je její oblouk uzavřený, i když papír chybí [I].
 
-**Poznámka ke komiksům (mimo seriálový kánon této bible).** Komiksová Sezona 11 příběh prodlužuje: Lois a Clark spolu žijí stále jako snoubenci, Lois znovu jde po Lexovi a setká se s dalšími postavami DC. S těmito událostmi zbytek souboru nepracuje.
+**Poznámka ke komiksům (mimo seriálový kánon této bible).** Komiksová Sezona 11 příběh prodlužuje: Lois a Clark spolu žijí stále jako snoubenci, Lois znovu jde po Lexovi a setká se s dalšími postavami DC. Zbytek kapitoly s těmito událostmi nepracuje.
 
 ## Rozpory a slabiny psaní
 
@@ -331,9 +333,9 @@ O sedm let později pracuje v Daily Planet pod Perrym Whitem, popohání Jimmyho
 - **Keňa, nebo Egypt.** Perryho nabídka míří do Keni (S09E21), Lois pracuje v Egyptě (S10E02). Epizody přesun nevysvětlují [N].
 - **Pete Ross.** V S10E01 o něm mluví jako o známém, na obrazovce se nikdy nepotkali.
 - **Detektor lži.** Výmluva se staženým čidlem v S08E05 neobstojí, protože skutečný přístroj by po stažení hlásil chybu; upozornil na to Michael Rosenbaum v podcastu Talk Ville. Clark ji přesto nechá být.
-- **Odjezd po svatbě [R].** Lois v S08E10 uvádí péči o Jimmyho, Wikipedia za skutečný důvod pokládá Lanin návrat. Obojí může platit.
+- **Odjezd po svatbě [R].** Lois v S08E10 uvádí péči o Jimmyho, Wikipedie za skutečný důvod pokládá Lanin návrat. Obojí může platit.
 - **První setkání s Jor-Elem [R].** Poznámky wiki k S10E20 tvrdí, že s ním Lois jedná poprvé, podle S10E08 však za ním do Pevnosti přišla už dřív.
-- **Zatčení v S04E13 [R].** Podle Wikipedie ji zatknou za vraždu Coopa, podle fan wiki už za jeho ochrnutí, tedy dřív, než zemřel.
+- **Zatčení v S04E13 [R].** Podle Wikipedie ji zatknou za vraždu Coopa, podle fan-wiki už za jeho ochrnutí, tedy dřív, než zemřel.
 - **Kdy zemřela matka [R].** Podle wiki bylo Lois šest let, S10E08 mluví o patnácti letech od smrti. Lois narozené kolem roku 1986 by tehdy bylo asi devět.
 - **Vdaná, nebo zasnoubená [R].** Wiki ji vede jako manželku a odvolává se na producenta Ala Septiena, podle něhož sňatek z roku 2011 právně platí. V ději je obřad přerušen (S10E21) a v roce 2018 se teprve chystá další (S10E22).
 - **Barva vlasů.** Její ztmavnutí v osmé sezoně seriál v ději nekomentuje [N].
@@ -346,5 +348,5 @@ O sedm let později pracuje v Daily Planet pod Perrym Whitem, popohání Jimmyho
 - https://smallville.fandom.com/wiki/Lois_Lane
 - https://smallville.fandom.com/wiki/Clark_and_Lois
 - https://smallville.fandom.com/wiki/Talon_Apartment, https://smallville.fandom.com/wiki/Phone_booth a článek wiki o bytě Clarka a Lois (popis míst)
-- Poznámky a citáty v článcích fan wiki k jednotlivým epizodám (oblečení, herečka, mluva)
+- Poznámky a citáty v článcích fan-wiki k jednotlivým epizodám (oblečení, herečka, mluva)
 - https://en.wikipedia.org/wiki/Smallville_season_4 až https://en.wikipedia.org/wiki/Smallville_season_10

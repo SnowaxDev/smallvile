@@ -218,6 +218,8 @@ Před svatbou vyřadí satelity Queen Industries, aby nikdo neviděl blížící
 
 ## Vztahy
 
+*Profily druhých stran: [Clark](01_Clark_Kent.md), [Lex](02_Lex_Luthor.md), [Chloe](04_Chloe_Sullivan.md), [Lois](05_Lois_Lane.md), [Tess](10_Tess_Mercer.md), [Jimmy](12_Jimmy_Olsen.md). Vývoj po sezonách ukazuje [mapa vztahů](27_Vztahy_a_mapa_postav.md).*
+
 **Clark Kent.** Spojenec, který mu nejčastěji odporuje. Oliver ho učí myslet ve velkém (S06E04, S06E11), Clark jeho učí hranici, za kterou se nejde (S06E07). Vzájemně si půjčí převlek (S06E10, S08E07). Clarkovo mlčení o Lionelovi důvěru naruší (S08E03), vražda Lexe a kryptonitová šipka ji zničí (S08E21, S08E22). Smiřovat se začnou, když se Clark omluví, že pro cizí lidi zapomněl na přátele (S09E04), a dokončí to společná hlídka nad městem (S09E05). Oba přijdou o ženy a společně chtějí změnit pravidla (S10E02). Oliver jde za svědka (S10E11). V S10E21 ho Clarkova důvěra zachrání; je to protiváha chvíle, kdy ho Clark před týmem odepsal (S08E22). `[I]`
 
 **Chloe Sullivan.** Začínají pracovně: je jeho Watchtower (S06E11) a stahuje pro něj data (S07E11). Oliver se jí začne bát, když ho pod vlivem Brainiaca jednou rukou odhodí (S08E08). Po S08E14 je pojí společná vina. Ona ho zachrání hrou (S09E05), on ji učí radovat se (S09E12). Z tajného víkendu (S09E15) se stane vyznání (S09E21), z vyznání oběť (S10E01), z návratu manželství (S10E12, S10E15). Oba mají sklon rozhodovat za druhého a zatajit mu to; vztah funguje, když s tím přestanou. `[I]`
@@ -228,7 +230,7 @@ Před svatbou vyřadí satelity Queen Industries, aby nikdo neviděl blížící
 
 **Lex Luthor.** Kamarád z dětství (S07E15), oběť šikany (S06E05), soupeř, cíl. Lex chtěl jeho přátelství tak, že kvůli němu zradil Duncana. Postřelí se (S06E07), bojují spolu v knihovně (S07E11) a Oliver ho nakonec zabije (S08E14). Vítězství mu nic nedá: v okně místo svého odrazu zahlédne Lexe (S09E04).
 
-**Lionel Luthor.** Vrah rodičů, kterému se Oliver nemůže pomstít, protože se pravdu dozví až po jeho smrti (S08E03). Když se Lionel z Earth-2 usadí v jeho kanceláři a provokuje ho k ráně, Oliver se ovládne (S10E13). Více v souboru [Lionel Luthor](06_Lionel_Luthor.md).
+**Lionel Luthor.** Vrah rodičů, kterému se Oliver nemůže pomstít, protože se pravdu dozví až po jeho smrti (S08E03). Když se Lionel z Earth-2 usadí v jeho kanceláři a provokuje ho k ráně, Oliver se ovládne (S10E13). Více v kapitole [Lionel Luthor](06_Lionel_Luthor.md).
 
 **Jimmy Olsen.** Přejde od odmítnuté půjčky k nabídce práce (S08E20). Krátce nato je mrtvý a Oliver si tu smrt dává za vinu (S08E22).
 
@@ -294,4 +296,4 @@ V rámci z roku 2018 je Chloe se synem, Oliver se neobjeví a nikdo o něm nemlu
 
 - Ověřené soubory epizod a přehledy sezon ve složce [01_CHRONOLOGIE](../01_CHRONOLOGIE/), všechny díly s Oliverem od S06E02 do S10E22.
 - Smallville Wiki (Fandom): články Oliver Queen, Clark and Oliver, Chloe and Oliver, Tess Mercer, Queen Tower, Queen mansion, Queen Industries, Justice League, Omega Symbol; články epizod včetně rubriky citátů, zejména S06E04, S08E07, S08E22, S09E04, S09E15, S10E04, S10E22.
-- Wikipedia: stránky 6.–10. řady (obsazení, autorství, odchylky v popisu děje).
+- Wikipedie: stránky 6.–10. řady (obsazení, autorství, odchylky v popisu děje).

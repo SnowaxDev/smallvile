@@ -25,7 +25,7 @@ Po S01E17 je napětí mezi Clarkem a Jonathanem zažehnané. Talon, otevřený v
 2. V noci si Paul doma tiskne letáky. Odpadem v koupelně vyletí roj včel a dá mu víc než sto žihadel.
 3. Druhý den se o útoku mluví ve škole. Pete Clarka překvapí, že ho do voleb přihlásil. Clark se chce ze seznamu vyškrtnout, vtom na něj ale vyjede Sasha, pobouřená, že kandiduje proti ní.
 4. Lex zastaví svým ferrari u krásné řidičky s otevřenou kapotou a zavolá jí mechanika. Během rozhovoru odhadne, že je novinářka a autu nic není. Carrie Castle z Metropolis Journal přizná, že chce napsat jeho lichotivý portrét. Lex odmítne.
-5. Rodiče Clarka v kandidatuře nečekaně podpoří. V Talonu je prázdno, protože konkurenční Beanery ho chce vytlačit. I Lana si myslí, že by Clark byl dobrý předseda. Clark se u Lexe přimlouvá, ten však Talon dotovat nehodlá: musí se postavit na vlastní nohy. Clarkovi dá nápad na volební slogan, kterým se stane „The Man of Tomorrow".
+5. Rodiče Clarka v kandidatuře nečekaně podpoří. V Talonu je prázdno, protože konkurenční Beanery ho chce vytlačit. I Lana si myslí, že by Clark byl dobrý předseda. Clark se u Lexe přimlouvá, ten však Talon dotovat nehodlá: musí se postavit na vlastní nohy. Clarkovi dá nápad na volební slogan, kterým se stane „The Man of Tomorrow“.
 6. Kampaň se rozjede. Lana s Petem jsou nadšení, Chloe se ptá na konkrétní názory a Clark žádné nemá. Pete tvrdí, že důležitější než projev je potkávat lidi. Sasha to sleduje a strhne Clarkův plakát.
 7. Doma ho pověsí v kůlně označené jako volební štáb k portrétům ostatních soupeřů. Strop pokrývají obrovské plástve a roj vytvoří podobu její tváře.
 8. Clark požádá Chloe o pomoc s plakáty. Ta mu řekne, že podle Center for Environmental Protection pocházely včely z několika úlů v celém okolí. Clark si pak v novém čísle Torch přečte, že podpořila Paula Chana. Vysvětlí mu, že souhlasí s Paulovým programem a nejde o nic osobního. Clark odejde uražený.
@@ -68,13 +68,13 @@ Sasha přijde o kontrolu nad silou, na níž postavila celý volební plán. Cla
 - S01E20: Roger Nixon Lexovi vyčítá dohodu s Carrie Castle.
 - S07E04: Sasha se vrací po pobytu v Belle Reve. Doktor Curtis Knox jí odebral schopnost i vzpomínky na posledních šest let; poté ji unese, vyjme jí orgán a tím ji zabije.
 - S04E04: podle wiki je Rhonda pravděpodobně táž postava jako Felice Chandler, hraje ji stejná herečka.
-- S10E10: Lionel nazve Clarka „Man of Tomorrow", tedy jeho volebním sloganem.
+- S10E10: Lionel nazve Clarka „Man of Tomorrow“, tedy jeho volebním sloganem.
 - S10E22: Lex je v roce 2018 zvolen prezidentem.
 
 ## Problémy a nelogičnosti
 - `[R]` Osud Sashy: podle Wikipedie ji včely ubodají do kómatu. Wiki popisuje jen útok, výbuch a Clarkovu ochranu; o kómatu nemluví.
 - `[R]` Lana podle Wikipedie nahlásí Beanery hygienikům, podle wiki má porušení předpisů zveřejnit Smallville Ledger.
-- `[R]` Carrie Castle je zde z Metropolis Journal, recap S01E20 ji spojuje s Metropolis Inquisitor. Tamní poznámka navíc mluví o rozhovoru, který si Nixon přečetl, ačkoli zde má být článek zahozen.
+- `[R]` Carrie Castle je zde z Metropolis Journal, souhrn S01E20 ji spojuje s Metropolis Inquisitor. Tamní poznámka navíc mluví o rozhovoru, který si Nixon přečetl, ačkoli zde má být článek zahozen.
 - Včely se obrátí proti Sashe ještě před zveřejněním výsledků voleb, tedy dříve, než předpokládala teorie Clarka a Chloe `[I]`.
 - Clark odpálí propanovou láhev těsně vedle Sashy; že ji jeho tělo před výbuchem dokonale ochrání, je velká shoda okolností `[I]`.
 

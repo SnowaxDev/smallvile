@@ -28,7 +28,7 @@ Lionel si odpykává trest a po výměně těl s Clarkem v S04E06 se mu zázrač
 5. **Setkání s Genevieve.** Genevieve říká, že se jí po synovi stýská. Lana se nechce plést do rodinných sporů, slíbí ale vyřídit, že je matka ve městě. Genevieve si všimne, že ji Lana jako by poznala, a prohlásí, že jí a Jasonovi bylo souzeno se setkat.
 6. **Rada z vězení.** Clark se ve věznici ptá Lionela, zda syna nenastražil. Lionel vypráví, jak se po vězeňské vzpouře probudil vyléčený a jak z něj spolu s nemocí zmizela ničivá síla, která teď podle něj stravuje Lexe. Syna považuje za nevinného a nabídne pomoc. Zná Lexovy ustálené zvyky se ženami a poradí hledat auto oběti. Clark stopu přijme, důvěru ne.
 7. **Víc než tucet žen.** Chloe varuje Clarka před Lionelovými hrami. Později mu přinese zjištění novin, že Lex měl v posledních letech poměr s více než dvanácti ženami. Oběť se jmenovala Eve Andrews a mají i její adresu.
-8. **Lex na místě.** V Evině domě Clark přistihne Lexe, jak pálí papír. Houkají sirény a Lex ho poprosí o pomoc. V sídle pak vysvětluje, že ho Eve dlouho pronásledovala a že je v jeho databázi stalkerů. Když Clark přizná, že mluvil s Lionelem, Lex mu řekne, že nemůže věřit oběma, protože on a otec jsou nepřátelé.
+8. **Lex na místě.** V Evině domě Clark přistihne Lexe, jak pálí papír. Houkají sirény a Lex ho poprosí o pomoc. V sídle pak vysvětluje, že ho Eve dlouho pronásledovala a že je v jeho databázi pronásledovatelů. Když Clark přizná, že mluvil s Lionelem, Lex mu řekne, že nemůže věřit oběma, protože on a otec jsou nepřátelé.
 9. **Jedna náušnice.** Clark pochybuje, protože mu Lex dvakrát lhal. Chloe mu ukáže záznam z hotelového výtahu: žena u Lexe měla jen jednu náušnici, tělo podle policie obě. Buď se šperk našel, nebo šlo o dvě různé ženy. Scénu ve výtahu si zopakují a Clark náušnici objeví na dně šachty.
 10. **Dar na rozloučenou.** Lionel podle diamantu pozná vzorec: i on kdysi milenky odbýval náušnicemi poslanými poštou. Druhá žena je pravděpodobně vražedkyně a kámen lze vystopovat.
 11. **Další odložená.** Corrine Lexovi vysvětlí, že Eve ho pronásledovala poté, co se s ní vyspal, už se neozval a poslal jí náušnice. Totéž udělal i samotné Corrine. Lex ji obviní ze spoluviny, protože databázi sestavila ona. Corrine ho přestane zastupovat.
@@ -68,8 +68,8 @@ Luxusní Metropolis (večírek, hotel, advokátní kancelář) ukazuje Lexův ž
 - **S06E19:** Clark se vrací k pochybnosti, zda to s Lexem nevzdal příliš brzy; ozývá se v tom Lexova závěrečná prosba.
 
 ## Problémy a nelogičnosti
-- `[R]` Wikipedia uvádí Cobie Smulders jako představitelku zavražděné ženy, fanouškovská wiki jako Shannon Bell, tedy vražedkyni. Přednost má wiki: podle zápletky byla ženou z večírku Shannon, takže záměna vyšla nejspíš ze samotného triku epizody `[I]`.
-- `[R]` Wikipedia píše, že Lionel za pomoc něco požaduje. Podle wiki chce jen být Lexovi otcem; konkrétní protislužbu nezmiňuje.
+- `[R]` Wikipedie uvádí Cobie Smulders jako představitelku zavražděné ženy, fanouškovská wiki jako Shannon Bell, tedy vražedkyni. Přednost má wiki: podle zápletky byla ženou z večírku Shannon, takže záměna vyšla nejspíš ze samotného triku epizody `[I]`.
+- `[R]` Wikipedie píše, že Lionel za pomoc něco požaduje. Podle wiki chce jen být Lexovi otcem; konkrétní protislužbu nezmiňuje.
 - Příjmení právničky kolísá: děj na wiki uvádí Hartford, seznam postav Harper `[R]`.
 - Lionel popisuje Lexovu matku jako brunetu, v seriálu má ale Lillian vlasy zrzavé.
 - Plameny jsou mnohem větší, než by odpovídalo hořícímu alkoholu. Wiki proto považuje skutečný obsah lahví od vína za neznámý.

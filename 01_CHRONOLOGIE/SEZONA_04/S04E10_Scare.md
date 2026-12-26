@@ -9,7 +9,7 @@ rezie: "David Carson"
 postavy: [Clark Kent, Lana Lang, Lex Luthor, Chloe Sullivan, Lionel Luthor, Jonathan Kent, Martha Kent, Jason Teague, Moira Sullivan, Dr. Otis Ford, Dr. Yaeger Scanlan, Warden Stone, Laura Lang, Lewis Lang]
 lokace: [Kent Farm, Talon, nemocnice, závod a laboratoř LuthorCorp, věznice, Smallville Torch]
 temata: [strach, vina, odpovědnost za experimenty, dědičnost, sdílení tajemství]
-linie: [Clarkovo tajemství, Lexova temná budoucnost, Chloina matka, Lionelovo propuštění, Lana a Jason]
+linie: [Clarkovo tajemství, Lexova temná budoucnost, Chloeina matka, Lionelovo propuštění, Lana a Jason]
 protivnik: "Kryptonitový toxin strachu (projekt LuthorCorp)"
 dulezitost: 4
 ---
@@ -30,7 +30,7 @@ Jason je od S04E07 bez práce a podezírá matku, že jeho setkání s Lanou za�
 7. **Lanin strach.** Jakmile Clark odejde, Lana se ocitne v místnosti s přikrytými těly. Vidí mrtvé rodiče, Chloe a Jasona, a nakonec vlastní mrtvolu, která jí předpoví, že ji všichni opustí. Clark ji zachytí, když padá.
 8. **První pokus.** Ford připraví protilék, ten ale obsahuje složky původní látky. Lex převezme odpovědnost a jde ho podat osobně. Pacient zemře a ještě předtím Lexovi roztrhne ochranný oblek.
 9. **Lex mluví pravdu.** Lex přijede do nemocnice, vidí rozsah nákazy a prozradí její původ. Clark přiveze Lanu v bezvědomí.
-10. **Clarkův strach.** Clark vidí za oknem druhý meteorický déšť. Zásah ho obklopí kryptonitem. V halucinaci přizná Laně, že pochází z jiné planety; ona ho pro jeho původ a smrt svých rodičů zavrhne a probodne ho úlomkem kryptonitu. V tu chvíli se probere, zdravý. Doma najde oba rodiče v bezvědomí.
+10. **Clarkův strach.** Clark vidí za oknem druhý meteorický roj. Zásah ho obklopí kryptonitem. V halucinaci přizná Laně, že pochází z jiné planety; ona ho pro jeho původ a smrt svých rodičů zavrhne a probodne ho úlomkem kryptonitu. V tu chvíli se probere, zdravý. Doma najde oba rodiče v bezvědomí.
 11. **Spor o protilék.** Clark si myslí, že by pomohla jeho krev, protože nákazu jako jediný překonal. Ford namítne, že rozbor potrvá příliš dlouho. Nová dávka protiléku se ještě nezahřála na správnou teplotu a mohla by zabíjet, takže se musí nejdřív vyzkoušet.
 
 ## Vyvrcholení
@@ -64,12 +64,12 @@ Uzavřené prostory LuthorCorp, nemocnice plná bezvládných těl a snové verz
 - **S04E11:** propuštěný Lionel přichází za Lexem jako „nový člověk“ bez majetku.
 - **S04E12:** Chloe se o Clarkových schopnostech dozví přičiněním Alicie Baker a rozhodne se počkat, až se jí svěří sám.
 - **S04E20:** potvrdí se, že Lionela dostala z vězení Genevieve Teague a že za to chce protislužbu.
-- **S04E22:** druhý meteorický déšť skutečně přijde.
+- **S04E22:** druhý meteorický roj skutečně přijde.
 - **S05E14:** Chloe poprvé navštíví matku. **S06E18:** její stav se vysvětlí účinkem meteoritů.
 - **S07E18:** Lexova jaderná zkáza se odehraje v alternativní realitě. **S10E22:** Lex se stane prezidentem USA.
 
 ## Problémy a nelogičnosti
-- `[R]` Wikipedia řadí Lexe mezi nakažené, kteří po halucinaci upadají do kómatu. Podle wiki se Lex nákaze vystavil, když mu pacient roztrhl oblek, vizi má ale až po podání protiléku a do kómatu neupadne.
+- `[R]` Wikipedie řadí Lexe mezi nakažené, kteří po halucinaci upadají do kómatu. Podle wiki se Lex nákaze vystavil, když mu pacient roztrhl oblek, vizi má ale až po podání protiléku a do kómatu neupadne.
 - `[R]` Wiki si odporuje v Clarkově vizi: v popisu děje se Laně přizná sám, v přehledu strachů si pravdu domyslí ona.
 - `[R]` Podle popisu děje Clark Chloe o svém strachu neřekne nic. Podle poznámek na téže stránce jí místo pravdy vylíčí vizi osamění ze S01E06.
 - Wiki střídá označení bakterie a toxin; původ jevu proto není jednoznačný.

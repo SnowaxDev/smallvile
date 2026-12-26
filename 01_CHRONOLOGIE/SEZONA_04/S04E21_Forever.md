@@ -9,7 +9,7 @@ rezie: "James Marshall"
 postavy: [Clark Kent, Chloe Sullivan, Lana Lang, Lois Lane, Lex Luthor, Lionel Luthor, Jason Teague, Genevieve Teague, Jonathan Kent, Martha Kent, Brendan Nash, Haley Timmonds, Wendell Johnson, Delia Watkins, Lisa Mason]
 lokace: [Smallville High School, Torch, falešná Smallville High ve skladu Nashových, Kawatche Caves, Kent Farm, místo věznění Luthorů, útes nad řekou]
 temata: [konec dospívání, strach z budoucnosti, nostalgie, rodinná loajalita, mučení]
-linie: [maturita, kameny moci, Teagueovi proti Luthorům, Clark a Lana, Clarkova budoucnost]
+linie: [maturita, Kameny moci, Teagueovi proti Luthorům, Clark a Lana, Clarkova budoucnost]
 protivnik: "Brendan Nash; ve vedlejší linii Genevieve a Jason Teagueovi"
 dulezitost: 4
 ---
@@ -66,21 +66,21 @@ Clark s Lois najdou sklad Nashových. Clark ji pošle jinam, aby mohl použít s
 - **Brendanova schopnost:** dotykem mění lidi ve voskové sochy a umí je oživit. Socha se dá rozbít, což oběť zabije. Na Clarkovi se účinek obrátí proti Brendanovi a jeho smrt ostatní uvolní.
 - **Clark použije:** sílu, rychlost a nezranitelnost.
 - **Crystal of Air:** má ho Lana. **Crystal of Water:** má ho Lionel.
-- **„Vyvolená“:** Lionelovo označení pro Lanu. Seriál ho nikdy nevysvětlí. Fan wiki nabízí možnosti, že jde o její roli nositelky Isobel, o úkol spojit kameny, nebo o Lionelův klam `[I]`.
+- **„Vyvolená“:** Lionelovo označení pro Lanu. Seriál ho nikdy nevysvětlí. Fan-wiki nabízí možnosti, že jde o její roli nositelky Isobel, o úkol spojit kameny, nebo o Lionelův klam `[I]`.
 
 ## Důsledky a návaznosti
 - **S04E18:** Brendan se poprvé objeví na maturitním plese při vyhlášení královny.
 - **S04E22:** Genevieve jde rovnou za Lanou do bytu. Jason pád do řeky přežije a přepadne Kentovy.
 - **S04E22:** koná se slavnostní vyřazení ročníku, Lana na něm ale chybí.
 - **S05E04 a S05E05:** Clark opravdu studuje na CKU. Lana si své rozhodnutí nakonec rozmyslí a požádá o dodatečné přijetí na Metropolis University.
-- **S07E14 a S07E15:** teprve zde vyjde najevo skupina Veritas a její očekávání příchodu „Cestovatele“. Podle fan wiki do ní patřili Lionel i Genevieve. Jasonova poznámka o Clarkovi tím získává kontext, ale výslovně se nevysvětlí.
-- **S10E04:** redakce Torch a prázdná nástěnka Wall of Weird se vrátí při školním srazu. Podle fan wiki je Forever do té doby posledním výskytem redakce.
+- **S07E14 a S07E15:** teprve zde vyjde najevo skupina Veritas a její očekávání příchodu „Poutníka“. Podle fan-wiki do ní patřili Lionel i Genevieve. Jasonova poznámka o Clarkovi tím získává kontext, ale výslovně se nevysvětlí.
+- **S10E04:** redakce Torch a prázdná nástěnka Wall of Weird se vrátí při školním srazu. Podle fan-wiki je Forever do té doby posledním výskytem redakce.
 - **S10E14:** Chloe si prohlíží ročenku z tohoto ročníku.
 
 ## Problémy a nelogičnosti
-- **Haley:** Brendan jí utrhne hlavu, přitom fan wiki uvádí, že se po jeho smrti všichni vrátili do normálu. Její osud zdroje výslovně neřeší `[N]`.
+- **Haley:** Brendan jí utrhne hlavu, přitom fan-wiki uvádí, že se po jeho smrti všichni vrátili do normálu. Její osud zdroje výslovně neřeší `[N]`.
 - **Lionelova „vyvolená“:** nikdy neobjasněno, někteří diváci to pokládají za velkou díru v ději.
-- `[R]` **Lionelovo přiznání:** podle recapu epizody Lionel prozradí, že kámen má Lana, a ta v epizodě skutečně jeden u sebe má. Heslo Genevieve Teague na fan wiki to podává jako lež: Teagueovi chtěli Crystal of Water a Lionel si vymyslel, že ho poslal Laně.
+- `[R]` **Lionelovo přiznání:** podle souhrnu epizody Lionel prozradí, že kámen má Lana, a ta v epizodě skutečně jeden u sebe má. Heslo Genevieve Teague na fan-wiki to podává jako lež: Teagueovi chtěli Crystal of Water a Lionel si vymyslel, že ho poslal Laně.
 - **Jonathanovo vzdělání:** zde tvrdí, že místo vysoké zůstal na farmě. V S01E15 však Martha vypráví, že se poznali na Metropolis University. Jde o rozpor uvnitř seriálu.
 - **Okna:** v některých záběrech je za nimi vidět skutečné pozadí, přestože mají být falešná.
 - **Ročenka:** zaměňuje jména Lisy Mason a Delie Watkins.

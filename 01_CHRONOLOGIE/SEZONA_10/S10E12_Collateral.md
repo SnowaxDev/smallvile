@@ -35,7 +35,7 @@ Na pohřbu Cartera Halla v Egyptě všechny omráčil neznámý předmět (S10E1
 12. Lois už Chloe uvěřila, když ji kontaktovala, a chce přesvědčit i Clarka. Ten namítá, že kdo odejde bez vysvětlení, důvěru nemá. Lois mu připomene, že Chloe jemu věřila celá léta, i když před ní tajil pravdu. Ví, že ho její odchod bolí, ale jeho srdce prý zná odpověď.
 
 ## Vyvrcholení
-Na základnu pronikne Trotter a Chloe omráčí. Její člověk převezme Chloin avatar a ten v Daily Planet přesvědčuje Clarka a Lois, že trpí posttraumatickým stresem. Clarka se ptá, jak může nechat Lois skočit na smrt. Lois pozná cizí vedení, avatara srazí a táhne Clarka k výtahu.
+Na základnu pronikne Trotter a Chloe omráčí. Její člověk převezme Chloein avatar a ten v Daily Planet přesvědčuje Clarka a Lois, že trpí posttraumatickým stresem. Clarka se ptá, jak může nechat Lois skočit na smrt. Lois pozná cizí vedení, avatara srazí a táhne Clarka k výtahu.
 
 Venku chce Trotter Chloe odvézt a Clarka nechat uvnitř. Flag zahájí palbu, Trotter přikáže Chloe zabít. Deadshot zastřelí dva muže, Green Arrow zneškodní třetího. Dinah počká, až Trotter vystřílí zásobník, a skolí ji svým výkřikem.
 
@@ -76,7 +76,7 @@ V podkroví Clark čte Carterovu knihu. Lois ho ujistí, že Carter by na něj b
 - Carterův deník si v S10E19 pročítá Oliver při pátrání po Orionově luku.
 
 ## Problémy a nelogičnosti
-- [R] Důvod zmizení Chloe: podle wiki ji přilba varovala, aby se držela dál od Olivera. Wikipedia uvádí, že ji varovala přímo před útokem na hrdiny. Obě verze se mohou doplňovat.
+- [R] Důvod zmizení Chloe: podle wiki ji přilba varovala, aby se držela dál od Olivera. Wikipedie uvádí, že ji varovala přímo před útokem na hrdiny. Obě verze se mohou doplňovat.
 - [I] Osud dalších zajatců z pohřbu (Stargirl, Cyborg, Impulse, Zatanna, John Jones) epizoda neukáže. Chloe se jen zmíní, že je chce dostat ven.
 - [I] Uvěznit Trotter a její muže ve virtuálním světě je stejné zacházení, jaké hrdinové odsuzují. Epizoda to nijak neřeší.
 - [I] Není jasné, jak vláda dostala past do zapomenuté hrobky v Egyptě.

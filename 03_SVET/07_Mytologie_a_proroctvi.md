@@ -1,6 +1,6 @@
 # Mytologie a proroctví
 
-O Clarkově osudu psali jiní dávno před ním: na stěnu jeskyně, do kryptonských krystalů, do deníků tajné společnosti. Skoro každá sezona přidá vlastní proroctví a skoro každé míří ke dvěma otázkám: zachrání Clark svět, nebo ho zničí, a kdo bude jeho protivník? Tento soubor sleduje, co kdo předpověděl, komu to řekl a jak to dopadlo.
+O Clarkově osudu psali jiní dávno před ním: na stěnu jeskyně, do kryptonských krystalů, do deníků tajné společnosti. Skoro každá sezona přidá vlastní proroctví a skoro každé míří ke dvěma otázkám: zachrání Clark svět, nebo ho zničí, a kdo bude jeho protivník? Tato kapitola sleduje, co kdo předpověděl, komu to řekl a jak to dopadlo.
 
 ## Přehled
 
@@ -14,7 +14,7 @@ O Clarkově osudu psali jiní dávno před ním: na stěnu jeskyně, do kryptons
 | Kameny v lidských rukou přivodí zkázu | Jor-El (S04E15) | druhý meteorický roj (S04E22) |
 | Za Clarkův vrácený život zemře někdo, koho miluje | Jor-El (S05E03) | Jonathan (S05E12) |
 | „Zod is coming“ | Jor-El skrze Lionelovy zápisky (S05E21) | Zod vstoupí do Lexova těla (S05E22) |
-| Z nebe přijde The Traveler | Virgil Swann a Veritas (S07E14, S07E15) | splněno; spor o jeho ovládnutí stojí životy |
+| Z nebe přijde Poutník (The Traveler) | Virgil Swann a Veritas (S07E14, S07E15) | splněno; spor o jeho ovládnutí stojí životy |
 | Davis se stane konečným ničitelem Země | Faora (S08E08), nepřímo Jor-El (S08E09), Brainiac (S08E11) | nenaplněno, Doomsday pohřben zaživa (S08E22) |
 | Doomsday Clarka zabije | Rokk Krinn (S08E22) | Clark přežije |
 | Zkázu Země způsobí Clark | Alia (S09E01) | odvráceno (S09E13, S09E21) |
@@ -26,7 +26,7 @@ O Clarkově osudu psali jiní dávno před ním: na stěnu jeskyně, do kryptons
 
 ### Co říkají Kawatchové
 
-Kmen Kawatche z okolí Smallvillu odvozuje svůj původ od muže z hvězd, který se zamiloval do pramáti rodu. Clark se do jeskyní propadne při závodu na motorkách a Kyla Willowbrook mu u maleb vyloží legendu: Naman přijde v dešti ohně, bude mít sílu deseti mužů a oheň v očích. Při druhé návštěvě přidá zbytek. Naman jednou ochrání celý svět, jeho bratr Sageeth se však obrátí proti němu. Na další malbě je žena, která je Namanovi souzena ([S02E10](../01_CHRONOLOGIE/SEZONA_02/S02E10_Skinwalker.md)).
+Kmen Kawatche z okolí Smallville odvozuje svůj původ od muže z hvězd, který se zamiloval do pramáti rodu. Clark se do jeskyní propadne při závodu na motorkách a Kyla Willowbrook mu u maleb vyloží legendu: Naman přijde v dešti ohně, bude mít sílu deseti mužů a oheň v očích. Při druhé návštěvě přidá zbytek. Naman jednou ochrání celý svět, jeho bratr Sageeth se však obrátí proti němu. Na další malbě je žena, která je Namanovi souzena ([S02E10](../01_CHRONOLOGIE/SEZONA_02/S02E10_Skinwalker.md)).
 
 Clark poznává vlastní příběh. Kyla ho vidí přežít pád stropu a prohlásí ho za Namana, po ní to přijme i její děd Joseph. Pověst se ovšem předávala jen ústně. Kdy muž z hvězd přišel, se v pramenech liší: článek fan-wiki o kmeni mluví o pěti stech letech, poznámky k epizodě o čtyřech stech `[R]`.
 
@@ -73,7 +73,7 @@ Kletba se tedy splní zčásti. Genevieve zemře Isobelinou rukou, Jasona týž 
 
 Nevysvětlené zůstane i Lionelovo slovo „vyvolená“, kterým Lanu označí před Teagueovými (S04E21). Fan-wiki nabízí Isobelinu nositelku, sjednotitelku kamenů i pouhý klam.
 
-## Tři kameny moci
+## Tři Kameny moci
 
 Lidé je po staletí hledají jako magické předměty. Isobel věří, že majitelka všech tří bude chodit po zemi jako bůh mezi lidmi (S04E08), což je skoro stejná formulace jako v Jor-Elově vzkazu ze S02E17. Ve skutečnosti jde o kryptonské krystaly s věděním 28 galaxií. Podle fan-wiki je vyrobil Jor-El na příkaz Vládnoucí rady spolu s Orbem a portálem je poslali do pozemské minulosti; výklad se opírá o S09E07.
 
@@ -97,28 +97,28 @@ Clark kameny spojí v Crystal of Knowledge, který ho přenese do Arktidy. Z odh
 
 **Zápisky v transu.** Lionel jako Jor-Elova schránka popisuje kryptonskými znaky list za listem a neví, co znamenají. Clark v nich přečte opakované „Zod is coming“ ([S05E21](../01_CHRONOLOGIE/SEZONA_05/S05E21_Oracle.md)). Varování přijde pozdě: Fine má Lexe téměř připraveného a Zod do něj vstoupí hned v dalším díle (S05E22).
 
-## The Traveler a Veritas
+## Poutník (The Traveler) a Veritas
 
 ### Společnost
 
-Veritas založil Virgil Swann. Členy byli Swannovi, Queenovi, Teagueovi a Lionel Luthor, kteří se každé léto scházeli a chystali na příchod Kryptoňana, jemuž říkali The Traveler ([S07E14](../01_CHRONOLOGIE/SEZONA_07/S07E14_Traveler.md)). Swann přepisoval Jor-Elovy zprávy (S07E17). Fan-wiki k členům řadí i Swannovu asistentku Bridgette Crosby a tvrdí, že část teorie vznikla ze snů Genevieve Teague; v epizodách to doložené není `[N]`.
+Veritas založil Virgil Swann. Členy byli Swannovi, Queenovi, Teagueovi a Lionel Luthor, kteří se každé léto scházeli a chystali na příchod Kryptoňana, jemuž říkali Poutník (The Traveler, [S07E14](../01_CHRONOLOGIE/SEZONA_07/S07E14_Traveler.md)). Swann přepisoval Jor-Elovy zprávy (S07E17). Fan-wiki k členům řadí i Swannovu asistentku Bridgette Crosby a tvrdí, že část teorie vznikla ze snů Genevieve Teague; v epizodách to doložené není `[N]`.
 
-Seriál jméno poprvé vysloví až v S07E12, ale zpětně přepisuje začátek. Lionel nepřijel v říjnu 1989 do Smallvillu kvůli továrně Rossových. Přijel Travelera přivítat (S07E16).
+Seriál jméno poprvé vysloví až v S07E12, ale zpětně přepisuje začátek. Lionel nepřijel v říjnu 1989 do Smallville kvůli továrně Rossových. Přijel Poutníka přivítat (S07E16).
 
 ### Ochránit, ovládnout, nebo zabít
 
 Členové věří téže předpovědi a neshodnou se, co s ní.
 
-- **Swann** chce Travelera chránit. Clarkovi totožnost potvrdí, zachová ji v tajnosti a poradí mu, ať si svůj osud píše sám (S02E17).
+- **Swann** chce Poutníka chránit. Clarkovi totožnost potvrdí, zachová ji v tajnosti a poradí mu, ať si svůj osud píše sám (S02E17).
 - **Lionel** ho chce ovládat, jinak je mu k ničemu. Získá klíč Queenových po jejich smrti ([S07E15](../01_CHRONOLOGIE/SEZONA_07/S07E15_Veritas.md)); Patricia Swann ho viní, že je dal zabít (S07E14). Na konci života Clarka brání, byť způsobem, který vypadá jako věznění: zavře ho do kryptonitové klece (S07E14).
-- **Edward Teague** se prohlásí za Travelerova služebníka a vzápětí ho přiváže k oltáři. Spasitele lze podle něj snadno proměnit v ničitele, takže je bezpečnější ho obětovat ([S07E19](../01_CHRONOLOGIE/SEZONA_07/S07E19_Quest.md)).
-- **Lex** zdědí hádanku bez vysvětlení. Skládá ji z dětských vzpomínek, nechá kvůli ní zastřelit Patricii (S07E14), otce vlastníma rukama shodí z okna (S07E16) a nakonec Travelera pozná v bývalém příteli (S07E20).
+- **Edward Teague** se prohlásí za Poutníkova služebníka a vzápětí ho přiváže k oltáři. Spasitele lze podle něj snadno proměnit v ničitele, takže je bezpečnější ho obětovat ([S07E19](../01_CHRONOLOGIE/SEZONA_07/S07E19_Quest.md)).
+- **Lex** zdědí hádanku bez vysvětlení. Skládá ji z dětských vzpomínek, nechá kvůli ní zastřelit Patricii (S07E14), otce vlastníma rukama shodí z okna (S07E16) a nakonec Poutníka pozná v bývalém příteli (S07E20).
 
 ### Cesta k zařízení
 
-Pojistka proti Travelerovi je rozdělená, aby ji nikdo nezískal sám. Dva klíče ukryté v medailonech otevřou schránku v Curychu (S07E15), v ní leží kryptograf (S07E17). Ten patří do hodin v montrealské katedrále svatého Kryštofa a hodiny vydají pětiúhelníkový klíč. Zapadne do mechanismu v krbu Lexova vlastního sídla a koule nad ním ukáže místo v Arktidě (S07E19).
+Pojistka proti Poutníkovi je rozdělená, aby ji nikdo nezískal sám. Dva klíče ukryté v medailonech otevřou schránku v Curychu (S07E15), v ní leží kryptograf (S07E17). Ten patří do hodin v montrealské katedrále svatého Kryštofa a hodiny vydají pětiúhelníkový klíč. Zapadne do mechanismu v krbu Lexova vlastního sídla a koule nad ním ukáže místo v Arktidě (S07E19).
 
-Brainiac v podobě Kary mezitím Lexovi přidá falešné proroctví: Traveler prý vyhladí lidstvo a Lex je předurčen ho porazit. Lex uvěří, vloží Orb do konzole a Pevnost zboří (S07E20). Jor-El později potvrdí, že Pevnost byla naprogramována tak, aby se zničila a zbavila Clarka schopností, kdyby Zemi ohrožoval (S08E09).
+Brainiac v podobě Kary mezitím Lexovi přidá falešné proroctví: Poutník prý vyhladí lidstvo a Lex je předurčen ho porazit. Lex uvěří, vloží Orb do konzole a Pevnost zboří (S07E20). Jor-El později potvrdí, že Pevnost byla naprogramována tak, aby se zničila a zbavila Clarka schopností, kdyby Zemi ohrožoval (S08E09).
 
 ### Co z proroctví zbylo
 
@@ -197,7 +197,7 @@ Tím padá i představa, že proroctví splní správný předmět. Napovídá t
 
 ### Naplnění
 
-Jor-El Kaře předpověděl, že se od něj Kal-El odvrátí a nakonec se rozhodne správně (S10E20). Clark ho v téže epizodě skutečně umlčí a ve finále krystal vrátí. Přijme oba otce, vzlétne, zničí Darkseidovo hostitelské tělo a odtlačí Apokolips. Lidé se probouzejí z temnoty (S10E22). V jednom výstupu se tak potkají Naman, The Traveler i Fateův nositel naděje `[I]`.
+Jor-El Kaře předpověděl, že se od něj Kal-El odvrátí a nakonec se rozhodne správně (S10E20). Clark ho v téže epizodě skutečně umlčí a ve finále krystal vrátí. Přijme oba otce, vzlétne, zničí Darkseidovo hostitelské tělo a odtlačí Apokolips. Lidé se probouzejí z temnoty (S10E22). V jednom výstupu se tak potkají Naman, Poutník i Fateův nositel naděje `[I]`.
 
 ## Menší předpovědi
 

@@ -29,7 +29,7 @@ V S05E11 Clark vynesl Lanu z výbuchu ve Warehouse 15 a bezpečnostní kamera to
 
 4. **Balíček pro Marthu.** Martha najde přede dveřmi přehrávač DVD. Záznam ukazuje výbuch ve Warehouse 15 a Clarka, jak vychází z plamenů bez zranění. Anonym po telefonu požaduje peníze. Vzápětí přijde Lionel. Martha mu nic neřekne, on si však všimne její nervozity a ujistí ji, že se na něj může spolehnout.
 
-5. **Victorův příběh.** Ve stodole Victor vypráví, že jeho rodina při nehodě zemřela a jeho samotného, sotva živého, firma SynTechnics při pokusech přestavěla na bionické tělo. Ptá se, zda je Clark také bionický. Clark řekne jen, že je „jiný", a přizná, že Lana to neví. Victor se bojí, že by ho přítelkyně Katherine takového nemohla milovat. Clark mu nemá co poradit, protože se svým tajemstvím žije stejně.
+5. **Victorův příběh.** Ve stodole Victor vypráví, že jeho rodina při nehodě zemřela a jeho samotného, sotva živého, firma SynTechnics při pokusech přestavěla na bionické tělo. Ptá se, zda je Clark také bionický. Clark řekne jen, že je „jiný“, a přizná, že Lana to neví. Victor se bojí, že by ho přítelkyně Katherine takového nemohla milovat. Clark mu nemá co poradit, protože se svým tajemstvím žije stejně.
 
 6. **Stopa k LuthorCorpu.** Chloe zjistí, že SynTechnics vyrábí protézy a patří LuthorCorpu. Clark obviní Lexe. Ten tvrdí, že v tak velké firmě mohl někdo zneužít pravomoc bez jeho vědomí, a neupřímně slíbí nápravu.
 
@@ -59,7 +59,7 @@ V S05E11 Clark vynesl Lanu z výbuchu ve Warehouse 15 a bezpečnostní kamera to
 Clark vtrhne do laboratoře ve chvíli, kdy se vrták blíží k Victorově hlavě. Odhodí lékaře a oba uniknou skokem ze střechy tak prudkým, že pod nimi popraská zem. Akční linie tím končí vítězstvím, skutečné rozuzlení ale přináší poslední scéna: Martha si myslí, že získala spojence, přitom právě on vyděrače platí a podle Wikipedie za celým vydíráním stál.
 
 ## Vedlejší linie
-- **Vydírání Marthy** běží celým dílem souběžně s Victorovým příběhem. Lionel vytvoří hrozbu, „vyřeší" ji a vyslouží si vděčnost.
+- **Vydírání Marthy** běží celým dílem souběžně s Victorovým příběhem. Lionel vytvoří hrozbu, „vyřeší“ ji a vyslouží si vděčnost.
 - **Lexovo krytí:** díl drží v nejistotě, kolik Lex věděl, než ukáže, že past řídil on.
 
 ## Vývoj postav a vztahů
@@ -92,7 +92,7 @@ Clark vtrhne do laboratoře ve chvíli, kdy se vrták blíží k Victorově hlav
 - [R] Závěr Clarkova a Lanina rozhovoru: poznámky wiki v něm vidí začátek smíření, Wikipedie vzájemné odcizení. Lanin nespokojený odchod svědčí spíš pro odcizení [I].
 - [R] Zdroje se liší v pravopisu jmen: wiki Hong a Kreig, Wikipedie Hon a Krieg.
 - [R] Laboratoř, z níž Clark s Victorem skáčou, nazývá poznámka wiki nemocnicí, děj laboratoří.
-- Clark zmíní Lanin „Jeep", ta přitom řídí GMC Envoy.
+- Clark zmíní Lanin „Jeep“, ta přitom řídí GMC Envoy.
 - Bezpečnostní kamera s extrémně zpomaleným záznamem je ve skladu technicky i nákladově nepravděpodobná.
 - Wiki upozorňuje, že Clark přijde navzdory superrychlosti pozdě hned třikrát: ke srážce, k postřelení i k Hongově smrti.
 - Kdo Honga zabil, pokud nešlo o sebevraždu, zůstává otevřené.

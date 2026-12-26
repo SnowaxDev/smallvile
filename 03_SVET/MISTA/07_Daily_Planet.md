@@ -13,14 +13,14 @@ Redakce nejváženějších novin v [Metropolis](../02_Metropolis_a_svet.md) sí
 | První výskyt | budova S02E12, interiér redakce S03E11 |
 | Poslední výskyt | S10E22, epilog v roce 2018 |
 | Osud | stojí a vychází; suterén zpustošen v S05E22 a S09E03, glóbus shozen a vrácen v S10E01 |
-| Heslo listu | „Straight from the Source" (wiki) |
+| Heslo listu | „Straight from the Source“ (wiki) |
 | Natáčení | exteriér Marine Building ve Vancouveru; suterén patřil k hlavním kulisám od páté do desáté sezony |
 
 ## Vnější podoba
 
 **Budova.** Vysoký starší mrakodrap. Předlohou je Marine Building z třicátých let ve stylu art deco, která má podle wiki 22 pater a 97,8 metru. Tvůrci si ji pro tuto roli vyhlédli dávno předtím, než přišla na řadu, a shodou okolností stála hned vedle stavby vybrané za LuthorCorp Plaza. Kontrast je vidět na první pohled: zdobený kámen novin proti sklu a oceli korporace `[I]`.
 
-**Vchod.** Nade dveřmi je nápis „Daily Planet" bez členu, na glóbusu naopak stojí „The Daily Planet". Další podrobnosti průčelí zdroje nepopisují `[N]`.
+**Vchod.** Nade dveřmi je nápis „Daily Planet“ bez členu, na glóbusu naopak stojí „The Daily Planet“. Další podrobnosti průčelí zdroje nepopisují `[N]`.
 
 **Glóbus.** Obrovská otáčivá zeměkoule korunuje střešní věž. Jsou na ní rozeznatelné ostrovy: Oliver šípem z Queen Tower, vzdálené skoro míli, trefí Borneo (S06E02). Povrch zrcadlí, v Clarkově snu se v něm odráží Superman s letadlem (S09E21).
 
@@ -55,7 +55,7 @@ Otevřený prostor, v němž pracují stážisti, začínající reportéři a f
 - **Osmé patro.** V budoucnosti roku 2017 tu mají Clark a Lois společnou kancelář s oknem do města (S10E04). Podle wiki sem Lois přešla po povýšení roku 2011.
 - **Kancelář Lindy Lake.** V S06E10 ještě nedokončená. Linda tvrdí, že z ní dohlédne až na Gotham City.
 - **Šéfredaktor.** Grantova kancelář je tajně sledovaná Lexovými kamerami (S07E08). Dveře Perryho kanceláře mají sklo, za nímž je v S10E22 vidět jen nezřetelná postava a je slyšet šéfův křik.
-- **Majitel.** Lex má dveře s nápisem „Lex Luthor, CEO" (S07E11). Místnost po něm převezme Tess (S08E02): psací stůl, pod nímž se dá schovat (S08E22), křeslo, šachovnice, skrytá přihrádka se zbraní a skluz ven (S09E16).
+- **Majitel.** Lex má dveře s nápisem „Lex Luthor, CEO“ (S07E11). Místnost po něm převezme Tess (S08E02): psací stůl, pod nímž se dá schovat (S08E22), křeslo, šachovnice, skrytá přihrádka se zbraní a skluz ven (S09E16).
 
 ### Střecha
 
@@ -67,7 +67,7 @@ Budky jsou nejméně dvě a nesmějí se splést.
 
 **Budka v redakci** je místem převleku a komedie. Lois do ní vtáhne Clarka a nakazí ho červeným kryptonitem z rtěnky (S06E13). O dvě sezony později ho tam pošle převléknout z kostkované košile (S08E02). V budoucnosti ho do ní strčí znovu a nasadí mu brýle (S10E04). Podle wiki tu Clark také přijme Lexův hovor (S05E22) a mění se za Blura (S08E16).
 
-**Budka na ulici** patří Lois a Blurovi. Je prosklená: když Zod mrští Lois jejím směrem, sklo pod jejím loktem praskne dřív, než ji Clark zachytí (S09E21). Poprvé v ní zazvoní v S08E19, od S09E01 ji Lois pokládá za „jejich". Clark sem volá se změněným hlasem. Lois odtud unese John Corben (S09E02), jednou místo Blura zavolá Chloe s napodobeným hlasem, aby Lois přestala Clarka podezírat (S09E08), a nakonec se tu Blur rozloučí (S09E18). V S10E11 se směr obrátí: Clark zavolá Lois z budky a před ní ji požádá o ruku.
+**Budka na ulici** patří Lois a Blurovi. Je prosklená: když Zod mrští Lois jejím směrem, sklo pod jejím loktem praskne dřív, než ji Clark zachytí (S09E21). Poprvé v ní zazvoní v S08E19, od S09E01 ji Lois pokládá za „jejich“. Clark sem volá se změněným hlasem. Lois odtud unese John Corben (S09E02), jednou místo Blura zavolá Chloe s napodobeným hlasem, aby Lois přestala Clarka podezírat (S09E08), a nakonec se tu Blur rozloučí (S09E18). V S10E11 se směr obrátí: Clark zavolá Lois z budky a před ní ji požádá o ruku.
 
 ## Atmosféra a význam
 
@@ -85,14 +85,14 @@ Budky jsou nejméně dvě a nesmějí se splést.
 | [Jimmy Olsen](../../02_POSTAVY/12_Jimmy_Olsen.md) | fotograf, v seriálu od S06E01. Lex ho dá vyhodit a on si vyjedná horší místo ve fotoarchivu (S06E06); výpověď dá sám v S08E16 vpádem do Tessiny kanceláře |
 | [Lois Lane](../../02_POSTAVY/05_Lois_Lane.md) | od S07E02. V deváté sezoně o místo třikrát přijde: po rvačce s Tess (S09E01), vlastní výpovědí pod vlivem Clarkova přání (S09E13) a vyhazovem od Sterna (S09E18). Vlastní kancelář získá v S10E18 |
 | [Clark Kent](../../02_POSTAVY/01_Clark_Kent.md) | dlouho návštěvník, reportér od S08E01; v S09E01 je pryč a jeho jmenovka leží v koši, v S09E02 se vrátí |
-| Linda Lake | sloupkařka, která ve vodní podobě sbírá cizí tajemství (S06E10, S08E15) |
-| Grant Gabriel | šéfredaktor, ve skutečnosti klon Lexova bratra Juliana (S07E02–S07E10, odhalení v S07E09) |
-| Dinah Lance | moderátorka a zároveň Black Canary (S07E11) |
-| Lionel Luthor | bez funkce, ale s vlivem: tlačí na přijetí Chloe (S05E05), nosí jí tipy (S05E08) a krátce před smrtí tu před ní klečí (S07E15) |
+| [Linda Lake](../../02_POSTAVY/24_Vedlejsi_postavy.md#linda-lake) | sloupkařka, která ve vodní podobě sbírá cizí tajemství (S06E10, S08E15) |
+| [Grant Gabriel](../../02_POSTAVY/23_Rodina_Luthoru.md#julian-luthor) | šéfredaktor, ve skutečnosti klon Lexova bratra Juliana (S07E02–S07E10, odhalení v S07E09) |
+| [Dinah Lance](../../02_POSTAVY/21_Justice_League.md#dinah-lance-black-canary) | moderátorka a zároveň Black Canary (S07E11) |
+| [Lionel Luthor](../../02_POSTAVY/06_Lionel_Luthor.md) | bez funkce, ale s vlivem: tlačí na přijetí Chloe (S05E05), nosí jí tipy (S05E08) a krátce před smrtí tu před ní klečí (S07E15) |
 | [Lex Luthor](../../02_POSTAVY/02_Lex_Luthor.md) | do suterénu schází vyhrožovat, nejdřív jako cizí (S06E18), pak jako majitel (S07E16) |
 | [Tess Mercer](../../02_POSTAVY/10_Tess_Mercer.md) | majitelka, která má Clarka na očích (S08E02) a dobírá si ho kvůli batohu s kostýmem (S08E16) |
-| John Corben | krátce u Clarkova stolu (S09E01, S09E02) |
-| Cat Grant | nastoupí v S10E02 na místo Lois, v S10E18 převezme její starý stůl |
+| [John Corben](../../02_POSTAVY/25_Dalsi_protivnici.md#john-corben-metallo) | krátce u Clarkova stolu (S09E01, S09E02) |
+| [Cat Grant](../../02_POSTAVY/24_Vedlejsi_postavy.md#cat-grant) | nastoupí v S10E02 na místo Lois, v S10E18 převezme její starý stůl |
 | Další | stážistka Andrea Rojas (S05E13), reportér Sebastian Kane, který dotykem pozná cizí tajemství (S08E07), Ron Troupe (S08E07, S10E18), Jeff Hage, původně stážista (S09E04, S09E21, S10E04, S10E14), Janet Dawson (S10E22), James Bartholomew Olsen (S10E22) |
 
 Nikdo tu nebydlí, ale kvůli povýšení tu Lois sedí ještě skoro v pět ráno a usíná u stolu (S10E17).
@@ -146,7 +146,7 @@ Nikdo tu nebydlí, ale kvůli povýšení tu Lois sedí ještě skoro v pět rá
 | S09E02 | Corben hledá v archivu záznamy o Blurovi, Lois ho prokoukne podle chybějících klíčů | unese ji od budky; Clark se vrací ke stolu |
 | S09E03 | nakažení ovládnou suterén | Lois se ve výtahu změní, nákazu ukončí lék z Clarkovy krve |
 | S09E06 | televizní pořad dostane Catherine Grant místo Lois a Clarka | Clark Lois v redakci políbí |
-| S09E08 | Sacksovi muži shodí Lois ze střechy | zachrání ji dvojčata; Clark přizná „brýle" |
+| S09E08 | Sacksovi muži shodí Lois ze střechy | zachrání ji dvojčata; Clark přizná „brýle“ |
 | S09E09 | Lois se probudí v mrtvé redakci pod rudým sluncem | varování před Zodovou vládou; po návratu vezme Clarka ve výtahu za ruku a jsou pár |
 | S09E13 | Lois pod vlivem Clarkova přání dá výpověď, Chloe se v Tessině kanceláři pere s Tess | noviny musejí odvolat oznámení o zasnoubení |
 | S09E14 | Zod v převleku získá dopisy; na střeše se sejde s Clarkem | jakmile je sám, Zod ze střechy vzlétne |
@@ -167,7 +167,7 @@ Nikdo tu nebydlí, ale kvůli povýšení tu Lois sedí ještě skoro v pět rá
 | S10E21 | Chloe přinese Lois Clarkovy sliby | Lois běží na svatbu |
 | S10E22 | rok 2018: Perry, mladší Olsen, brýle | Clark vyrazí ze střechy jako Superman |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
 - **S02–S04: slib.** Lionel používá sloupek jako návnadu pro Chloe (S02E22). Teprve v S02E23 Chloe nabídku přijme, v S03E10 o sloupek přijde. Budova je hlavně silueta a střecha.
 - **S05–S06: Chloeina základna.** Suterén nahrazuje [redakci Torch](../01_Smallville_mesto.md). Práce je tu tvrdší a zdroje lepší `[I]`.
@@ -189,7 +189,7 @@ Nikdo tu nebydlí, ale kvůli povýšení tu Lois sedí ještě skoro v pět rá
 
 - **Adresa.** `[R]` S06E20 a S08E11 uvádějí každá jinou. Článek wiki navíc připojuje nevysvětlené číslo 355.
 - **Vzdálenost od LuthorCorp Plaza.** `[R]` Wiki ji klade vedle, v S07E16 se k tělu jde přes ulici.
-- **Clark v Daily Planet.** `[R]` Článek o listu udává jeho povýšení „asi po čtyřech letech", článek o bullpenu rok 2012. V S10E04 jeho starý stůl už nejméně sedm let patří někomu jinému, tedy zhruba od roku 2010.
+- **Clark v Daily Planet.** `[R]` Článek o listu udává jeho povýšení „asi po čtyřech letech“, článek o bullpenu rok 2012. V S10E04 jeho starý stůl už nejméně sedm let patří někomu jinému, tedy zhruba od roku 2010.
 - **Majitel po Tess.** `[N]` Wiki píše, že Lex list získal zpět a později ho prodal neznámému kupci, ale epizodu neuvádí. Finále to neukazuje.
 - **Franklin Stern.** `[R]` V S09E18 vystupuje jako nový šéfredaktor. Souhrnný článek wiki z něj dělá vedoucího redaktora, který dočasně zastal i Tessinu roli vydavatelky.
 - **Patro a rok.** `[R]` Ve snu o roce 2013 (S09E21) sedí Clark s Lois podle wiki pořád v suterénu, ačkoli Lois dostala kancelář už v S10E18. Jde o vidinu, ne o zaručenou budoucnost.
@@ -205,7 +205,7 @@ Nikdo tu nebydlí, ale kvůli povýšení tu Lois sedí ještě skoro v pět rá
 5. Výtah používat pro přiznání, schodiště pro pády a záchrany.
 6. Clark na střechu a z ní skáče, nelétá. Let ve snu (S09E21) a ve virtuálním světě (S10E12) je výjimka, ve skutečnosti vzlétne až ve finále (S10E22).
 7. Barvy a materiály interiéru nevydávat za doložené. Kdo je potřebuje, ať je označí jako vlastní volbu.
-8. Psát „Daily Planet" nebo „Planet" jako název listu, bez anglického členu.
+8. Psát „Daily Planet“ nebo „Planet“ jako název listu, bez anglického členu.
 
 **Poznámka k pokračování:** v komiksové Season Eleven střecha s glóbusem dál slouží schůzkám Lois a Supermana a šéfem dvojice je Franklin Stern. Do seriálu to nepatří.
 

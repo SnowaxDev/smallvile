@@ -27,7 +27,7 @@ Jonathan se po infarktu (S03E12) vrátil domů, ale jeho srdce potřebuje zákro
 7. **Bratr ve dveřích.** Vince se objeví na farmě. Probudil se prý v laboratoři a musí se skrývat. Než stačí říct, kde laboratoř je, zkroutí se bolestí a krvácí z očí. V nemocnici se ukáže, že jeho játra rychle selhávají. Garrett se má s bratrem loučit podruhé.
 8. **Otcovo svolení.** Clark chce být u otcovy operace, ale také zachránit Vince. Jonathan ho pošle do Metropolis a Marthě připomene slib, že syna nechají jít, až bude připraven.
 9. **Hledání laboratoře.** Lana na parkovišti Clarkovi řekne, že stejně krvácel z očí i Adam. Chloe v redakci ověří, že nemocnice v Metropolis předchozího dne přijala jen dvě dárkyně orgánů, takže Vinceovo tělo putovalo jinam. Clark pohrozí pilotu Benu Powellovi, že obchod s mrtvými nahlásí. Powell ho nakonec dopraví na místo předání, k Metronu.
-10. **Ukradená lahvička.** Uvnitř už je Lex. Zjistil, že Lia Teng nebyla vyhoštěna, ale tajně bádá pro Lionela, a poznává v její práci totéž sérum, jaké bral Adam. Clark je vyslechne superslyšením a superrychlostí jim lahvičku sebere, aniž si ho všimnou.
+10. **Ukradená lahvička.** Uvnitř už je Lex. Zjistil, že Lia Teng nebyla vyhoštěna, ale tajně bádá pro Lionela, a poznává v její práci totéž sérum, jaké bral Adam. Clark je vyslechne supersluchem a superrychlostí jim lahvičku sebere, aniž si ho všimnou.
 11. **Bomba v nemocnici.** Dr. Scanlan právě začíná Jonathanovu operaci, když se objeví Garrett s výbušninou na hrudi a žádá pro bratra transplantaci jater. Pete Marthě vysvětlí, že bomba je stejného typu, jaký používal Vince ve své demoliční firmě, a že obsahuje meteorické kameny. Budovu obklopí policie.
 12. **Výměna.** Clark se vrátí a tvrdí šerifce Adams, že má lék. Neochotně mu dovolí s Garrettem jednat. Garrett za lahvičku propustí většinu rukojmích. Clark se kvůli kamenům drží stranou. Jakmile si ale Garrett sérum vezme do ruky, tekutina začne vřít, a Clark pojme podezření, že je z jeho krve.
 13. **Poslední požadavek.** MacIntyre Vinceovi sérum podá, ten se však neprobere. Garrett nařídí transplantovat mu Jonathanova játra. Lékař namítá, že šance je mizivá a v budově je dvacet dalších pacientů, Garrett však přestal poslouchat.
@@ -51,7 +51,7 @@ Nemocnice je skoro uzavřené jeviště, v němž se střetne naděje, zoufalstv
 ## Mytologie, schopnosti, předměty
 - **Lazarovo sérum:** Vyrobené z Clarkovy krve, oživuje odumřelou tkáň. Účinek není trvalý a kryptonit ho v lahvičce rozvaří, podobně jako předtím krev v S03E02.
 - **Kryptonitová bomba:** Clark ji zvládne jen díky olověné zástěře.
-- **Schopnosti:** Superrychlost, superslyšení, zrychlené vnímání, supersíla. Epizoda poprvé ukazuje tzv. „Clark Time" s tekutou aurou za Clarkem.
+- **Schopnosti:** Superrychlost, supersluch, zrychlené vnímání, supersíla. Epizoda poprvé ukazuje tzv. „Clark Time“ s tekutou aurou za Clarkem.
 - **Hopkis:** Wiki tuto nemoc jen vypisuje mezi pojmy u S03E15, S03E16, S03E22 a S04E06. Nejspíš jde o onemocnění jater, kterým trpí i Lionel `[I]`.
 ## Důsledky a návaznosti
 - **Zpět:** Krev ze S03E02, Metron ze S02E05, Jonathanův spor s Jor-Elem o Clarkovu připravenost ze S03E01, sérum ze S03E12 a S03E13.
@@ -62,9 +62,9 @@ Nemocnice je skoro uzavřené jeviště, v němž se střetne naděje, zoufalstv
 - **S08E14:** Clark při jiné kryptonitové bombě připomene, že nejde o první případ.
 - **S10E16:** Zdroj znovu připomíná, že Lionel z krve vyrobil Lazarovo sérum a spotřeboval ji.
 ## Problémy a nelogičnosti
-- **[R]** Fanouškovská wiki uvádí, že Garrett nejdřív žádá transplantaci obecně a Jonathanova játra požaduje až po selhání séra. Wikipedia obojí shrnuje do jednoho požadavku.
+- **[R]** Fanouškovská wiki uvádí, že Garrett nejdřív žádá transplantaci obecně a Jonathanova játra požaduje až po selhání séra. Wikipedie obojí shrnuje do jednoho požadavku.
 - **[R]** Podle Wikipedie Clark zjistí, že jeho krev využívá právě Lionel. Wiki popisuje jen Clarkovo podezření z reakce séra na kryptonit a závěrečný rozhovor s otcem.
-- Vinceův konečný osud recap výslovně neuvádí `[N]`; z Garrettova požadavku plyne, že sérum selhalo.
+- Vinceův konečný osud souhrn výslovně neuvádí `[N]`; z Garrettova požadavku plyne, že sérum selhalo.
 - Trojitý bypass je podle wiki sporná léčba pro srdce poškozené nadlidskou zátěží místo ucpaných tepen.
 - Lahvička zmizí Lexovi a Lie Teng před očima a nikdo z toho nevyvodí následky `[I]`.
 - V původním scénáři umíral Garrettův otec a Garrett byl sympatičtější; ve výsledku se posunul k temnější postavě.

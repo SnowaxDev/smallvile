@@ -21,7 +21,7 @@ dulezitost: 4
 Clark v S04E01 zjistil, že Chloeina rakev je prázdná, a slíbil Lois pomoc. Lois bydlí u Kentových. Jonathan se probral z kómatu. Lana si z Paříže odnáší znamení na zádech, které před svým přítelem Jasonem tají. Lionel čeká ve vězení na soud, v němž má být Chloe klíčovou svědkyní.
 
 ## Děj
-1. **Vrtulník nad troskami.** Clark s Lois prohledávají zbytky bezpečného domu, který vybuchl v S03E22. Clark tvrdí, že Chloe žije, ale důvod, tedy rentgenový pohled do rakve, Lois neprozradí. Přiletí vojenský vrtulník a vysadí vojáky. Clark srazí dva z nich, Lois se pere s dalším. Clark pak nepozorovaně zavaří motor tepelným zrakem, stroj musí nouzově k zemi a oba utečou. Z vrtulníku vyleze muž s doutníkem, odhodlaný dvojici najít.
+1. **Vrtulník nad troskami.** Clark s Lois prohledávají zbytky bezpečného domu, který vybuchl v S03E22. Clark tvrdí, že Chloe žije, ale důvod, tedy rentgenový zrak do rakve, Lois neprozradí. Přiletí vojenský vrtulník a vysadí vojáky. Clark srazí dva z nich, Lois se pere s dalším. Clark pak nepozorovaně zavaří motor tepelným zrakem, stroj musí nouzově k zemi a oba utečou. Z vrtulníku vyleze muž s doutníkem, odhodlaný dvojici najít.
 
 2. **Koupelna.** Na farmě Lois vtrhne ke sprchujícímu se Clarkovi, protože jí to trvá dlouho, a má na sobě jen jeho kostkovanou košili. Žádá ho, aby o vrtulníku mlčel. Za dveřmi stojí Martha s ručníky. Při následném výslechu Clark rodičům přizná výlet do trosek i střet s vojáky. Lois je uražená, že porušil dohodu, a netuší, že Kentovým vadí hlavně to, že použil své schopnosti.
 
@@ -79,14 +79,14 @@ Kontrast domácké farmy a míst moci: vojenská základna Fort Ryan, věznice a
 - Utajený vztah Lany a Jasona pokračuje v S04E03 a S04E04; Clark se o něm dozví na konci S04E06.
 - Znamení na zádech Lana Jasonovi vysvětlí v S04E05 a naplno se projeví v S04E08.
 - General Lane se vrací hned v S04E03. Na odloženou večeři ke Kentovým dojde až v S10E07.
-- Je to poslední výskyt Gabea Sullivana. Trent se objeví ještě ve flashbacku v S04E19.
+- Je to poslední výskyt Gabea Sullivana. Trent se objeví ještě ve vzpomínkové scéně v S04E19.
 - Lois na okamžik ve sprše naráží v S06E21.
 
 ## Problémy a nelogičnosti
 - **Soud mimo obraz:** vyústění linie, která poháněla celou třetí sezonu, divák nevidí; dozví se jen výsledek. `[I]`
 - **Bodnutí Lionela:** zdroje neříkají, zda šlo o skutečný útok, nebo o záminku, jak se dostat do nemocnice a setkat se s Trentem. `[I]`
 - **Přenosná zbraň Lois:** jak ji získala, zdroje nevysvětlují. `[I]`
-- **Jméno vraha:** wiki píše MacGowen, Wikipedia MacGowan. `[R]`
+- **Jméno vraha:** wiki píše MacGowen, Wikipedie MacGowan. `[R]`
 - **Střihová chyba:** v rozhovoru Clarka s Lexem v úkrytu se podle wiki Lexovi hýbou rty beze zvuku.
 - **Duha:** při Loisině útěku před vrtulníkem je na obzoru vidět duha, ačkoli podle wiki ten den nepršelo.
 - **Trosky domu** působí podle wiki menší než dům v S03E22.

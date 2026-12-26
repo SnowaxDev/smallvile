@@ -58,7 +58,7 @@ Clark, sám bez schopností, Zor-Ela oslabí zeleným kryptonitem a na Kařin po
 
 ## Vedlejší linie
 - **Lois a Grant** se scházejí tajně navzdory zákazu Chloe i Lexe.
-- **Lex a „Julian":** Grant není nezávislý novinář, ale Lexův člověk a údajný bratr. Lex si jeho poslušnost hlídá kamerami.
+- **Lex a „Julian“:** Grant není nezávislý novinář, ale Lexův člověk a údajný bratr. Lex si jeho poslušnost hlídá kamerami.
 
 ## Vývoj postav a vztahů
 - **Clark Kent** jedná z touhy po matce a opakuje starý vzorec neposlušnosti. Cena je tentokrát trojí: přijde o Laru, o Karu a nakonec i o svobodu.
@@ -90,7 +90,7 @@ Fortress of Solitude po vložení krystalu celá zmodrá a zůstane tak až do j
 - Grant je výrazně starší, než by měl být skutečný Julian podle S03E19. Vysvětlení přinese až S07E09.
 - V S07E02 Clark tvrdil, že Zor-El o účincích kryptonitu nevěděl, tady jeho modrou variantu promyšleně zneužije.
 - Krystal vypadá jinak než v S07E06, je silnější a chybějí mu úchyty.
-- [R] Wikipedia uvádí, že se Grant ukázal být Lexovým mladším bratrem. Následující epizoda podle obou zdrojů doplňuje, že jde o klon. Zdejší verze s adopcí je tedy Lexova lež, případně polopravda. [I]
+- [R] Wikipedie uvádí, že se Grant ukázal být Lexovým mladším bratrem. Následující epizoda podle obou zdrojů doplňuje, že jde o klon. Zdejší verze s adopcí je tedy Lexova lež, případně polopravda. [I]
 - Zatmění mělo vyhubit lidstvo, epizoda však podle dostupných popisů neukazuje širší následky. [I]
 
 ## Zdroje

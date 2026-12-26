@@ -1,6 +1,6 @@
 # Vztahy a mapa postav
 
-Kdo ke komu patří, kdo s kým bojuje a jak se to během deseti sezon mění. Nejdřív tři mapy podle období, potom dvanáct vztahových oblouků po fázích, osm kratších vazeb a nakonec srovnávací tabulka. Podrobnosti k jednotlivým lidem jsou v jejich vlastních souborech.
+Kdo ke komu patří, kdo s kým bojuje a jak se to během deseti sezon mění. Nejdřív tři mapy podle období, potom dvanáct vztahových oblouků po fázích, osm kratších vazeb a nakonec srovnávací tabulka. Podrobnosti k jednotlivým lidem jsou v jejich vlastních kapitolách.
 
 **Jak číst mapy:** plná čára bez šipky je příbuzenství nebo manželství, plná šipka spojenectví, přátelství či láska, čárkovaná šipka nepřátelství, zrada nebo manipulace. Kód u čáry označuje epizodu, kde se vztah ustaví nebo zlomí.
 
@@ -174,7 +174,7 @@ graph LR
 
   martha3 ---|"adoptivní syn"| clark3
   chloe3 ---|"sestřenice"| lois3
-  lex3 ---|"nevlastní sourozenci, S10E08"| tess3
+  lex3 ---|"polorodí sourozenci, S10E08"| tess3
   lex3 ---|"část DNA, S10E16"| conner3
   clark3 ---|"část DNA, S10E16"| conner3
   clark3 ---|"bratranec a sestřenice, S08E08"| kara3
@@ -209,22 +209,22 @@ graph LR
 
 ### Clark a Lana: láska, kterou drží při životě mlčení
 
-1. **Na dálku (S01–S02).** Lana nosí náhrdelník se zeleným kryptonitem, takže Clarkovi je v její blízkosti doslova zle (S01E01). K tomu ví, že její rodiče zabil meteoritický roj, s nímž přiletěl on. Ona chodí s Whitneym, a když jeho otec onemocní, Clark ji k němu sám posílá (S01E10). Po tornádu se Lana začne ptát, jak ji mohl zachránit, a on uhýbá (S02E01). Skutečným párem se stanou až v S02E22 a vydrží jim to den: v S02E23 si Clark vezme červený kryptonit a uteče.
+1. **Na dálku (S01–S02).** Lana nosí náhrdelník se zeleným kryptonitem, takže Clarkovi je v její blízkosti doslova zle (S01E01). K tomu ví, že její rodiče zabil meteorický roj, s nímž přiletěl on. Ona chodí s Whitneym, a když jeho otec onemocní, Clark ji k němu sám posílá (S01E10). Po tornádu se Lana začne ptát, jak ji mohl zachránit, a on uhýbá (S02E01). Skutečným párem se stanou až v S02E22 a vydrží jim to den: v S02E23 si Clark vezme červený kryptonit a uteče.
 2. **Konec bez vysvětlení (S03).** Lana ho najde v Metropolis (S03E01), po návratu domů s ní ale vztah ukončí (S03E02). V S03E08 ji poprosí, aby pohlídala Lexe, a vyplašený kůň jí rozdrtí nohu. Tentokrát si odstup vyžádá ona. Před odjezdem do Paříže ho žádá o pravdu a on jí ji slíbí, na letišti však po něm zbude jen bílá růže (S03E22).
-3. **Druhý pokus (S04–S05).** Mezi ně vstoupí Jason Teague. Zlom přináší druhý meteoritický roj: Clark přijde o schopnosti a jako obyčejný člověk se s ní poprvé miluje (S05E02). Jakmile se mu síla vrátí, vrátí se i tajnosti (S05E03, S05E10). V [S05E12](../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md) jí konečně řekne vše a požádá ji o ruku, Lana ještě tu noc zemře. Vrátí tedy den zpátky, znovu mlčí a ona odejde. Po Jonathanově smrti se k sobě ještě přiblíží, sežene mu například otcovy ztracené hodinky (S05E13). V S05E16 jí zalže, že ji nemiluje.
+3. **Druhý pokus (S04–S05).** Mezi ně vstoupí Jason Teague. Zlom přináší druhý meteorický roj: Clark přijde o schopnosti a jako obyčejný člověk se s ní poprvé miluje (S05E02). Jakmile se mu síla vrátí, vrátí se i tajnosti (S05E03, S05E10). V [S05E12](../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md) jí konečně řekne vše a požádá ji o ruku, Lana ještě tu noc zemře. Vrátí tedy den zpátky, znovu mlčí a ona odejde. Po Jonathanově smrti se k sobě ještě přiblíží, sežene mu například otcovy ztracené hodinky (S05E13). V S05E16 jí zalže, že ji nemiluje.
 4. **Na Lexově straně (S06).** Clark mlčí i ve chvíli, kdy by ji jeho slovo mohlo zastavit (S06E10). Lana si jeho schopnosti ověří lstí, když zamkne Chloe ve vinném sklepě a sleduje, jak ji vysvobodí. Chce svatbu zrušit, jenže Lionel jí pohrozí Clarkovou smrtí (S06E16). Pravdu si řeknou až v S06E22, těsně před její předstíranou smrtí.
 5. **Společná domácnost (S07).** Bydlí spolu na farmě (S07E03). Tajemství si teď pěstuje ona: z nadace Isis tajně sleduje Lexe (S07E04, S07E07), a když získá Clarkovy schopnosti, chystá se ho zabít (S07E07). Nějakou dobu nevědomky žije s Bizarrem a na jeho odchodu Clarka nejvíc bolí, že si záměny nevšimla (S07E10). Brainiac ji uvrhne do katatonie (S07E15), po uzdravení odejde a nechá vzkaz na DVD (S07E20).
-6. **Definitivní konec (S08).** Vrátí se na Chloinu svatbu (S08E10), na videu, kterým se rozloučila, prý mluvila pod nátlakem (S08E13), a sblíží se znovu. V [S08E14](../01_CHRONOLOGIE/SEZONA_08/S08E14_Requiem.md) však vstřebá záření Lexovy bomby a stane se pro Clarka smrtelně nebezpečnou.
+6. **Definitivní konec (S08).** Vrátí se na Chloeinu svatbu (S08E10), na videu, kterým se rozloučila, prý mluvila pod nátlakem (S08E13), a sblíží se znovu. V [S08E14](../01_CHRONOLOGIE/SEZONA_08/S08E14_Requiem.md) však vstřebá záření Lexovy bomby a stane se pro Clarka smrtelně nebezpečnou.
 
 `[I]` Oblouk se uzavře do kruhu. Na začátku Clarka zahání kámen na jejím krku, na konci je tím kamenem ona sama. Seriál tím také obrací původní potíž: v prvních sezonách je dělí lež, v poslední společné scéně (S08E14) už mezi nimi žádná není a stejně spolu být nemohou.
 
-`[N]` Heslo fan-wiki o této dvojici tvrdí, že po Jonathanově smrti zůstala Lana s Clarkem ze soucitu. Soubory epizod to výslovně nedokládají.
+`[N]` Heslo fan-wiki o této dvojici tvrdí, že po Jonathanově smrti zůstala Lana s Clarkem ze soucitu. V epizodách to výslovně doloženo není.
 
 ### Clark a Lois: od popichování k rovnocennosti
 
 1. **Vetřelkyně (S04–S05).** Lois ho najde nahého v kukuřičném poli (S04E01), nastěhuje se k jeho rodičům a hádá se s ním o každou maličkost. Lana jako první poznamená, že takhle začínají ty nejlepší vztahy (S04E02). Když v S04E12 málem zabije člověka, zarazí ho její hlas. V S04E16 si přiznají, že jsou přátelé, a Lois to stvrdí ranou do ramene.
 2. **Náznaky (S06–S07).** Políbí se, když Clark zaskakuje v převleku za Green Arrowa, a Lois jen podotkne, že Green Arrow líbá mnohem líp než Oliver. Komu patřil polibek, nezjistí (S06E10). Po Lanině odchodu je to právě ona, kdo ho obejme (S07E20).
-3. **Kolegové (S08).** Clark dostane v Daily Planet stůl naproti ní (S08E01). Detektor lži prozradí, že ho Lois miluje, ona to svede na trik (S08E05). V Phantom Zone vyjdou najevo i jeho city (S08E08). Na svatbě Chloe a Jimmyho jsou krok od polibku, když vejde Lana (S08E10). V S08E15 jí Clark řekne své tajemství, následky ho vyděsí a vrátí čas.
+3. **Kolegové (S08).** Clark dostane v Daily Planet stůl naproti ní (S08E01). Detektor lži prozradí, že ho Lois miluje, ona to svede na trik (S08E05). Ve Phantom Zone vyjdou najevo i jeho city (S08E08). Na svatbě Chloe a Jimmyho jsou krok od polibku, když vejde Lana (S08E10). V S08E15 jí Clark řekne své tajemství, následky ho vyděsí a vrátí čas.
 4. **Pár s cizím mezi sebou (S09).** Vztah skutečně začne v [S09E09](../01_CHRONOLOGIE/SEZONA_09/S09E09_Pandora.md). Třetí v něm je Blur, s nímž si Lois telefonuje a před Clarkem to tají. Netuší nejdřív, že je to on sám, později že se za něj vydává Zod (S09E15). Clark podvod odhalí a jako Blur se s ní rozloučí (S09E18). Lois se s Clarkem rozejde (S09E20), v S09E21 ho pozná podle polibku.
 5. **Pravda (S10).** Lois jeho tajemství zná, ale čeká, až je řekne sám. V S10E04 si při tanci ve stodole poprvé vyznají lásku, v S10E05 se jí přizná. Následují zásnuby (S10E11), společný let ve virtuálním světě (S10E12) a společná práce na převleku: brýle a nenápadnost vymyslí Clark (S10E14), nešikovnost s ním nacvičuje Lois (S10E18). Hádají se už o jiné věci než o lež: Lois mu vyčte, že o vlastní oběti rozhodl bez ní (S10E19). Když na jeden den dostane jeho schopnosti, usoudí, že světu překáží, a chce svatbu zrušit (S10E20).
 6. **Nedokončený obřad.** U oltáře je přeruší ovládnutý Oliver (S10E21). V epilogu z roku 2018 jsou stále na cestě k oltáři a svatbu zase odloží, protože je potřeba zachránit svět ([S10E22](../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md)).
@@ -287,7 +287,7 @@ graph LR
 
 Tess Mercer vstupuje do seriálu jako Lexova dědička (S08E01) a každý vztah začíná na špatné noze.
 
-- **Lex:** oddanost skončí ve chvíli, kdy zjistí, že jí nechal do oka vložit kameru (S08E12). Později vyjde najevo, že je jeho nevlastní sestra (S10E08). Zabije ji, aby se nestala tím, čím je on, a ona mu v poslední chvíli neurotoxinem vymaže paměť (S10E22).
+- **Lex:** oddanost skončí ve chvíli, kdy zjistí, že jí nechal do oka vložit kameru (S08E12). Později vyjde najevo, že je jeho polorodá sestra (S10E08). Zabije ji, aby se nestala tím, čím je on, a ona mu v poslední chvíli neurotoxinem vymaže paměť (S10E22).
 - **Oliver:** bývalí milenci (S08E03), rivalové o LuthorCorp (S08E12), agentka a její kořist (S09E16), nakonec klidní spolupracovníci (S10E07).
 - **Clark:** nejprve v něm vidí spasitele a tlačí ho k zabití Davise (S08E21), on ji pod vlivem drahokamového kryptonitu málem popraví (S09E13). V S10E05 ji pustí do Watchtower a v S10E10 jí slíbí, že už nebude sama.
 - **Lois a Chloe:** s Lois se popere (S08E22), Chloe jí po dohodě zastaví srdce, aby umlčela sledovací čip, a pak ji oživí (S09E19). V S10E19 na ni Lois namíří pistoli, aby nezničila bránu, kterou se má Clark vrátit z Phantom Zone.
@@ -300,7 +300,7 @@ Tess Mercer vstupuje do seriálu jako Lexova dědička (S08E01) a každý vztah 
 
 ### Kentovi: domov jako protiváha osudu
 
-Jonathan a Martha najdou chlapce po meteoritickém roji v roce 1989 (S01E01) a falešné papíry k adopci jim opatří Lionel z vděčnosti, že Jonathan dovezl zraněného Lexe do nemocnice. Vzápětí jimi Jonathana přitlačí, aby mu pomohl koupit továrnu Rossových (S02E07). `[I]` V prvních sezonách se opakuje stejné rozdělení rolí: Jonathan zakazuje, Martha prostředkuje, Clark porušuje.
+Jonathan a Martha najdou chlapce po meteorickém roji v roce 1989 (S01E01) a falešné papíry k adopci jim opatří Lionel z vděčnosti, že Jonathan dovezl zraněného Lexe do nemocnice. Vzápětí jimi Jonathana přitlačí, aby mu pomohl koupit továrnu Rossových (S02E07). `[I]` V prvních sezonách se opakuje stejné rozdělení rolí: Jonathan zakazuje, Martha prostředkuje, Clark porušuje.
 
 - **Rozkol.** Clarkův pokus zničit loď stojí Marthu nenarozené dítě a Clark uteče (S02E23). Jonathan pro něj přijme sílu od Jor-Ela (S03E01) a slíbí, že mu syna jednou vydá. Dohodu před ženou i synem tají do S03E22.
 - **Dospívání.** Otec přestane rozkazovat. Když ho Clark požádá o požehnání k zásnubám, odpoví, že o tom má rozhodnout sám (S05E12).
@@ -332,7 +332,7 @@ Jonathan a Martha najdou chlapce po meteoritickém roji v roce 1989 (S01E01) a f
 - **Clark a Lionel.** Lionel si o Clarkovi vede složky (S02E12), v S04E06 se s ním vymění o tělo a v S05E19 přizná, že jeho tajemství zná. Chrání ho prostředky, které Clark nesnáší: vydírá Marthu (S05E15), Lanu (S06E16) a samotného Clarka nechá zavřít do klece (S07E14). Proto ho Clark odbude, když mu chce předat medailon s klíčem (S07E15), a po jeho vraždě si to vyčítá (S07E16).
 - **Clark a Kara.** Měla na Zemi chránit miminko a najde dospělého muže (S07E02). On ji učí nenápadnosti samými zákazy (S07E03), důvěra se láme na sporu o jejího otce (S07E04). V S07E15 se obětuje za Lanu, v S08E08 mu pomůže z Phantom Zone. V S10E03 je učitelkou ona a v S10E20 odejde do budoucnosti bez rozloučení.
 - **Chloe a Lois.** Lois přijede do Smallville vyšetřovat sestřenčinu smrt (S04E01). Chloe ji v přehradě uzdraví a sama se probudí až v márnici (S06E22, S07E01). Přesto jí roky tají, co ví o Clarkovi. V S08E17 žije den v její podobě a zjistí, že vlastní život měnit nechce. V S10E21 jí jde za družičku.
-- **Chloe a Lana.** Z rivalek jsou spolubydlící (S02E08). Vazbu narušují Chloina tajemství: v S03E18 jí Lana řekne, že jí nevěří, v S06E10 pozná, že kryje Clarka. V S07E07 Chloe odhalí její sledovací místnost a varuje ji, ať Clarka nestáhne ke dnu.
+- **Chloe a Lana.** Z rivalek jsou spolubydlící (S02E08). Vazbu narušují Chloeina tajemství: v S03E18 jí Lana řekne, že jí nevěří, v S06E10 pozná, že kryje Clarka. V S07E07 Chloe odhalí její sledovací místnost a varuje ji, ať Clarka nestáhne ke dnu.
 - **Lois a Oliver.** Vztah začne omylem, když ho Lois pokládá za poslíčka (S06E03). Loví Green Arrowa a netuší, že s ním chodí (S06E04). Oliver odjede bez vysvětlení (S06E11) a pravdu Lois odhalí v S07E11. V S08E03 ještě zvažuje, zda neměli zůstat spolu, v S09E15 už jeho poměr s Chloe vítá s přehnaným nadšením.
 - **Lana a Jason.** V Paříži začnou chodit bez minulosti (S04E01), ve Smallville z toho je tajný poměr studentky s asistentem trenéra, který stojí Jasona místo (S04E07). Rozvrátí ho honba za kameny a Genevieve. Jason skončí jako únosce, který k Laně ještě něco cítí (S04E21).
 
@@ -372,11 +372,11 @@ Pomlčka znamená, že se vztah v sezoně podstatně nevyvíjí nebo se dvojice 
 - **Dobrý úmysl jako zbraň.** Lex předstírá Lanino těhotenství, aby ji neztratil (S06E18), Lionel vydírá, aby chránil Clarka (S06E16), a Chloe zabíjí, aby jeho tajemství přežilo (S08E07). Seriál tyto činy neomlouvá podle toho, zda vznikly z lásky.
 - **Vybraná rodina.** Kentovi přijmou Clarka (S01E01), Clark Connera (S10E16) a tým Tess (S10E05). Pokrevní rodina naopak ničí Lexe (S07E16) i Jasona, kterého do pátrání po kamenech tlačí matka (S04E21).
 
-> **Mimo seriál:** Komiksová Season 11 ve vztazích pokračuje, například Chloe v ní čeká s Oliverem dítě. Tato kapitola popisuje jen televizní seriál.
+> **Mimo seriál:** Komiksová Season Eleven ve vztazích pokračuje, například Chloe v ní čeká s Oliverem dítě. Tato kapitola popisuje jen televizní seriál.
 
 ## Zdroje
 
-- Epizodní soubory a přehledy sezon v [01_CHRONOLOGIE](../01_CHRONOLOGIE/), hlavně oddíly „Vývoj postav a vztahů"
+- Epizodní soubory a přehledy sezon v [01_CHRONOLOGIE](../01_CHRONOLOGIE/), hlavně oddíly „Vývoj postav a vztahů“
 - Postavy: [Clark Kent](01_Clark_Kent.md), [Lex Luthor](02_Lex_Luthor.md), [Lana Lang](03_Lana_Lang.md), [Chloe Sullivan](04_Chloe_Sullivan.md), [Lois Lane](05_Lois_Lane.md), [Lionel Luthor](06_Lionel_Luthor.md), [Martha Kent](08_Martha_Kent.md), [Oliver Queen](09_Oliver_Queen.md), [Tess Mercer](10_Tess_Mercer.md), [Pete Ross](11_Pete_Ross.md), [Jimmy Olsen](12_Jimmy_Olsen.md), [Kara](13_Kara.md), [Jor-El](15_Jor-El.md)
 - https://smallville.fandom.com/wiki/Clark_and_Lana
 - https://smallville.fandom.com/wiki/Clark_and_Lex

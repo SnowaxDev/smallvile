@@ -1,4 +1,4 @@
-# Sezóna 5 – přehled
+# Sezona 5 – přehled
 
 **Jednou větou:** Clark dostane na chvíli obyčejný život, o který vždycky stál, a za jeho ztrátu i návrat zaplatí smrtí otce, Laninou důvěrou a nakonec svobodou celého světa.
 
@@ -8,7 +8,7 @@
 |---|---|
 | Počet dílů | 22 (S05E01 až S05E22), v pořadí seriálu 89. až 110. díl |
 | Premiéra v USA | 29. září 2005 až 11. května 2006 |
-| Stanice | The WB, čtvrtek 20:00; poslední sezóna před přechodem na The CW |
+| Stanice | The WB, čtvrtek 20:00; poslední sezona před přechodem na The CW |
 | Tvůrci seriálu | Alfred Gough a Miles Millar |
 | Hlavní obsazení | Tom Welling (Clark), Kristin Kreuk (Lana), Michael Rosenbaum (Lex), Erica Durance (Lois, poprvé v hlavním obsazení), Allison Mack (Chloe), John Glover (Lionel), Annette O'Toole (Martha), John Schneider (Jonathan) |
 | Důležití hosté | James Marsters (Milton Fine / Brainiac), Terence Stamp (hlas Jor-Ela), Alan Ritchson (Arthur Curry), Lee Thompson Young (Victor Stone), Denise Quiñones (Andrea Rojas), Camille Mitchell (šerifka Nancy Adams) |
@@ -18,11 +18,11 @@
 
 `[R]` U dílů S05E04 až S05E08 a S05E20 a S05E21 se zdroje rozcházejí v produkčních kódech. Tato složka používá pořadí vysílání.
 
-## O čem sezóna je
+## O čem sezona je
 
 **Dramatická otázka:** Může si Clark zvolit obyčejný život s Lanou, aniž by za to zaplatil někdo jiný?
 
-Odpověď zní ne. Clark v S05E01 dá přednost Laně před slibem Jor-Elovi a přijde o schopnosti. V S05E03 jako člověk zemře a Jor-El ho vrátí k životu, ale za cenu života někoho blízkého. Dluh splatí Jonathan v S05E12. Druhá polovina sezóny ukazuje, co se stane, když ze smrti otce vyroste vina, z viny lež a z lži samota.
+Odpověď zní ne. Clark v S05E01 dá přednost Laně před slibem Jor-Elovi a přijde o schopnosti. V S05E03 jako člověk zemře a Jor-El ho vrátí k životu, ale za cenu života někoho blízkého. Dluh splatí Jonathan v S05E12. Druhá polovina sezony ukazuje, co se stane, když ze smrti otce vyroste vina, z viny lež a z lži samota.
 
 Pod tím běží tři další otázky:
 - **Komu lze věřit?** Fine se tváří jako spojenec a je nepřítel. Lionel se chová jako manipulátor, a přesto mluví pravdu častěji, než Clark čeká.
@@ -33,7 +33,7 @@ Pod tím běží tři další otázky:
 
 Stav na konci S04E22, z něhož S05E01 bez přestávky vychází:
 
-- **Clark Kent** spojil kameny moci v Crystal of Knowledge a ocitl se v Arktidě. Lana o jeho původu neví.
+- **Clark Kent** spojil Kameny moci v Crystal of Knowledge a ocitl se v Arktidě. Lana o jeho původu neví.
 - **Chloe Sullivan** zná jeho sílu od S04E12, Clark o tom neví. Krystal přenesl i ji.
 - **Lana Lang** havarovala u kráteru, v němž přistála černá loď.
 - **Lex Luthor** leží omráčený v jeskyni a posedlost Clarkovým tajemstvím ho neopouští.
@@ -41,7 +41,7 @@ Stav na konci S04E22, z něhož S05E01 bez přestávky vychází:
 - **Jonathan a Martha** jsou v domě, který zasáhl meteor. Jonathanovo srdce je oslabené od událostí S03E01 a S03E12.
 - **Lois Lane** zůstává blízkou přítelkyní rodiny a zpočátku bydlí u Kentových.
 
-## Příběh sezóny po fázích
+## Příběh sezony po fázích
 
 ### Fáze 1: Cena neposlušnosti (S05E01 až S05E03)
 
@@ -51,7 +51,7 @@ Ze stejné lodi, kterou Lana viděla přistát, mezitím vystoupí Aethyr a Nam-
 
 Ztrátu nejdřív prožívá jako úlevu. S Lanou nemusí nic skrývat a poprvé se spolu milují (S05E02). Týž díl ale ukončí jeho přátelství s Lexem: tři pacienti uprchlí z Belle Reve drží jeho rodinu jako rukojmí a nutí ho vykrást LuthorCorp, zatímco Lex vloupání sleduje na záznamu. Clark ho obviní, že ho zkoušel, a oba se poperou.
 
-Bezbrannost má i druhou stranu. Gabriel Duncan, bývalý spolupracovník školních novin, chce jadernou střelou vyhladit Smallville i s mutanty a Clarka postřelí. Clark v nemocnici zemře (S05E03). Jor-El použije tělo Lionela, ze kterého kámen udělal jeho nádobu, a Clarka vzkřísí i se schopnostmi. Zároveň ho varuje, že vrácený život bude vyvážen životem někoho, koho Clark miluje. Clark střelu zastaví, ale rodičům zalže, že si Jor-El nic nevyžádal. Tahle lež a tento dluh určují celou první polovinu sezóny.
+Bezbrannost má i druhou stranu. Gabriel Duncan, bývalý spolupracovník školních novin, chce jadernou střelou vyhladit Smallville i s meteoritem nakaženými a Clarka postřelí. Clark v nemocnici zemře (S05E03). Jor-El použije tělo Lionela, ze kterého kámen udělal jeho nádobu, a Clarka vzkřísí i se schopnostmi. Zároveň ho varuje, že vrácený život bude vyvážen životem někoho, koho Clark miluje. Clark střelu zastaví, ale rodičům zalže, že si Jor-El nic nevyžádal. Tahle lež a tento dluh určují celou první polovinu sezony.
 
 ### Fáze 2: Falešný mentor (S05E04 až S05E08)
 
@@ -69,7 +69,7 @@ Lex váhá, zda dát Jonathana zničit pomluvou. Po přepadení leží v bezvěd
 
 Kampaň mezitím podemílá rodinu Kentových. Jonathan tají výhrůžky i únavu srdce, Lexova stoupenkyně Samantha Drake se ho pokusí zabít a Martha za manželovými zády přijme peníze od Lionela (S05E10). Clark se bojí s Lanou spát, aby jí svou silou neublížil, a místo vysvětlení ji odhání. V S05E11 je ona i Lex rukojmími bývalého policisty Grega Flynna, který chce dokázat existenci lodi. Zahyne při tom šerifka Nancy Adams. Lex Laně řekne, že loď zmizela, a slíbí jí, že od něj vždy uslyší pravdu. Chloe Clarkovi vmete, že by Lana Lexe nepotřebovala, kdyby jí sám nelhal.
 
-Clark proto v S05E12 udělá krok, kterému se vyhýbal celé čtyři předchozí sezóny: vezme Lanu do Pevnosti, ukáže jí své schopnosti a požádá ji o ruku. Lana souhlasí. Jonathan téhož večera porazí Lexe ve volbách do státního senátu. Opilý Lex však z Lany vycítí, že tajemství zná, pronásleduje ji a Lana zahyne při srážce s autobusem. Clark přemluví Jor-Ela, aby vrátil den zpátky, a dostane varování, že osud si vezme někoho jiného.
+Clark proto v S05E12 udělá krok, kterému se vyhýbal celé čtyři předchozí sezony: vezme Lanu do Pevnosti, ukáže jí své schopnosti a požádá ji o ruku. Lana souhlasí. Jonathan téhož večera porazí Lexe ve volbách do státního senátu. Opilý Lex však z Lany vycítí, že tajemství zná, pronásleduje ji a Lana zahyne při srážce s autobusem. Clark přemluví Jor-Ela, aby vrátil den zpátky, a dostane varování, že osud si vezme někoho jiného.
 
 Podruhé Clark ze strachu mlčí. Lana se s ním rozejde, ale přežije. Jonathana tentokrát nic nezdrží, takže dorazí na schůzku s Lionelem. Pohádají se, poperou a Jonathan vzápětí zemře Marthě a Clarkovi v náručí. Clark tedy ví, že by ho Lana přijala, ví, že za její život zaplatil otec, a nemůže jí říct ani jedno.
 
@@ -79,7 +79,7 @@ Clark přeruší školu a žal popírá. Lupiči ukradnou Marthě Jonathanovy ho
 
 V S05E14 pronásleduje Chloe duch zavražděné Gretchen Winters. Případ ji donutí čelit strachu, že zdědila matčinu nemoc, a navštíví Moiru v ústavu. Martha se se synovou podporou rozhodne převzít Jonathanovo křeslo. Lana se ve strachu o Chloe obrátí na Lexe, ne na Clarka, a Lex to Clarkovi dá pocítit.
 
-V S05E15 Clark pomůže Victoru Stoneovi, z něhož firma patřící LuthorCorpu udělala napůl stroj. Victor se rozhodne říct své přítelkyni pravdu, Clark to neudělá. Martha je vydírána záznamem, na němž Clark vychází z výbuchu skladu z S05E11. Lionel hrozbu „odstraní", ale závěr odhalí, že vyděrače sám platil a že zná jméno Kal-El.
+V S05E15 Clark pomůže Victoru Stoneovi, z něhož firma patřící LuthorCorpu udělala napůl stroj. Victor se rozhodne říct své přítelkyni pravdu, Clark to neudělá. Martha je vydírána záznamem, na němž Clark vychází z výbuchu skladu z S05E11. Lionel hrozbu „odstraní“, ale závěr odhalí, že vyděrače sám platil a že zná jméno Kal-El.
 
 ### Fáze 5: Rozpad (S05E16 až S05E20)
 
@@ -87,11 +87,11 @@ Lex chce Clarka od Lany oddělit a najme si hypnotizérku Simone. Ta Clarka při
 
 Lana ztrátu tlumí drogou, která ji na chvíli zabije, aby viděla mrtvé rodiče (S05E17). Při její záchraně dostane dávku i Clark a na prahu smrti potká Jonathana. Otec ho zbaví viny a varuje ho, že Lionel ví všechno. Lana se z krize vzpamatuje, ale oporu hledá u Lexe. V S05E18, kde Clark chrání malou Maddie před jejím vražedným otcem, Lana Lexův polibek opětuje a Lois se stane vedoucí Marthina štábu.
 
-V S05E19 žene propuštěný zaměstnanec Lincoln Cole Lionela s Marthou sérií smrtících her. Lionel je ochoten zemřít, aby Martha přežila. Clark zachytí padající výtah a poprvé před Lionelem otevřeně ukáže svou sílu. Lionel přizná, že tajemství zná od dotyku krystalu v S04E22. Závěr obnoví jeho trans a psaní kryptonských znaků. V S05E20 Clark spatří Lexe a Lanu spolu, neviditelný vrah Graham se mu chce „odvděčit" Lexovou vraždou a Lana Clarkovi vztah potvrdí. Lex mezitím Fineovi ohlásí, že sloučený virus je hotový.
+V S05E19 žene propuštěný zaměstnanec Lincoln Cole Lionela s Marthou sérií smrtících her. Lionel je ochoten zemřít, aby Martha přežila. Clark zachytí padající výtah a poprvé před Lionelem otevřeně ukáže svou sílu. Lionel přizná, že tajemství zná od dotyku krystalu v S04E22. Závěr obnoví jeho trans a psaní kryptonských znaků. V S05E20 Clark spatří Lexe a Lanu spolu, neviditelný vrah Graham se mu chce „odvděčit“ Lexovou vraždou a Lana Clarkovi vztah potvrdí. Lex mezitím Fineovi ohlásí, že sloučený virus je hotový.
 
 ### Fáze 6: Zod přichází (S05E21 a S05E22)
 
-Clark a Martha vidí Jonathana, který žádá Lionelovu smrt. Je to Fine v cizí podobě. Clark se Lionela chystá zabít, zarazí ho však věta, že skutečný Jonathan by to nechtěl. Lionel v transu Finea zažene a ukáže Clarkovi skříň plnou zápisků. Opakuje se v nich varování „Zod is coming." Fine mezitím vpíchne Lexovi upravenou látku a Lexovi se začnou rány okamžitě hojit (S05E21).
+Clark a Martha vidí Jonathana, který žádá Lionelovu smrt. Je to Fine v cizí podobě. Clark se Lionela chystá zabít, zarazí ho však věta, že skutečný Jonathan by to nechtěl. Lionel v transu Finea zažene a ukáže Clarkovi skříň plnou zápisků. Opakuje se v nich varování „Zod is coming.“ Fine mezitím vpíchne Lexovi upravenou látku a Lexovi se začnou rány okamžitě hojit (S05E21).
 
 V S05E22 si černá loď Lexe odnese a vrátí ho se sílou, rychlostí a nezranitelností. Jor-El vydá Clarkovi dýku a nařídí mu zabít Zodovu nádobu. Tou je Lex. Lana se dozví, že ho Clark možná zabije, a postaví se za Lexe, protože ten jí na rozdíl od Clarka říká pravdu. Fine vypustí počítačový virus, po světě padá elektřina a začínají nepokoje. Clark přemůže Lexe, zabít ho odmítne a hodí dýku po Fineovi. Právě tím otevře Zodovi cestu.
 
@@ -110,8 +110,8 @@ V S05E22 si černá loď Lexe odnese a vrátí ho se sílou, rychlostí a nezran
 
 ## Hlavní protivníci
 
-- **Milton Fine / Brainiac** je hlavní protivník sezóny. Jde o umělou inteligenci stvořenou k osvobození Zoda. Nebojuje silou, ale tím, že zneužije Clarkův strach: z odhalení (S05E07), o matku (S05E08) a žal po otci (S05E21).
-- **Generál Zod** je po celou sezónu cílem a hrozbou. Skutečně vystoupí až v závěru S05E22.
+- **Milton Fine / Brainiac** je hlavní protivník sezony. Jde o umělou inteligenci stvořenou k osvobození Zoda. Nebojuje silou, ale tím, že zneužije Clarkův strach: z odhalení (S05E07), o matku (S05E08) a žal po otci (S05E21).
+- **Generál Zod** je po celou sezonu cílem a hrozbou. Skutečně vystoupí až v závěru S05E22.
 - **Lex Luthor** se mění z bývalého přítele v protivníka: Leviathan (S05E04), pokusy na Victorovi (S05E15), Simone (S05E16). Ve finále je však zároveň obětí.
 - **Lionel Luthor** je protivníkem podle zdání i skutků. Podílí se na poslední noci Jonathanova života (S05E12) a podvádí Marthu (S05E15), ale chrání Clarkovo tajemství (S05E19).
 - **Epizodní protivníci:** Aethyr a Nam-Ek (S05E01), Tommy Lee a Twins (S05E02), Gabriel Duncan (S05E03), Buffy Sanders (S05E05), Mr. Lyon (S05E06), Samantha Drake (S05E10), Greg Flynn a Harris (S05E11), Snake (S05E13), Michael Westmore (S05E14), Alistair Kreig (S05E15), Simone Chesterman (S05E16), Lance (S05E17), Tyler McKnight (S05E18), Lincoln Cole (S05E19), Graham Garrett (S05E20).
@@ -131,7 +131,7 @@ V S05E22 si černá loď Lexe odnese a vrátí ho se sílou, rychlostí a nezran
 
 ## Vztahy
 
-- **Clark a Chloe** jsou nejpevnější vztah sezóny. Chloe ho kryje, zachraňuje a zároveň mu jako jediná otevřeně říká, že si Lanu ztrácí sám (S05E11, S05E20). Kritickou zkoušku představuje S05E07, kdy ji v bludech obviní ze zrady.
+- **Clark a Chloe** jsou nejpevnější vztah sezony. Chloe ho kryje, zachraňuje a zároveň mu jako jediná otevřeně říká, že si Lanu ztrácí sám (S05E11, S05E20). Kritickou zkoušku představuje S05E07, kdy ji v bludech obviní ze zrady.
 - **Clark a Lana** ztroskotají na opakujícím se vzorci: Lana se ptá, Clark uhne a ona hledá odpověď jinde. V jediné verzi dne, kdy jí Clark pravdu řekl, by si ho vzala. Tu verzi si pamatuje jen on (S05E12).
 - **Lex a Lana** se sbližují přes společný výzkum a slib upřímnosti. Základ je přitom nepoctivý, protože rozchod s Clarkem Lex sám objednal (S05E16) a Lana to neví `[I]`.
 - **Clark a Jonathan** procházejí od lži (S05E03) přes přiznání (S05E08) k požehnání, které platná verze dne vymazala (S05E12). Uzavření dostanou až na prahu smrti (S05E17).
@@ -142,7 +142,7 @@ V S05E22 si černá loď Lexe odnese a vrátí ho se sílou, rychlostí a nezran
 ## Prostředí
 
 - **Fortress of Solitude** je nové mytologické centrum: škola (S05E01), místo vzkříšení (S05E03), bojiště (S05E08), místo vyznání i trestu (S05E12).
-- **Kent Farm** se po meteorickém dešti obnovuje (S05E02), slouží jako volební kulisa (S05E10) a stane se místem Jonathanovy smrti (S05E12) i finálového souboje (S05E22).
+- **Kent Farm** se po meteorickém roji obnovuje (S05E02), slouží jako volební kulisa (S05E10) a stane se místem Jonathanovy smrti (S05E12) i finálového souboje (S05E22).
 - **Metropolis** získává na váze. Lana a Chloe studují na Metropolis University, Chloe pracuje v suterénu Daily Planet a ve finále město propadá chaosu.
 - **Central Kansas A&M University** je Clarkova škola a Fineovo loviště. Clark studium přeruší v S05E13.
 - **Luthor Mansion a Warehouse 15** představují Lexova tajemství. Sklad je zničen v S05E11.
@@ -162,7 +162,7 @@ V S05E22 si černá loď Lexe odnese a vrátí ho se sílou, rychlostí a nezran
 - **Černý krystal** (S05E08) a **kryptonská dýka** (S05E22) otevírají cestu Zodovi.
 - **Hrdinové DC:** Arthur Curry (S05E04), Andrea Rojas (S05E13), Victor Stone (S05E15).
 
-`[R]` Podle wiki k S05E01 ztratil Clark schopnosti pošesté, podle její stránky k sezóně teprve potřetí. Stránka sezóny počítá jen S01E12 a S03E09, epizodní článek i kratší a zvláštní případy.
+`[R]` Podle wiki k S05E01 ztratil Clark schopnosti pošesté, podle její stránky k sezoně teprve potřetí. Stránka sezony počítá jen S01E12 a S03E09, epizodní článek i kratší a zvláštní případy.
 
 ## Klíčové zvraty
 
@@ -183,7 +183,7 @@ V S05E22 si černá loď Lexe odnese a vrátí ho se sílou, rychlostí a nezran
 
 ## Finále a cliffhanger
 
-Vyvrcholení S05E22 obrací Clarkovu největší přednost proti němu. Fine počítá s tím, že Clark přítele nezabije, a nechá ho zaútočit na sebe. Dýka zasáhne Finea, portál se otevře a Zodův duch vstoupí do Lexe. Zod nabídne Clarkovi, aby se přidal. Clark odmítne a skončí uvězněný v Phantom Zone.
+Vyvrcholení S05E22 obrací Clarkovu největší přednost proti němu. Fine počítá s tím, že Clark přítele nezabije, a nechá ho zaútočit na sebe. Dýka zasáhne Finea, portál se otevře a Zodův duch vstoupí do Lexe. Zod nabídne Clarkovi, aby se přidal. Clark odmítne a skončí uvězněný ve Phantom Zone.
 
 Na konci tedy zůstává:
 - **Clark** ve vězení, které se vzdaluje vesmírem,
@@ -193,7 +193,7 @@ Na konci tedy zůstává:
 - **Chloe a Lionel** v rukou davu,
 - **Země** bez elektřiny a v nepokojích.
 
-## Co přechází do další sezóny
+## Co přechází do další sezony
 
 - **Únik z Phantom Zone a vypuzení Zoda** (S06E01). Spolu s Clarkem uniknou i další vězni, kteří se stanou novou hrozbou.
 - **Dark Thursday:** svět i Smallville se vzpamatovávají z katastrofy (S06E02, S06E03).
@@ -202,10 +202,10 @@ Na konci tedy zůstává:
 - **Budoucí tým hrdinů:** Arthur Curry a Victor Stone se vracejí v S06E11.
 - **Polibek Clarka a Chloe**, který se Clark pokusí rozebrat v S06E01.
 - **Martha v senátu** a její nevyjasněný vztah k Lionelovi, který zná Clarkovo tajemství.
-- **Nedokončený výcvik:** Clark se k němu vrátí až v S09E01.
+- **Nedokončený výcvik:** Clark se k němu odhodlá v S07E02, soustavně cvičí až v S09E01.
 - **Brainiac** se vrací v S07E10.
 
-## Problémy sezóny
+## Problémy sezony
 
 - **Status Clarka a Lany po S05E12.** Lana se s ním v platné verzi dne rozejde, S05E14 až S05E16 je však berou jako pár. Zdroje žádné usmíření nepopisují.
 - **Opakované kolo tajnosti.** `[I]` Clark se dozví, že by ho Lana přijala, a přesto mlčí dál. Strach po její smrti to vysvětluje jen částečně a střední díly kvůli tomu opakují týž rozhovor.
@@ -215,7 +215,7 @@ Na konci tedy zůstává:
 - **Fineova krycí identita.** `[R]` V S05E16 ho Lex považuje za člověka ministerstva zahraničí, v S05E21 mluví o CIA.
 - **Virus, nebo vakcína.** `[R]` Zdroje popisují látku, kterou Fine vpíchl Lexovi, různě (S05E21).
 - **Lionelova vina zůstává rozmazaná.** Co Jonathanovi ukázal, S05E12 neodhalí. Vysvětlení v S05E21 stojí jen na jeho vlastních slovech.
-- **Kolísavá kvalita samostatných dílů.** Gough a Millar označili S05E05 za možná nejhorší díl seriálu, Gough S05E14 za nejnudnější díl sezóny. S05E16 lehce přechází fakt, že Clarkovo sblížení se Simone bylo vynucené.
+- **Kolísavá kvalita samostatných dílů.** Gough a Millar označili S05E05 za možná nejhorší díl seriálu, Gough S05E14 za nejnudnější díl sezony. S05E16 lehce přechází fakt, že Clarkovo sblížení se Simone bylo vynucené.
 - **Rychlé uzdravení.** Lex je dvakrát těžce postřelen (S05E09, S05E11) a následky téměř nenese.
 - **Rychlost podle potřeby.** `[I]` Clark doběhne do Hondurasu během okamžiku (S05E21 podle poznámek wiki), k Lanině nehodě to ale nestihne (S05E12).
 

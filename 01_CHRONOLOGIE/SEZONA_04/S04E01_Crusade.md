@@ -18,7 +18,7 @@ dulezitost: 5
 **Logline:** Lois Lane pátrá po smrti své sestřenice Chloe a v kukuřici najde nahého Clarka, z něhož Jor-El udělal chladného Kal-Ela posedlého hledáním kryptonských kamenů; Martha musí svého syna doslova vyrvat z jeho vlastního těla.
 
 ## Výchozí situace
-Finále třetí sezony (S03E22) nechalo téměř všechny hlavní postavy na hraně smrti. Clark vstoupil v jeskyních do světla, aby zachránil Jonathana, kterého Jor-El škrtil energetickým provazcem, a Jor-El slíbil, že se jeho syn „znovu narodí". Jonathan zůstal v bezvědomí ležet na podlaze jeskyně. Do polí Kentových se vypálil kryptonský symbol. Dům, v němž měla Chloe s otcem Gabem přečkat dobu do Lionelova procesu, vyletěl do vzduchu ve chvíli, kdy do něj vešli. Lex se zhroutil po sklence otrávené brandy a Lionel seděl ve vazbě s vyholenou hlavou. Clark navíc před zmizením ukončil přátelství s Lexem, protože objevil jeho tajnou místnost plnou materiálů o sobě, a Lana odletěla do Paříže; Clark na letiště dorazil, ale když ji uviděl s Lexem, zmizel bez rozloučení.
+Finále třetí sezony (S03E22) nechalo téměř všechny hlavní postavy na hraně smrti. Clark vstoupil v jeskyních do světla, aby zachránil Jonathana, kterého Jor-El škrtil energetickým provazcem, a Jor-El slíbil, že se jeho syn „znovu narodí“. Jonathan zůstal v bezvědomí ležet na podlaze jeskyně. Do polí Kentových se vypálil kryptonský symbol. Dům, v němž měla Chloe s otcem Gabem přečkat dobu do Lionelova procesu, vyletěl do vzduchu ve chvíli, kdy do něj vešli. Lex se zhroutil po sklence otrávené brandy a Lionel seděl ve vazbě s vyholenou hlavou. Clark navíc před zmizením ukončil přátelství s Lexem, protože objevil jeho tajnou místnost plnou materiálů o sobě, a Lana odletěla do Paříže; Clark na letiště dorazil, ale když ji uviděl s Lexem, zmizel bez rozloučení.
 
 ## Děj
 1. **Videodeník a blesk.** Mladá žena sleduje záznam, který po sobě zanechala Chloe. Chloe v něm říká, že pokud se video přehrává, něco se jí stalo, a že pravdu může zjistit jedině Clark. Žena se vydá na farmu Kentových, ale zabloudí mezi poli. Těsně před autem udeří blesk, vůz sjede do kukuřice a vzápětí se několik blesků spojí do koule světla, která exploduje. V porostu zůstane vypálený pětiúhelník a uprostřed něj nahý Clark, který netuší, kdo je. Odmítá řeč o nemocnici a ptá se jí na jméno. Představí se jako Lois Lane.
@@ -29,11 +29,11 @@ Finále třetí sezony (S03E22) nechalo téměř všechny hlavní postavy na hra
 
 4. **Jonathan v kómatu.** Martha předčítá manželovi, který nejeví známky vědomí. Dr. Harden ho označuje za mozkově mrtvého, připomíná, že pojišťovna další léčbu nezaplatí, a nabádá Marthu, ať myslí na budoucnost. Martha odpoví, že její budoucností je Jonathan, a odpojení přístrojů odmítne.
 
-5. **Martha najde syna.** Lois se pokouší Clarkovi vysvětlit, proč do Smallville přijela, ten je však netečný a chce pryč. Když mu zastoupí cestu, prostě ji zvedne a odstaví stranou. Na chodbě na něj narazí Martha. Nepoznává ji a tvrdí, že čeká na „znamení". Martha pohotově slíbí, že mu je pomůže najít, a odveze ho. Lois se až po jejich odchodu dozví, že její nález byl právě ten Clark Kent, kterého hledala.
+5. **Martha najde syna.** Lois se pokouší Clarkovi vysvětlit, proč do Smallville přijela, ten je však netečný a chce pryč. Když mu zastoupí cestu, prostě ji zvedne a odstaví stranou. Na chodbě na něj narazí Martha. Nepoznává ji a tvrdí, že čeká na „znamení“. Martha pohotově slíbí, že mu je pomůže najít, a odveze ho. Lois se až po jejich odchodu dozví, že její nález byl právě ten Clark Kent, kterého hledala.
 
 6. **Lex v Egyptě.** Lex tam získá prastarou sošku a zaplatí velkou sumu za to, aby po jeho návštěvě nezůstala stopa. V letadle mu Dr. Vaughn připomíná, že přežil otravu, která by většinu lidí zabila. Každých 72 hodin si musí nechat čistit krev, jinak mu selžou orgány.
 
-7. **„Clark Kent je mrtvý."** Martha se na farmě snaží probudit synovu paměť. Ukáže mu fotografii Jonathana; odpoví, že ten člověk je pro něj mrtvý. Martha pochopí, že za jeho chladem stojí Jor-El, a křičí, ať jí syna vrátí. V Lexově letadle mezitím turbulence rozbije sošku a odhalí v ní ukrytý kámen. Clarkovi v tu chvíli projede hlavou pronikavý zvuk. Prohlásí se za Kal-Ela z Kryptonu, oznámí, že nastal čas naplnit svůj osud, odrazí se od země a před Marthinýma očima odletí.
+7. **„Clark Kent je mrtvý.“** Martha se na farmě snaží probudit synovu paměť. Ukáže mu fotografii Jonathana; odpoví, že ten člověk je pro něj mrtvý. Martha pochopí, že za jeho chladem stojí Jor-El, a křičí, ať jí syna vrátí. V Lexově letadle mezitím turbulence rozbije sošku a odhalí v ní ukrytý kámen. Clarkovi v tu chvíli projede hlavou pronikavý zvuk. Prohlásí se za Kal-Ela z Kryptonu, oznámí, že nastal čas naplnit svůj osud, odrazí se od země a před Marthinýma očima odletí.
 
 8. **Lanin náhrobek.** Lana a Jason jdou do kostela, kde má Lana na hodinu dějin umění pořídit otisk náhrobku hraběnky Margaret Isobel Thoreaux. Když se dotkne symbolu na hrobce, projede jí prudká vlna energie.
 
@@ -52,7 +52,7 @@ Finále třetí sezony (S03E22) nechalo téměř všechny hlavní postavy na hra
 ## Vyvrcholení
 U východu z jeskyně čeká Martha a přitiskne Kal-Elovi černý kryptonit na hruď. Tělo se rozdvojí a Clark s Kal-Elem spolu začnou bojovat. Martha hodí kámen Clarkovi, ten ho do svého protějšku vrazí a obě části se spojí zpět, tentokrát s Clarkem u kormidla. Ve stejném okamžiku se v nemocnici zázračně probere Jonathan.
 
-Druhé vyvrcholení patří Lois. Dostane se k Lionelovi tím, že se vydává za Marthu Kent, a řekne mu do očí, že výbuch bezpečného domu nebyla nehoda. Při odchodu ho znejistí poznámkou, zda na něj někdo nešije boudu. Pak jde na hřbitov k náhrobku s nápisem „Chloe Sullivan 1987–2004" a slíbí, že viníka najde, i kdyby na to byla sama. Za ní se objeví Clark: sama nebude. Nabídne jí pomoc i střechu nad hlavou. Když ho nechá o samotě, prohlédne rentgenovým zrakem rakev, zjistí, že je prázdná, a oznámí Lois, že Chloe žije.
+Druhé vyvrcholení patří Lois. Dostane se k Lionelovi tím, že se vydává za Marthu Kent, a řekne mu do očí, že výbuch bezpečného domu nebyla nehoda. Při odchodu ho znejistí poznámkou, zda na něj někdo nešije boudu. Pak jde na hřbitov k náhrobku s nápisem „Chloe Sullivan 1987–2004“ a slíbí, že viníka najde, i kdyby na to byla sama. Za ní se objeví Clark: sama nebude. Nabídne jí pomoc i střechu nad hlavou. Když ho nechá o samotě, prohlédne rentgenovým zrakem rakev, zjistí, že je prázdná, a oznámí Lois, že Chloe žije.
 
 ## Vedlejší linie
 - **Lana a Jason:** nový vztah, který Lana v Paříži navázala bez smallvillské minulosti; znamení na zádech však do něj hned vnáší tajemství, které před Jasonem skrývá.
@@ -60,7 +60,7 @@ Druhé vyvrcholení patří Lois. Dostane se k Lionelovi tím, že se vydává z
 - **Účty za nemocnici:** pojišťovna odmítá platit; finanční tlak na Kentovy pokračuje v S04E03.
 
 ## Vývoj postav a vztahů
-- **Clark:** seriál odhaluje jeho třetí tvář. Po běžném Clarkovi a nespoutaném „Kalovi" pod červeným kryptonitem přichází Kal-El, chladný vykonavatel cizího plánu bez vazeb na lidi.
+- **Clark:** seriál odhaluje jeho třetí tvář. Po běžném Clarkovi a nespoutaném „Kalovi“ pod červeným kryptonitem přichází Kal-El, chladný vykonavatel cizího plánu bez vazeb na lidi.
 - **Martha:** hlavní hybatelka epizody. Odmítne se vzdát manžela i syna, shání pomoc a nakonec osobně zasáhne proti bytosti, která umí létat.
 - **Lois:** vstupuje jako drzá, vytrvalá a k pravidlům neuctivá, ale žene ji věrnost sestřenici. S Clarkem je nejprve svede náhoda, na konci společný cíl.
 - **Lex:** otrava z něj udělala muže závislého na čištění krve; pátrání po kamenech tají i za cenu velkých úplatků.
@@ -75,7 +75,7 @@ Kukuřičné pole, kde Clark dopadne, je podle producentů (Smallville magazine 
 - **Schopnosti:** síla, rentgenový zrak, přitahování předmětu na dálku a první plnohodnotný let. Létá Kal-El, ne vědomý Clark.
 - **Znamení přenosu (Mark of Transference):** symbol z hrobky Isobel Thoreaux na Laniných zádech.
 - **Symbol na hrudi:** Jor-Elův vypálený znak je na Kal-Elovi vidět naposledy při souboji.
-- **Název:** křížová výprava je Kal-Elovo i Lexovo hledání kamenů a také pátrání Lois; symbol vypálený na poli v S03E22 znamená podle epizody právě „crusade".
+- **Název:** křížová výprava je Kal-Elovo i Lexovo hledání kamenů a také pátrání Lois; symbol vypálený na poli v S03E22 znamená podle epizody právě „crusade“.
 
 - **Úvodní titulky:** při premiéře v nich chybělo jméno Allison Mack, aby diváci věřili Chloeině smrti; reprízy a DVD už mají standardní titulky.
 - **Nové tváře:** první díl s Ericou Durance (Lois Lane) a Jensenem Acklesem (Jason Teague), zároveň první premiéra sezony bez Peta Rosse.
@@ -92,7 +92,7 @@ Kukuřičné pole, kde Clark dopadne, je podle producentů (Smallville magazine 
 ## Problémy a nelogičnosti
 - **Rok narození Chloe:** náhrobek uvádí 1987, v S04E08 však slaví osmnáctiny. Wiki nabízí chybu produkce, posun děje, nebo nedbalost těch, kdo pohřeb zinscenovali.
 - **Lexova nemoc:** životně důležité čištění krve se po této epizodě už nezmíní. Wiki soudí, že ho vyléčil aktivovaný Kámen ohně, v ději to však vysloveno není.
-- **Lékařka v letadle:** recap wiki při přepadení jmenuje Dr. Harden, která ale pracuje v nemocnici ve Smallville; na palubu s Lexem nastupovala Dr. Vaughn. Zjevně jde o záměnu ve zdroji. `[I]`
+- **Lékařka v letadle:** souhrn na wiki při přepadení jmenuje Dr. Harden, která ale pracuje v nemocnici ve Smallville; na palubu s Lexem nastupovala Dr. Vaughn. Zjevně jde o záměnu ve zdroji. `[I]`
 - **Jonathanovo probuzení:** souběh s Clarkovým návratem naznačuje Jor-Elův vliv, epizoda ho nevysvětluje. `[I]`
 - **Lanin přesun z kostela do bytu** zůstává neobjasněný.
 - **Clarkovo oznámení, že Chloe žije:** prázdná rakev to sama nedokazuje a Lois nemůže vědět, z čeho Clark vychází. `[I]`

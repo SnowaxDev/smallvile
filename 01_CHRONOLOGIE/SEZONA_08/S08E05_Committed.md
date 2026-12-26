@@ -82,7 +82,7 @@ Klenotnictví navozuje dojem bezpečného předsvatebního světa, sklep pod ní
 
 ## Důsledky a návaznosti
 - Připomíná S05E19, kde maskovaný muž nutil Lionela a Marthu do smrtící hry; motiv je ale jiný.
-- S08E08: Lois a Clark se spolu ocitnou v Phantom Zone.
+- S08E08: Lois a Clark se spolu ocitnou ve Phantom Zone.
 - S08E10: na svatbě Chloe a Jimmyho se Clark a Lois málem políbí, vyruší je Lanin návrat.
 - S08E16: manželství Chloe a Jimmyho se kvůli tajnostem a Davisovi rozpadá.
 - S08E22: na Jimmyho pohřbu se objeví jeho otec a mladší bratr.

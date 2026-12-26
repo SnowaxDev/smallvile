@@ -1,6 +1,6 @@
 # Dějové linie seriálu
 
-Dokument rozkládá deset sezón na samostatné linie. U každé je otázka, na kterou linie odpovídá, začátek, kroky s kódy epizod, vrchol, rozuzlení a volné konce. Podrobný děj je v souborech epizod, souvislosti jednotlivých let v přehledech sezón.
+Dokument rozkládá deset sezon na samostatné linie. U každé je otázka, na kterou linie odpovídá, začátek, kroky s kódy epizod, vrchol, rozuzlení a volné konce. Podrobný děj je v souborech epizod, souvislosti jednotlivých let v přehledech sezon.
 
 Formulace dramatické otázky a volba vrcholu jsou vždy výklad, ne údaj z děje. Platí to pro celý dokument, proto je značka `[I]` dál jen u hodnotících vět uvnitř textu.
 
@@ -72,9 +72,9 @@ flowchart TD
 
 Přerušovaná šipka vede od Lexe k finále: Lex, který kouli použil, se vrátí v těle z klonů a oba si před závěrečným bojem potvrdí, že zůstanou protivníky (S10E22).
 
-## Matice linií a sezón
+## Matice linií a sezon
 
-● hlavní linie sezóny · ○ vedlejší nebo přípravná · – bez významu. Zařazení je redakční odhad podle počtu a váhy epizod. `[I]`
+● hlavní linie sezony · ○ vedlejší nebo přípravná · – bez významu. Zařazení je redakční odhad podle počtu a váhy epizod. `[I]`
 
 | Linie | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -99,7 +99,7 @@ Přerušovaná šipka vede od Lexe k finále: Lex, který kouli použil, se vrá
 | 19. Blur a dvojí identita | – | – | – | – | – | – | – | ● | ● | ● |
 | 20. Checkmate a VRA | – | – | – | – | – | – | – | – | ● | ● |
 
-Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy i Lanou mizí tři nosné linie z osobního patra a místo nich nastupují Lois, Blur a tým. `[I]`
+Z tabulky je vidět zlom mezi sedmou a osmou sezonou. S Lexem, Lionelem a brzy i Lanou mizí tři nosné linie z osobního patra a místo nich nastupují Lois, Blur a tým. `[I]`
 
 ---
 
@@ -118,8 +118,8 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 - *Chloe.* Uvidí Clarka zachytit padající auto (S04E12), mlčí a přizná se až po druhém roji (S05E01). Clark jí na oplátku řekne i o svém původu. Je to první přítel, který pravdu unese bez odchodu. `[I]` O paměť ji Clark připraví až ve snaze zbavit ji Brainiaca (S08E09) a vrátí se jí po zásahu Legie (S08E11).
 - *Lana.* Pravdu slyší v den, který Jor-El vrátí zpět (S05E12). Schopnosti pak uvidí potají ve vinném sklepě (S06E16) a o původu si s Clarkem promluví až těsně před svou předstíranou smrtí (S06E22).
 - *Lionel.* Přizná, že ví, když před ním Clark zachytí výtah (S05E19). Podle jeho slov od chvíle, kdy držel kámen. `[R]` S08E18 naznačuje, že o dítěti z hvězd věděl už v roce 1989.
-- *Lex.* Čtyřikrát pravdu zahlédne a čtyřikrát o ni přijde: po transu (S01E11), po elektrošoku (S03E09), po spojení obou polovin (S04E17) a s vrácením dne, v němž zemřela Lana (S05E12). Zůstane mu až ta z Pevnosti (S07E20), a to do chvíle, kdy mu Tess vymaže celou paměť (S10E22).
-- *Spolubojovníci.* Bart ho pozná při krádeži (S04E05), s Oliverem si tajemství odkryjí navzájem (S06E04). Jimmy uhodne správně, ale nechá si to vymluvit inscenovanou záchranou (S08E07). Jistotu získá v den své smrti (S08E22). Tess po důkazu pátrá celou osmou sezónu (S08E16) a oboustranná hra na nevědomost končí v S09E07.
+- *Lex.* Pětkrát pravdu zahlédne a pětkrát o ni přijde: po transu (S01E11), po elektrošoku (S03E09), po spojení obou polovin (S04E17), s vrácením dne, v němž zemřela Lana (S05E12), a po Zodově posedlosti (S05E22, S06E01). Zůstane mu až ta z Pevnosti (S07E20), a to do chvíle, kdy mu Tess vymaže celou paměť (S10E22).
+- *Spolubojovníci.* Bart ho pozná při krádeži (S04E05), s Oliverem si tajemství odkryjí navzájem (S06E04). Jimmy uhodne správně, ale nechá si to vymluvit inscenovanou záchranou (S08E07). Jistotu získá v den své smrti (S08E22). Tess po důkazu pátrá celou osmou sezonu (S08E16) a oboustranná hra na nevědomost končí v S09E07.
 - *Zveřejnění nanečisto.* Vydíraný novinářkou Lindou Lake se Clark přes Loisin článek prozradí celému světu. Nejdřív ho oslavují, pak ho Linda obviní z invaze a z vraždy Lexe, přijdou agenti a on čas vrátí (S08E15).
 
 **Vrchol.** Polibek u telefonní budky, z něhož Lois pozná, že Blur je Clark (S09E21). Tajemství tu poprvé padne díky vztahu, ne navzdory jemu. `[I]`
@@ -279,7 +279,7 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 
 **Vrchol.** Isobel kamenem probodne Genevieve Teague. Lidská krev na krystalu přivolá druhý meteorický roj a černou loď (S04E22).
 
-**Rozuzlení.** Clark kameny spojí a hodí výsledný krystal do ledu, kde vyroste Fortress of Solitude (S04E22, S05E01). Crystal of Knowledge se v osmé sezóně najde v jejích troskách a Pevnost z něj vznikne znovu (S08E01, S08E09).
+**Rozuzlení.** Clark kameny spojí a hodí výsledný krystal do ledu, kde vyroste Fortress of Solitude (S04E22, S05E01). Crystal of Knowledge se v osmé sezoně najde v jejích troskách a Pevnost z něj vznikne znovu (S08E01, S08E09).
 
 **Volné konce.** Neznámý plátce mučení v Šanghaji (S04E15). Lionelova slova, že Lana je „vyvolená“ (S04E21). Přemístění kamenů mezi majiteli se děje často mimo obraz.
 
@@ -297,7 +297,7 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 
 **Volné konce.** `[R]` Kdo zabil jednotlivé členy: Patricia viní Lionela, jeho údajná vina na Swannově smrti však nesedí s jeho stavem v S04E15. U Oliverových rodičů S08E03 Lionelovu vinu potvrdí. Celá společnost je dodatečná konstrukce a zpětně mění význam starších setkání, například Lionela se Swannem v S03E17. `[I]`
 
-**Příbuzný motiv: Naman a Sageeth.** Kawatchská legenda mluví o ochránci a o bratrovi, který se proti němu obrátí (S02E10). Čepel Palak se má rozpadnout v ruce Sageetha a rozpadne se ve chvíli, kdy po ní sáhnou Lionel i Lex (S03E20). Sedmá sezóna vyloží legendu jako střet Clarka s Lexem (S07E19), osmá ji přepíše: Tess za Sageetha pokládá Davise (S08E18). Jednoznačné rozhodnutí seriál nedá.
+**Příbuzný motiv: Naman a Sageeth.** Kawatchská legenda mluví o ochránci a o bratrovi, který se proti němu obrátí (S02E10). Čepel Palak se má rozpadnout v ruce Sageetha a rozpadne se ve chvíli, kdy po ní sáhnou Lionel i Lex (S03E20). Sedmá sezona vyloží legendu jako střet Clarka s Lexem (S07E19), osmá ji přepíše: Tess za Sageetha pokládá Davise (S08E18). Jednoznačné rozhodnutí seriál nedá.
 
 ### 11. Zod a Phantom Zone
 
@@ -307,7 +307,7 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 
 **Kroky, první Zod.** Fine přiměje Clarka vložit do Pevnosti černý krystal (S05E08). Když to nevyjde, upraví pro Zoda Lexovo tělo (S05E21). Jor-El přikáže nádobu zabít, Clark odmítne, hodí dýku po Fineovi a portál otevře (S05E22). Unikne díky Raye a krystalu, do něhož Zoda vtáhne při předstíraném podání ruky (S06E01).
 
-**Kroky, uprchlíci.** S Clarkem se dostanou ven další vězni. Během šesté sezóny je střídavě loví on a John Jones: Gloria (S06E03), Baern, který zabije Rayu (S06E06), Aldar (S06E08), Hudson s falešnou psychiatrií (S06E12), Titan (S06E17). Poslední fantom si vezme Clarkovu DNA a je z něj Bizarro (S06E22). Slunce ho oslabí (S07E01), později Clarka na měsíc nahradí a zničí ho modrý kryptonit (S07E10).
+**Kroky, uprchlíci.** S Clarkem se dostanou ven další vězni. Během šesté sezony je střídavě loví on a John Jones: Gloria (S06E03), Baern, který zabije Rayu (S06E06), Aldar (S06E08), Hudson s falešnou psychiatrií (S06E12), Titan (S06E17). Poslední fantom si vezme Clarkovu DNA a je z něj Bizarro (S06E22). Slunce ho oslabí (S07E01), později Clarka na měsíc nahradí a zničí ho modrý kryptonit (S07E10).
 
 **Kroky, druhý Zod.** Orb přivede mladšího majora, který neví, čím se stal (S08E22). Jeho příběh patří k linii Kandoru (č. 15).
 
@@ -321,7 +321,7 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 
 **Začátek.** Z černé lodi vyteče kov a složí se v profesora Miltona Finea (S05E01).
 
-**Kroky.** Fine si získá důvěru pravdou o Lexovi (S05E04), stříbrným kryptonitem Clarka odcizí blízkým (S05E07) a onemocněním Marthy ho dovede k Zodovi (S05E08). Po porážce se vrátí přes Honduras a Lexe (S05E16, S05E21) a na počátku nepokojů vypne světovou elektřinu (S05E22). V sedmé sezóně unikne jako tekutina (S07E07), vysaje svého tvůrce Dax-Ura (S07E10), uvězní Lanu v jejím těle (S07E15) a pokusí se zabít Clarka jako nemluvně (S07E17, S07E18). Ve finále vystupuje jako Kara a dovede Lexe k přesvědčení, že je předurčený Poutníka zastavit (S07E20).
+**Kroky.** Fine si získá důvěru pravdou o Lexovi (S05E04), stříbrným kryptonitem Clarka odcizí blízkým (S05E07) a onemocněním Marthy ho dovede k Zodovi (S05E08). Po porážce se vrátí přes Honduras a Lexe (S05E16, S05E21) a na počátku nepokojů vypne světovou elektřinu (S05E22). V sedmé sezoně unikne jako tekutina (S07E07), vysaje svého tvůrce Dax-Ura (S07E10), uvězní Lanu v jejím těle (S07E15) a pokusí se zabít Clarka jako nemluvně (S07E17, S07E18). Ve finále vystupuje jako Kara a dovede Lexe k přesvědčení, že je předurčený Poutníka zastavit (S07E20).
 
 **Vrchol.** Ovládne Chloe. Legie z budoucnosti radí ji zabít, Clark trvá na záchraně a uspěje (S08E11).
 
@@ -335,7 +335,7 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 
 **Začátek.** Falešná Kara vybere Jonathanův dluh (S03E22). Skutečná se probudí, když voda z přehrady zaplaví její loď (S07E01, S07E02).
 
-**Kroky.** Jor-El nařídí Clarkovi na ni dohlížet, ale nevěří jejímu otci (S07E02). Vymazaná vzpomínka ukáže, že Zor-El toužil po Laře a chtěl bratra zabít (S07E06). Po Zor-Elově pokusu vyhubit lidstvo přijde Kara o paměť (S07E08) a s Lexem hledá, kdo je (S07E13). Paměť jí Jor-El vrátí na Chloinu prosbu (S07E14). Aby zachránila Lanu, vydá se Brainiacovi (S07E15) a skončí ve Phantom Zone (S07E20).
+**Kroky.** Jor-El nařídí Clarkovi na ni dohlížet, ale nevěří jejímu otci (S07E02). Vymazaná vzpomínka ukáže, že Zor-El toužil po Laře a chtěl bratra zabít (S07E06). Po Zor-Elově pokusu vyhubit lidstvo přijde Kara o paměť (S07E08) a s Lexem hledá, kdo je (S07E13). Paměť jí Jor-El vrátí na Chloeinu prosbu (S07E14). Aby zachránila Lanu, vydá se Brainiacovi (S07E15) a skončí ve Phantom Zone (S07E20).
 
 **Vrchol.** Vrací se jako vyvolená místo Clarka, protože umí létat a nepochybuje (S10E03).
 
@@ -409,15 +409,15 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 
 **Kroky.**
 - *Vina.* Clark se cítí odpovědný za každého nakaženého. Protivník týdne je mu proto zároveň výčitkou. `[I]`
-- *Předsudek.* Van McNulty střílí nakažené podle Chloiny databáze (S03E03). Alicii odsoudí celé město a skutečný vrah přichází z řad „slušných“ (S04E12).
+- *Předsudek.* Van McNulty střílí nakažené podle Chloeiny databáze (S03E03). Alicii odsoudí celé město a skutečný vrah přichází z řad „slušných“ (S04E12).
 - *Výzkum.* Lionelovy pokusy (Metron, Summerholt; S02E05, S02E08) přebírá Lex. Tajné patro uvidíme v S04E07, o rok později z Belle Reve utečou tři pacienti ze zrušené pokusné skupiny, závislí na vstřikovaném kryptonitu, a pro další dávku drží jako rukojmí Clarkovu rodinu (S05E02).
-- *Armáda.* V šesté sezóně Lex sbírá lidi do 33.1 (S06E08, S06E09) a značkuje je čipy (S06E15). Skrze Moiru Sullivan zjistí, že je lze ovládat (S06E18). Wes Keenan nese schopnosti odebrané jiným (S06E21).
+- *Armáda.* V šesté sezoně Lex sbírá lidi do 33.1 (S06E08, S06E09) a značkuje je čipy (S06E15). Skrze Moiru Sullivan zjistí, že je lze ovládat (S06E18). Wes Keenan nese schopnosti odebrané jiným (S06E21).
 
 **Vrchol.** Wes zavraždí senátora a zemře Lois v náručí (S06E21).
 
 **Rozuzlení.** Základna v přehradě se zhroutí (S06E22). Lana otevře Isis Foundation (S07E04), Chloe ji obnoví jako skutečnou poradnu (S08E02). Odkaz 33.1 přesto trvá: Black Creek (S08E01), tým propuštěných vězňů s výbušnými čipy (S08E21) a vládní cely podle Lexových plánů (S10E09).
 
-**Volné konce.** `[R]` Kde se 33.1 poprvé zmíní: wiki uvádí S03E11, popis děje to nedokládá. Co se stane s desítkami lidí v Belle Reve, seriál neřeší. Od deváté sezóny nakažené téměř opouští a nahrazuje je slovem metahuman (S09E11).
+**Volné konce.** `[R]` Kde se 33.1 poprvé zmíní: wiki uvádí S03E11, popis děje to nedokládá. Co se stane s desítkami lidí v Belle Reve, seriál neřeší. Od deváté sezony nakažené téměř opouští a nahrazuje je slovem metahuman (S09E11).
 
 ### 18. Hrdinové a liga
 
@@ -425,7 +425,7 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 
 **Začátek.** Clark poprvé potká vrstevníka se schopností: Bart krade a neví, k čemu je rychlost dobrá (S04E05).
 
-**Kroky.** Arthur Curry (S05E04), Andrea Rojas (S05E13) a Victor Stone (S05E15) přicházejí jednotlivě. Oliver z nich udělá tým proti 33.1 a nabídne Clarkovi místo; ten chce nejdřív pochytat uprchlíky z Phantom Zone, takže zatím nevstoupí ([S06E11](../01_CHRONOLOGIE/SEZONA_06/S06E11_Justice.md)). Stranou stojí John Jones, který Clarka zachrání před uprchlým vězněm (S06E08) a později pro návrat jeho schopností obětuje vlastní (S08E01). Přidá se Dinah, která nejprve Olivera loví na Lexovu objednávku (S07E11). Prozrazená skupina se rozejde (S08E01), znovu ji svolá Doomsday a rozdělí otázka, zda zabít (S08E22). Oliver mezitím odpálí Lexe (S08E14) a vina ho dovede až k pokusu zemřít (S09E04). Zpátky ho dostane Chloe, a to zinscenovanou smrtelnou hrou (S09E05). Setkání s Justice Society ukáže, že tým může být rodina a že Clark má vést (S09E11). V desáté sezóně Oliver předejde Godfreyho odhalení a veřejně oznámí, že je Green Arrow (S10E03).
+**Kroky.** Arthur Curry (S05E04), Andrea Rojas (S05E13) a Victor Stone (S05E15) přicházejí jednotlivě. Oliver z nich udělá tým proti 33.1 a nabídne Clarkovi místo; ten chce nejdřív pochytat uprchlíky z Phantom Zone, takže zatím nevstoupí ([S06E11](../01_CHRONOLOGIE/SEZONA_06/S06E11_Justice.md)). Stranou stojí John Jones, který Clarka zachrání před uprchlým vězněm (S06E08) a později pro návrat jeho schopností obětuje vlastní (S08E01). Přidá se Dinah, která nejprve Olivera loví na Lexovu objednávku (S07E11). Prozrazená skupina se rozejde (S08E01), znovu ji svolá Doomsday a rozdělí otázka, zda zabít (S08E22). Oliver mezitím odpálí Lexe (S08E14) a vina ho dovede až k pokusu zemřít (S09E04). Zpátky ho dostane Chloe, a to zinscenovanou smrtelnou hrou (S09E05). Setkání s Justice Society ukáže, že tým může být rodina a že Clark má vést (S09E11). V desáté sezoně Oliver předejde Godfreyho odhalení a veřejně oznámí, že je Green Arrow (S10E03).
 
 **Vrchol.** Clark před odchodem s Kandořany svěří Zemi ostatním (S09E21). Poprvé uvěří, že to zvládnou bez něj.
 
@@ -439,7 +439,7 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 
 **Začátek.** Clark nastoupí do Daily Planet (S08E01) a Jimmy vyfotí červenomodrou šmouhu (S08E07).
 
-**Kroky.** Clark po Jimmyho snímku Oliverovi připustí, že možná nemá jen tajně zachraňovat, ale i dávat lidem naději; plášť přitom odmítne (S08E07). Potom zkusí krajnost, plné zveřejnění, a vezme je zpět (S08E15). Začne nosit převlek v batohu (S08E16) a jako Blur mluví s Lois (S08E19). Po Jimmyho smrti prohlásí Clarka Kenta za mrtvého (S08E22), od čehož ho odradí až souboj s Corbenem (S09E02). Zod mu identitu ukradne i s hlasem a dokáže tím, že hrdina beze jména může být kdokoli (S09E15). Clark se proto s Lois jako Blur rozloučí (S09E18). V desáté sezóně vymění černou za červenou a modrou (S10E02), v roce 2017 spatří sám sebe s brýlemi (S10E04), brýle si nasadí (S10E14) a nacvičuje nešiku (S10E18).
+**Kroky.** Clark po Jimmyho snímku Oliverovi připustí, že možná nemá jen tajně zachraňovat, ale i dávat lidem naději; plášť přitom odmítne (S08E07). Potom zkusí krajnost, plné zveřejnění, a vezme je zpět (S08E15). Začne nosit převlek v batohu (S08E16) a jako Blur mluví s Lois (S08E19). Po Jimmyho smrti prohlásí Clarka Kenta za mrtvého (S08E22), od čehož ho odradí až souboj s Corbenem (S09E02). Zod mu identitu ukradne i s hlasem a dokáže tím, že hrdina beze jména může být kdokoli (S09E15). Clark se proto s Lois jako Blur rozloučí (S09E18). V desáté sezoně vymění černou za červenou a modrou (S10E02), v roce 2017 spatří sám sebe s brýlemi (S10E04), brýle si nasadí (S10E14) a nacvičuje nešiku (S10E18).
 
 **Vrchol a rozuzlení.** Oblek od Marthy (S09E21), který Jor-El uzamkl v ledu (S10E01), Clark dostane, až když ho nepotřebuje jako důkaz. `[I]` Z Pevnosti vyletí Superman a v epilogu rozepne košili na střeše Daily Planet (S10E22).
 
@@ -478,7 +478,7 @@ Z tabulky je vidět zlom mezi sedmou a osmou sezónou. S Lexem, Lionelem a brzy 
 | Earth-2 | zrcadlová skříňka (S10E10) | výměna Clarků (S10E17) | druhá šance pro Clarka Luthora i tamního Jonathana (S10E17) | jejich další osud |
 | Conner Kent | chlapec z laboratoře (S10E01) | odmítne Lionela (S10E16) | žije u Marthy (S10E17) | ve finále chybí |
 
-## Jak se linie předávají mezi sezónami
+## Jak se linie předávají mezi sezonami
 
 Hnacím motorem je Clarkova dobrá volba se špatným vedlejším účinkem. `[I]` Nejčistší příklady:
 
@@ -498,7 +498,7 @@ V prvních dvou případech ho tíží vina, ve finále se vzorec obrátí: nevz
 - **Nejlépe vystavěná: Clark a Lex.** Má předzvěst, stoupající lži na obou stranách a vrchol, v němž oba mluví pravdu. Oslabuje ji opakovaná ztráta paměti.
 - **Nejlepší příčinná řada na malé ploše: Oliver a Omega** (S10E14 až S10E21). Každý krok plyne z mlčení v tom předchozím.
 - **Nejvíc opakovaná: Clark a Lana.** Tentýž rozhovor o upřímnosti se vrací od S02E14 po S07E11.
-- **Největší rozdíl mezi slibem a splněním: Doomsday a Darkseid.** Obě sezóny ohlašují osudový souboj a oba střety trvají jen část finále.
+- **Největší rozdíl mezi slibem a splněním: Doomsday a Darkseid.** Obě sezony ohlašují osudový souboj a oba střety trvají jen část finále.
 - **Nejzbytečněji složitá: Veritas.** Klíče, schránky, hodiny a krb vedou do domu, kde Lex celou dobu bydlí.
 - **Nejhůř opuštěná: meteoritem nakažení.** Osm let tvoří svědomí seriálu, potom tiše zmizí.
 
@@ -508,5 +508,5 @@ Komiksová Season Eleven na některé otevřené konce navazuje. Do tohoto rozbo
 
 ## Zdroje
 
-- Ověřené soubory epizod ve složce `01_CHRONOLOGIE` a přehledy sezón: [1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md), [2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md), [3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md), [4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md), [5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md), [6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md), [7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md), [8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md), [9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md), [10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)
+- Ověřené soubory epizod ve složce `01_CHRONOLOGIE` a přehledy sezon: [1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md), [2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md), [3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md), [4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md), [5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md), [6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md), [7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md), [8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md), [9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md), [10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)
 - Rejstříkové dokumenty: [Clark Kent](../02_POSTAVY/01_Clark_Kent.md) (kdo zná tajemství), [Justice League](../02_POSTAVY/21_Justice_League.md), [Zod](../02_POSTAVY/17_Zod.md), [Brainiac](../02_POSTAVY/16_Brainiac.md), [Darkseid](../02_POSTAVY/18_Darkseid_a_temnota.md), [Rodina Luthorů](../02_POSTAVY/23_Rodina_Luthoru.md), [Davis Bloome](../02_POSTAVY/14_Davis_Bloome_Doomsday.md)

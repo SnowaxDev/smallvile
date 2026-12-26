@@ -21,7 +21,7 @@ dulezitost: 4
 Lois po S10E01 odjela pracovat pro Perryho Whitea, protože zná Clarkovo tajemství a neví, jak s ním žít. Clark si myslí, že ho prostě opustila. Chloe se tajně vyměnila za Olivera a zmizela. Jor-El Clarka varoval před temnotou, která má využít jeho slabosti, a mlčí.
 
 ## Děj
-1. **Příjezd do Egypta.** Lois dorazí na archeologickou základnu v dunách a nechá Perrymu vzkaz, že doufá, že jeho „příběh" za ty podmínky stojí. Ve stanu plném nálezů, mezi nimiž je i amulet Isis, si prohlíží vyobrazení dvou božstev. Carter Hall jí řekne, že to byli milenci, kterým nepřál osud.
+1. **Příjezd do Egypta.** Lois dorazí na archeologickou základnu v dunách a nechá Perrymu vzkaz, že doufá, že jeho „příběh“ za ty podmínky stojí. Ve stanu plném nálezů, mezi nimiž je i amulet Isis, si prohlíží vyobrazení dvou božstev. Carter Hall jí řekne, že to byli milenci, kterým nepřál osud.
 2. **Nová partnerka.** Clark se nemůže dovolat Chloe. Z novin se dozví, že Lois přešla do zahraniční redakce, a vytiskne si letenky do Egypta. Na jejím místě ale už sedí Cat Grant, výřečná nová reportérka přidělená právě jemu. Pouští si rozhlasového moralistu Gordona Godfreyho, který špiní Blura. Clark rádio vypne s výmluvou na pravidla personálního oddělení.
 3. **Kdo smazal Chloe.** Oliver ve Watchtoweru zoufale pátrá po Chloe. Tess nadhodí, že své záznamy možná smazala sama, on tomu ale nevěří. Ukáže jí vytištěný e-mail s vyznáním lásky, který mu měla poslat právě Tess. Ta to popře, pisatelkou byla podle ní Chloe, a přizná, že jí s vymazáním pomáhala, protože věděla, že Chloe má plán.
 4. **Rozhovor u čaje.** Carter vypráví o Isis, která celý život sbírala rozřezané ostatky svého muže. Clarkovi tajně píše, že Lois je v bezpečí a že má u něj velký dluh. Lois žertuje, že bůh může sedět přímo naproti vám. Carter pochopí, že myslí Clarka, prozradí, že o jeho schopnostech ví, a vytáhne whisky. Čaj přináší mlčenlivá služebná v černém.
@@ -38,7 +38,7 @@ Deadshot Cat na nádraží pozná i v převleku. Ta ho praští taškou a utík�
 V Egyptě podá služebná Carterovi vodu na obličej a také jej označí. Oči jí zaplanou: je to Plastique. Oliver se v kostýmu vrátí do skladu, kde ho drželi. Flag ho postřelí a tím označkuje. Pak mu oznámí, že Chloe nikdo neunesl: vyměnila se za něj, spolkla kyanid a je mrtvá.
 
 **Dohra.**
-- Oliver ve ztichlém Watchtoweru Clarkovi řekne, co ví, a varuje ho před „bojovníky se zločinem", kteří ho drželi. K ampulce dohledal protijed, takže Chloe smrt podle něj jen předstírala. Clark pochopí, že to plánovala od chvíle, kdy si nasadila přilbu. Oba přišli o ženy, které milují, a shodnou se, že musejí změnit pravidla.
+- Oliver ve ztichlém Watchtoweru Clarkovi řekne, co ví, a varuje ho před „bojovníky se zločinem“, kteří ho drželi. K ampulce dohledal protijed, takže Chloe smrt podle něj jen předstírala. Clark pochopí, že to plánovala od chvíle, kdy si nasadila přilbu. Oba přišli o ženy, které milují, a shodnou se, že musejí změnit pravidla.
 - Flag a Plastique odvedou Deadshota z cely. Tým se jmenuje Suicide Squad.
 - Lois prokoukla, že kniha je Carterův vlastní životopis. Předá mu milostný lístek od Shayery. Carter vysvětlí, že když svou ženu vidí takto živě, blíží se jeho smrt, a tím i shledání v dalším životě. Svůj úděl chce naplnit jako hrdina. Zmíní Nietzscheho člověka, který přijal svůj život a udělal ho lepším: Übermensch. Lois to přeloží jako Superman.
 - Clark vystoupí na střeše Daily Planet v červené bundě s erbem a modrém tričku. Letenky pustí do prázdna, za zády mu vlaje americká vlajka jako plášť.
@@ -72,7 +72,7 @@ Epizoda střídá stanový tábor v egyptských dunách s ulicemi a nádražím 
 ## Problémy a nelogičnosti
 - Clark zachrání Cat z vybuchujícího auta přímo před ní a ona to nespojí s Blurem `[I]`.
 - Cat v S09E06 už měla jmenovkyni: Catherine Grant z televize. Díl to odbude tím, že spolu nemají nic společného.
-- V novinovém článku je Perry chybně jako „Parry".
+- V novinovém článku je Perry chybně jako „Parry“.
 - Carter je při nalévání whisky na jeden záběr oholený.
 - Kdo Deadshota zatkl a kde seděl, zdroje neuvádějí.
 - Vyjasnění smrti Chloe je zkratkovité: z ampulky a existence protijedu nutně neplyne, že smrt byla předstíraná `[I]`.

@@ -42,7 +42,7 @@ Místo šplhu na laně, při němž Clark poprvé použije rentgenový zrak (S01
 
 ### Šatny a sprchy
 
-Chlapecká a dívčí šatna, oddělené zdí, skrz niž Clark nechtěně nahlédne (S01E04). Jsou tu kovové skříňky, činky (S01E10) a sprchy. Děj z nich dělá past: neviditelný útočník zbije Troye (S01E10), Danny střílí po asistentu trenéra Jasonovi (S04E04), Mikhail drží nůž u Chloina krku (S04E07), Dawn pustí do skříněk proud (S04E18). U fotbalistů k nim patří trenérova soukromá sauna s meteority mezi kameny, dar absolventů (S01E03).
+Chlapecká a dívčí šatna, oddělené zdí, skrz niž Clark nechtěně nahlédne (S01E04). Jsou tu kovové skříňky, činky (S01E10) a sprchy. Děj z nich dělá past: neviditelný útočník zbije Troye (S01E10), Danny střílí po asistentu trenéra Jasonovi (S04E04), Mikhail drží nůž u Chloeina krku (S04E07), Dawn pustí do skříněk proud (S04E18). U fotbalistů k nim patří trenérova soukromá sauna s meteority mezi kameny, dar absolventů (S01E03).
 
 ### Bazén
 
@@ -205,7 +205,7 @@ Vysoká je i úmrtnost. V letech 2001 až 2005 zemřou čtyři zaměstnanci: Arn
 5. Kryptonit nasazovat jen s doloženým zdrojem: sauna, prsten, náhrdelník.
 6. Lois tu byla zapsaná 23 dní a do školy přišla pětkrát. Spolužáci si ji nepamatují (S10E04).
 7. Po S04E22 je škola místem vzpomínky. Návrat musí hrdinu srovnat s tím, kým byl.
-8. Materiály, podlaží a barvy nad rámec tohoto souboru nevydávat za doložené.
+8. Materiály, podlaží a barvy, které tu nejsou uvedeny, nevydávat za doložené.
 
 **Poznámka k doplňkům:** články z webu Smallville Torch a romány (například *Hauntings*) přidávají obsahy čísel i vysvětlení, proč redakci dostala prvačka. Seriál samotný to neřeší. Útok Clarka Luthora na vyřazení na Smallville High z Earth-2, který článek o škole uvádí bez označení, pochází z komiksové Season Eleven, ne ze seriálu.
 

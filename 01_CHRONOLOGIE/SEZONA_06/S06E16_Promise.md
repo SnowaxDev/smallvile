@@ -61,7 +61,7 @@ Lionel synovi sdělí, že ví o Langstonově vraždě a že lékařova smrt mů
 
 ## Vedlejší linie
 
-- **Chloe** zařizuje svatbu, v kterou nevěří. Jako jediná otevřeně řekne Clarkovi, že selhává ze strachu. Netuší, že její „nehoda" ve sklepě byla nastražená.
+- **Chloe** zařizuje svatbu, v kterou nevěří. Jako jediná otevřeně řekne Clarkovi, že selhává ze strachu. Netuší, že její „nehoda“ ve sklepě byla nastražená.
 - **Lionel** ovládne během dne oba novomanžele: Lanu výhrůžkou, Lexe znalostí vraždy.
 
 ## Vývoj postav a vztahů
@@ -95,7 +95,7 @@ Dění přechází mezi chlazeným sklepem sídla, stodolou připravenou na žá
 ## Problémy a nelogičnosti
 
 - [R] Čas a místo: pozvánka v S06E14 uvádí 18 hodin a sídlo Luthorových, obřad se koná v kostele kolem 17. hodiny.
-- [R] Čas záchrany ve sklepě: recap ji v Clarkově pohledu klade na odpoledne, časová osa téže stránky na 11:03.
+- [R] Čas záchrany ve sklepě: souhrn ji v Clarkově pohledu klade na odpoledne, časová osa téže stránky na 11:03.
 - Rozhovor Clarka a Chloe ve sklepě se v obou verzích liší slovy, výrazy i podáním. Lze to číst jako rozdíl ve vnímání postav [I].
 - Chloe nemá viditelnou stopu po zákroku ze S06E15.
 - V jedné scéně ve stodole se ve skle odráží člen štábu.

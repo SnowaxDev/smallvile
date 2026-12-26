@@ -35,11 +35,11 @@ Jonathan Kent zemřel v S05E12 krátce po vítězství ve volbách do státního
 
 7. **Souboj Luthorů.** Lex se postaví Lionelovi, který za firmou Apex Group skrytě řídí převzetí LuthorCorpu. Po ztrátách z nepovedené kampaně se Lex nemá jak bránit.
 
-8. **Varování.** Chloe dá mstitelce přezdívku „Angel of Vengeance". Když jde vyzvednout policejní zprávu z faxu, žena se na ni snese a přikáže jí, aby přestala pátrat. Clark zasáhne, ale narazí na soupeřku stejně silnou a mrštnější. Řekne mu, ať se jí neplete do cesty, a zmizí. Clarka zaujme až ve chvíli, kdy mu dojde, že jako jediná ví, kdo Marthu přepadl.
+8. **Varování.** Chloe dá mstitelce přezdívku „Angel of Vengeance“. Když jde vyzvednout policejní zprávu z faxu, žena se na ni snese a přikáže jí, aby přestala pátrat. Clark zasáhne, ale narazí na soupeřku stejně silnou a mrštnější. Řekne mu, ať se jí neplete do cesty, a zmizí. Clarka zaujme až ve chvíli, kdy mu dojde, že jako jediná ví, kdo Marthu přepadl.
 
 9. **Léčka.** Clark předstírá, že okrádá Chloe, a mstitelku tak přiláká. V boji jí sundá masku a pozná Andreu.
 
-10. **Andrein příběh.** Andrea při loupeži přišla o matku a sama dostala ránu nožem do srdce. Přežila díky transplantaci: dárcem byla oběť druhého meteorického deště a s jeho srdcem získala nadlidskou sílu a mrštnost. Na památku nosí medailon s kouskem meteoritu. Uhodne, že hodinky patřily Clarkovu mrtvému otci a že mu nejde o věc, ale o spravedlnost. Nabídne mu pomoc.
+10. **Andrein příběh.** Andrea při loupeži přišla o matku a sama dostala ránu nožem do srdce. Přežila díky transplantaci: dárcem byla oběť druhého meteorického roje a s jeho srdcem získala nadlidskou sílu a mrštnost. Na památku nosí medailon s kouskem meteoritu. Uhodne, že hodinky patřily Clarkovu mrtvému otci a že mu nejde o věc, ale o spravedlnost. Nabídne mu pomoc.
 
 11. **Marthina obava.** Martha hledá Clarka v redakci a najde jen Chloe. Celý den jí nebral telefon. Bojí se, že se jeho vina a popírání obrátí v něco, co by s jeho schopnostmi mohlo skončit neštěstím. Přizná, že Jonathan vždycky věděl, co říct, a je ráda, že o Clarkově tajemství může s někým mluvit.
 
@@ -64,7 +64,7 @@ Andrea drží Lionela u okna v horním patře LuthorCorpu a chce ho shodit. Clar
 
 ## Vedlejší linie
 - **LuthorCorp:** Lionelovo tajné převzetí přes Apex ztroskotá na Lexově vydírání.
-- **Lex a Lana:** podle poznámek wiki tu začíná Lexova taktika „rozděl a panuj", kterou odděluje Lanu od Clarka.
+- **Lex a Lana:** podle poznámek wiki tu začíná Lexova taktika „rozděl a panuj“, kterou odděluje Lanu od Clarka.
 - **Lionel a Martha:** Lionel vstupuje do jejího života jako velkorysý ochránce.
 
 ## Vývoj postav a vztahů
@@ -79,11 +79,11 @@ Andrea drží Lionela u okna v horním patře LuthorCorpu a chce ho shodit. Clar
 - **LuthorCorp Plaza:** okno v horním patře se stane důležitým místem i později v S07E16.
 
 ## Mytologie, schopnosti, předměty
-- **Andreiny schopnosti:** síla a mrštnost získané transplantací srdce od oběti meteorického deště.
+- **Andreiny schopnosti:** síla a mrštnost získané transplantací srdce od oběti meteorického roje.
 - **Medailon s kryptonitem** vyřadí Clarka, Andree neškodí.
 - **Jonathanovy hodinky** se mění v symbol odkazu, který Clark nejdřív odmítne a potom přijme.
 - **Clark** používá sílu, superrychlost a supersluch.
-- **Narážka na Supermana:** Jonathan na domácím videu o malém Clarkovi řekne, že je to „muž z oceli".
+- **Narážka na Supermana:** Jonathan na domácím videu o malém Clarkovi řekne, že je to „muž z oceli“.
 
 ## Důsledky a návaznosti
 - Navazuje na smrt Jonathana a jeho schůzku s Lionelem v S05E12.
@@ -95,7 +95,7 @@ Andrea drží Lionela u okna v horním patře LuthorCorpu a chce ho shodit. Clar
 - Andrein příběh pokračuje v internetové minisérii Vengeance Chronicles, kde s Chloe odhalí Lexův Level 33.1 (viz poznámky k S06E08).
 - Lex v S07E16 zabije Lionela tak, že ho vystrčí z okna v LuthorCorpu, tedy stejným způsobem, jakým to zde zkouší Andrea.
 - Ke chvíli, kdy málem zabil, se Clark vrátí v S08E10.
-- Chloina představa novináře a nočního ochránce předjímá Clarkovu dráhu v pozdějších sezonách.
+- Chloeina představa novináře a nočního ochránce předjímá Clarkovu dráhu v pozdějších sezonách.
 
 ## Problémy a nelogičnosti
 - [R] Podle wiki Snake jméno Lionela prozradí ještě před svou smrtí. Shrnutí Wikipedie řadí vraždu před zjištění, že jde o vraha Andreiny matky.

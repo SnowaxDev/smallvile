@@ -27,7 +27,7 @@ Svatba Lexe a Lany se blíží. Oliverův tým ničí zařízení projektu 33.1 
 2. Do herny přijde Dr. Robert Bethany se slepým Tobiasem Ricem. Přiměje ho sundat brýle a Tobias ukáže na Daniela. Když Daniel vyjde dozadu, muži z černého SUV ho odvlečou. Chloe to vidí a prchá před nimi.
 3. Ráno přivede na místo Clarka. Zeptá se ho také, zda půjde na svatbu, aby ukázal, že se přes Lanu přenesl; Clark uhýbá. Vtom přijde Daniel, živý a zdravý, přesvědčený, že se opil a vzbudil ve vlastní posteli.
 4. Bethany varuje Lexe, že Tobias ztrácí trpělivost. Čeká na transplantaci rohovky, kterou Lex oddaluje, protože by o svůj dar přišel. Lex svůj výzkum obhajuje ochranou lidí před nebezpečnými nakaženými. Lékař mu to nevěří.
-5. Chloe najde další případ člověka, který na jednu noc zmizel a nic si nepamatuje, a s Clarkem podezírají projekt 33.1. Na fotce z bowlingu poznají v pozadí Tobiase, spolužáka ze střední školy, kterého oslepil meteorický déšť z roku 2005 a zabil mu rodiče.
+5. Chloe najde další případ člověka, který na jednu noc zmizel a nic si nepamatuje, a s Clarkem podezírají projekt 33.1. Na fotce z bowlingu poznají v pozadí Tobiase, spolužáka ze střední školy, kterého oslepil meteorický roj z roku 2005 a zabil mu rodiče.
 6. Navštíví ho doma. Tobiasovi málem vypadne z ruky sklenice, Clark ji superrychlostí zachytí a Tobias leknutím ztratí brýle. Chytí se za hlavu a oba vyprovodí. Clark pak zvenku slyší, jak volá Bethanymu, že našel dalšího. Nabízí se výklad, že mluví o Clarkovi [I].
 7. Lana z mlčení Chloe vyvodí, že je do věci zapletený Lex. Chloe to připustí a vysvětlí, co Tobias umí. Lana namítne, že Daniel může své schopnosti používat k dobru. Dostane také strach, že Tobias prozradí Clarka.
 8. Bethany odmítne Clarkovi cokoliv říct. Clark ho rozptýlí tím, že superdechem rozfouká papíry, a ukradne mu notebook. U Chloe doma ale najde jen Jimmyho, vyděšeného, že mu Chloe nebere telefon. Svěří mu prolomení notebooku a znovu tlačí na Tobiase. Myslí si, že Chloe zmizela jako svědkyně. Tobias ho opraví: lékař sbírá pouze nakažené. Chloe zatím leží připoutaná na stole a maskovaní lidé jí skenují tělo a berou vzorky.
@@ -50,7 +50,7 @@ Tobias chce odejít s Lanou, když přijde Bethany s tvrzením, že se konečně
 
 ## Vývoj postav a vztahů
 
-- **Chloe** se z kronikářky „podivínů" stává jednou z nich a sama by teď patřila na svou nástěnku Wall of Weird [I].
+- **Chloe** se z kronikářky „podivínů“ stává jednou z nich a sama by teď patřila na svou nástěnku Wall of Weird [I].
 - **Clark** má příležitost oplatit Chloe roky podpory v utajování.
 - **Lana** nabízí přijetí i bez důkazu, ale její teorie o meteoritech padá, protože Tobias v Clarkovi nakaženého nevidí.
 - **Lex** lže snoubence pod přísahou na dítě, o jehož povaze ví své (S06E13).

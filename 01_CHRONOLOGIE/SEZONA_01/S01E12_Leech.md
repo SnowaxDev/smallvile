@@ -30,7 +30,7 @@ dulezitost: 4
 5. **Talon na prodej.** Whitney se Laně svěří, že kvůli práci v obchodě netrénuje, zhoršuje se mu prospěch a bojí se o stipendium na Kansas State. Na květinářství visí cedule o prodeji, který zahrnuje i kino Talon. Lana je dotčená, že jí Nell nic neřekla.
 6. **Nixonova zpráva.** Nixon Lexovi oznámí, že podle důkazů Clarka na mostě opravdu srazil. Chce to otisknout. Lex mu zakáže komukoli to říct.
 7. **Hádka u plotu.** Práce na farmě trvá Clarkovi dvě hodiny místo pěti minut a obdivuje otce, že to dělá denně. Večer přijde Lex a vyčte mu, že o dni nehody neřekl všechno. Clark se rozčílí a vyzve ho, ať ho praští kladivem a uvidí, jestli to bolí.
-8. **Superhrdina města.** Zloděj na Main Street sebere Chloe laptop. Eric ho dožene, nůž se o jeho ruku roztříští a zloděj letí deset metrů za jásotu davu. Chloe o něm napíše do *Smallville Ledger* a nazve ho „Super Boy". Kentovi pochopí, že má Clarkovy schopnosti. Jonathan soudí, že se nejspíš nevrátí.
+8. **Superhrdina města.** Zloděj na Main Street sebere Chloe laptop. Eric ho dožene, nůž se o jeho ruku roztříští a zloděj letí deset metrů za jásotu davu. Chloe o něm napíše do *Smallville Ledger* a nazve ho „Super Boy“. Kentovi pochopí, že má Clarkovy schopnosti. Jonathan soudí, že se nejspíš nevrátí.
 9. **Volnost.** Clark má smíšené pocity: celý život se skrýval, a Erica za totéž slaví. Martha mu řekne, že se už skrývat nemusí, a poradí mu, ať si to užije. Whitney a Brent ho pozvou na basketbal. S Petem prohrají na celé čáře, ale Clark se směje od ucha k uchu.
 10. **Hardwickův tah.** V Metropolis Harry Hardwick Lexovi oznámí, že dohoda padá. Koupil Cadmus Labs a z výnosů patentů prý LuthorCorp koupí celý.
 11. **Talon.** Lana Clarkovi vysvětlí, že se v kině poznali její rodiče. Všimne si, že je Clark uvolněnější, a on si u ní půjčí poznámky, protože hodinu prospal.
@@ -38,7 +38,7 @@ dulezitost: 4
 13. **Následky.** Clark má ovázaná žebra a cítí vinu. Lexe přijme podrážděně, Lex se stáhne a omluví se. Eric prosí doma o pomoc, rodiče se ho ale bojí a zavolali šerifa.
 14. **Obrat.** Clark se ptá otce, jestli se ho někdy bál. Jonathan připustí pár děr ve zdech, ale strach nikdy, protože byl hodný kluk. Clarka napadne, že s jeho silou Eric možná převzal i jeho slabinu.
 15. **Lexova past.** Harry Hardwick zjistí, že Cadmus Labs nemá žádnou cenu. Lex prozradí, že si falešné údaje schválně nechal v počítači, protože věděl, že je Victoria ukradne. Ráno on a jeho otec nabídnou koupi Harryho firmy.
-16. **Náhrdelník.** Clark si od Lany půjčí náhrdelník s meteoritem a jede k Summersovým. Policejní auto trčí ze střechy domu. Pan Summers řekne, že se Eric jel „zbavit" schopností na jediné místo, kde to jde.
+16. **Náhrdelník.** Clark si od Lany půjčí náhrdelník s meteoritem a jede k Summersovým. Policejní auto trčí ze střechy domu. Pan Summers řekne, že se Eric jel „zbavit“ schopností na jediné místo, kde to jde.
 17. **Zpět na přehradě.** Eric skočí dolů a dole ho Clark najde nezraněného. Clark ho přesvědčuje, že se s mocí dá naučit žít, Eric ale zuří. Clark na něj zaútočí náhrdelníkem ve chvíli, kdy Eric na něj míří živým elektrickým vedením. Proud a meteorit přenesou schopnosti zpátky. Rána na Clarkově čele se zahojí a náhrdelník ho znovu pálí. Erica odváží sanitka.
 18. **Lionelův dvojí tah.** Lionel telefonicky pogratuluje Lexovi k převzetí Hardwickovy firmy. Nixonovi Lex řekne, že se v Clarkovi mýlil a Kentovi jsou tabu. Nixon mu předá fotografii Lionela v intimní chvíli s Victorií. Lex pochopí, že ji proti němu nastrčil vlastní otec.
 19. **Krabička.** Clark vrátí Laně náhrdelník v olověné krabičce od Lexe. Její vzpomínky v ní podle něj budou v bezpečí a nebudou Lanu brzdit.
@@ -77,9 +77,9 @@ Smallville Dam rámuje oba přenosy schopností. Poprvé vidíme Talon, zchátra
 - **Zpět:** krabička pochází z S01E02, náhrdelník se naposledy objevil v S01E04.
 
 ## Problémy a nelogičnosti
-- **[R] Místo střetu:** Wikipedia mluví o elektrickém generátoru, wiki o přehradě a živém vedení. Popisy se mohou doplňovat.
-- **[R] Komu blesk udeřil:** Wikipedia píše, že blesk zasáhl oba chlapce. Podle wiki zasáhl Clarka a proud přešel do Erica.
-- **[R] Scenárista:** Wikipedia ho uvádí jako Timothyho, wiki jako Tima Schlattmanna. Jde o tutéž osobu.
+- **[R] Místo střetu:** Wikipedie mluví o elektrickém generátoru, wiki o přehradě a živém vedení. Popisy se mohou doplňovat.
+- **[R] Komu blesk udeřil:** Wikipedie píše, že blesk zasáhl oba chlapce. Podle wiki zasáhl Clarka a proud přešel do Erica.
+- **[R] Scenárista:** Wikipedie ho uvádí jako Timothyho, wiki jako Tima Schlattmanna. Jde o tutéž osobu.
 - [I] Eric má na přehradě v sáčku meteorit a Clark ho drží za ruku, zdroje však nezmiňují, že by se mu přitom udělalo zle.
 - [I] Noviny otisknou příběh o chlapci s nadlidskou silou, zdroje ale neuvádějí, jak si město vysvětlí, že o ni přišel.
 

@@ -20,7 +20,7 @@ Clark se v S03E02 rozešel s Lanou, protože před ní nedokázal být upřímn�
 ## Děj
 1. **Výtah.** Na školní exkurzi v sídle LuthorCorp v Metropolis si Clark a Chloe vyměňují sarkastické poznámky, až je učitelka rozdělí. Clark skončí ve výtahu sám se spolužačkou Alicií Baker. Lano praskne a kabina se řítí dolů. Clark tepelným zrakem zničí kameru, prorazí stěnu a zachytí se potrubí, čímž pád zastaví. Prosí Alicii, aby mlčela.
 2. **Oplátka.** Zatímco záchranáři páčí dveře, Alicia ke Clarkovi přistoupí a oba zmizí v oblaku zeleného kouře. Objeví se nezranění v přízemí. Teď prosí o mlčení ona.
-3. **Společný původ.** Druhý den ve škole Alicia vysvětlí, že se umí teleportovat od meteorického deště. Clark řekne, že i jeho schopnosti s deštěm souvisejí, což je pravda jen napůl.
+3. **Společný původ.** Druhý den ve škole Alicia vysvětlí, že se umí teleportovat od meteorického roje. Clark řekne, že i jeho schopnosti s rojem souvisejí, což je pravda jen napůl.
 4. **Adamův deník.** Lana v bytě nad Talonem objeví zápisky, v nichž Adam zaznamenává, co v posledních týdnech dělala ona i Clark. Adam ji přistihne. Když mu pohrozí vystěhováním, chladně jí připomene, že nájemníka chrání zákon.
 5. **První rande.** Clark se odhodlá Alicii pozvat na schůzku. Lana mu řekne o deníku a požádá Lexe, aby jí pomohl Adama se zbavit. Clark s Alicií se v loftu dívají dalekohledem a mluví o tom, jaké je být jiný. Alicia líčí, že jí rodiče nerozumějí a bránili jí v teleportaci. U jejích dveří se málem políbí, ale Clark ztratí odvahu.
 6. **Noční návštěva.** Alicia se v noci zjeví ve spodním prádle v Clarkově posteli. Clark váhá, pak se začnou líbat, dokud do pokoje nevtrhne Jonathan. Rodiče se vztahu obávají a ptají se, kolik toho Alicia ví. Clark je ujistí, že jí o slabosti vůči meteorickým kamenům neřekl, a prohlásí, že možná našel někoho pro opravdový vztah. Alicia je však stále v domě a celý rozhovor slyší: potěší ji Clarkova slova a zároveň se dozví, co mu ubližuje.
@@ -55,12 +55,12 @@ Sídlo LuthorCorp slouží jako jeviště záchrany, sklad s olovnatou barvou ja
 - **Zpět:** Adam a Chad Nash ze S03E13, rozchod s Lanou ze S03E02.
 - **S03E15:** Lex zjistí, že Adama drží Lia Teng v tajné laboratoři, a Laně to zamlčí.
 - **S03E16:** Adam se osvobodí a jde po Laně; zde jeho příběh končí.
-- **S03E21:** Lionel si koupí agenta Lodera, aby Clarkovo tajemství vymámil z Petea.
+- **S03E21:** Lionel si koupí agenta Lodera, aby Clarkovo tajemství vymámil z Peta.
 - **S04E11:** Alicia je propuštěna z Belle Reve jako vyléčená, s olověným náramkem, a po podání červeného kryptonitu se s ní Clark v Las Vegas ožení.
 - **S04E12:** Alicia záměrně ukáže Chloe Clarkovy schopnosti. Zavraždí ji Tim Westcott a Clark si vyčítá, že kvůli ní neodhalil své schopnosti, když ho o to žádala.
 ## Problémy a nelogičnosti
 - Clark ničí kameru ve výtahu, ale zničená kabina s proraženou stěnou by vyvolala otázky. Stejně tak to, že z ní oba zmizeli dřív, než ji otevřeli `[I]`.
-- Co se s Alicií stane hned po polití barvou, recap neuvádí `[N]`. Až S04E11 ukáže, že skončila v Belle Reve.
+- Co se s Alicií stane hned po polití barvou, souhrn neuvádí `[N]`. Až S04E11 ukáže, že skončila v Belle Reve.
 - Alicia po porážce Clarkovo tajemství neprozradí, přestože jím předtím vyhrožovala. S04E11 potvrzuje, že si ho nechala pro sebe.
 - Podle Wikipedie žádá Lana Lexe o zbavení se Adama ze strachu o své bezpečí, fanouškovská wiki klade důraz na objevený deník. Verze se spíše doplňují.
 ## Zdroje

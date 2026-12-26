@@ -23,7 +23,7 @@ Clark v S06E06 slíbil, že nejdřív pochytá uprchlíky z Phantom Zone a teprv
 ## Děj
 1. **Lex se rozplyne.** Lex se večer vrátí domů a mluví s Lanou v ložnici. Spustí se alarm a ochranka je oba odvádí do bezpečnostní místnosti. Lana uvidí, jak se Lex před ní rozpadne v elektrickém šumu a zmizí.
 
-2. **Volba mezi dvěma případy.** Chloe ukazuje Clarkovi zprávy o podivných úmrtích na lodi v Seattlu. Do toho zavolá zoufalá Lana a prosí o pomoc s hledáním Lexe. Chloe čeká, že Clark zůstane. On však upřednostní dalšího „Zonera“, vezme krystal a nepřesvědčivě slíbí, že s Lexem pomůže po návratu.
+2. **Volba mezi dvěma případy.** Chloe ukazuje Clarkovi zprávy o podivných úmrtích na lodi v Seattlu. Do toho zavolá zoufalá Lana a prosí o pomoc s hledáním Lexe. Chloe čeká, že Clark zůstane. On však upřednostní dalšího uprchlíka z Phantom Zone, vezme krystal a nepřesvědčivě slíbí, že s Lexem pomůže po návratu.
 
 3. **Prázdné sídlo.** Lana s Chloe projdou dům a nic nenajdou. Lex je přitom celou dobu vedle nich: slyší je i vidí, ony jeho ne. Když odejdou, ukáže se mu Bronson, uprchlý pacient z Level 33.1. Umí měnit frekvence a Lexe přesunul na jinou, aby se mu pomstil za pokusy.
 

@@ -23,7 +23,7 @@ Při Clarkově návratu z Phantom Zone (S06E01) unikli na Zemi i další vězni,
 ## Děj
 1. **Noc v Lone Pine.** Chloe a Jimmy sledují údajný příběh na místě, kam se jezdí líbat zamilované dvojice. Jimmy navrhne, že by měli působit věrohodněji. Chloe chce vztah obnovovat pomalu, přesto se začnou líbat. Vyruší je výkřik a v lese najdou dívku nabodnutou na strom.
 
-2. **Clark a ztráty.** Martha se ptá, zda Clark na ples půjde. Odmítá. Říká, že ho nedávné ztráty nezměnily, ona je přesvědčená, že z něj utvoří toho, kým má být. Clark mezitím hledí na titulní stranu novin s Lexem, Lanou a popiskem o další „Lexově dívce".
+2. **Clark a ztráty.** Martha se ptá, zda Clark na ples půjde. Odmítá. Říká, že ho nedávné ztráty nezměnily, ona je přesvědčená, že z něj utvoří toho, kým má být. Clark mezitím hledí na titulní stranu novin s Lexem, Lanou a popiskem o další „Lexově dívce“.
 
 3. **Lexovo ultimátum.** Lana nechce být jen ozdobou po jeho boku a pochybuje, zda Lexovi nejde hlavně o to, co nemůže mít. Lex se rozzlobí: chce být víc než spolubydlící. Lana žádá čas, protože lidem často věřila příliš. Lex jí tvrdě připomene, že přehnaně věřila Clarkovi, a prohlásí, že za Clarkovy chyby už platit nebude. Rozhodnutí nechá na ní.
 
@@ -51,14 +51,14 @@ Při Clarkově návratu z Phantom Zone (S06E01) unikli na Zemi i další vězni,
 
 15. **Plechovka.** Oliver doprovodí Lois domů. Polibek mu odepře, musí si ho zasloužit. Vyzve ho, aby šípem sestřelil plechovku. Zdánlivě mine a Lois odejde. Divák však vidí, že šíp přibodl ke zdi otvírací očko plechovky.
 
-16. **Závěrečná scéna.** Lex žertuje, že jeho „zlý plán" vychází. Lana se směje a poprvé se spolu vyspí před krbem. Clark sedí sám ve svém koutě na půdě stodoly.
+16. **Závěrečná scéna.** Lex žertuje, že jeho „zlý plán“ vychází. Lana se směje a poprvé se spolu vyspí před krbem. Clark sedí sám ve svém koutě na půdě stodoly.
 
 ## Vyvrcholení
 Gloria srazí Clarka šlahouny, které se rozlézají po celém skleníku a strhávají ze stropu tepelné lampy. Clark ví od Chloe, že rostlinám škodí elektřina. Nesoupeří tedy silou, ale tepelným zrakem spustí hasicí systém. Voda zkratuje spadlé lampy a proud Glorii zabije. Prvního uprchlíka tak porazí, od Glorie však už ví, že se vězni na svobodu dostali spolu s ním.
 
 ## Vedlejší linie
 - **Lois a Oliver:** nedorozumění u dveří se mění v námluvy, v nichž Lois určuje pravidla.
-- **Oliver a Lex:** zmínka o „staré partě" ukazuje na společnou školu.
+- **Oliver a Lex:** zmínka o „staré partě“ ukazuje na společnou školu.
 - **Chloe a Jimmy:** Jimmy se dožaduje jasného vztahu a poprvé doplatí na to, že ho Chloe drží stranou.
 
 ## Vývoj postav a vztahů
@@ -89,7 +89,7 @@ Gloria srazí Clarka šlahouny, které se rozlézají po celém skleníku a strh
 
 ## Problémy a nelogičnosti
 - Lex tvrdí, že před Lanou žádnou partnerku nepožádal, aby se k němu nastěhovala. V S02E16 o to však požádal Helen Bryce. Wiki to čte jako lež, ne jako chybu.
-- Oliver mluví o alergii na arašídy, na sklenici je však napsáno „Almonds", tedy mandle.
+- Oliver mluví o alergii na arašídy, na sklenici je však napsáno „Almonds“, tedy mandle.
 - Lois viděla Olivera v kostýmu Robina Hooda i s lukem, a přesto ho v S06E04 nespojí s Green Arrowem. Podezření pojme až v S06E10. Kritizoval to i Michael Rosenbaum v podcastu Talk Ville.
 - `[R]` Wikipedie zde uvádí, že Lois nastupuje do novin. Podle wiki publikovala už v S06E02.
 - `[I]` Chloe před zdravotníky svévolně použije defibrilátor. Přehled děje neuvádí, že by to mělo dohru.

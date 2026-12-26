@@ -22,7 +22,7 @@ Mytologie seriálu stojí na věcech, které se dají vzít do ruky. Kryptonit r
 ### Původ a jméno
 Zelené kameny jsou radioaktivní úlomky Kryptonu. Ve velkém dopadnou na Smallville v říjnu 1989 spolu s Clarkovou lodí (S01E01) a podruhé 18. května 2005 ([S04E22](../01_CHRONOLOGIE/SEZONA_04/S04E22_Commencement.md), datum potvrzuje S07E07). Na Zemi však byly už dřív: podle pověsti Kawatchů je přinesl návštěvník z hvězd a lidé z nich získávali schopnosti (S02E10). Zelené oči má i dračí socha ve starém chrámu v Šanghaji (S04E15). Jak se sem kameny dostaly před zánikem planety, seriál nevysvětluje.
 
-Slovo kryptonit chybí celou první sezónu. Podle poznámek wiki se ho Clark dozvídá v S02E17, na obrazovce poprvé zazní až v S02E18. Do té doby všichni mluví o meteoritech.
+Slovo kryptonit chybí celou první sezonu. Podle poznámek wiki se ho Clark dozvídá v S02E17, na obrazovce poprvé zazní až v S02E18. Do té doby všichni mluví o meteoritech.
 
 ### Účinek na Kryptoňany
 Blízkost kamene Clarka oslabí, způsobí mu bolest a otevře kůži běžnému zranění. V S03E02 si s ním sám rozřízne předloktí, aby Edgeovi vydal krev. Jakmile kámen zmizí z dosahu, tělo se rychle zahojí: v S03E03 stačí, aby ho Martha odnesla, v S02E20 aby lupiči odjeli s nákladem. Stejně trpí Aethyr a Nam-Ek (S05E01), Kara (S07E06) i Zod (S09E15, S09E19). Když Clark přijde o schopnosti, kámen mu neublíží (S05E02).
@@ -36,7 +36,7 @@ Kryptonit škodí i kryptonské technice: zničí Clarkovu loď (S02E23) a oslab
 - **Tepelný zrak** má pokaždé jiný výsledek. Od broušeného kamene se Clarkův paprsek odrazí (S03E10), zelený jindy promění v černý (S04E17). Kara jím meteority odpálí (S07E03; wiki soudí, že zasáhla spíš okolní horninu) a Conner kámen zničí úplně (S10E16).
 
 ### Účinek na lidi
-Většina protivníků raných sezón vděčí za schopnosti právě zelenému kryptonitu. Cesty k nákaze jsou různé: ledové jezero s kameny (S01E05), jídlo z půdy s meteority (S01E07), tetování (S01E13), vdechování roztaveného kamene z ampulek (S02E20) nebo žvýkačka, z níž má Pete pružné tělo (S07E13). V Chloeině srdci zjistí jeho zvýšenou koncentraci Curtis Knox (S07E04). Dlouhý kontakt ničí nervy: třesem a křečemi trpí Earl Jenkins (S01E08) i doktor Hamilton (S02E03). Lana přitom kámen nosila na krku roky bez viditelných následků.
+Většina protivníků raných sezon vděčí za schopnosti právě zelenému kryptonitu. Cesty k nákaze jsou různé: ledové jezero s kameny (S01E05), jídlo z půdy s meteority (S01E07), tetování (S01E13), vdechování roztaveného kamene z ampulek (S02E20) nebo žvýkačka, z níž má Pete pružné tělo (S07E13). V Chloeině srdci zjistí jeho zvýšenou koncentraci Curtis Knox (S07E04). Dlouhý kontakt ničí nervy: třesem a křečemi trpí Earl Jenkins (S01E08) i doktor Hamilton (S02E03). Lana přitom kámen nosila na krku roky bez viditelných následků.
 
 Spolu s elektřinou dokáže kryptonit přenést Clarkovy schopnosti na jiného člověka. Eric Summers je získá při úderu blesku na přehradě (S01E12) a proud s kamenem je přenesou i v S03E09. Lana je dostane při bouřce u farmy, Clark o ně však tentokrát nepřijde (S07E07).
 
@@ -72,7 +72,7 @@ Clarkovi nechává schopnosti, ale ruší zábrany, ohledy a strach z následků
 |---|---|---|---|
 | S02E04 | Clark si koupí školní prsten | hádky, útraty, pokus o útěk s Jessie | Jonathan prsten rozbije perlíkem |
 | S02E14 | Pete mu vsune kousek do kapsy | zkazí první domluvené rande s Lanou | odloží košili |
-| S02E23–S03E02 | nasadí si Chloin prsten z viny | léto v Metropolis, loupeže, práce pro Edge | prsten se roztříští při ráně do zdi vedle Jonathana |
+| S02E23–S03E02 | nasadí si Chloein prsten z viny | léto v Metropolis, loupeže, práce pro Edge | prsten se roztříští při ráně do zdi vedle Jonathana |
 | S04E11 | Alicia vloží kámen z prstenu do náhrdelníku | svatba v Las Vegas | Alicia mu ho sama sundá |
 | S06E13 | Lois s rtěnkou ho políbí | rozvrácená zásnubní večeře, útok na Lexe | Martha použije zelený kryptonit |
 | S09E17 | prach z výbuchu v laboratoři | útok na Chloe, spojenectví se Zodem | Corben ho bodne zeleným úlomkem |
@@ -158,7 +158,7 @@ Kotouč o průměru asi 7,5 centimetru ze slitiny, která na Zemi neexistuje, vy
 6. **Swann** ho pošle Clarkovi; balíček dorazí ve chvíli, kdy televize hlásí vědcovu smrt (S04E15).
 7. Zodovi vyznavači ho v jeskyni seberou Lexovi (S05E01), v S05E08 ho už zase používá Clark.
 
-Od páté sezóny je klíč hlavně jízdenkou: v jeskyni Kawatche přenese nositele do Fortress of Solitude (S05E08, S05E12). Clark ho skrývá ve výtisku *The Adventures of Tom Sawyer* (S07E14). V S08E20 ho Chloe použije i opačným směrem, aby odvedla Davise. V S09E17 si ho odnese Corben a v S10E01 ho má bez vysvětlení zase Clark. V S10E08 ho za knihami najde Lois.
+Od páté sezony je klíč hlavně jízdenkou: v jeskyni Kawatche přenese nositele do Fortress of Solitude (S05E08, S05E12). Clark ho skrývá ve výtisku *The Adventures of Tom Sawyer* (S07E14). V S08E20 ho Chloe použije i opačným směrem, aby odvedla Davise. V S09E17 si ho odnese Corben a v S10E01 ho má bez vysvětlení zase Clark. V S10E08 ho za knihami najde Lois.
 
 ## Kameny moci a Crystal of Knowledge
 
@@ -207,7 +207,7 @@ Jinou zbraní je **Jor-Elova dýka**. Clark jí má zabít nádobu pro Zoda, vrh
 
 ## Kařin náramek
 
-Nese znak rodu El a Kara ho má od první scény (S07E01). Když ztratí paměť, sebere ho v Detroitu Lex (S07E12). V dalším díle už leží v Lionelově trezoru, odkud ho Lex nechá Petea ukrást. Pete ho ani pod bitím nevydá a Clark ho schová pod podlahu stodoly (S07E13). Kaře se vrátí v S07E14. Brainiac ji kvůli němu unese (S07E15) a Kara později potvrdí, že jím otevřel portál (S10E03). Podle náramku ji Clark pozná v Phantom Zone (S08E08). Naposledy jím z Gordona Godfreyho zažene Darkseidovu temnotu, Clarkovi ho však nepůjčí (S10E03).
+Nese znak rodu El a Kara ho má od první scény (S07E01). Když ztratí paměť, sebere ho v Detroitu Lex (S07E12). V dalším díle už leží v Lionelově trezoru, odkud ho Lex nechá Peta ukrást. Pete ho ani pod bitím nevydá a Clark ho schová pod podlahu stodoly (S07E13). Kaře se vrátí v S07E14. Brainiac ji kvůli němu unese (S07E15) a Kara později potvrdí, že jím otevřel portál (S10E03). Podle náramku ji Clark pozná ve Phantom Zone (S08E08). Naposledy jím z Gordona Godfreyho zažene Darkseidovu temnotu, Clarkovi ho však nepůjčí (S10E03).
 
 Nezaměňovat s náramkem, jímž Aethyr otevírá vír do Phantom Zone (S05E01), s náramkem Maximy, který přenáší mezi planetami (S08E04), ani s náramkem Kyly pro Namanovu vyvolenou (S02E10). Ten Clark Lois na obrazovce nikdy nedá.
 
@@ -217,7 +217,7 @@ Rada Kryptonu si ho vynutila jako archiv krve Kandořanů pro případ zániku p
 
 Společnost Veritas Orb zná jako prostředek k ovládnutí Poutníka (The Traveler), tedy Clarka. Swann rozmístil stopy po světě a Lex je sleduje přes katedrálu v Montrealu až do vlastního sídla: pětiúhelníkový klíč z montrealských hodin zapadne do mechanismu v krbu, ten vydá kouli a promítne mapu s místem v Arktidě (S07E19). Použít ho smí jen člověk. Lex ho vloží do konzole a Pevnost se zřítí ([S07E20](../01_CHRONOLOGIE/SEZONA_07/S07E20_Arctic.md)).
 
-Potom ho má Tess (S08E18). Hlas z koule jí slíbí, že zachrání Kandor (S08E21). Někdo vyhodí trezor do vzduchu a Orb odnese; kdo, se nikdy neřekne. Na konci sezóny koule vypustí majora Zoda (S08E22). Obě funkce, ovladač Poutníka a archiv klonů, seriál nikdy výslovně nepropojí `[I]`.
+Potom ho má Tess (S08E18). Hlas z koule jí slíbí, že zachrání Kandor (S08E21). Někdo vyhodí trezor do vzduchu a Orb odnese; kdo, se nikdy neřekne. Na konci sezony koule vypustí majora Zoda (S08E22). Obě funkce, ovladač Poutníka a archiv klonů, seriál nikdy výslovně nepropojí `[I]`.
 
 ## Book of Rao
 
@@ -269,11 +269,11 @@ Kostým Supermana Clark nosí až v poslední epizodě. Civilní šaty Red-Blue 
 
 Ve finále Jor-El kostým uvolní a synovi ho podá zjevení Jonathana. Dar pozemské matky, uložený u kryptonského otce a předaný pozemským, spojí obě rodiny ([S10E22](../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md)) `[I]`.
 
-**Prometheus** je jiný druh obleku: Lexova technologie, kterou si Lana nechá natrvalo vpravit do těla (S08E13). Dá jí Clarkovu sílu a po pohlcení bomby jim znemožní být spolu (S08E14).
+**Prometheus** je jiný druh obleku: Lexova technologie, kterou si Lana nechá natrvalo vpravit do těla (S08E13). Dá jí nadlidské schopnosti a po pohlcení bomby jim znemožní být spolu (S08E14).
 
 ## Rozpory a slabá místa
 
-- `[R]` **Barevné kameny před druhou sezónou.** Wiki spekuluje o červeném a modrém kryptonitu už v S01E07. Děj to nepotvrzuje a výslovně se červený objeví až v S02E04, modrý v S07E08.
+- `[R]` **Barevné kameny před druhou sezonou.** Wiki spekuluje o červeném a modrém kryptonitu už v S01E07. Děj to nepotvrzuje a výslovně se červený objeví až v S02E04, modrý v S07E08.
 - **Klíč a jeho návraty.** Chybí vysvětlení, jak se dostal k Lionelovi po tornádu (S02E12), k Waldenovi (S02E22) `[N]` a po S09E17 zpět ke Clarkovi (S10E01).
 - **Náramek mezi Lexem a Lionelem.** Mezi S07E12 a S07E13 změní majitele, aniž zdroje popisují jak `[N]`.
 - **Prsteny Legie.** Brainiac 5 se označuje za jejich vynálezce (S10E04), Legie je však nosila už před jeho přeprogramováním (S08E11).
@@ -284,5 +284,5 @@ Ve finále Jor-El kostým uvolní a synovi ho podá zjevení Jonathana. Dar poze
 
 ## Zdroje
 
-- České soubory epizod 1. až 10. sezóny v `01_CHRONOLOGIE`, především ty, jejichž kódy jsou uvedeny v textu.
+- České soubory epizod 1. až 10. sezony v `01_CHRONOLOGIE`, především ty, jejichž kódy jsou uvedeny v textu.
 - Fanouškovská wiki: články Kryptonite, Green, Red, Blue, Black, Silver a Gold Kryptonite, Stones of Power, Legion ring, Book of Rao, Bow of Orion, Fortress of Solitude, Phantom Zone a články jednotlivých epizod.

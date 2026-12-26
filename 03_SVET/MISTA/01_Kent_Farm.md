@@ -13,7 +13,7 @@ Kent Farm je místo, kde se z mimozemského dítěte stane člověk. Tvoří ji 
 | Majitelé | rod Kentů; Hiram a Jessica (doloženi na farmě roku 1961, S03E06); Jonathan a Martha; krátce Lex Luthor, který farmu koupil a listinu předal Jonathanovi (S03E02); po Jonathanově smrti Martha; Clark a Lois jako předčasný svatební dar (S10E17) |
 | První výskyt | S01E01 |
 | Poslední výskyt | S10E22; podle wiki patří se sídlem Luthorů k jediným místům, která vydržela od pilotu do finále |
-| Stav na konci | stojí; dům je sbalený k prodeji (S10E21); podle wiki prodej nakonec padl a farma zůstala Clarkovi a Lois, soubory finále to nepotvrzují `[N]` |
+| Stav na konci | stojí; dům je sbalený k prodeji (S10E21); podle wiki prodej nakonec padl a farma zůstala Clarkovi a Lois, děj finále to nepotvrzuje `[N]` |
 | Natáčení | exteriéry na skutečné farmě v Langley v Britské Kolumbii (843 248th Street); majitelé si zahráli hosty na vánočním večírku (S05E09) |
 
 ## Vnější podoba
@@ -191,7 +191,7 @@ Wiki si všímá, že záběry z farmy bývají barevné, zatímco ostatní mís
 | [S10E21](../../01_CHRONOLOGIE/SEZONA_10/S10E21_Finale_Part_1.md) | Martha najde sbalené krabice; Jonathan promluví v loftu | Clark přijme minulost jako sílu |
 | [S10E22](../../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md) | Darkseid mrští Clarkem přes stodolu | Clark vzlétne a porazí ho |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
 | Sezona | Stav |
 |---|---|
@@ -202,13 +202,13 @@ Wiki si všímá, že záběry z farmy bývají barevné, zatímco ostatní mís
 | 5 | dům se po meteoru opravuje (S05E02); volební kulisa (S05E10) a potom vdovství |
 | 6 | Martha se drží, stodola padá a zase stojí; na konci odchod |
 | 7 | mladá domácnost s Karou a Lanou, od S07E11 místo, kterému se oba vyhýbají |
-| 8 | Clark tu bydlí sám s Shelbym a na samotu si nezvykl (S08E04), pracuje v Metropolis; největší událostí je svatba (S08E10) |
+| 8 | Clark tu bydlí sám se Shelbym a na samotu si nezvykl (S08E04), pracuje v Metropolis; největší událostí je svatba (S08E10) |
 | 9 | v jeho nepřítomnosti farma pustne (S09E02), pak sem Lois chodí prát prádlo a na návštěvy (S09E05, S09E08) |
 | 10 | domov páru, předání listiny, balení a rozloučení |
 
-**Paralelní podoby.** V přeludu z S06E12 Lana tvrdí, že farmu po Jonathanově smrti koupila s Nell a čeká tu na Clarka. Ve světě bez Kal-Ela žijí Jonathan i Martha a jejich synem je jiný Clark Kent (S07E18). V rudé budoucnosti nese stodola na stěně Zodův znak a slouží jako vězeňský tábor (S09E09). Na Earth-2 meteority zničily pole, farmu odkoupil Oliver Queen kvůli těžbě a Jonathan se tu skrývá potají (S10E17). Hiramova brokovnice je tam schovaná nad prknem ve stropě chodby a Clark ji najde, protože zvyk zná od svého otce. Wiki popisuje i 31. století, kdy má stodola kovové stěny a slouží Legii jako Safe House #47; v souborech epizod to doloženo není `[N]`.
+**Paralelní podoby.** V přeludu z S06E12 Lana tvrdí, že farmu po Jonathanově smrti koupila s Nell a čeká tu na Clarka. Ve světě bez Kal-Ela žijí Jonathan i Martha a jejich synem je jiný Clark Kent (S07E18). V rudé budoucnosti nese stodola na stěně Zodův znak a slouží jako vězeňský tábor (S09E09). Na Earth-2 meteority zničily pole, farmu odkoupil Oliver Queen kvůli těžbě a Jonathan se tu skrývá potají (S10E17). Hiramova brokovnice je tam schovaná nad prknem ve stropě chodby a Clark ji najde, protože zvyk zná od svého otce. Wiki popisuje i 31. století, kdy má stodola kovové stěny a slouží Legii jako Safe House #47; v epizodách to doloženo není `[N]`.
 
-**Po seriálu.** Comicsová Season 11 stojí mimo tento dokument a na závěry o televizní farmě nemá vliv.
+**Po seriálu.** Komiksová Season Eleven zde není zohledněna a na závěry o televizní farmě nemá vliv.
 
 ## Tajemství a skryté prostory
 

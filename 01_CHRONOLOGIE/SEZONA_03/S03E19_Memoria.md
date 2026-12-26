@@ -33,7 +33,7 @@ dulezitost: 5
 7. **Nečekaný společný zájem.** Clark žádá Lionela, aby Summerholt zavřel. Ten tvrdí, že na to nemá moc. Clark mu vmete, že se Lexovy paměti bojí. Lionel to otočí a pustí záznam z Belle Reve, kde Lex říká, že zná Clarkovo tajemství. Oběma tedy vyhovuje, aby si Lex nevzpomněl.
 8. **Druhá vzpomínka.** Lionel jde syna přemluvit sám a varuje ho před Garnerem. Uprostřed hovoru Lex upadne do dalšího živého výjevu. Lillian po porodu trpí těžkou depresí a odmítá vzít Juliana do náruče. Manželovi vyčítá, že další dítě nechtěla a že bratry jednou poštve proti sobě.
 9. **Smrt v kolébce.** Lex nahlas mumlá, že to byla nehoda, a Lionel nechápe, o čem mluví. Ve vzpomínce Lionel nachází staršího syna nad kolébkou. Chlapec v slzách vysvětluje, že Julian plakal a on ho chtěl jen ukonejšit. Dítě je udušené. Lionel Lexe srazí ranou do obličeje na zem. V přítomnosti se Lionel snaží syna probrat a chce volat lékaře, ale Lex tvrdí, že mu nic není, a pošle ho pryč.
-10. **Lionelovo ultimátum.** Lionel přijíždí na farmu a po rozpačité výměně s Marthou řekne Clarkovi, že jejich společné zasahování Lexe jen přimělo léčbu zrychlit. Pohrozí trvalým zavřením v Belle Reve, pokud to neskončí. Recap neříká jednoznačně, zda hrozba míří na Lexe, nebo na Clarka [N].
+10. **Lionelovo ultimátum.** Lionel přijíždí na farmu a po rozpačité výměně s Marthou řekne Clarkovi, že jejich společné zasahování Lexe jen přimělo léčbu zrychlit. Pohrozí trvalým zavřením v Belle Reve, pokud to neskončí. Souhrn neříká jednoznačně, zda hrozba míří na Lexe, nebo na Clarka [N].
 11. **Past v institutu.** Clark se proto vydá Garnera zastavit osobně. Místnost plná kryptonitového roztoku ho však oslabí a doktorovi muži ho omráčí. Garner ho nechá svléknout a připoutat k lehátku. Z telefonátu vyjde najevo, že Clark nebyl náhodnou obětí: Lionel ho Garnerovi přenechal ke zkoumání a na oplátku má Garner ukončit Lexovu léčbu.
 12. **Lex přichází nečekaně.** Lionel chce být u pokusu osobně. Vtom do budovy dorazí Lex, chce s Garnerem mluvit o zrušení svého sezení a otci do telefonu oznámí, že si vzpomněl na všechno. Lionel nařídí počkat a jde za ním do vstupní haly. Garner ho neposlechne a Clarka spustí do nádrže.
 13. **Nejstarší vzpomínka.** Clarkovo tělo se při doteku kapaliny zmítá v křečích. Garner z něj přesto tahá první vzpomínku. Clark vidí ruce rodičů, kteří ho jako nemluvně ukládají do malé lodi, a křičí jméno Lara.
@@ -94,13 +94,13 @@ Dějový vrchol tvoří Clarkův boj o život v kryptonitové lázni a jeho zác
 - **S10E22:** neurotoxin, který Lex vyvíjel v Summerholtu, mu vymaže paměť.
 
 ## Problémy a nelogičnosti
-- [R] Rozsah Garnerova zranění: recap na wiki uvádí jen zranění, Wikipedia kóma. Kóma potvrzuje i zpětný odkaz v článku k S06E06.
+- [R] Rozsah Garnerova zranění: souhrn na wiki uvádí jen zranění, Wikipedie kóma. Kóma potvrzuje i zpětný odkaz v článku k S06E06.
 - Clark říká, že Lex byl v Belle Reve sedm týdnů. Ve skutečnosti tam strávil asi měsíc; sedm týdnů je délka výpadku paměti.
 - V S01E16 Lex říká, že Lionel viděl v Julianovi druhou šanci na syna, na kterého by byl pyšný. Chlad k Lexovi tedy nevznikl až bratrovou smrtí, jak zde vyznívá.
-- S08E18 ukazuje devítiletého Lexe, který už příběh o krabičce zná, ačkoli ho zde slyší až na dvanácté narozeniny. Wiki to vysvětluje tím, že podle S07E14 Lex po meteorickém dešti řadu vzpomínek vytěsnil.
+- S08E18 ukazuje devítiletého Lexe, který už příběh o krabičce zná, ačkoli ho zde slyší až na dvanácté narozeniny. Wiki to vysvětluje tím, že podle S07E14 Lex po meteorickém roji řadu vzpomínek vytěsnil.
 - [R] V S01E02 Lex tvrdí, že krabičku dostal od matky, zde ji předává Lionel. Wiki k S01E02 rozpor smiřuje tím, že Lillian mu ji chtěla dát osobně, ale kvůli těžkému těhotenství musela odpočívat.
 - [R] V S03E08 Chloe zjistila, že Lexe s dekou našel ředitel školy ve zvonici. Zde ho nachází Lionel na balkoně. Rozhovor Lionela s ředitelem existuje jen ve vystřižené scéně.
-- [I] Lex telefonicky tvrdí, že si vzpomněl na všechno, ale v S03E21 o vraždě prarodičů zjevně neví. Buď Lionela klamal, nebo mluvil o Julianovi; recap to neupřesňuje.
+- [I] Lex telefonicky tvrdí, že si vzpomněl na všechno, ale v S03E21 o vraždě prarodičů zjevně neví. Buď Lionela klamal, nebo mluvil o Julianovi; souhrn to neupřesňuje.
 - [I] Lex vidí kryptonitový roztok, který Clarka málem zabije, i zničenou laboratoř. Epizoda neukáže, jaký závěr si z toho dělá.
 - [I] Clarkův únos a pokus na něm zůstávají bez právního následku, přestože o nich Lex ví.
 

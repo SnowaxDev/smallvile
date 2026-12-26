@@ -80,8 +80,7 @@ Klub plný mafiánů a kostýmů, budka a střecha Daily Planet jsou místa, kde
 ## Problémy a nelogičnosti
 - [I] Podle Chloe byl Sacks ve vězení osm měsíců, takže by se děj měl odehrávat zhruba v červenci. To neodpovídá dubnovému vysílání ani Valentýnu v S09E13.
 - [I] Lois tají totožnost Blura, kterou nezná, a přesto její vzpomínky obraz prudce zostří.
-- [I] Kde Lordův přístroj stojí, recap neujasňuje: Sacks mluví o tom, co má Lord ve sklepě klubu, po zničení stroje však Lord utíká ze svého domu.
-- Recap a Wikipedie se v hlavních bodech nerozcházejí.
+- [I] Kde Lordův přístroj stojí, souhrn neujasňuje: Sacks mluví o tom, co má Lord ve sklepě klubu, po zničení stroje však Lord utíká ze svého domu.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Charade

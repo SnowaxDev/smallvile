@@ -9,7 +9,7 @@ rezie: "Tom Welling"
 postavy: [Clark Kent, Tess Mercer, Oliver Queen, Emil Hamilton, Bette Sans Souci, Rudy Jones, Eva Greer, Leslie Willis, Neutron]
 lokace: [Daily Planet, Kent Farm, Luthor Mansion, LuthorCorp, Isis Foundation, Granville]
 temata: [osud, manipulace, hranice zabíjení, zrada, důvěra]
-linie: [Tess a Traveler, spor Clarka a Olivera, Davis a Doomsday, Kandor a Orb]
+linie: [Tess a Poutník, spor Clarka a Olivera, Davis a Doomsday, Kandor a Orb]
 protivnik: "Tess Mercer; Parasite; Plastique"
 dulezitost: 4
 ---
@@ -27,7 +27,7 @@ dulezitost: 4
 1. Clark v Daily Planet vyčte Tess články o Davisových vraždách. Ona namítne, že lidi ohrožuje jeho váhání, a po dalším mrtvém bude vědět, kde má svého úhlavního nepřítele hledat. Clark odmítá být jejím rytířem a připomíná, že Chloe je rukojmí. Vtom supersluchem zachytí její volání o pomoc.
 2. Chloe utíká lesem a na silnici zkamení před kamionem. Clark ji na poslední chvíli odnese. Nevšimne si, že je sledují čtyři lidé: Bette, řečená Plastique, žena ovládající elektřinu a dva muži.
 3. Na farmě Chloe vypráví, že ji Davis držel v motelu a utekla mu u benzinové pumpy. Ani s Clarkem se prý necítí bezpečně a žádá ho, aby Doomsdaye zničil. To je opak toho, zač bojovala v S08E20.
-4. Tým zatím přišel o Neutrona, kterého zabil Doomsday. Livewire (Leslie Willis) chce skončit. Tess připomene, že je cvičila k jedinému účelu: vystopovat Doomsdaye, než povolá Travelera. Plastique jí věří, protože jim po Black Creek dala druhou šanci. Než může Livewire odejít, Parasite (Rudy Jones) jí zezadu vysaje schopnosti. Livewire zůstane Tess vydaná na milost.
+4. Tým zatím přišel o Neutrona, kterého zabil Doomsday. Livewire (Leslie Willis) chce skončit. Tess připomene, že je cvičila k jedinému účelu: vystopovat Doomsdaye, než povolá Poutníka. Plastique jí věří, protože jim po Black Creek dala druhou šanci. Než může Livewire odejít, Parasite (Rudy Jones) jí zezadu vysaje schopnosti. Livewire zůstane Tess vydaná na milost.
 5. Clark požádá Olivera o pomoc. Domnívá se, že Tess má z Lexova výzkumu černý kryptonit, a chce, aby jej Oliver ukradl. Oliver souhlasí a poznamená, že někdy je třeba udělat, co je nutné. K čemu má kámen sloužit, mu Clark zatím neřekne.
 6. Ve stodole Clark vyjme z úkrytu krystal a „Chloe“ ho přistihne. Prozradí jí celý plán: černým kryptonitem oddělit Davise od Doomsdaye a samotnou bestii poslat do Phantom Zone. Zmíní i to, že jeho samotného kdysi rodiče černým kryptonitem zbavili kryptonské stránky. „Chloe“ tvrdí, že se mýlila, když mu dřív v podobném plánu bránila. Clark je přesvědčený, že plán vyjde, a chce zachránit zbytek dobra v Davisovi. Rozhovor přeruší Emil Hamilton zprávou o dalším útoku.
 7. V garáži v Granville leží dvě těla. Emil vypáčí ze zdi kostěný trn a potvrdí, že oba mrtví měli schopnosti od meteoritů a Doomsdaye lovili. Livewire však nezabil Doomsday, nýbrž výbuch GPS implantátu ve spánkovém laloku, odpálený na dálku. „Chloe“ to vyděsí a odejde. Emil Clarkovi prozradí, že za ním skutečná Chloe byla kvůli léku pro Davise.
@@ -77,14 +77,14 @@ Střet v Luthor Mansion Clark vyhrává bez vlastní síly. Přichází neozbroj
 - **Předchozí díly:** S08E02 (Bette a Black Creek), S08E14 (Lexova smrt), S08E18 (víra Tess v souboj), S08E20 (krystal a útěk).
 - **S08E22:** Clark náhradou za Phantom Zone volí pohřbení Doomsdaye v geotermálním zařízení. Oliverův tým jedná proti jeho vůli a Orb vypustí Zoda.
 - **S09E01:** Tess chápe, že hlas v Orbu nepatřil Zodovi.
-- **S09E13:** Phantom Zone se opět zvažuje jako vězení, tentokrát pro Kandorians, původní krystal už ale neexistuje.
+- **S09E13:** Phantom Zone se opět zvažuje jako vězení, tentokrát pro Kandořany, původní krystal už ale neexistuje.
 - **S10E02:** Plastique se vrací po boku Ricka Flaga jako členka Suicide Squad.
 
 ## Problémy a nelogičnosti
-- `[R]` **Zničení krystalu:** Wikipedia uvádí, že ho Tess zničila na žádost hlasu z Orbu. Podle recapu wiki hlas promluví až poté a Tess svůj čin vysvětluje snahou dovést Clarka k osudu.
-- `[R]` **Původ schopností:** Wikipedia označuje celý tým za nakažený meteority. Podle poznámek wiki to platí potvrzeně jen pro Livewire a Neutrona.
+- `[R]` **Zničení krystalu:** Wikipedie uvádí, že ho Tess zničila na žádost hlasu z Orbu. Podle souhrnu na wiki hlas promluví až poté a Tess svůj čin vysvětluje snahou dovést Clarka k osudu.
+- `[R]` **Původ schopností:** Wikipedie označuje celý tým za nakažený meteority. Podle poznámek wiki to platí potvrzeně jen pro Livewire a Neutrona.
 - **Prsten po výbuchu:** Oliver tvrdí, že ho vzal Lexovi poté, co ho zabil. Lex však zahynul při explozi nákladního vozu (S08E14). V závěru S08E14 už Oliver prsten drží, ale jak se k němu při výbuchu dostal, epizody nevysvětlují `[I]`.
-- `[R]` **Smrt Livewire:** Wikipedia ji přičítá přímo Tess. Tess v epizodě vinu popírá a mluví o Lexových čipech a poruše.
+- `[R]` **Smrt Livewire:** Wikipedie ji přičítá přímo Tess. Tess v epizodě vinu popírá a mluví o Lexových čipech a poruše.
 - Eva hrála Chloe před Clarkem velmi věrohodně včetně osobních reakcí. Odkud znala podrobnosti, není jasné `[I]`.
 - Tess tvrdí, že z Phantom Zone se dá utéct, Clark to z vlastní zkušenosti ví (S06E01, S08E08), a přesto na plánu trvá. Námitka je věcně oprávněná `[I]`.
 

@@ -18,7 +18,7 @@ dulezitost: 5
 **Logline:** Lois se po třech týdnech vrací z budoucnosti a v patách má kandorskou zabijačku, která chce Clarka zastavit dřív, než zničí svět, zatímco on zkouší odhodit všechno lidské a Zod si v sídle Luthorových vydobývá poslušnost vlastní armády.
 
 ## Výchozí situace
-Uplynuly tři týdny od řádění Doomsdaye (S08E22). Jimmy Olsen je mrtvý. Clark to dával za vinu své přílišné víře v lidi, prohlásil Clarka Kenta za mrtvého a odešel. Lois zmizela, když při rvačce s Tess Mercer sáhla na prsten Legie. Oliver Queen, Dinah Lance a Bart Allen se rozutekli s pocitem viny. Chloe Sullivan zůstala sama ve Watchtower, bytě, který jí Jimmy koupil jako svatební dar. Z orbu, který měla Tess, vystoupil major Zod.
+Uplynuly tři týdny od řádění Doomsdaye (S08E22). Jimmy Olsen je mrtvý. Clark to dával za vinu své přílišné víře v lidi, prohlásil Clarka Kenta za mrtvého a odešel. Lois zmizela, když při rvačce s Tess Mercer sáhla na prsten Legie. Oliver Queen, Dinah Lance a Bart Allen se rozutekli s pocitem viny. Chloe Sullivan zůstala sama ve Watchtower, bytě, který jí Jimmy koupil jako svatební dar. Z Orbu, který měla Tess, vystoupil major Zod.
 
 ## Děj
 
@@ -29,7 +29,7 @@ Uplynuly tři týdny od řádění Doomsdaye (S08E22). Jimmy Olsen je mrtvý. Cl
 
 ### Co Clarka drží při zemi
 4. Ve Fortress of Solitude Jor-El synovi vytkne nesoustředěnost. Clark se brání otázkou, proč neumí létat jako Kara. Jor-El odpoví, že jejich DNA je stejná a překážkou je jen to, že se Clark stále považuje za člověka. Clark tvrdí, že všechna pouta přeťal. Jor-El trvá na tom, že ho někdo pořád drží.
-5. Chloe přijede za Lois do nemocnice. Lois si pamatuje hádku s Tess o „mimozemský orb“ a pak až vlak a zabijačku. Chloe předstírá, že za tím je rána do hlavy. Překvapí ji a zklame, když zjistí, jak blízko má Lois k Blurovi. Lois si vzpomene na schůzku s ním, pošle Chloe pro utišující lék a uteče. Prsten nechá na místě.
+5. Chloe přijede za Lois do nemocnice. Lois si pamatuje hádku s Tess o „mimozemský Orb“ a pak až vlak a zabijačku. Chloe předstírá, že za tím je rána do hlavy. Překvapí ji a zklame, když zjistí, jak blízko má Lois k Blurovi. Lois si vzpomene na schůzku s ním, pošle Chloe pro utišující lék a uteče. Prsten nechá na místě.
 6. U telefonní budky Lois marně volá na Blura. Neví, že přišla o tři týdny později.
 7. Clark skočí ze Sochy Svobody ve snaze vzlétnout, ale jde jen o simulaci ve Fortress. Žádá o skutečný výcvik. Jor-El mu řekne, že vášeň je jeho největší silou i největší překážkou. Clark pochopí, že se má rozloučit s Lois.
 
@@ -39,7 +39,7 @@ Uplynuly tři týdny od řádění Doomsdaye (S08E22). Jimmy Olsen je mrtvý. Cl
 ### Pátrání a výslech
 9. Lois prohlíží vrak vlaku a marně shání Olivera. Neznámý muž se jí vyptává, kde byla. Z novin s datem 25. září 2009 Lois zjistí, že jí chybějí tři týdny. Muž označí Blura za samolibého vigilanta, který si všude dělá značky. Pak ji bez varování políbí, a když je strážník vykáže, Lois mu dupne na nohu.
 10. Emil mezitím vybavil Watchtower špičkovou technikou za Oliverovy peníze. Chloe mu ukáže prsten a svou domněnku, že Lois byla v budoucnosti. Emil má záznam dvou trhlin v prostoru u místa nehody, takže se vrátil ještě někdo. Zabijačka zatím tepelným zrakem spálí plakát o pohřešované Lois.
-11. Tess se probudí se zhmožděným obličejem a Zod se jí představí. Při výslechu řekne, že z orbu k ní mluvil jiný hlas, který vyprávěl o Kandoru. Věří, že někdo z orbu zachrání Zemi. Rozpozná také, že Zod sám nic neví a kvůli tomu o armádu přijde. Pokusí se ho napadnout, ale Zod ji srazí a chytí za krk.
+11. Tess se probudí se zhmožděným obličejem a Zod se jí představí. Při výslechu řekne, že z Orbu k ní mluvil jiný hlas, který vyprávěl o Kandoru. Věří, že někdo z Orbu zachrání Zemi. Rozpozná také, že Zod sám nic neví a kvůli tomu o armádu přijde. Pokusí se ho napadnout, ale Zod ji srazí a chytí za krk.
 12. Na střeše Daily Planet Chloe Clarkovi vyčte, že tři týdny na její hledání nereagoval, ale kvůli Lois se objevil hned. Clark tvrdí, že se přišel jen rozloučit. Chloe mu ukáže prsten a varuje ho před zabijačkou.
 13. Lois najde Olivera v ilegálním boxerském klubu, kam pronikne převlečená za dívku s číslem kola. Žádá ho o pomoc. Stěnu prorazí zabijačka a přizná, že po Lois šla jen proto, aby vylákala Clarka. Ten ji odnese pryč a nechá po sobě znak.
 
@@ -80,7 +80,7 @@ Watchtower se mění z Jimmyho daru v operační středisko. Sídlo Luthorových
 ## Důsledky a návaznosti
 - S09E02: Corben se stane Metallem. Loisina vize se vrací také v S09E03.
 - S09E05: Clark a Chloe najdou živou Aliu na záznamu, přestože ji Clark pohřbil.
-- S09E07: Vysvětlí se, že Kandořané jsou klony a že jim Jor-El schopnosti znemožnil ozářením orbu modrým kryptonitem.
+- S09E07: Vysvětlí se, že Kandořané jsou klony a že jim Jor-El schopnosti znemožnil ozářením Orbu modrým kryptonitem.
 - S09E09: Loisiny vzpomínky ukážou budoucnost celou, včetně toho, jak se hodinky dostaly k Alii.
 - S09E13: Vyjde najevo, že Alia zabila Jor-Elův klon. Wiki tím vysvětluje její omluvu ve stodole. Zod ji popraví.
 - S10E04: Brainiac 5 Clarkovi ukáže, že ho brzdí především vina za Jonathanovu smrt, ne Lois.

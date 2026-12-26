@@ -47,7 +47,7 @@ Clark s Lois chodí, ale ještě spolu nespali (S09E12). Chloe a Oliver svůj vz
 14. Clark si zpívá ve sprše, když vejde Chloe v ručníku, shodí ho a chce být s ním. Clark ji rychle zahalí a myslí si, že je opilá. V tu chvíli vejde Lois ve skotském převleku. Rozzuřená vrazí Chloe do rukou tekuté mýdlo a při dotyku na ni duch přeskočí. Chloe omdlí, probere se v Clarkově náručí, zjistí, že má na sobě jen ručník, a uteče.
 15. Posedlá Lois nabídne Oliverovi, že ho zavede za Chloe, a vyláká ho do lesa.
 16. Clark a Chloe skládají události dohromady. Chloe se přitom starostlivě zeptá, zda by člověku při sexu neublížil. Clark odpoví, že díky Jor-Elovu výcviku se ovládá. Najdou tělo a Chloe se paměť vrátí.
-17. Maggie doplní legendu: kdo z mužů uslyšel Siobhanin nářek, zemřel, proto jí vesničané přezdívali Silver Banshee. Portál v jejím předmětu byl zapečetěn její vlastní krví. Clark rentgenovým pohledem objeví Siobhanin portrét pod natrženým obrazem.
+17. Maggie doplní legendu: kdo z mužů uslyšel Siobhanin nářek, zemřel, proto jí vesničané přezdívali Silver Banshee. Portál v jejím předmětu byl zapečetěn její vlastní krví. Clark rentgenovým zrakem objeví Siobhanin portrét pod natrženým obrazem.
 18. Clark běží za Oliverem, Chloe s Maggie hledají způsob, jak portál zavřít (viz Vyvrcholení).
 
 ### Dozvuky
@@ -83,10 +83,10 @@ Bouří odříznutý hostinec s obrazy předků a okolní les vytvářejí horor
 - S10E05: Lois posedne další bytost, bohyně Isis.
 
 ## Problémy a nelogičnosti
-- [I] Příběh předka kolísá: Siobhan jednou zradí bratr, podruhé mluví recap o jejím strýci.
+- [I] Příběh předka kolísá: Siobhan jednou zradí bratr, podruhé mluví souhrn o jejím strýci.
 - [I] Siobhan má zabíjet každého muže v cestě, Clarka, Olivera ani hosty však hned nenapadne.
-- [R] Podle recapu zní falešný Blur jinak a Lois si toho zřejmě nevšimne, podle poznámek na téže wiki Zod hlas maskuje, aby ji oklamal.
-- Smrt hosta zůstane v recapu bez vyšetřování.
+- [R] Podle souhrnu zní falešný Blur jinak a Lois si toho zřejmě nevšimne, podle poznámek na téže wiki Zod hlas maskuje, aby ji oklamal.
+- Smrt hosta zůstane v souhrnu bez vyšetřování.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Escape

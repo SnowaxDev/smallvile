@@ -1,6 +1,6 @@
 # Krypton a další světy
 
-Smallville se deset let odehrává hlavně v jednom kansaském městečku, ale téměř každá jeho velká zápletka má kořen jinde: na mrtvé planetě, ve vězení mimo prostor, v zrcadlovém světě nebo v budoucnosti, která se ještě nemusí stát. Tento soubor shrnuje, co o těchto místech seriál skutečně říká, podle jakých pravidel fungují a kde si protiřečí. Osudy jednotlivých obyvatel rozebírají profily postav, zejména [Jor-El](../02_POSTAVY/15_Jor-El.md), [Zod](../02_POSTAVY/17_Zod.md), [Kara](../02_POSTAVY/13_Kara.md) a [Brainiac](../02_POSTAVY/16_Brainiac.md). Podobu a vnitřní uspořádání míst popisují [Mimozemská a jiná vzdálená místa](MISTA/12_Mimozemska_a_jina_mista.md) a [Fortress of Solitude](MISTA/06_Fortress_of_Solitude.md).
+Smallville se deset let odehrává hlavně v jednom kansaském městečku, ale téměř každá jeho velká zápletka má kořen jinde: na mrtvé planetě, ve vězení mimo prostor, v zrcadlovém světě nebo v budoucnosti, která se ještě nemusí stát. Tato kapitola shrnuje, co o těchto místech seriál skutečně říká, podle jakých pravidel fungují a kde si protiřečí. Osudy jednotlivých obyvatel rozebírají profily postav, zejména [Jor-El](../02_POSTAVY/15_Jor-El.md), [Zod](../02_POSTAVY/17_Zod.md), [Kara](../02_POSTAVY/13_Kara.md) a [Brainiac](../02_POSTAVY/16_Brainiac.md). Podobu a vnitřní uspořádání míst popisují [Mimozemská a jiná vzdálená místa](MISTA/12_Mimozemska_a_jina_mista.md) a [Fortress of Solitude](MISTA/06_Fortress_of_Solitude.md).
 
 Značky: bez značky = doloženo ve zdrojích, `[N]` = neověřeno, `[R]` = zdroje si odporují, `[I]` = interpretace.
 
@@ -14,7 +14,7 @@ Obraz planety se skládá po střípcích:
 
 - **Krajina.** Encyklopedie řadí Krypton mezi ledové planety: bílé, rozeklané plošiny pod temně rudou oblohou a krystalové stavby. Jor-El ho Louise líčí laskavěji: barvy, jaké na Zemi nejsou, měsíce přes půl oblohy a západy slunce trvající hodiny (S03E06). Fortress of Solitude jeho krajinu napodobuje ([S05E01](../01_CHRONOLOGIE/SEZONA_05/S05E01_Arrival.md)) a uprchlý vězeň Baern ho podle encyklopedie přirovná ke kostce ledu (S06E06).
 - **Slunce.** Obíhá kolem rudého slunce, pod nímž Kryptoňané žádné mimořádné schopnosti nemají. Clark to pozná na vlastní kůži, když se na Krypton dostane v čase jeho zániku: Brainiac ho tam přemůže holýma rukama ([S07E18](../01_CHRONOLOGIE/SEZONA_07/S07E18_Apocalypse.md)). Sílu dává až žluté slunce Země (S06E06).
-- **Věda.** Kryptonské poznání se ukládá do krystalů. Tři kameny moci obsahují vědění 28 známých galaxií ([S09E07](../01_CHRONOLOGIE/SEZONA_09/S09E07_Kandor.md)). Kara pozemské vynálezy považuje za zastaralé (S07E02).
+- **Věda.** Kryptonské poznání se ukládá do krystalů. Tři Kameny moci obsahují vědění 28 známých galaxií ([S09E07](../01_CHRONOLOGIE/SEZONA_09/S09E07_Kandor.md)). Kara pozemské vynálezy považuje za zastaralé (S07E02).
 - **Vláda.** O osudu lidí i vědců rozhoduje Rada. Nařizuje odběry krve vojákům, soudí za zradu a dává milost (S09E07).
 - **Víra.** Jméno Rao nese podle encyklopedie kryptonské slunce, uctívané jako božstvo. Podle Zoda představuje Rao vše dobré a jeho přívěsek nosí štěstí (S09E10). Book of Rao, zpočátku pokládaná za posvátný text, umí Kryptoňany převést do jiného světa (S09E20, S09E21). Jméno nese i R.A.O. Incorporated, společnost, která staví sluneční věž (S09E13).
 - **Zvyky.** Otec ženicha má podle Kary dát svatbě požehnání; proto Clark vede Lois do Pevnosti (S10E20).
@@ -67,7 +67,7 @@ Další časové potíže:
 
 - Kandor padl dvacet let před Kryptonem (S09E07), tedy kolem roku 1966. Kameny moci, které má Jor-El v téže době v pracovně, však mají být na Zemi ukryté po staletí; čarodějka Isobel po nich pátrala už v 17. století (S09E07, S04E08). Vysvětlení chybí.
 - Kara startovala krátce po bratranci, ale osmnáct let prospala v lodi na dně přehrady. Narodila se tedy dávno před ním, ale vypadá jako jeho vrstevnice (S07E02).
-- Portály mají být podle Zor-Ela roku 1986 uzavřeny (S07E06), přesto jedním z nich Clark z hroutící se planety unikne (S07E18). Kara, která se vrací s ním, je ve skutečnosti Brainiac; pravou uvězní v Phantom Zone (S07E20).
+- Portály mají být podle Zor-Ela roku 1986 uzavřeny (S07E06), přesto jedním z nich Clark z hroutící se planety unikne (S07E18). Kara, která se vrací s ním, je ve skutečnosti Brainiac; pravou uvězní ve Phantom Zone (S07E20).
 
 ### Kdo přežil
 
@@ -122,7 +122,7 @@ Původně se tak jmenovalo Clarkovo útočiště v podkroví stodoly (S01E02). S
 | S05E03 | Jor-El v těle Lionela sem Clarka přinese, oživí ho a vrátí mu schopnosti. |
 | S05E08 | Fine v ní otevře Phantom Zone černým krystalem. Chloe se sem přenese klíčem a zachrání Clarkovi život. |
 | S05E12 | Clark tu Laně odhalí tajemství a požádá ji o ruku. Po její smrti tu dostane krystal, který vrátí den. |
-| S05E22 | Jor-El vydá Clarkovi dýku k zabití Zodovy nádoby. Clark ji ve stodole hodí po Finovi, světla v Pevnosti zrudnou a Zodovo vězení se otevře. |
+| S05E22 | Jor-El vydá Clarkovi dýku k zabití Zodovy nádoby. Clark ji ve stodole hodí po Fineovi, světla v Pevnosti zrudnou a Zodovo vězení se otevře. |
 | S06E01 | Jor-El tu promluví s Marthou a přenese ji s Lois domů. Pak Pevnost umlkne. |
 | S06E06 | Raya v ní zemře, energie z Baerna ji znovu probudí. |
 | S07E08 | Zor-El ji zneužije k zatmění Slunce. |
@@ -139,7 +139,7 @@ Původně se tak jmenovalo Clarkovo útočiště v podkroví stodoly (S01E02). S
 | S10E08 | Lois v ní prosí za Clarka, a on uvidí vzkaz obou rodičů. |
 | S10E17 | Souboj dvou Clarků. Jor-El pošle Clarka Luthora domů. |
 | S10E20 | Lois na den dostane Clarkovy schopnosti. Clark vyjme krystal a otcův hlas umlčí. |
-| [S10E22](../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md) | Clark krystal vrátí, Jonathan mu podá oblek. |
+| [S10E22](../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md) | Clark si na farmě vyzvedne vyjmutý krystal; že ho vrátil do konzole, plyne jen ze souvislostí `[I]`. Jonathan mu v Pevnosti podá oblek. |
 
 Pevnost je v seriálu méně domovem než soudní síní. Clark sem chodí pro pomoc a odchází s účtem `[I]`. Teprve finále poměr obrátí: oblek mu tu nepředává otec z Kryptonu, ale otec z Kansasu.
 

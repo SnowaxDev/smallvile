@@ -32,11 +32,11 @@ Lois po vyloučení z univerzity (S04E13) bydlí u Kentových a spí v Clarkově
 9. Cestou je zastaví policista. Když Lex vystoupí, ukáže se, že to je Becker. Lexovi vezme peníze a praští ho pistolí. Lois se ho pokusí bránit, ale Becker na ni namíří. Obě sestry donutí nasednout do Lexova auta a Lexe nechá ležet na silnici.
 10. Clark doběhne do skladiště, najde jen nastrčenou scénu a pochopí, že Lucy lhala od začátku. Pak vyhledá Lexe.
 11. Sestry i auto jsou mezitím v návěsu kamionu, který Becker řídí. Lois z důvěrného tónu mezi ním a Lucy pochopí, že únos je zinscenovaný. Pohádají se o dětství. Lois vyčítá sestře, že zahazuje slibnou budoucnost; Lucy žárlí, že pozornost otce měla Lois.
-12. Becker zavolá Lexovi o výkupné. Clark při hovoru superslyšením zachytí jméno silnice. Z nadjezdu skočí na střechu kamionu, dostane se do kabiny, Beckera omráčí a vůz odstaví. Než dorazí Lex s policií, zmizí.
+12. Becker zavolá Lexovi o výkupné. Clark při hovoru supersluchem zachytí jméno silnice. Z nadjezdu skočí na střechu kamionu, dostane se do kabiny, Beckera omráčí a vůz odstaví. Než dorazí Lex s policií, zmizí.
 13. Lex chce Lucy předat úřadům, ale ona ujede jeho autem. Později Lex na farmě oznámí, že auto se našlo, ale peníze a Lucy ne.
 14. Clark lituje, že je vztah sester tak pokažený. S Lexem mluví o sourozencích a Lex mu řekne, že ho vnímá jako bratra.
 15. Chloe potvrdí, jak těžce Lois zradu nese, protože Lucy vždy chránila. Lionel mezitím Lexovi řekne, že ho Jason vinil z krádeže kamene, a podezírá syna. Lex je překvapen už tím, že Jason kámen měl.
-16. Divák zjistí, že kámen „ukradla" sama Lana.
+16. Divák zjistí, že kámen „ukradla“ sama Lana.
 17. Lois přijde do stodoly a dívá se Clarkovým dalekohledem. Otci musela vše vysvětlit a ten vinu svalil na ni. Clark ji ujistí, že je dobrá sestra a Lucy třeba není úplně špatná. Přiznají si, že jsou přátelé; Lois ho hravě praští do ramene a odejde. Clark pak nebem zahlédne víc, než může lidské oko: srážku dvou hvězd.
 
 ## Vyvrcholení
@@ -57,18 +57,18 @@ Kontrast švýcarského lyžařského prologu a každodenní farmy. Talon slouž
 
 ## Mytologie, schopnosti, předměty
 - **Crystal of Air** zůstává u Lany, aniž by to někdo tušil.
-- **Clark** použije sílu, rychlost, superslyšení a superskok. Dalekohledem vidí detaily, které Lois nezachytí.
+- **Clark** použije sílu, rychlost, supersluch a superskok. Dalekohledem vidí detaily, které Lois nezachytí.
 
 ## Důsledky a návaznosti
 - V S04E20 chce Crystal of Air Genevieve; v S04E21 ho má Lana u sebe a Lionel to prozradí, když Teagueovi mučí Lexe. V S04E22 ho Lana dá Clarkovi.
-- Lois se svou sestrou znovu setká až v S10E07; podle poznámky fan wiki k S05E04 ji mezitím s otcem jela hledat.
+- Lois se svou sestrou znovu setká až v S10E07; podle poznámky fan-wiki k S05E04 ji mezitím s otcem jela hledat.
 - Přátelství Clarka a Lois se dál upevňuje v S04E18 a v S04E19, kde mu Lois pomáhá při ztrátě paměti.
 - Lexův výrok o bratrství kontrastuje s S04E17, kde ho jeho temná polovina chce získat jako společníka pro nadvládu nad světem.
 
 ## Problémy a nelogičnosti
 - Lex říká, že by chtěl bratra, ačkoli v S02E15 potkal nevlastního bratra Lucase Luthora; ten zde nezazní.
 - Clark se Lexe ptá, zda mu nechybí nemít sourozence, místo aby se ptal, zda mu sourozenec chybí.
-- Výstup na U.S. 54 k „Cherry Hill" ukazuje v pozadí zasněžené hory, které v Kansasu nejsou.
+- Výstup na U.S. 54 k „Cherry Hill“ ukazuje v pozadí zasněžené hory, které v Kansasu nejsou.
 - Na herečce je vidět, že na housle nehraje.
 - [I] Ačkoli Lucy ukradla peníze i Lexovo auto, o jejím dalším stíhání se v dalších dílech nemluví.
 

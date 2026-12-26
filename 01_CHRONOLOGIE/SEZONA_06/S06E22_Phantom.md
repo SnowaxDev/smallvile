@@ -23,7 +23,7 @@ Clark v S06E01 při útěku z Phantom Zone nechtěně vypustil další vězně, 
 ## Děj
 1. **Exorcismus v Quebecu.** V osamělé chatě v Baie-Saint-Paul pečuje žena o nemocného otce, kterého posedl fantom. Kněz se ho marně pokouší vymítat. Přichází cizinec, Martian Manhunter John Jones, který bytost vystopoval. Když převezme zásah, fantom ho vážně zraní a prorazí jím střechu. Manhunter odletí jako rudý záblesk. Vzápětí chatu obklíčí Lexovi muži a Lex nařídí tvora omráčit. Fantom opustí starcovo tělo hrudníkem a zmizí.
 2. **Marthin odchod.** Martha se balí do Washingtonu. Nechce, aby se Clark cítil povinen zůstat na farmě. On trvá na tom, že je to jediný domov, jaký zná, a že se o ni postará sám. Obejmou se a Clark slíbí návštěvu.
-3. **Lex zavrhne otce.** Lex po telefonu nařizuje prohlížet lidem oči, protože krev té bytosti je jediná cesta, jak obnovit armádu. Před Lionelem nahlas uvažuje, zda mu Lana neukradla disk z knihovny. Je přesvědčen, že by ho nezradila, pokud by ji k tomu někdo nenutil. Lionel mu prozradí, že k sňatku svolila jen díky jeho „jemnému, ale rozhodnému postrčení". Lex mu řekne, že ho ve svém životě nechce.
+3. **Lex zavrhne otce.** Lex po telefonu nařizuje prohlížet lidem oči, protože krev té bytosti je jediná cesta, jak obnovit armádu. Před Lionelem nahlas uvažuje, zda mu Lana neukradla disk z knihovny. Je přesvědčen, že by ho nezradila, pokud by ji k tomu někdo nenutil. Lionel mu prozradí, že k sňatku svolila jen díky jeho „jemnému, ale rozhodnému postrčení“. Lex mu řekne, že ho ve svém životě nechce.
 4. **Loisina čísla.** Lois v Talonu celou noc luští osmimístné číslo, které Wes před smrtí opakoval. Chloe ji ze zkušenosti varuje, že s Luthory se spíš zraní, než vyhraje. Lois naoko souhlasí a papírek roztrhne na dvě půlky. Jakmile Chloe odejde, vidí v rozdělených číslech zeměpisné souřadnice.
 5. **Lana se loučí.** Lana čeká na Clarka ve stodole. Odchází od Lexe i ze Smallville a chce, aby věděl, že ho vždycky bude milovat. Clark tvrdí, že ji ochrání před čímkoli. Lana odpoví, že tentokrát ne.
 6. **Přiznání.** Clark jí nadlidskou rychlostí zastoupí cestu a řekne, že nemůže odejít, aniž by znala pravdu. O schopnostech už Lana ví. Neví, že nepochází z této planety. Po dlouhém tichu ho políbí a ujistí ho, že pro ni je pořád tentýž Clark Kent. Clark věří, že teď nemá důvod odcházet. Lana však zmíní jeho slabinu a on se zeptá, zda jí o ní řekl Lionel. Lana přizná, že jí Lionel pohrozil Clarkovou smrtí, pokud si Lexe nevezme. Clark ji obejme.
@@ -39,9 +39,9 @@ Clark v S06E01 při útěku z Phantom Zone nechtěně vypustil další vězně, 
 16. **Střet s dvojníkem** (viz Vyvrcholení).
 
 ## Vyvrcholení
-Fantom opustí chlapcovo tělo. Clark proti němu použije Crystal of El, tentokrát však neúčinkuje. Fantom krystal roztříští, čelně do Clarka narazí a prorazí jím několik zdí. Když se Clark zvedne, stojí proti němu jeho přesná kopie, vytvořená z jeho DNA. Představí se jako on sám, jen o něco „bizarnější". Souboj otřásá celou stavbou, praskne velké potrubí a zařízení se zaplavuje.
+Fantom opustí chlapcovo tělo. Clark proti němu použije Crystal of El, tentokrát však neúčinkuje. Fantom krystal roztříští, čelně do Clarka narazí a prorazí jím několik zdí. Když se Clark zvedne, stojí proti němu jeho přesná kopie, vytvořená z jeho DNA. Představí se jako on sám, jen o něco „bizarnější“. Souboj otřásá celou stavbou, praskne velké potrubí a zařízení se zaplavuje.
 
-Lionel přiběhne se zeleným kryptonitem, který má dvojníka zastavit. Stane se opak: Bizarro záření pohltí, kámen zprůhlední a on zesílí. Lionela odhodí na mříž, kde zůstane v bezvědomí pod sutinami. Clark a Bizarro se proti sobě rozběhnou nadlidskou rychlostí. Přehrada se zachvěje, Clark vyletí ven její stěnou a Bizarro letí za ním. Za letu se jeho tvář promění v bílou, jakoby ocelovou masku. Následuje titulek „To be continued". Uvnitř zůstávají Lionel, Lois a bezvládná Chloe, na přehradě zatčený Lex.
+Lionel přiběhne se zeleným kryptonitem, který má dvojníka zastavit. Stane se opak: Bizarro záření pohltí, kámen zprůhlední a on zesílí. Lionela odhodí na mříž, kde zůstane v bezvědomí pod sutinami. Clark a Bizarro se proti sobě rozběhnou nadlidskou rychlostí. Přehrada se zachvěje, Clark vyletí ven její stěnou a Bizarro letí za ním. Za letu se jeho tvář promění v bílou, jakoby ocelovou masku. Následuje titulek „To be continued“. Uvnitř zůstávají Lionel, Lois a bezvládná Chloe, na přehradě zatčený Lex.
 
 ## Vedlejší linie
 - **Lana a Lionel:** podle vystřižené scény z DVD mu Lana předala disk s fantomem a považovala dohodu za splněnou. Lionel ji přesvědčoval, aby u Lexe ještě vydržela.
@@ -80,7 +80,7 @@ Kanadský prolog připomíná horor o vymítání. Přehrada soustředí všechn
 - [I] Lionel Lexovi sám prozradí, že Lanu k sňatku dotlačil, a tím ohrozí špionku, kterou měl u něj chránit.
 - [I] Clark podezření z vraždy přijme bez ověření, ačkoli tělo neviděl. Děj na tom staví pozdější odhalení.
 - Souřadnice, které Lois rozluští, vedou ve skutečnosti kousek za Kansas City, tedy spíš tam, kde by ležela Metropolis.
-- **[R] Lois a Chloe:** Wikipedie píše, že Lois byla smrtelně zraněna a Chloeiny slzy ji oživily, čímž Chloe zemřela. Wiki mluví o bezvědomí a Chloe jen „nereaguje". Klinickou smrt potvrzuje až S07E01.
+- **[R] Lois a Chloe:** Wikipedie píše, že Lois byla smrtelně zraněna a Chloeiny slzy ji oživily, čímž Chloe zemřela. Wiki mluví o bezvědomí a Chloe jen „nereaguje“. Klinickou smrt potvrzuje až S07E01.
 - **[R] Konec přehrady:** podle Wikipedie přehrada v závěru vybuchne. Wiki popisuje otřesy a Clarkův průlet zdí, samotné protržení až na začátku S07E01.
 
 ## Zdroje

@@ -19,7 +19,7 @@ dulezitost: 4
 Adam Knight byl mrtvý mladík oživený sérem z Clarkovy krve. Lionel ho nastrčil na Lanu, aby od ní zjistil Clarkovo tajemství, a za neúspěch ho nechal zemřít (S03E14). Lia Teng mu ale v laboratoři Metronu tajně dávala malé dávky. Lex laboratoř objevil v S03E15 a Laně zamlčel, že Adama našel. Lana ví od Lexe jen to, že po Adamovi údajně stále pátrá.
 ## Děj
 1. **Telefonát.** Lana se musí učit na dějepis, a tak ji Clark s Petem zastoupí na krizové lince pro mladé. Hned první hovor je od Lany. Křičí, že se to děje, a někdo ji pronásleduje se zbraní. Ozve se výstřel. Clark doběhne do Talonu a najde ji zdravou nad učebnicemi s Chloe.
-2. **Rozbor nahrávky.** Ráno si záznam poslechne šerifka Adams, žertovným hovorům však nepřikládá velkou váhu. Clark, Lana a Chloe pátrají sami. V pozadí slyší déšť, ačkoli předešlou noc nepršelo. Clark superslyšením pozná Adamův hlas a zaslechne rozhlasový přenos zápasu Metropolis Vipers, který se ještě nehrál. Usoudí, že hovor přišel z budoucnosti.
+2. **Rozbor nahrávky.** Ráno si záznam poslechne šerifka Adams, žertovným hovorům však nepřikládá velkou váhu. Clark, Lana a Chloe pátrají sami. V pozadí slyší déšť, ačkoli předešlou noc nepršelo. Clark supersluchem pozná Adamův hlas a zaslechne rozhlasový přenos zápasu Metropolis Vipers, který se ještě nehrál. Usoudí, že hovor přišel z budoucnosti.
 3. **Lexova nabídka.** Lex předloží Lionelovi vzorek séra a zprávy z pokusů: pacientům zůstává jasná mysl, zatímco jim chátrá tělo. Lionel čeká, že Lex chce projekt zastavit. Ten však žádá, aby ho směl vést.
 4. **Lionelův tah.** Místo odpovědi Lionel za Lexovými zády zabaví krevní destičky a nařídí Lie Teng, aby laboratoř do večera vyklidila. Pohrozí jí vyhoštěním. Výzkum chce přestěhovat jinam.
 5. **Dvanáct hodin.** Lia Teng dá Adamovi injekci a oznámí mu konec laboratoře. Adam pochopí, že s ním Lionel na novém místě nepočítá. Bez další dávky mu zbývá dvanáct hodin života.
@@ -51,7 +51,7 @@ Krizová linka, sklad a bouřka vytvářejí hororovou atmosféru. Epizoda se v 
 ## Mytologie, schopnosti, předměty
 - **Časová smyčka:** Hovor se přes elektřinu, vodu a kryptonit přenese o den zpět. Podle wiki jde po S01E06 a S03E12 o třetí případ, kdy Clark změnil osud.
 - **Sérum:** Udržuje oživeného zhruba dvanáct hodin; tento údaj později připomíná S10E01.
-- **Schopnosti:** Nezranitelnost, supersíla, superrychlost, rentgenový zrak, superslyšení, zrychlené vnímání.
+- **Schopnosti:** Nezranitelnost, supersíla, superrychlost, rentgenový zrak, supersluch, zrychlené vnímání.
 ## Důsledky a návaznosti
 - **S03E17:** Lionelovu sebevraždu přeruší telefon, Lex nosí odposlech a Clark se dozví o dohodě s FBI.
 - **S03E21:** Lex vytkne Lionelovi pokus hodit na něj vraždy v Metronu. FBI tlačí na důkazy a Loder se ukáže jako podplacený.
@@ -61,7 +61,7 @@ Krizová linka, sklad a bouřka vytvářejí hororovou atmosféru. Epizoda se v 
 - Adam Knight se po sedmi epizodách už nevrátí.
 ## Problémy a nelogičnosti
 - **[R]** Pachatel vražd: shrnutí i poznámka k S03E21 na wiki uvádějí Adama, v rozboru názvu se mluví o tom, že je Lionel hodil na Lexe. Verze spolu mohou souhlasit: Adam vraždil a Lionel nastrčil důkazy proti synovi `[I]`. Lex v ději přímo viní otce.
-- **[R]** Wikipedia umisťuje konec na ragbyové hřiště a píše, že Adam Lanu postřelí. Fanouškovská wiki popisuje úložný prostor a ochranu před kulkou. Produkční část Wikipedie přitom sama mluví o uličce a o tom, že Clark kulku zastaví.
+- **[R]** Wikipedie umisťuje konec na ragbyové hřiště a píše, že Adam Lanu postřelí. Fanouškovská wiki popisuje úložný prostor a ochranu před kulkou. Produkční část Wikipedie přitom sama mluví o uličce a o tom, že Clark kulku zastaví.
 - **[R]** Podle Wikipedie Adam omráčí Chloe i Jonathana přímo na farmě. Podle wiki Chloe přepadne dříve a přiveze ji svázanou.
 - Clark hledá Adama na základě hovoru, který v opravené verzi událostí neskončí Laninou smrtí `[I]`. Paradox děj neřeší.
 - Clark dorazí k okradenému Lenu Burtonovi pozdě a stopu ztratí; wiki to vysvětluje tím, že nezná zvuk toho vozu.

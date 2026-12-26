@@ -21,7 +21,7 @@ dulezitost: 5
 Clark o svém původu ví málo: má loď a její části, osmihranný klíč k ní ale zmizel, když ho v S02E01 od lodi odtrhlo tornádo. LuthorCorp zahajuje velkou stavbu a Martha pracuje jako Lionelova asistentka. Lana čeká na výsledek testu s Henrym Smallem (S02E07) a s Whitneym, který slouží u námořní pěchoty, si dopisuje, ačkoli mu natočila rozchod (S02E02).
 
 ## Děj
-1. LuthorCorp chce ve Smallvillu postavit moderní kancelářský areál i s heliportem. Joseph Willowbrook protestuje a předák Dan Hammond ho vykáže. V noci Hammond tankuje stroje, zaslechne zvuk a nabije signální pistoli. Skočí na něj bílý vlk, benzin přetéká, výstřel vyletí do vzduchu a světlice po dopadu palivo zapálí. Hammond zahyne při výbuchu.
+1. LuthorCorp chce ve Smallville postavit moderní kancelářský areál i s heliportem. Joseph Willowbrook protestuje a předák Dan Hammond ho vykáže. V noci Hammond tankuje stroje, zaslechne zvuk a nabije signální pistoli. Skočí na něj bílý vlk, benzin přetéká, výstřel vyletí do vzduchu a světlice po dopadu palivo zapálí. Hammond zahyne při výbuchu.
 2. Clark s Petem projíždějí okolí na motorkách a vidí policejní auta. Pete dá najevo pohrdání LuthorCorpem. Při závodě Clark havaruje a propadne se do skryté jeskyně.
 3. Najde ho Kyla Willowbrook, která tu s dědečkem bádá, a žasne, že není zraněný. Ukáže mu malby a vypráví o Namanovi: přijde na Zemi v dešti ohně, bude mít sílu deseti mužů a dokáže očima zapalovat. Clark si ve stěně všimne prohlubně přesně ve tvaru svého klíče.
 4. Doma upozorní skeptického Jonathana, že i srdce lodi nese symboly shodné s malbami. Pozve Josepha s Kylou na večeři.
@@ -35,7 +35,7 @@ Clark o svém původu ví málo: má loď a její části, osmihranný klíč k 
 12. Chloe se v Talonu přidá k záchraně jeskyní. S Lanou proberou Kylu i Whitneyho a Lana přizná, že si s ním každý týden píše.
 13. Clark žádá Lexe o peníze na kauci. Lex tuší, že jde o Kylu, a odmítne. Clark ho tedy vezme do jeskyní. Když Lex spatří prohlubeň ve stěně, změní názor.
 14. Joseph je venku. Martha mu v Talonu vyjádří lítost, ale dál se zastává LuthorCorpu a tím ho urazí.
-15. Chloe zjistí z pitvy, že předáka kousl vlk, přestože vlci v kraji vymřeli před devadesáti lety. Připomene, že jméno Kawatche znamená „skinwalker", člověka měnícího se ve zvíře. Na parkovišti továrny vlk zaútočí na Marthu. Nezraní ji, jen ji vyděsí. Clark otci přizná city ke Kyle i podezření, že něco skrývá.
+15. Chloe zjistí z pitvy, že předáka kousl vlk, přestože vlci v kraji vymřeli před devadesáti lety. Připomene, že jméno Kawatche znamená „skinwalker“, člověka měnícího se ve zvíře. Na parkovišti továrny vlk zaútočí na Marthu. Nezraní ji, jen ji vyděsí. Clark otci přizná city ke Kyle i podezření, že něco skrývá.
 16. Lionel se zlobí na Lexe kvůli kauci a skandálu v médiích. Lex se nabídne projekt odkoupit a Lionel z toho vyvodí, že pozemek má cenu, o které neví.
 17. Clark se Kyly zeptá, zda není proměňujícím se její děd. Ona se rozzuří a odejde s tím, že Lionel zkazil celé město.
 18. V sídle vlk zaútočí na Lionela, Clark ho však zastaví. Před ozbrojenou ostrahou zvíře proskočí oknem a pořeže se. Clark ho sleduje a najde těžce zraněné. V jeho náruči se změní zpět v Kylu. Řekne, že předákovi ani Marthě ublížit nechtěla, a zemře.

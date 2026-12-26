@@ -1,6 +1,6 @@
 # Konflikty a vyvrcholení
 
-Dokument má čtyři části. První pojmenovává konflikty, které seriál pohánějí. Druhá rozebírá deset sezonních finále. Třetí se věnuje patnácti dalším vrcholům, z nichž některé tvoří dvojice navazujících epizod. Čtvrtá shrnuje, co mají vyvrcholení společného a kde se opakují jejich chyby. Každý rozbor sleduje stejnou osu: výchozí tlak, sázky, volbu, cenu, následek a důvod, proč vyvrcholení funguje, nebo selhává. Hodnocení je vždy interpretace a nese značku `[I]`. Děj je doložen kódem epizody. Podrobnější sledování jednotlivých linií nabízí dokument [Dějové linie](02_Dejove_linie.md), oblouky hlavních aktérů profily [Clarka](../02_POSTAVY/01_Clark_Kent.md) a [Lexe](../02_POSTAVY/02_Lex_Luthor.md).
+Dokument má čtyři části. První pojmenovává konflikty, které seriál pohánějí. Druhá rozebírá deset sezonních finále. Třetí se věnuje patnácti dalším vrcholům, z nichž některé tvoří dvojice navazujících epizod. Čtvrtá shrnuje, co mají vyvrcholení společného a kde se opakují jejich chyby. Každý rozbor sleduje stejnou osu: výchozí tlak, sázky, volbu, cenu, následek a důvod, proč vyvrcholení funguje, nebo selhává. Hodnocení je vždy interpretace a nese značku `[I]`. Děj je doložen kódem epizody. Podrobnější sledování jednotlivých linií nabízí dokument [Dějové linie](02_Dejove_linie.md), oblouky hlavních aktérů profily [Clarka](../02_POSTAVY/01_Clark_Kent.md) a [Lexe](../02_POSTAVY/02_Lex_Luthor.md). Rozbory předpokládají znalost děje. Kdo seriál neviděl, ať začne [příběhem celého seriálu](01_Pribeh_celeho_serialu.md) a jména dohledává v [rychlých kartách](../02_POSTAVY/00_RYCHLE_KARTY.md).
 
 ## 1. Ústřední konflikty
 
@@ -82,7 +82,7 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 ### S01E21 Tempest
 
-[Soubor epizody](../01_CHRONOLOGIE/SEZONA_01/S01E21_Tempest.md)
+[Podrobný rozbor epizody](../01_CHRONOLOGIE/SEZONA_01/S01E21_Tempest.md)
 
 **Výchozí tlak.** Lionel uzavře továrnu a svede vinu na Lexe. Whitney odchází k námořní pěchotě. Clark konečně jde na ples s Chloe, která mu předem řekne, čeho se bojí: že až Whitney zmizí, dá přednost Laně.
 
@@ -98,7 +98,7 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 ### S02E23 Exodus
 
-[Soubor epizody](../01_CHRONOLOGIE/SEZONA_02/S02E23_Exodus.md)
+[Podrobný rozbor epizody](../01_CHRONOLOGIE/SEZONA_02/S02E23_Exodus.md)
 
 **Výchozí tlak.** Loď nařídí Clarkovi opustit domov, a když odmítne, vypálí mu do hrudi znamení a pohrozí jeho blízkým. Clark je přitom čerstvě s Lanou a Martha čeká dítě.
 
@@ -114,7 +114,7 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 ### S03E22 Covenant
 
-[Soubor epizody](../01_CHRONOLOGIE/SEZONA_03/S03E22_Covenant.md)
+[Podrobný rozbor epizody](../01_CHRONOLOGIE/SEZONA_03/S03E22_Covenant.md)
 
 **Výchozí tlak.** Pete je pryč, Lana odlétá do Paříže. Dívka, která si říká Kara, Clarkovi slibuje příslušnost k vlastnímu lidu a prozradí, že Jonathan ho Jor-Elovi kdysi zaslíbil.
 
@@ -130,7 +130,7 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 ### S04E22 Commencement
 
-[Soubor epizody](../01_CHRONOLOGIE/SEZONA_04/S04E22_Commencement.md)
+[Podrobný rozbor epizody](../01_CHRONOLOGIE/SEZONA_04/S04E22_Commencement.md)
 
 **Výchozí tlak.** Jor-El varoval, že kameny nesmějí spojit lidé (S04E15). Clark hledání odložil kvůli škole a Laně. Isobel v Lanině těle kamenem probodne Genevieve a lidská krev přivolá meteorický roj i cosi z Kryptonu.
 
@@ -146,7 +146,7 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 ### S05E22 Vessel
 
-[Soubor epizody](../01_CHRONOLOGIE/SEZONA_05/S05E22_Vessel.md)
+[Podrobný rozbor epizody](../01_CHRONOLOGIE/SEZONA_05/S05E22_Vessel.md)
 
 **Výchozí tlak.** Fine připravil Lexe jako tělo pro Zoda. Jor-El dá Clarkovi dýku s příkazem nádobu zabít, ať jí bude kdokoli. Stejný vzkaz mu přinese i Lionel, a tím je příkaz ještě tíživější, protože jde o jeho syna.
 
@@ -154,7 +154,7 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 **Volba.** Clark Lexe porazí, drží mu čepel u krku a neudeří. Dýku místo toho vrhne do Finea.
 
-**Cena.** Právě to otevře Zodovi cestu. Clark skončí v Phantom Zone a Lex přijde o vlastní tělo.
+**Cena.** Právě to otevře Zodovi cestu. Clark skončí ve Phantom Zone a Lex přijde o vlastní tělo.
 
 **Následek.** Clarkův návrat vypustí další vězně, které bude pronásledovat celou 6. sezonu (S06E01).
 
@@ -162,7 +162,7 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 ### S06E22 Phantom
 
-[Soubor epizody](../01_CHRONOLOGIE/SEZONA_06/S06E22_Phantom.md)
+[Podrobný rozbor epizody](../01_CHRONOLOGIE/SEZONA_06/S06E22_Phantom.md)
 
 **Výchozí tlak.** Na svobodě zbývá poslední fantom a hledá kryptonského hostitele. Lana se chystá odejít od Lexe, k němuž ji připoutala Lionelova výhrůžka (S06E16).
 
@@ -178,7 +178,7 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 ### S07E20 Arctic
 
-[Soubor epizody](../01_CHRONOLOGIE/SEZONA_07/S07E20_Arctic.md)
+[Podrobný rozbor epizody](../01_CHRONOLOGIE/SEZONA_07/S07E20_Arctic.md)
 
 **Výchozí tlak.** Lex má kouli, kterou lze ovládnout Poutníka, a domnělá Kara mu potvrdí, že právě on má lidstvo zachránit. Sezonu zkrátila stávka scenáristů na dvacet dílů.
 
@@ -190,13 +190,13 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 **Následek.** Clark se ocitne bez schopností v ruském táboře, Lex je nezvěstný (S08E01). Laninu nahrávku si vynutili Lexovi lidé (S08E13).
 
-**Proč to funguje.** `[I]` Finále sezony je v podstatě rozhovor dvou bývalých přátel a oba říkají pravdu: Clark lhal, Lex chtěl vládnout. Lex se přitom necítí jako padouch, ale jako zachránce, který přináší oběť, a při ničení Clarka ho drží v náručí. Je to jeden z nejlepších obrazů celého seriálu. Kolem něj je však patrný spěch. Clark ví, že Lex má všechny díly skládanky, a kouli mu nevezme. Lexovo skutečné rozuzlení navíc zůstane viset. Rosenbaum se vrátí až v S10E22 a do té doby nesou postavu náhradníci a klony.
+**Proč to funguje.** `[I]` Finále sezony je v podstatě rozhovor dvou bývalých přátel a oba říkají pravdu: Clark lhal, Lex chtěl vládnout. Lex se přitom necítí jako padouch, ale jako zachránce, který přináší oběť, a při ničení Clarka ho drží v náručí. Je to jeden z nejlepších obrazů celého seriálu. Kolem něj je však patrný spěch. Clark ví, že Lex má všechny díly skládanky, a kouli mu nevezme. Lexovo skutečné rozuzlení navíc zůstane viset. Lexův představitel Michael Rosenbaum se vrátí až v S10E22 a do té doby nesou postavu náhradníci a klony.
 
 ### S08E22 Doomsday
 
-[Soubor epizody](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md)
+[Podrobný rozbor epizody](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md)
 
-**Výchozí tlak.** Rokk z budoucnosti oznámí, že Doomsday Clarka následujícího dne zabije. Tým chce Davise popravit, Clark ho chce od bestie oddělit. Mezi ním a Oliverem stojí Lexova smrt.
+**Výchozí tlak.** Rokk, vůdce [Legie hrdinů z budoucnosti](../02_POSTAVY/22_Dalsi_hrdinove.md#legie), oznámí, že Doomsday Clarka následujícího dne zabije. Tým chce Davise popravit, Clark ho chce od bestie oddělit. Mezi ním a Oliverem stojí Lexova smrt.
 
 **Sázky.** Metropolis, Clarkův život a zásada, že hrdina nezabíjí.
 
@@ -210,7 +210,7 @@ Pátá sezona ukazuje nejlepší propojení. Osobní přání (zůstat s Lanou) 
 
 ### S09E21 Salvation
 
-[Soubor epizody](../01_CHRONOLOGIE/SEZONA_09/S09E21_Salvation.md)
+[Podrobný rozbor epizody](../01_CHRONOLOGIE/SEZONA_09/S09E21_Salvation.md)
 
 **Výchozí tlak.** Zod svalil vraždu Faory na lidi (S09E19) a vede Kandořany do války. Clark má knihu, která odnese všechny Kryptoňany pryč včetně něj (S09E20).
 
@@ -246,7 +246,7 @@ Výběr dává přednost dílům, po nichž už nelze vrátit předchozí stav: 
 
 ### 1. S03E01 Exile a S03E02 Phoenix: otec proti synovi
 
-Soubory epizod: [S03E01](../01_CHRONOLOGIE/SEZONA_03/S03E01_Exile.md), [S03E02](../01_CHRONOLOGIE/SEZONA_03/S03E02_Phoenix.md)
+Podrobné rozbory: [S03E01](../01_CHRONOLOGIE/SEZONA_03/S03E01_Exile.md), [S03E02](../01_CHRONOLOGIE/SEZONA_03/S03E02_Phoenix.md)
 
 - **Tlak a sázky.** Clark jako Kal vytrhává bankomaty, loupí v bance a nakonec přijme zakázku od zločince Morgana Edge. Rodiče přicházejí o farmu a Jonathan se bojí, že syna ztratí navždy (S03E01).
 - **Volba.** Jonathan přijme sílu od Jor-Ela výměnou za slib, jehož znění zatají. V souboji se přestane bránit a vyzve Clarka, ať ho zabije, jestli ho tak vychovali. Clark udeří do zdi a prsten se roztříští (S03E02).
@@ -255,7 +255,7 @@ Soubory epizod: [S03E01](../01_CHRONOLOGIE/SEZONA_03/S03E01_Exile.md), [S03E02](
 
 ### 2. S03E08 Shattered a S03E09 Asylum: záchrana, která přijde pozdě
 
-Soubory epizod: [S03E08](../01_CHRONOLOGIE/SEZONA_03/S03E08_Shattered.md), [S03E09](../01_CHRONOLOGIE/SEZONA_03/S03E09_Asylum.md)
+Podrobné rozbory: [S03E08](../01_CHRONOLOGIE/SEZONA_03/S03E08_Shattered.md), [S03E09](../01_CHRONOLOGIE/SEZONA_03/S03E09_Asylum.md)
 
 - **Tlak a sázky.** Lex má doznání, že Lionel nechal zabít své rodiče. Lionel ho nechá drogovat a prohlásit za šílence (S03E08). Ve hře je Lexova příčetnost i jeho důkaz.
 - **Volba.** Clark zachrání Lexe před autem a odhalí se mu. Potom ho v ústavu odmítne vyvést, spoléhá na slib lékařky a jedná až po její smrti (S03E09).
@@ -284,7 +284,7 @@ Soubor epizody: [S05E12](../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md)
 
 Soubor epizody: [S06E01](../01_CHRONOLOGIE/SEZONA_06/S06E01_Zod.md)
 
-- **Tlak a sázky.** Clark je bez schopností v Phantom Zone, Zod v Lexově těle hodlá přetvořit Zemi v nový Krypton a chce, aby mu Lana porodila dědice.
+- **Tlak a sázky.** Clark je bez schopností ve Phantom Zone, Zod v Lexově těle hodlá přetvořit Zemi v nový Krypton a chce, aby mu Lana porodila dědice.
 - **Volba.** Lana se pokusí Zoda zabít sama a neuspěje. Zod mu poručí pokleknout a nabídne spojenectví. Clark ho naoko přijme, stiskne mu ruku a ukrytým krystalem ho z Lexe vytáhne.
 - **Cena a následek.** Raya zůstane v Zoně, na Zemi uniknou další vězni a Pevnost mlčí. Lex si nic nepamatuje, úlomek Zodova zařízení si však tajně nechá.
 - **Hodnocení.** `[I]` Rozuzlení obhájí Clarkovu volbu z S05E22: třetí cesta existovala. Předstíraná kapitulace se hodí k postavě, která nerada vládne i poslouchá. Podezřele rychle se ovšem zacelí světová katastrofa a s Lexovou nepamětí odejde i možnost, aby si s Clarkem pravdu vyříkali.
@@ -294,7 +294,7 @@ Soubor epizody: [S06E01](../01_CHRONOLOGIE/SEZONA_06/S06E01_Zod.md)
 Soubor epizody: [S06E11](../01_CHRONOLOGIE/SEZONA_06/S06E11_Justice.md)
 
 - **Tlak a sázky.** Lex chytí Barta do komory, v níž musí běžet, jinak ho zabije proud. Clark se ho vydá osvobodit sám a zhroutí se v laboratoři plné kryptonitu.
-- **Volba.** Oliver, Victor a A.C. jdou dovnitř pod Chloeiným vedením. Oliver dá Lexovi čas na evakuaci a budovu odpálí až prázdnou.
+- **Volba.** Oliver, Victor Stone a Arthur Curry (A.C.) jdou dovnitř pod Chloeiným vedením. Oliver dá Lexovi čas na evakuaci a budovu odpálí až prázdnou.
 - **Cena a následek.** Oliver odejde z města i od Lois. Clark pozvání do týmu odloží, protože musí pochytat vězně, které sám vypustil. Chloeino krycí jméno Watchtower se stane sídlem (S08E22, S09E01).
 - **Hodnocení.** `[I]` Vyvrcholení stojí na radosti, ne na ztrátě, a to je v seriálu vzácné. Clark tu musí být zachráněn, aby pochopil, k čemu tým je. Dramatická cena je však nízká a Lexovo podezření, že u toho byl Clark, odbude jediné Lionelovo alibi.
 
@@ -313,7 +313,7 @@ Soubor epizody: [S07E16](../01_CHRONOLOGIE/SEZONA_07/S07E16_Descent.md)
 
 - **Tlak a sázky.** Lex potřebuje druhý klíč ke schránce Veritas a ví, že ho má otec. V sázce je Clarkova svoboda.
 - **Volba.** Lex shodí Lionela z okna. Jeho dětské já ho vyzývá, aby se přiznal, a Lex ho v představě vhodí do ohně.
-- **Cena a následek.** Lionel zemře poté, co Clark i Chloe odmítli vyslechnout jeho varování (S07E15). Klíč, který tajně nechal Chloe pro Clarka, Lex stejně získá. Důkaz zničí Gina a Lex za vraždu nikdy nestane před soudem.
+- **Cena a následek.** Lionel zemře poté, co Clark i Chloe odmítli vyslechnout jeho varování (S07E15). Klíč, který tajně nechal Chloe pro Clarka, Lex stejně získá. Důkaz zničí Lexova asistentka Gina a Lex za vraždu nikdy nestane před soudem.
 - **Hodnocení.** `[I]` Hlavní událost přijde hned na začátku a zbytek dílu je rozpadání vraha. To je odvážná stavba. Smyčka z S01E21, kde Lex nad otcem váhal, se tu uzavře bez váhání. Mlčenlivý pohled přes hrob řekne víc než jejich hádka v sídle. Hladkost, s níž zmizí digitální snímek i vyšetřování, je naopak čistě účelová.
 
 ### 9. S07E18 Apocalypse: svět bez Kal-Ela
@@ -327,7 +327,7 @@ Soubor epizody: [S07E18](../01_CHRONOLOGIE/SEZONA_07/S07E18_Apocalypse.md)
 
 ### 10. S08E10 Bride a S08E11 Legion: cena jednoho života
 
-Soubory epizod: [S08E10](../01_CHRONOLOGIE/SEZONA_08/S08E10_Bride.md), [S08E11](../01_CHRONOLOGIE/SEZONA_08/S08E11_Legion.md)
+Podrobné rozbory: [S08E10](../01_CHRONOLOGIE/SEZONA_08/S08E10_Bride.md), [S08E11](../01_CHRONOLOGIE/SEZONA_08/S08E11_Legion.md)
 
 - **Tlak a sázky.** Doomsday vtrhne na svatbu, rozerve Jimmymu hruď a odnese Chloe, kterou ovládne Brainiac (S08E10). Legie z 31. století tvrdí, že podle dějin musí Chloe zemřít (S08E11).
 - **Volba.** Clark na okamžik připustí, že by mohli mít pravdu. Lana ho vrátí k jeho zásadám. Zadrží Rokka s nožem a navrhne, jak Brainiaca z Chloe vytáhnout společně.
@@ -356,9 +356,9 @@ Soubor epizody: [S09E09](../01_CHRONOLOGIE/SEZONA_09/S09E09_Pandora.md)
 
 Soubor epizody: [S09E11](../01_CHRONOLOGIE/SEZONA_09/S09E11_Absolute_Justice.md)
 
-- **Tlak a sázky.** Icicle vraždí veterány Justice Society of America. Hawkman pohrdá mladými, Oliver jím.
+- **Tlak a sázky.** Mladý zabiják [Icicle](../02_POSTAVY/25_Dalsi_protivnici.md#cameron-mahkent-icicle) vraždí veterány [Justice Society of America](../02_POSTAVY/22_Dalsi_hrdinove.md#justice-society-of-america), týmu hrdinů z předchozí generace. Hawkman pohrdá mladými, Oliver jím.
 - **Volba.** Doctor Fate se obětuje a pošle Johna Jonese na Mars. Obě skupiny se přestanou prát a Icicla obklíčí společně.
-- **Cena a následek.** Zemřou Pemberton, Dodds a Nelson. John získá zpět schopnosti, Clark slyší proroctví, že povede svou generaci, a na scénu vstoupí Checkmate.
+- **Cena a následek.** Zemřou Sylvester Pemberton (Star-Spangled Kid), Wesley Dodds (Sandman) a Kent Nelson (Doctor Fate). John získá zpět schopnosti, Clark slyší proroctví, že povede svou generaci, a na scénu vstoupí Checkmate.
 - **Hodnocení.** `[I]` Skutečným protivníkem je tu zatrpklost: starší tým ukazuje, co z hrdinů zbude, když jim společnost vezme jméno a rodiny. Souboj s Iciclem je proti tomu běžný. Motivace Waller pokulhává, protože si při „vracení do hry“ nechá vyvraždit část budoucí armády.
 
 ### 14. S10E11 Icarus: pád z nebe

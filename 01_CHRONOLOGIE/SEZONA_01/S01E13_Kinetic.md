@@ -38,7 +38,7 @@ Whitney Fordman už v S01E12 přiznal, že kvůli práci v otcově obchodě nest
 15. Clark v opuštěném podkroví najde disk ve větrací šachtě, ale gang se vrátí. Clark disk rozdrtí a Wade mu vrazí ruku přímo do hrudi. Ochromeného ho nechají ležet a Whitneyho odvlečou ven mezi navršené vraky aut.
 16. Wade drží Whitneyho pod zavěšeným autem, které má Scott spustit. Počítá s tím, že vůz projde jím a rozdrtí jen Whitneyho. Lex se zezadu přikrade k jednomu z gangu, omráčí ho elektrickým paralyzérem a zavolá policii. Clark se vzpamatuje a běží za Whitneym.
 17. Scott auto spustí právě ve chvíli, kdy Wadeovo tetování pohasne. Clark Whitneyho odtáhne, Wade zemře pod vozem.
-18. Scott utíká šerifovi do rukou a s Derekem je zatčen. Lex jim slíbí, že jejich tajemství zachová, pokud oni zachovají jeho, a pohrozí, že si je jinak najde kdekoli.
+18. Scott vběhne šerifovi do rukou a s Derekem je zatčen. Lex jim slíbí, že jejich tajemství zachová, pokud oni zachovají jeho, a pohrozí, že si je jinak najde kdekoli.
 19. V závěru Lana předloží Lexovi nový návrh, tentokrát podložený daňovými úlevami a statusem historické budovy: Talon jako kavárna, knihkupectví a prostor pro místní kapely a artové filmy. Lex souhlasí. Lana jásá, dokud nepadne slovo partnerství; to ji trochu znejistí.
 
 ## Vyvrcholení
@@ -71,11 +71,11 @@ Děj se odehrává mimo školu; podle wiki je to první epizoda, kde se Smallvil
 - S10E07: podle wiki Clark opět vztekle štípe dřevo, což připomíná scénu z této epizody.
 
 ## Problémy a nelogičnosti
-- `[R]` Podle Wikipedie Clark zloděje na konci přemůže, protože jim schopnost slábne přílišným užíváním „séra". Podle wiki je zdrojem tetování, Wade zahyne pod autem, jednoho člena vyřadí Lex a Scotta zadrží šerif.
+- `[R]` Podle Wikipedie Clark zloděje na konci přemůže, protože jim schopnost slábne přílišným užíváním „séra“. Podle wiki je zdrojem tetování, Wade zahyne pod autem, jednoho člena vyřadí Lex a Scotta zadrží šerif.
 - Wiki přesně neurčuje, koho Lex paralyzérem zasáhl; z rozmístění postav vychází Derek `[I]`.
 - Není vysvětleno, proč lidé procházející zdmi nepropadnou také podlahou `[I]`.
-- `[R]` Pád Chloe popisuje recap sám rozporně: lupiči ji z okna vyhodí, a zároveň vypadne nešťastnou náhodou.
-- Clark disk zničí, ale podle recapu se Lexe nezeptá, co na něm bylo `[I]`.
+- `[R]` Pád Chloe popisuje souhrn sám rozporně: lupiči ji z okna vyhodí, a zároveň vypadne nešťastnou náhodou.
+- Clark disk zničí, ale podle souhrnu se Lexe nezeptá, co na něm bylo `[I]`.
 - Podle Wikipedie padly kvůli přísnějšímu rozpočtu některé scény; chybí například záběr, jak zloděj prostrčí kořist stěnou sejfu.
 
 ## Zdroje

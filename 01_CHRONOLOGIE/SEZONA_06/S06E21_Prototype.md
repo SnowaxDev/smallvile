@@ -18,19 +18,19 @@ dulezitost: 4
 **Logline:** Lex pošle geneticky upraveného vojáka zabít zrádného senátora, svědkyní vraždy se však stane Lois, která vraha zná od dětství a věří, že v něm ještě zbyl člověk.
 
 ## Výchozí situace
-Wes Keenan je oficiálně mrtvý. V S06E19 kvůli němu zemřela jeho žena Jodi, přičemž Lex věděl, že Wes žije jako „prototyp". V S06E20 Lois a Lionel získali video, které spojuje Lexe se senátorem Edem Burkem v Projectu Ares. Lana se zotavuje z postřelení, Jimmy odjel a Clark tuší, že za Laniným sňatkem stojí Lionel.
+Wes Keenan je oficiálně mrtvý. V S06E19 kvůli němu zemřela jeho žena Jodi, přičemž Lex věděl, že Wes žije jako „prototyp“. V S06E20 Lois a Lionel získali video, které spojuje Lexe se senátorem Edem Burkem v Projectu Ares. Lana se zotavuje z postřelení, Jimmy odjel a Clark tuší, že za Laniným sňatkem stojí Lionel.
 
 ## Děj
 1. **Zkouška ohněm.** V laboratoři pod Reeves Dam něco vyřazuje jeden úsek za druhým a desítky strážných nestačí. Bartlett i vedoucí lékař panikaří. Když se dveře rozletí, Lex vystřelí, ale kulky pohltí silové pole. Vystoupí z něj Wes a namíří Lexovi zbraň na obličej. Nevystřelí a čeká na rozkaz. Celé to byl test. Lex spokojeně změří čas a nechá připravit nové stráže k opakování.
 2. **Burke chce ven.** V sídle Lex obletuje zraněnou Lanu. Přichází senátor Burke. Ví, že Lex už bez jeho vědomí přešel k sériové výrobě. Burke projektu zajistil spolupráci armády, nyní ho však chce ukončit dřív, než Senát odhalí jeho pravý účel. Lex mu připomene vyplacené peníze. Burke mu pohrozí prověrkou všech obchodů LuthorCorpu za dvacet let, pokud by Lex prozradil jeho roli. Zmíní také, že jeho muž, který hledal v Lexově organizaci krtka, byl zastřelen dřív, než stihl podat zprávu. Lana celý rozhovor tajně slyší.
 3. **Lionelovo tajemství.** Lionel si pouští záznam z Patagonie a zapisuje kryptonské symboly. Když vtrhne Clark, rychle vše uklidí. Clark ho viní, že Lanu výhrůžkou donutil k sňatku. Lionel tvrdí, že si to Lana prostě rozmyslela. Clark mu nevěří.
-4. **Chloe mezi dvěma mlýnskými kameny.** Lois v Talonu utěšuje Chloe po Jimmyho odjezdu a pak spěchá za stopou k „špinavému senátorovi". Clark znovu žádá Chloe, aby mu řekla, proč Lana u Lexe zůstává, a připomene jí, co Lex udělal její matce. Chloe to raní. Odpoví jen, že Lana musí mít zatraceně dobrý důvod.
+4. **Chloe mezi dvěma mlýnskými kameny.** Lois v Talonu utěšuje Chloe po Jimmyho odjezdu a pak spěchá za stopou k „špinavému senátorovi“. Clark znovu žádá Chloe, aby mu řekla, proč Lana u Lexe zůstává, a připomene jí, co Lex udělal její matce. Chloe to raní. Odpoví jen, že Lana musí mít zatraceně dobrý důvod.
 5. **Vražda v uličce.** Lois podplatí číšníka v Burkově oblíbené restauraci a zastihne senátora u limuzíny. Ptá se na jeho kajmanské účty. Burke nařídí strážcům, ať ji odvedou, ale vzápětí se zjeví útočník a zabije jeho i jeho muže. Obrátí se proti Lois. Ta ho pozná a osloví jménem. Wes zaváhá, zneviditelní se a zmizí nadlidskou rychlostí.
 6. **Mrtvý, který zabíjí.** Tisk připíše vraždu mafii. Lois v Daily Planet trvá na tom, že viděla Wese, se kterým vyrůstala na vojenských základnách a který byl vzorným vojákem. Chloe zjistí, že je veden jako padlý a zbytek jeho spisu je utajený.
 7. **Rozkaz k odstranění svědkyně.** Bartlett v laboratoři nahlásí, že vraždu někdo viděl. Lex nařídí, aby se to vyřešilo, a Wese připravují na další naprogramování.
 8. **Únos z farmy.** Clark s Marthou ubytují Lois u Kentových. Martha se pokusí spis získat přes své kontakty ve vládě. Clark Lois varuje, aby se do toho nezapletla příliš hluboko, ona však potřebuje vědět, co se s přítelem stalo. Wes se zhmotní ve stodole, odhodí Clarka a chystá se Lois bodnout. Nakonec ji popadne a zmizí s ní.
 9. **Skládačka.** Clark Chloe popíše, že rána připomínala souboj s Titanem (S06E17). Chloe přijde na to, že Wesovou ženou byla Jodi z tunelů. Oba pochopí, že jde o pokračování pokusů 33.1. Chloe osloví tým Olivera Queena a Clark se rozhodne jít za Lanou.
-10. **Lana napovídá.** Lex Laně připravil ložnici plnou svíček, ona se však odtáhne. Vyruší je Bartlett se zprávou, že se „asset" nevrátil. Jakmile Lex odejde, objeví se Clark. Lana mu řekne o Projectu Ares, o Burkovi i o ztraceném „assetu". O smrti senátora se dozví až od něj. Na varování před Lexem odpoví, že lidé mívají tajemství, aby chránili své milované.
+10. **Lana napovídá.** Lex Laně připravil ložnici plnou svíček, ona se však odtáhne. Vyruší je Bartlett se zprávou, že se „asset“ nevrátil. Jakmile Lex odejde, objeví se Clark. Lana mu řekne o Projectu Ares, o Burkovi i o ztraceném „assetu“. O smrti senátora se dozví až od něj. Na varování před Lexem odpoví, že lidé mívají tajemství, aby chránili své milované.
 11. **Hledání Wese.** Lex vyčiní lékaři za ztrátu subjektu. Ten nasadí satelity LuthorCorpu, aby Wese našel a znovu spustil jeho příkazy.
 12. **Rozhovor ve skladu.** Lois se probere ve skladu. Wes odříkává strojové fráze. Ona mu připomíná, jak se spolu v dětství opili ve skladu, a uvědomí si, že jsou na tomtéž místě. Wes se vzpamatuje a vysvětlí, že byl v Afghánistánu těžce raněn. Lex mu nabídl podíl na výzkumu, který měl vojáky chránit, a on souhlasil. Lois slíbí, že projekt odhalí. Program se však znovu ozývá a Wes ji stihne vyzvat, ať uteče.
 13. **Nález místa.** Oliverův tým se už se starším modelem s mimořádně silným polem střetl. Martha mezitím sehnala spis. Chloe odhadne, že selhávající program Wese dovede někam, kde to zná. Lois s ním vyrůstala u nedalekého Ford Addleson a Clark tam vyrazí.
@@ -73,7 +73,7 @@ Laboratoř pod Reeves Dam ukazuje, co Lex v S06E19 chránil. Sklad u bývalého 
 
 ## Problémy a nelogičnosti
 - [I] Wesova opakovaná čísla shrnutí tohoto dílu ve zdrojích nezmiňuje, přestože na nich stojí S06E22.
-- [I] Lionel dokáže „navrhnout" Marthu do federálního Senátu téměř okamžitě po vraždě; jak nominace formálně proběhla, zdroje neuvádějí.
+- [I] Lionel dokáže „navrhnout“ Marthu do federálního Senátu téměř okamžitě po vraždě; jak nominace formálně proběhla, zdroje neuvádějí.
 - Loisina narážka na Clarka a sprchu neodpovídá přesně dřívějším událostem: do sprchy tehdy vtrhla ona za ním (S04E02).
 - Odkud má Lionel záznam z Patagonie, vysvětluje jen vystřižená scéna na DVD, v níž mu ho předá Lana.
 - **[R] Závěrečná scéna:** podle Wikipedie Lex shlíží na místnost plnou klonů. Wiki mluví o stovkách připravených subjektů.

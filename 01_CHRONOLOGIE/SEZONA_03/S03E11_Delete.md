@@ -27,7 +27,7 @@ V S03E10 Clark zjistil, že na něj Chloe donášela Lionelovi, a odmítl jí od
 4. V nemocnici šerifka potvrdí, že je Clark střízlivý. Nepamatuje si ani odchod z knihovny. Chloe ho kryje tvrzením, že nezvládl řízení. Na chodbě Clark potká Lanu a ta mu představí Adama Knighta, který má po další rehabilitaci.
 5. Lex chce vrátit disk a dozví se, že žádná Molly v technickém oddělení nepracuje a že disky zabavených počítačů jsou smazané.
 6. V Talonu si Adam všimne, jak byla Lana před Clarkem nesvá. Lana připustí dlouhou společnou minulost. Ví, že Clark k ní pořád něco cítí, podle ní ale sám neví, co chce.
-7. Chloe Clarkovi oznámí, že auto nikdo nepoškodil. Myslí si tedy, že ji chtěl přejet úmyslně, a v slzách řekne, že víc než omlouvat se nemůže. Clark přizná, že zradu nepřekonal, a Chloe mu připomene jeho vlastní nedávné chyby. Na jeho notebooku pak najde e-mail od někoho s přezdívkou „Brainwave", otevřený těsně před nehodou.
+7. Chloe Clarkovi oznámí, že auto nikdo nepoškodil. Myslí si tedy, že ji chtěl přejet úmyslně, a v slzách řekne, že víc než omlouvat se nemůže. Clark přizná, že zradu nepřekonal, a Chloe mu připomene jeho vlastní nedávné chyby. Na jeho notebooku pak najde e-mail od někoho s přezdívkou „Brainwave“, otevřený těsně před nehodou.
 8. Brainwave je Molly. Další zprávu pošle Laně na kapesní přístroj, který jí Lex dal kvůli Talonu. Kód jí očima přejde do mozku. Lana ve škole vyhledá Chloe, udeří s ní o zeď, srazí ji ze schodů a klidně jí oznamuje, že se ji snaží zabít. Chloe ji nabourá do skříně s hadicí, Lana však popadne sekyru a žene ji přes šatnu do sprch. Před poslední ranou zasáhne Adam bojovými chvaty. Chloe Laně podrazí nohy, Lana se udeří do hlavy a probere se bez ponětí, co se stalo.
 9. V Talonu dají dohromady, že Clark i Lana předtím otevřeli podezřelý e-mail. Adam vystopuje adresu odesílatele a ukáže se, že zprávy šly z počítačů odvezených z redakce. Clarkovi vrtá hlavou, jak to, že se Adam vyzná v boji, počítačích i lidském mozku.
 10. Clark se ptá Lexe, zda za útoky stojí Lionel. Lexovi dojde, že pachatelkou bude Molly. Tu v bytě navštíví Garner a stěžuje si, že se ho Max Taylor vyptává na Chloein zničující článek o jeho výzkumu.
@@ -55,7 +55,7 @@ Chloe zatím na Marthin telefonát dorazila na farmu. Martha na ni jde se srpem 
 Poprvé je vidět redakce Daily Planet. Poprvé se objevuje i byt nad Talonem, důležité místo pozdějších sérií. Známé bezpečné prostory (školní šatna, stodola Kentových) se mění v místa přepadení.
 
 ## Mytologie, schopnosti, předměty
-- **E-mailový program „Brainwave":** přes zrak vloží příkaz k zabití. Oběť si nic nepamatuje a probere ji rána do hlavy. [I] U Clarka zdroje spouštěč probuzení neuvádějí.
+- **E-mailový program „Brainwave“:** přes zrak vloží příkaz k zabití. Oběť si nic nepamatuje a probere ji rána do hlavy. [I] U Clarka zdroje spouštěč probuzení neuvádějí.
 - **Clark:** použije sílu, rychlost a supersluch z S03E10. Ovládnutí mysli podléhá stejně jako lidé.
 - **Lois Lane:** první zmínka v seriálu, jako Chloeina sestřenice.
 - **Level 33.1:** [R] Wiki sem klade první zmínku o Lexově tajném oddělení, v popsaném ději však zazní jen to, že je Molly v péči lidí, kteří jí pomohou. Výslovně se podlaží objevuje v S04E07.
@@ -69,7 +69,7 @@ Poprvé je vidět redakce Daily Planet. Poprvé se objevuje i byt nad Talonem, d
 - S07E07: další fyzický střet Lany a Chloe.
 
 ## Problémy a nelogičnosti
-- [R] Wikipedia píše, že se Garnera nepodaří s Molly spojit. Podle wiki Clark jejich telefonát slyší a Lex má proti Garnerovi článek. Shodují se v tom, že Garner nenese právní následky.
+- [R] Wikipedie píše, že se Garnera nepodaří s Molly spojit. Podle wiki Clark jejich telefonát slyší a Lex má proti Garnerovi článek. Shodují se v tom, že Garner nenese právní následky.
 - Studentka střední školy s vlastním stolem ve velkém deníku je neobvyklá. Vysvětluje to jen Lionelův vliv.
 - Když Clark a Chloe e-mail otevřou znovu, nic se nestane. Zpráva tedy zřejmě funguje jen jednou.
 - Za boj se sekyrou ve škole dostanou Lana s Chloe podle dialogu jen dočasné vyloučení ze školy; proč nenásleduje nic vážnějšího, epizoda neřeší. Kritizoval to i Michael Rosenbaum v podcastu Talk Ville.

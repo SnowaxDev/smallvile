@@ -74,7 +74,7 @@ Nemocnice, korporátní zasedačka, Schottův sklad s modelem Metropolis a stře
 - Lana se na obrazovce už neobjeví, jen na fotografiích a v archivních záběrech.
 
 ## Problémy a nelogičnosti
-- **[R] Lexova smrt:** Wikipedia uvádí, že ho výbuch zabil. Wiki ho označuje za údajně mrtvého, neboť ostatky byly identifikovány podobně jako kdysi „Lanino" tělo v S06E22, které byl klon. S10E22 pak Lexe vrací.
+- **[R] Lexova smrt:** Wikipedie uvádí, že ho výbuch zabil. Wiki ho označuje za údajně mrtvého, neboť ostatky byly identifikovány podobně jako kdysi „Lanino“ tělo v S06E22, které byl klon. S10E22 pak Lexe vrací.
 - Opička odbije podle wiki 69 úderů, nikoli ohlášených 53.
 - `[I]` Lexův plán předpokládá, že Lana oblek získá, zákrok přežije a najde bombu ve správný čas; příběh to přechází.
 - `[I]` Clark přijme výbuch kamionu, aniž by se ptal, kdo ho způsobil, ačkoli o Oliverových úmyslech od Chloe věděl.

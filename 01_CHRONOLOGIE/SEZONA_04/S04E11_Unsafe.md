@@ -61,13 +61,13 @@ Kluziště a Las Vegas nabízejí únik ze smallvilleské každodennosti. Stodol
 - **S03E14:** původ vztahu i Aliciina nebezpečná minulost.
 - **S04E12:** Alicii podezírají z útoků, prozradí Clarkovo tajemství Chloe a je zavražděna.
 - **S04E14:** Jason matku konfrontuje s tím, že jeho vztah s Lanou zosnovala.
-- **S06E01, S06E03:** přichází Jimmy Olsen; potvrdí se, že právě on byl Chloinou letní známostí.
+- **S06E01, S06E03:** přichází Jimmy Olsen; potvrdí se, že právě on byl Chloeinou letní známostí.
 - **S06E06:** Clark mluví o podobném pocitu, že není sám, tentokrát s Rayou.
 - **S06E13:** červený kryptonit se vrací.
 - **S10E11:** při zásnubách s Lois se počítá i nabídka Alicii jako Clarkova první žádost o ruku.
 
 ## Problémy a nelogičnosti
-- Původ prstenu je nejasný: exemplář z Chloiny zásuvky si Clark vzal v S02E23 a v S03E02 byl zničen. Wiki nabízí, že šlo o jiný kus nebo prsten, který Pete použil v S02E14.
+- Původ prstenu je nejasný: exemplář z Chloeiny zásuvky si Clark vzal v S02E23 a v S03E02 byl zničen. Wiki nabízí, že šlo o jiný kus nebo prsten, který Pete použil v S02E14.
 - Není vysvětleno, odkud Alicia ví, jak červený kryptonit na Clarka působí. Odpoví jen, že o něm ví všechno.
 - Chloe v S02E02 tvrdila, že si letní románek vymyslela; zde ho potvrzuje. Lze to chápat tak, že tehdy lhala ze studu `[I]`.
 - `[I]` Kal Aliciin náramek ve stodole rozlomí, v nemocnici jí ho však Clark vrací k nošení. Zdroj nevysvětluje, zda ho mezitím opravil.

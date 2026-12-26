@@ -39,10 +39,10 @@ Za hranicí Smallville a Metropolis leží v seriálu dva druhy míst. První js
 
 ### Krypton
 
-Epizody ukazují několik oddělených prostor, nikoli jejich polohu vůči sobě. Hrály je podle wiki kulisy Pevnosti, od 7. sezóny upravené tak, aby se Kryptonu víc podobaly:
+Epizody ukazují několik oddělených prostor, nikoli jejich polohu vůči sobě. Hrály je podle wiki kulisy Pevnosti, od 7. sezony upravené tak, aby se Kryptonu víc podobaly:
 
 - **Soudní síň Rady.** Jor-El tu stojí před radními (obsazení jich uvádí čtyři) a hájí svou vědu, dokud řízení nepřeruší Zod (S09E07). Nábytek ani osvětlení zdroje nepopisují `[N]`.
-- **Jor-Elova pracovna.** Jsou v ní Orb i tři kameny moci (S09E07).
+- **Jor-Elova pracovna.** Jsou v ní Orb i tři Kameny moci (S09E07).
 - **Místo s Kal-Elovou lodí.** Kolem všechno vybuchuje, nemluvně pláče vedle připravené lodi a krystalové úlomky poslouží jako dýka oběma stranám (S07E18). Z chvíle, kdy ho do lodi ukládali rodiče, si Clark už dřív vybaví jejich ruce a kryptonské znaky (S03E19).
 - **Místo Kařina odletu.** Zor-El jí tu dá modrý krystal a zůstane doma (S07E06).
 
@@ -90,6 +90,12 @@ Budoucností není svět, který Clarkovi ukáže Jor-El: přítomnost, v níž 
 - **Šanghaj:** chrám ve třech vrstvách. Dole cela a mučírna, nahoře přístupný prostor, za odvalitelnou stěnou s kruhem osmi znaků skrytá komnata s obřadním šatem, maskou a dračí sochou, která má oči ze zeleného kryptonitu. Kámen v ní není: leží pod stromem venku v sošce koně (S04E15). Lanin úkryt z roku 2007 je byt nad rušnou ulicí, odkud se Lana dívá na měsíc ve stejnou chvíli jako Clark doma (S07E01).
 - **Egypt:** velký stan se židlemi, stoly, knihami a nálezy, mezi nimiž leží amulet Isis (S10E02). Hrobka Shayery a Cartera stojí v písku, z něhož se vynoří bílý jehlan (S10E11). Do Velké pyramidy vypálí Zodovi vojáci jeho znak (S09E21).
 - **Honduras:** chatrč plná zkrvavených těl, kterou Fine zapálí, a v džungli skrytá loď (S05E16). Po ní zbude spálený kruh (S05E17). Později se odtud Lexovi vrátí satelitní snímky, na nichž Fine stojí u další černé lodi a ve zlomku vteřiny zmizí (S05E21).
+- **New York:** tady Virgil Swann řekne Clarkovi, kdo je (S02E17). Později za ním přijede Lionel i rozzlobený Clark a osmihranný klíč skončí u Swanna (S03E17). `[R]` Jméno místa kolísá: v S02E17 New York Planetarium, v soupisu S03E17 Swann Institute, v článku wiki Swannovo sídlo.
+- **Hrad Checkmate:** velitelství s černobíle kostkovanými podlahami, podle wiki skryté ve Skalnatých horách; soupis S09E11 ho řadí pod Metropolis `[R]`. Přebývá tu Icicle (S09E11), Waller tu uvězní Johna Jonese v ohnivém kruhu a drží Chloe, Clark ji osvobodí po výpadku proudu (S09E16). Zod hrad vypálí (S09E19); metropolská pobočka, kterou zničil předtím, je jiné místo.
+- **Seattle:** přístav s vyvražděnou posádkou lodi, kde Clarka před Aldarem zachrání neznámý hrdina (S06E08). Později Clark pod vlivem červeného kryptonitu a Zod spálí Chloein sklad kryptonitu a z věže Space Needle vyvolají vánici (S09E17).
+- **Detroit:** Kara se tu probudí bez paměti a schopností (S07E08) a pracuje v bistru jako „Linda“. Finley tu postřelí Lexe a uvězní ji s Lois (S07E12).
+- **Coast City:** podle wiki v Kalifornii. Kara tu s Jimmym surfuje (S07E08); na soukromém pozemku s bludištěm drží Dark Archer Miu (S09E10).
+- **Washington:** Martha sem odchází do Senátu (S06E22). Kara tu hledá modrý krystal v laboratoři DDS (S07E06). Vyslýchají ji až v jiné laboratoři, ve Virginii; loď byla pod silem v Granville (S07E02).
 
 ## Atmosféra a význam
 
@@ -111,10 +117,10 @@ Phantom Zone porovnává role. Rayu tu Jor-El ukryl před zkázou, Kara tu z ohl
 
 - **Krypton a Kandor:** [Jor-El](../../02_POSTAVY/15_Jor-El.md), Lara, Zor-El, [Kara](../../02_POSTAVY/13_Kara.md), [Zod](../../02_POSTAVY/17_Zod.md), Faora, Alia, Basqat, Raya, radní a vojáci. Bojují s nimi povstalci z Black Zero.
 - **Phantom Zone:** fantomové bez těla a vězni s tělem. Prošli jí Raya, Aethyr, Nam-Ek, Baern, Aldar, Gloria, Dr. Hudson, Titan, Bizarro, Faora, Kara, Zod a z lidí jen Lois, Slade Wilson a Oliver. Clark v ní byl třikrát (S06E01, S08E08, S10E19).
-- **Earth-2:** [dvojníci](../../02_POSTAVY/20_Dvojnici_a_klony.md) Clarka, Lionela, Tess, Lois, Olivera, Jonathana a Marthy. Lex je mrtvý. O Laně, Peteovi ani Jimmym zdroje nic nevědí.
+- **Earth-2:** [dvojníci](../../02_POSTAVY/20_Dvojnici_a_klony.md) Clarka, Lionela, Tess, Lois, Olivera, Jonathana a Marthy. Lex je mrtvý. O Laně, Petovi ani Jimmym zdroje nic nevědí.
 - **Apokolips:** [Darkseid](../../02_POSTAVY/18_Darkseid_a_temnota.md) a proroci, kteří ale působí na Zemi. Obyvatele planety seriál neukáže.
 - **Duchovní říše:** Jonathan, Lillian Luthor, Lewis a Laura Langovi (S05E17), John Zatara (S08E17), v Abyss Jor-Elův hlas a Lex v bílém (S10E01).
-- **Paříž:** Lana a [Jason Teague](../../02_POSTAVY/19_Whitney_Jason_Teagueovi.md); podle wiki sem Lana v 6. sezóně jede ještě s Nell pro svatební šaty, články epizod to nepotvrzují `[N]`. Potom už je Paříž jen představa: Bizarro tam chce Lanu odvézt (S07E10) a ve světě bez Clarka tam žije vdaná se dvěma dětmi (S07E18). **Šanghaj:** profesor Sen, strážní s vlastním velitelem, později Lana.
+- **Paříž:** Lana a [Jason Teague](../../02_POSTAVY/19_Whitney_Jason_Teagueovi.md); podle wiki sem Lana v 6. sezoně jede ještě s Nell pro svatební šaty, články epizod to nepotvrzují `[N]`. Potom už je Paříž jen představa: Bizarro tam chce Lanu odvézt (S07E10) a ve světě bez Clarka tam žije vdaná se dvěma dětmi (S07E18). **Šanghaj:** profesor Sen, strážní s vlastním velitelem, později Lana.
 - **Egypt:** Carter Hall, Lois, služebná, za niž se vydává Plastique (S10E02). **Honduras:** Fine, vesničané a chlapec s dřevěnou hračkou ve tvaru lodi (S05E17).
 - **Star City:** [Oliver](../../02_POSTAVY/09_Oliver_Queen.md) má odtud firmu a chystá tu místo pro Moiru Sullivan (S06E18). Tess mu tu přebere Star City Towers (S08E05). Z deníku *Star City Post* přichází Grant Gabriel (S07E02), podle wiki je to však jen podvržený životopis klona. Jimmy se sem jede léčit s Lois po boku (S08E10), [Chloe](../../02_POSTAVY/04_Chloe_Sullivan.md) tu nastupuje do *Star City Register* (S10E15).
 
@@ -146,7 +152,7 @@ Phantom Zone porovnává role. Rayu tu Jor-El ukryl před zkázou, Kara tu z ohl
 | [S05E16](../../01_CHRONOLOGIE/SEZONA_05/S05E16_Hypnotic.md) | V Hondurasu Fine povraždí tým s odběry krve, namluví Lexovi spojenectví a rozdvojí se v řadu kopií. | Viry později poslouží k přípravě Zodovy nádoby. |
 | [S05E17](../../01_CHRONOLOGIE/SEZONA_05/S05E17_Void.md) | Clark najde v džungli jen spáleniště. Lana, Lex a Clark překročí práh smrti. | Jonathan varuje před Lionelem. |
 | S05E22 | Zod Clarka uvězní v disku. | Země zůstane bez obránce. |
-| [S06E01](../../01_CHRONOLOGIE/SEZONA_06/S06E01_Zod.md) | Raya přivede Clarka k bráně. | S ním uniknou další vězni a celá sezóna je pak hledá. |
+| [S06E01](../../01_CHRONOLOGIE/SEZONA_06/S06E01_Zod.md) | Raya přivede Clarka k bráně. | S ním uniknou další vězni a celá sezona je pak hledá. |
 | S07E01–S07E02 | Lana se skrývá v Šanghaji, Lex ji najde a její pistoli se nebrání. | Lana nevystřelí a vrátí se domů. |
 | [S07E06](../../01_CHRONOLOGIE/SEZONA_07/S07E06_Lara.md) | Kařiny vzpomínky ukážou Krypton za války. | Zor-El přestává být hrdinou. |
 | [S07E18](../../01_CHRONOLOGIE/SEZONA_07/S07E18_Apocalypse.md) | Clark a Kara porazí na hroutící se planetě Brainiaca. Clark sám uloží své dětské já do lodi. | Přijme svůj příchod na Zemi. |
@@ -169,20 +175,20 @@ Phantom Zone porovnává role. Rayu tu Jor-El ukryl před zkázou, Kara tu z ohl
 | S10E21 | Apokolips zakryje Slunce. | Znamení Omega ho táhnou blíž. |
 | [S10E22](../../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md) | Superman planetu odtlačí. Epilog v roce 2018. | Označení se zbavují temnoty. |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
-- **2.–3. sezóna:** Krypton je jméno, hlas a vzpomínka. Podobu nemá.
-- **4. sezóna:** svět se otevře kvůli kamenům. Paříž, Egypt a Šanghaj jsou exotické kulisy pokladu.
-- **5. sezóna:** Honduras už není cíl výpravy za pokladem, ale ohnisko nákazy. Phantom Zone je zatím jen hrozba za průchodem.
-- **6. sezóna:** Zóna dostane krajinu a její vězni zaplní Zemi.
-- **7. sezóna:** Krypton se konečně ukáže, nejdřív v paměti, pak skutečný.
-- **8. sezóna:** Zóna už není jen trest, Kara v ní dobrovolně drží stráž.
-- **9. sezóna:** Kandor vysvětlí Zoda a budoucnost ukáže, co by na Zemi postavil.
-- **10. sezóna:** cizí světy se střídají rychle a každý Clarka zkouší z jiné strany `[I]`. Pustina v Zóně se změní v panství, Earth-2 se mezi dvěma návštěvami promění z města strachu ve město ozbrojené kryptonitem.
+- **2.–3. sezona:** Krypton je jméno, hlas a vzpomínka. Podobu nemá.
+- **4. sezona:** svět se otevře kvůli kamenům. Paříž, Egypt a Šanghaj jsou exotické kulisy pokladu.
+- **5. sezona:** Honduras už není cíl výpravy za pokladem, ale ohnisko nákazy. Phantom Zone je zatím jen hrozba za průchodem.
+- **6. sezona:** Zóna dostane krajinu a její vězni zaplní Zemi.
+- **7. sezona:** Krypton se konečně ukáže, nejdřív v paměti, pak skutečný.
+- **8. sezona:** Zóna už není jen trest, Kara v ní dobrovolně drží stráž.
+- **9. sezona:** Kandor vysvětlí Zoda a budoucnost ukáže, co by na Zemi postavil.
+- **10. sezona:** cizí světy se střídají rychle a každý Clarka zkouší z jiné strany `[I]`. Pustina v Zóně se změní v panství, Earth-2 se mezi dvěma návštěvami promění z města strachu ve město ozbrojené kryptonitem.
 
 ## Tajemství a skryté prostory
 
-- **Dvě zadní vrátka** v Phantom Zone: Jor-Elova pro rodinu, Zor-Elova známá jen jeho nejbližším (S06E01, S08E08).
+- **Dvě zadní vrátka** ve Phantom Zone: Jor-Elova pro rodinu, Zor-Elova známá jen jeho nejbližším (S06E01, S08E08).
 - **Fotografie Lary** přečkala v rámečku na farmě celá desetiletí jako důkaz návštěvy z Kryptonu (S07E06).
 - **Šanghajská komnata** chrání kámen falešnou stopou: kdo dojde k soše, je blízko, ale ne u cíle (S04E15).
 - **Pařížský náhrobek** je past na jediného člověka, potomka hraběnky `[I]`.
@@ -205,7 +211,7 @@ Phantom Zone porovnává role. Rayu tu Jor-El ukryl před zkázou, Kara tu z ohl
 ## Zásady pro další psaní
 
 1. Do cizího světa se jde pro odpověď, ne na výlet. Návrat musí něco stát.
-2. V Phantom Zone a na Kryptonu nemá Clark schopnosti. Napětí stojí na ranách, chůzi a důvěře.
+2. Ve Phantom Zone a na Kryptonu nemá Clark schopnosti. Napětí stojí na ranách, chůzi a důvěře.
 3. Bránu ven otevírá krev rodu El. Po S10E19 je cesta zpět zničená a každý nový útěk potřebuje vysvětlení. Vstup ze Země je jiná věc: vede přes krystal.
 4. Earth-2 psát skrz drobné odchylky známých pokojů, ne skrz fantaskní město.
 5. Povrch Apokolips, ulice Kandoru a podobu Star City seriál neukázal. Každý popis je vlastní doplněk.
@@ -213,10 +219,10 @@ Phantom Zone porovnává role. Rayu tu Jor-El ukryl před zkázou, Kara tu z ohl
 7. Mrtví v prahových scénách neřeší zápletku. Pošlou živého zpět.
 8. Pozemská dálka má mít jeden přesný detail (hračka, náhrobek, stan), ne pohlednici.
 
-**Mimo seriál.** Komiksová Season 11 přidává zničení Earth-2 Monitory, New Kandor na novém světě, střet v pařížském Louvru nebo fotografie obyvatel Apokolips. Animovaný doplněk *Kara and the Chronicles of Krypton* ukazuje kandorskou školu z krystalu a Zor-Elův důl. Star City mají na obraze jen *The Oliver Queen Chronicles* a *Justice & Doom*. Pro popis seriálových míst nezávazné.
+**Mimo seriál.** Komiksová Season Eleven přidává zničení Earth-2 Monitory, New Kandor na novém světě, střet v pařížském Louvru nebo fotografie obyvatel Apokolips. Animovaný doplněk *Kara and the Chronicles of Krypton* ukazuje kandorskou školu z krystalu a Zor-Elův důl. Star City mají na obraze jen *The Oliver Queen Chronicles* a *Justice & Doom*. Pro popis seriálových míst nezávazné.
 
 ## Zdroje
 
 - Soubory epizod v [01_CHRONOLOGIE](../../01_CHRONOLOGIE/), kódy uvedeny v textu.
-- Smallville Wiki (Fandom): Krypton, Kandor, New Kandor, New Krypton, Phantom Zone, Earth-2, Apokolips, Spiritual realm, Paris, Shanghai, Egypt, Star City, Raya, Zod, Fortress of Solitude a články epizod.
+- Smallville Wiki (Fandom): Krypton, Kandor, New Kandor, New Krypton, Phantom Zone, Earth-2, Apokolips, Spiritual realm, Paris, Shanghai, Egypt, Star City, Swann mansion, Checkmate (agency), Seattle, Coast City, Raya, Zod, Fortress of Solitude a články epizod.
 - Související: [Metropolis a svět](../02_Metropolis_a_svet.md), [Krypton a další světy](../03_Krypton_a_dalsi_svety.md), [Mytologie a proroctví](../07_Mytologie_a_proroctvi.md).

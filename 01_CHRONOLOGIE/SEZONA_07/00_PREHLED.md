@@ -1,4 +1,4 @@
-# Sezóna 7 – přehled
+# Sezona 7 – přehled
 
 ## Základní údaje
 
@@ -7,20 +7,20 @@
 | Počet epizod | 20 (S07E01–S07E20), v pořadí seriálu 133.–152. |
 | Vysílání v USA | 27. září 2007 – 15. května 2008, stanice The CW |
 | Hlavní obsazení | Tom Welling (Clark Kent), Michael Rosenbaum (Lex Luthor), Kristin Kreuk (Lana Lang), Allison Mack (Chloe Sullivan), Erica Durance (Lois Lane), Aaron Ashmore (Jimmy Olsen), Laura Vandervoort (Kara Kent), John Glover (Lionel Luthor) |
-| Nové stálé postavy | Kara Kent; Jimmy Olsen povýšil z vedlejší role v šesté sezóně |
+| Nové stálé postavy | Kara Kent; Jimmy Olsen povýšil z vedlejší role v šesté sezoně |
 | Sledovanost v USA | průměr kolem 3,7 milionu diváků; maximum 5,18 milionu (S07E01 a S07E04), minimum 3,44 milionu (S07E14) |
 | Ocenění | S07E01 získala cenu Emmy za střih zvuku |
 | Showrunneři | Alfred Gough a Miles Millar, v této funkci naposledy |
 
-**Vliv stávky scenáristů.** Stávka začala 5. listopadu 2007 a skončila 12. února 2008. Zkrátila sezónu z obvyklých 22 epizod na 20. Do stávky vzniklo patnáct scénářů, takže při delším sporu by sezónu uzavřela S07E15. Posledních pět epizod se dotočilo až po dohodě a vysílalo od 17. dubna 2008. Mezi S07E15 a S07E16 je proto znát šev. `[I]`
+**Vliv stávky scenáristů.** Stávka začala 5. listopadu 2007 a skončila 12. února 2008. Zkrátila sezonu z obvyklých 22 epizod na 20. Do stávky vzniklo patnáct scénářů, takže při delším sporu by sezonu uzavřela S07E15. Posledních pět epizod se dotočilo až po dohodě a vysílalo od 17. dubna 2008. Mezi S07E15 a S07E16 je proto znát šev. `[I]`
 
-Je to poslední sezóna, v níž jsou Rosenbaum, Kreuk a Glover stálými členy obsazení, a jediná, v níž je mezi nimi Vandervoort.
+Je to poslední sezona, v níž jsou Rosenbaum, Kreuk a Glover stálými členy obsazení, a jediná, v níž je mezi nimi Vandervoort.
 
-## O čem sezóna je
+## O čem sezona je
 
 **Dramatická otázka:** Dokáže Clark přijmout, že je víc než farmář, dřív, než o jeho osudu rozhodne někdo jiný? `[I]`
 
-Sezóna ho obklopí lidmi a bytostmi, které mají o jeho životě vlastní představu. Jor-El chce poslušného žáka (S07E08), fanatický fanoušek komiksového hrdinu (S07E05), Lionel chráněnce pod zámkem (S07E14), Edward Teague oběť (S07E19) a Lex nepřítele lidstva (S07E20). Clark chce hlavně domov s Lanou. Pokaždé, když mu dá přednost před varováním, zaplatí za to někdo z jeho okolí.
+Sezona ho obklopí lidmi a bytostmi, které mají o jeho životě vlastní představu. Jor-El chce poslušného žáka (S07E08), fanatický fanoušek komiksového hrdinu (S07E05), Lionel chráněnce pod zámkem (S07E14), Edward Teague oběť (S07E19) a Lex nepřítele lidstva (S07E20). Clark chce hlavně domov s Lanou. Pokaždé, když mu dá přednost před varováním, zaplatí za to někdo z jeho okolí.
 
 Druhým motivem jsou **dvojníci a kopie**: Bizarro (S07E01, S07E09, S07E10), Lanin klon (S07E02), repliky Lary a Zor-Ela (S07E08), Adrian a Grant jako klony Juliana (S07E09), malý Alexander v Lexově mysli (S07E12), jiný Clark Kent (S07E18) a Brainiac v podobě Lionela (S07E10) a Kary (S07E20). Kopie mnohdy říkají pravdu, které se originály vyhýbají. `[I]`
 
@@ -34,10 +34,10 @@ Třetím motivem jsou **otcové a synové**: Zor-El a Kara, Jor-El a Clark, a p�
 - **Lionel** leží zraněný u přehrady a kdosi ho odvleče (S07E01).
 - **Chloe** vyléčila Lois a sama je bez známek života. O své schopnosti dosud nevěděla.
 - **Lois** přežila bodnutí a píše pro bulvární Inquisitor.
-- **Jimmy** o Chloině infekci ani o Clarkově původu neví nic (S07E03).
+- **Jimmy** o Chloeině infekci ani o Clarkově původu neví nic (S07E03).
 - **Kara** ležela od roku 1989 v lodi pod hladinou nádrže (S07E02).
 
-## Příběh sezóny po fázích
+## Příběh sezony po fázích
 
 ### 1. Po povodni: návraty (S07E01–S07E03)
 
@@ -79,7 +79,7 @@ Lionel dá Clarka unést a zavřít do kryptonitové klece, údajně kvůli výh
 
 Brainiac chce Kařinu spolupráci. Když ho odmítne, napadne Lanu, která zůstane při vědomí uvězněná ve vlastním těle. Kara se za ni vydá, Brainiac s ní zmizí a Lanu nevyléčí. Lex si mezitím z dětství vybaví, že prostředek k ovládnutí Poutníka leží v curyšské bance a otevírají ho dva klíče. Lionel marně prosí Clarka, aby si vzal druhý klíč, a před Chloe dokonce poklekne. Oba ho odmítnou kvůli vraždě, kterou nespáchal (S07E15).
 
-Lex prostřelí okno za otcovými zády a vystrčí ho ven. Medailon je prázdný, klíč totiž Lionel uložil do Chloina stolu v redakci. Lex ho tam najde a Chloe vyhodí. Lois a Jimmy získají snímek vraždy, ale asistentka Gina ho zničí a oba málem zabije. Když zjistí Clarkovo tajemství, otráví ji neznámý muž. V představě pak Lex hodí Alexandera do ohně. U otcova hrobu stojí proti Clarkovi a nikdo z nich nic neřekne (S07E16).
+Lex prostřelí okno za otcovými zády a vystrčí ho ven. Medailon je prázdný, klíč totiž Lionel uložil do Chloeina stolu v redakci. Lex ho tam najde a Chloe vyhodí. Lois a Jimmy získají snímek vraždy, ale asistentka Gina ho zničí a oba málem zabije. Když zjistí Clarkovo tajemství, otráví ji neznámý muž. V představě pak Lex hodí Alexandera do ohně. U otcova hrobu stojí proti Clarkovi a nikdo z nich nic neřekne (S07E16).
 
 ### 6. Poutník a jeho protivník (S07E17–S07E20)
 
@@ -102,18 +102,18 @@ Domnělá Kara zabije Teaguea a přesvědčí Lexe, že je předurčen Poutníka
 | Bizarro | Souboj u přehrady (S07E01) | Clarkův dvojník na farmě (S07E09) | Zničen modrým kryptonitem (S07E10) | Uzavřeno |
 | Brainiac | Tekutina unikne (S07E07) | Vysaje Dax-Ura (S07E10), napadne Lanu (S07E15), míří do minulosti (S07E17) | Krypton (S07E18), souboj u elektrického vedení (S07E20) | Zdánlivě zničen, stopa zůstává v Chloe (S08E09) |
 | Lionelova náprava | Zajetí (S07E05) | Zachrání Karu (S07E06), přijme Granta (S07E10), unese Clarka (S07E14) | Smrt (S07E16) | Mrtev; Clark mu uvěří pozdě |
-| Chloina schopnost | Probuzení v márnici (S07E01) | Pokus o „léčbu“ (S07E04), přiznání Jimmymu (S07E09) | Vyléčí Lexe (S07E12) | Odolá Brainiacovi (S07E20) |
+| Chloeina schopnost | Probuzení v márnici (S07E01) | Pokus o „léčbu“ (S07E04), přiznání Jimmymu (S07E09) | Vyléčí Lexe (S07E12) | Odolá Brainiacovi (S07E20) |
 | Chloe a Jimmy | Rozchod (S07E04) | Smíření (S07E09, S07E13), špehování (S07E17) | Žádost o ruku (S07E20) | Chloe zatčena dřív, než odpoví |
 | Lois a novinařina | Místo v Daily Planet (S07E02) | Poměr s Grantem (S07E07–S07E09), Oliverovo tajemství (S07E11) | Důkaz vraždy a mrazicí box (S07E16) | Láká Clarka do redakce (S07E20) |
 
 ## Hlavní protivníci
 
-- **Lex Luthor** je hlavní protivník celé sezóny. Začíná pokáním a končí přesvědčením, že zachraňuje lidstvo. Vyhrožuje, kupuje a nechává zabíjet, přesto se pokládá za opuštěného bratra (S07E20).
+- **Lex Luthor** je hlavní protivník celé sezony. Začíná pokáním a končí přesvědčením, že zachraňuje lidstvo. Vyhrožuje, kupuje a nechává zabíjet, přesto se pokládá za opuštěného bratra (S07E20).
 - **Bizarro** ovládá první polovinu. Má Clarkovy síly s obrácenými slabinami a jeho hlavní zbraní není síla, ale to, že je Laně milejší než originál (S07E10).
 - **Brainiac** převezme druhou polovinu. Napadá Clarkovu rodinu, minulost i jeho nejbližší (S07E15, S07E17, S07E20).
 - **Zor-El** představuje kryptonskou verzi zrady v rodině (S07E06, S07E08).
 - **Epizodní protivníci:** Weather Girls (S07E03), Curtis Knox (S07E04), Ben Meyers a Marilyn (S07E05), agent Carter (S07E06), Adrian Cross (S07E09), Jacob Finley (S07E12), Pierce (S07E14), Gina (S07E16), Vanessa Webber (S07E17), Edward Teague (S07E19).
-- **Lana** je protivnicí v S07E07 a **Lionel** strůjcem Clarkova zajetí v S07E14. Sezóna tak opakovaně staví proti Clarkovi jeho vlastní spojence.
+- **Lana** je protivnicí v S07E07 a **Lionel** strůjcem Clarkova zajetí v S07E14. Sezona tak opakovaně staví proti Clarkovi jeho vlastní spojence.
 
 ## Proměny postav
 
@@ -131,10 +131,10 @@ Domnělá Kara zabije Teaguea a přesvědčí Lexe, že je předurčen Poutníka
 ## Vztahy
 
 - **Clark a Lana.** Poprvé spolu žijí bez tajemství o Clarkově původu, a přesto je zničí lži. Lana skrývá sledování i Lionelovo věznění, Clark krystal. Bizarro nakonec ukáže, co jí chybělo (S07E10).
-- **Clark a Lex.** Sezóna dá jejich přátelství poslední naději v S07E12 a tu v S07E16 spálí v krbu. Rozhovor ve Fortress je účtováním za všechny předchozí roky (S07E20).
+- **Clark a Lex.** Sezona dá jejich přátelství poslední naději v S07E12 a tu v S07E16 spálí v krbu. Rozhovor ve Fortress je účtováním za všechny předchozí roky (S07E20).
 - **Lex a Lionel.** Otec vysloví lásku, až když mu syn přestal věřit (S07E12). Lex zabíjí i z žárlivosti na Clarka, kterého otec chrání. `[I]`
 - **Clark a Kara.** Od rvačky (S07E02) přes nedůvěru k rodině (S07E06). Clark však dvakrát zatají věc, která jí patří: krystal (S07E08) a minulost (S07E13).
-- **Clark a Chloe.** Nejspolehlivější svazek sezóny. Chloe jako jediná pozná Bizarra podle chování (S07E10), obnoví Karu (S07E14) a zachrání Clarka v Montrealu (S07E19).
+- **Clark a Chloe.** Nejspolehlivější svazek sezony. Chloe jako jediná pozná Bizarra podle chování (S07E10), obnoví Karu (S07E14) a zachrání Clarka v Montrealu (S07E19).
 - **Clark a Lois.** Zatím přátelství. Alternativní svět přitažlivost předvede naplno (S07E18) a po Lanině odchodu je to Lois, kdo Clarka obejme (S07E20).
 - **Lois, Grant a Oliver.** Grant je útěkem, Oliver láskou, s níž nechce žít (S07E11).
 - **Chloe a Jimmy.** Pravda o infekci je sblíží, tajemství o Clarkovi zůstává (S07E17).
@@ -143,7 +143,7 @@ Domnělá Kara zabije Teaguea a přesvědčí Lexe, že je předurčen Poutníka
 
 - **Kent Farm** je domovem Clarka, Lany a Kary. V S07E08–S07E11 se mění v dům, kde žije dvojník, a pak v místo, kterému se oba vyhýbají.
 - **Reeves Dam** po zkáze vydá Karu a odhalí tajnou laboratoř (S07E01, S07E02).
-- **Isis Foundation** pomáhá zasaženým, kryje Lanino sledování a později slouží jako Chloino pracoviště (S07E04, S07E07, S07E17).
+- **Isis Foundation** pomáhá zasaženým, kryje Lanino sledování a později slouží jako Chloeino pracoviště (S07E04, S07E07, S07E17).
 - **Daily Planet** se stane Lexovým majetkem a pro Lois i Chloe nepřátelským územím (S07E09, S07E13, S07E16).
 - **Luthor Mansion** ukrývá v krbu cíl celého pátrání (S07E19).
 - **Fortress of Solitude** je rádcem, vězením, zbraní a nakonec troskami (S07E08, S07E14, S07E20).
@@ -158,7 +158,7 @@ Domnělá Kara zabije Teaguea a přesvědčí Lexe, že je předurčen Poutníka
 - **Dax-Ur**, tvůrce Brainiaca, dokazuje, že na Zemi žili další Kryptoňané (S07E10).
 - **Kopírování Clarkových sil** bleskem a kryptonitem; Clark o ně na rozdíl od S01E12 nepřijde (S07E07).
 - **Project Scion** (S07E07), **Project Gemini** (S07E09) a **Project Intercept** (S07E12) rozšiřují Lexův výzkum.
-- **Chloina léčivá moc:** zranění přejímá na sebe a při těžkých dočasně umírá (S07E01, S07E09, S07E12).
+- **Chloeina léčivá moc:** zranění přejímá na sebe a při těžkých dočasně umírá (S07E01, S07E09, S07E12).
 - **Veritas a Poutník**, dva klíče, kryptograf, pětiúhelníkový klíč a **koule** použitelná jen člověkem (S07E14–S07E20).
 - **Naman a Sageeth:** stará legenda dostává podobu závěrečného střetu Clarka s Lexem (S07E19).
 - **Black Canary** vstupuje do Oliverova okruhu (S07E11).
@@ -191,7 +191,7 @@ Ve Fortress stojí Lex u konzole s koulí a poprvé mluví s Clarkem jako s Kal-
 
 **Otevřené otázky:** Přežil Clark a přežil Lex? Co koule s Clarkem udělala? Kdo Chloe doopravdy drží? Kde je Kara a jak ji dostat zpět? Kam odešla Lana?
 
-## Co přechází do další sezóny
+## Co přechází do další sezony
 
 - Lex je nezvěstný, Clark bez schopností v Rusku a Chloe vězněná v Black Creeku (S08E01).
 - Clark nastoupí do Daily Planet, jak ho Lois přemlouvala (S08E01). Chloe Jimmyho nabídku přijme (S08E01).
@@ -201,13 +201,13 @@ Ve Fortress stojí Lex u konzole s koulí a poprvé mluví s Clarkem jako s Kal-
 - Koule skončí u Tess Mercer a uvolní Zoda (S08E18, S08E22).
 - Modrý kryptonit se vrátí v S09E01, červený plášť v S09E21.
 
-## Problémy sezóny
+## Problémy sezony
 
 **Díry a rozpory v ději**
 - Neví se, jak Clark ke krystalu přišel (S07E06), proč Kara skončila v Detroitu bez paměti (S07E08) ani co znamenalo její zhroucení (S07E18). Přesný okamžik záměny Kary za Brainiaca zůstává nejasný (S07E20).
 - Kařin náramek má Lex v S07E12 v ruce, v S07E13 ho ale musí krást z Lionelova trezoru. Jak se tam dostal, epizody nevysvětlují. `[I]`
 - `[R]` Zánik Kryptonu: v S07E17 a S07E18 zazní rok 1989, starší díly pracují s rokem 1986. Část rozporu může vysvětlit tříletý let na Zemi (S07E06).
-- `[R]` Délka Kařina spánku: Wikipedie uvádí osmnáct let, stránka sezóny na fanouškovské wiki devatenáct. Osmnácti letům odpovídá rozmezí 1989–2007 (S07E02).
+- `[R]` Délka Kařina spánku: Wikipedie uvádí osmnáct let, stránka sezony na fanouškovské wiki devatenáct. Osmnácti letům odpovídá rozmezí 1989–2007 (S07E02).
 - Lionelova údajná vina na Swannově smrti se nesnáší s jeho stavem v době S04E15 (S07E14, S07E19).
 - Brainiac dřív kryptonitu odolával, v S07E07 ho kryptonit tlumí a v S07E20 na něj znovu neúčinkuje.
 - Vize světa bez Clarka přehlíží, že by Lex, Lana i Chloe podle S01E01 zemřeli (S07E18).

@@ -9,7 +9,7 @@ rezie: "Steven S. DeKnight"
 postavy: [Clark Kent, Lana Lang, Evan Gallagher, Lex Luthor, Lionel Luthor, Genevieve Teague, Chloe Sullivan, Martha Kent, Jonathan Kent, Nancy Adams, Tanner Sutherland, Karen Gallagher]
 lokace: [Evan's Field, Kent Farm, nemocnice, laboratoř LuthorCorpu, Tannerova dílna, Chandler's Field, Luthor Mansion, Smallville High School]
 temata: [rodičovství, opuštění, smrtelnost, adopce, zneužití vědy]
-linie: [Clark a Lana, kameny moci, Lionel proti Genevieve, Lexův morální úpadek]
+linie: [Clark a Lana, Kameny moci, Lionel proti Genevieve, Lexův morální úpadek]
 protivnik: "Bez hlavního protivníka; ve vedlejší linii Genevieve Teague"
 dulezitost: 3
 ---
@@ -19,7 +19,7 @@ dulezitost: 3
 
 ## Výchozí situace
 - Clark a Lana se po S04E19 znovu sbližují.
-- Genevieve Teague dostala Lionela z vězení a žádá protislužbu. Jde jí o kameny moci.
+- Genevieve Teague dostala Lionela z vězení a žádá protislužbu. Jde jí o Kameny moci.
 - Crystal of Air ze Šanghaje (S04E15) údajně zmizel z Lanina bytu. Ve skutečnosti si ho Lana v S04E16 ukryla sama a mezi hledači koluje falešné obviňování.
 - Crystal of Water měla Bridgette Crosby (S04E06). V S04E18 se našla její mrtvola a Jason matce telefonicky ohlásil, že artefakt mají.
 
@@ -77,20 +77,20 @@ Clark zastihne Lanu a Evana vysoko na konstrukci. Přiměje Lanu slézt, zatímc
 - **S01E01:** nález v poli kopíruje chvíli, kdy Jonathan a Martha našli Clarka, včetně výroku, že dítě našlo je.
 - **S04E21:** Lionel už má Crystal of Water. Teagueovi proto unesou jeho i Lexe.
 - **S04E22:** kámen v Lionelově kapse sehraje klíčovou roli při sjednocení.
-- **S06E21, S07E02, S07E09 a S07E10:** podle fan wiki Lex z Evanova rychlého růstu buněk vychází při vývoji klonů (Project Ares a Project Gemini).
+- **S06E21, S07E02, S07E09 a S07E10:** podle fan-wiki Lex z Evanova rychlého růstu buněk vychází při vývoji klonů (Project Ares a Project Gemini).
 - **S10E04:** v epizodě o školním srazu je znovu zmíněna Cristina Verano, pořadatelka večírku, kde se Karen s Tannerem setkala.
 - Závěrečný rozhovor Clarka a Lexe o otcovství získá zpětně ironii: v 10. sezoně se objeví Conner Kent, klon z DNA obou.
 - **Mimo seriál:** Clark události epizody později zmíní v příběhu „Guardian“ z komiksového pokračování Season Eleven.
 
 ## Problémy a nelogičnosti
-- `[R]` **Evanův věk:** po druhém skoku fan wiki uvádí asi 14 let, Wikipedia 16.
-- `[R]` **Místo a doba:** podle fan wiki je nalezen v kráteru na Evan's Field a do sedmi let doroste za méně než den. Wikipedia mluví o kukuřičném poli a o proměně během několika dnů, čímž však míní celý vývoj až do dospívání.
-- **Výbuch, který Clark přežije:** Lana ví, že Clark byl nahoře s Evanem, a on vyvázne bez zranění. Fan wiki to omlouvá tím, že netušila, že Evan zemře, takže jí na tom nic nepřišlo divné.
-- **Lanin pobyt u mlýna:** `[I]` Lana bere chlapce, o němž Lex tvrdí, že při dalším výboji zabije okolí, na odlehlé místo. Podle poznámky na fan wiki netušila, že Evan zemře. Recap neříká, že by ji před výbojem někdo varoval.
+- `[R]` **Evanův věk:** po druhém skoku fan-wiki uvádí asi 14 let, Wikipedie 16.
+- `[R]` **Místo a doba:** podle fan-wiki je nalezen v kráteru na Evan's Field a do sedmi let doroste za méně než den. Wikipedie mluví o kukuřičném poli a o proměně během několika dnů, čímž však míní celý vývoj až do dospívání.
+- **Výbuch, který Clark přežije:** Lana ví, že Clark byl nahoře s Evanem, a on vyvázne bez zranění. Fan-wiki to omlouvá tím, že netušila, že Evan zemře, takže jí na tom nic nepřišlo divné.
+- **Lanin pobyt u mlýna:** `[I]` Lana bere chlapce, o němž Lex tvrdí, že při dalším výboji zabije okolí, na odlehlé místo. Podle poznámky na fan-wiki netušila, že Evan zemře. Souhrn neříká, že by ji před výbojem někdo varoval.
 - **Lois:** bydlí na farmě, ale její nepřítomnost nikdo nevysvětlí.
 - **Tannerova smrt:** `[I]` nehoda pohodlně odstraní jediného dárce a její vyšetřování se v příběhu neřeší.
 - **Ohlas:** spolutvůrce Miles Millar epizodu v podcastu Talk Ville (2024) označil za nejhorší nápad, jaký slyšel. Nahradila nerealizovaný příběh o kryptonitových zombie. Jason chybí, protože Jensen Ackles natáčel pilot seriálu Supernatural.
-- **Karen Gallagher:** `[N]` její osud recap výslovně neuvádí. Po výbuchu zbyl v kráteru jen novorozenec a Evan je dál považován za sirotka, zjevně tedy zahynula.
+- **Karen Gallagher:** `[N]` její osud souhrn výslovně neuvádí. Po výbuchu zbyl v kráteru jen novorozenec a Evan je dál považován za sirotka, zjevně tedy zahynula.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Ageless

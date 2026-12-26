@@ -18,7 +18,7 @@ dulezitost: 2
 **Logline:** Clark ukryje mexického chlapce, který utekl z farmy vraždícího souseda, a přesvědčuje Marthu, aby kvůli němu přehlédla zákon, protože sám je v zemi nelegálně víc než kdokoli jiný.
 
 ## Výchozí situace
-Lex na konci S06E08 požádal Lanu o ruku a ona zatím neodpověděla. Martha je senátorkou státu Kansas. Po druhém meteorickém dešti zůstaly v okolí Smallville další lidé pozměnění kryptonitem a Lex je tajně sbírá do Level 33.1.
+Lex na konci S06E08 požádal Lanu o ruku a ona zatím neodpověděla. Martha je senátorkou státu Kansas. Po druhém meteorickém roji zůstaly v okolí Smallville další lidé pozměnění kryptonitem a Lex je tajně sbírá do Level 33.1.
 
 ## Děj
 1. **Útěk z farmy.** Javier Ramirez a jeho kamarád Francisco patří ke skupině dělníků na farmě Jeda McNallyho. Jeden z mužů se zhroutí vyčerpáním a McNally ostatní jen požene zpátky do práce. V noci chlapci prchají kukuřicí. Země se zachvěje a Francisco zmizí pod povrchem. Javier doběhne na silnici sám.
@@ -27,13 +27,13 @@ Lex na konci S06E08 požádal Lanu o ruku a ona zatím neodpověděla. Martha je
 
 3. **Chlapec ve stodole.** Clark najde Javiera ve stodole s pořezanýma rukama, ošetří ho a nakrmí. Javier vypráví, že z farmy nesměl nikdo odejít a jídla bylo málo. Přijel za matkou, která pracuje v prádelně v Granville a dva roky na jeho cestu šetřila, místo k ní ho ale dovezli k McNallymu. Přizná, že je v zemi nelegálně, a prosí, ať Clark nevolá policii.
 
-4. **Návštěva u souseda.** Clark zajde k McNallymu pod záminkou, že si potřebuje půjčit díl do traktoru. Farmář je přátelský a pochvaluje si, že druhý meteorický déšť byl pro jeho půdu požehnáním. Zatímco pro díl odejde, Clark se zeptá dělníků na Francisca. Jeden odpoví španělsky a Clark mu nerozumí. McNally si rozhovoru všimne.
+4. **Návštěva u souseda.** Clark zajde k McNallymu pod záminkou, že si potřebuje půjčit díl do traktoru. Farmář je přátelský a pochvaluje si, že druhý meteorický roj byl pro jeho půdu požehnáním. Zatímco pro díl odejde, Clark se zeptá dělníků na Francisca. Jeden odpoví španělsky a Clark mu nerozumí. McNally si rozhovoru všimne.
 
 5. **Hádka s Marthou.** Na farmu Kentových přijde zástupce šerifa Morales a chlapce hledá. Javier se schová do skříně ve stodole a po jeho odchodu Clarkovi dělníkova slova přeloží. Martha je oba přistihne. Trvá na tom, že jako senátorka musí ctít zákon. Clark jí připomene, že ilegální přistěhovalec je i on, a vyprosí si čtyřiadvacet hodin.
 
 6. **Javier u Chloe.** Clark svěří chlapce Chloe v bytě nad Talonem. Společně hledají prádelny v Granville. Jimmy přijde s plánem na romantický večer, a když zjistí, že z něj nic nebude, objedná Javierovi aspoň pizzu.
 
-7. **Kosti v poli.** Dva dělníci Clarkovi řeknou, že Francisca pohltila země. Clark pole prohlédne rentgenovým zrakem a uvidí pod povrchem několik koster. Chloe zjistí, že pozemek po meteorickém dešti koupila společnost LuthorCorp. Clark jde za Lexem, ten jakoukoli účast popře.
+7. **Kosti v poli.** Dva dělníci Clarkovi řeknou, že Francisca pohltila země. Clark pole prohlédne rentgenovým zrakem a uvidí pod povrchem několik koster. Chloe zjistí, že pozemek po meteorickém roji koupila společnost LuthorCorp. Clark jde za Lexem, ten jakoukoli účast popře.
 
 8. **Javier zmizí.** Jimmy mezitím řekne Chloe, že ho Clark nemá rád, protože je do ní blázen. Chloe ho ujišťuje, že jsou jen přátelé. Javier zatím vyleze oknem a uteče na korbě náklaďáku. Clark to po návratu Chloe vyčte.
 

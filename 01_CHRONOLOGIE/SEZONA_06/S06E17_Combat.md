@@ -67,7 +67,7 @@ Vojenský hangár s ringem, kamerami a ozbrojenou ostrahou kontrastuje s tichým
 
 - **S06E11:** Oliverův tým pokračuje v ničení zařízení 33.1.
 - **S06E08:** předchozí vězeň z Phantom Zone, kterého rovněž hrál profesionální wrestler.
-- **S06E18:** Lana zjistí, že těhotná nebyla; „potrat" byl součástí podvodu.
+- **S06E18:** Lana zjistí, že těhotná nebyla; „potrat“ byl součástí podvodu.
 - **S06E19:** Reeves Dam se ukáže jako cíl tunelů, v nichž uvíznou Clark a Lex.
 - **S06E21:** Clark přirovná sílu Wese Keenana k Titanově.
 - **S06E22:** Clark se utká s posledním uprchlým přízrakem.
@@ -75,10 +75,10 @@ Vojenský hangár s ringem, kamerami a ozbrojenou ostrahou kontrastuje s tichým
 
 ## Problémy a nelogičnosti
 
-- [R] Produkční kód: wiki uvádí 2T7716, který má i S06E16, Wikipedia 2T7717. Údaj wiki je pravděpodobně překlep [I].
-- [R] Titanova smrt: podle recapu wiki ho Clark na hrot srazil neúmyslně, Wikipedia píše, že ho zabít musel, aby zachránil sebe a Lois. Clark sám si jistý není.
-- [R] Laninu poslední scénu líčí Wikipedia s omluvou Lexovi za ztrátu dítěte; recap wiki omluvu neuvádí a popisuje jen její smutek a požadavek na dokumentaci.
-- [I] Lexův podvod vyžadoval, aby Lana skutečně prožila bolesti i „potrat"; jak přesně to lékaři zařídili po Langstonově smrti, epizoda nevysvětluje.
+- [R] Produkční kód: wiki uvádí 2T7716, který má i S06E16, Wikipedie 2T7717. Údaj wiki je pravděpodobně překlep [I].
+- [R] Titanova smrt: podle souhrnu na wiki ho Clark na hrot srazil neúmyslně, Wikipedie píše, že ho zabít musel, aby zachránil sebe a Lois. Clark sám si jistý není.
+- [R] Laninu poslední scénu líčí Wikipedie s omluvou Lexovi za ztrátu dítěte; souhrn na wiki omluvu neuvádí a popisuje jen její smutek a požadavek na dokumentaci.
+- [I] Lexův podvod vyžadoval, aby Lana skutečně prožila bolesti i „potrat“; jak přesně to lékaři zařídili po Langstonově smrti, epizoda nevysvětluje.
 - [I] Lois Clarka v ringu vidí tváří v tvář Titanovi, a přesto se nezeptá, jak přežil; částečně to vysvětluje jen to, že omdlela.
 - [I] Ředitel Belle Reve osobně moderuje vražedný internetový přenos, takže jeho odhalení není obtížné.
 

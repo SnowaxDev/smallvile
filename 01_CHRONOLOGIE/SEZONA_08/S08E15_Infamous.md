@@ -29,7 +29,7 @@ Lana odešla (S08E14) a Clark se podle Chloe zahrabal do hlídek jako Red-Blue B
 5. **Přiznání Lois.** Clark Lois požádá, aby napsala jeho příběh, a vysvětlí, proč nepřijel: zachraňoval lidi. Lois to pokládá za výmluvu, dokud Clark jednou rukou nezvedne stůl, na němž ona stojí. Lois mu spadne do náruče a uzná, že by mu asi už neměla říkat Smallville.
 6. **Výčet schopností.** Za zamčenými dveřmi se Lois ptá, proč to říká právě jí první. Clark přizná, že Lana i Chloe to vědí léta. Vypočítá, co umí: pálit očima, slyšet psa na míle daleko, vidět skrz předměty (Lois si zděšeně zakryje hruď) a běhat rychleji než zvuk. Lois ho má za oběť meteoritů, a tak jí prozradí, odkud opravdu pochází.
 7. **Den obdivu.** Titulní strana Daily Planet hlásá, že Clark Kent je mimozemšťan z Kryptonu. Trafikant mu dá noviny zdarma, dítě chce autogram, lidé tleskají. Jedna dívka skočí z balkonu, aby ji chytil. Do davu reportérů vstoupí Linda a slibuje, že poslední slovo bude mít ona.
-8. **Odvrácená tvář slávy.** Nemocnici zaplaví novináři pronásledující Chloe, nejlepší kamarádku mimozemšťana. Chloe si s Davisem vyjasní polibek z S08E09 a přizná, že smazala jeho vzkazy ze svatebního dne, aniž by je četla. Davis varuje, že jejich vztah je nebezpečný. Z titulní strany pak vyčte, že Clark je Kryptoňan, a vzpomene si, že mu Brainiac mluvící skrz Chloe předpověděl zabití „toho druhého".
+8. **Odvrácená tvář slávy.** Nemocnici zaplaví novináři pronásledující Chloe, nejlepší kamarádku mimozemšťana. Chloe si s Davisem vyjasní polibek z S08E09 a přizná, že smazala jeho vzkazy ze svatebního dne, aniž by je četla. Davis varuje, že jejich vztah je nebezpečný. Z titulní strany pak vyčte, že Clark je Kryptoňan, a vzpomene si, že mu Brainiac mluvící skrz Chloe předpověděl zabití „toho druhého“.
 9. **Linda dostane slovo.** Redaktor Randall Brady ji nejprve odbude, že o drby není zájem. Zpozorní, když řekne, že jde o mimozemšťana.
 10. **Obvinění.** Martha v telefonu upozorní, že by kvůli tomu mohla dočasně odejít ze Senátu. Chloe oznámí, že Clark s Lois dostali luxusní kanceláře. Televize ukáže vdovu po muži, kterého Clark nezachránil, a on se cítí vinen. Chloe zjistí, že Linda byla držena v Black Creek a její schopnost lze potlačit elektřinou. Vzápětí Linda na tiskové konferenci prohlásí, že Clark je první vlna invaze a že zavraždil skutečného hrdinu, Lexe Luthora.
 11. **Agenti.** Na farmu dorazí federální agenti. Clark vraždu popírá, ale testy odmítne. Při potyčce odhodí jednoho muže přes místnost, ostatní po něm střílejí. Nechá kulky odrazit od hrudi a zmizí.
@@ -50,7 +50,7 @@ Lana odešla (S08E14) a Clark se podle Chloe zahrabal do hlídek jako Red-Blue B
 Vrchol nastává ve stodole: odhalený, ochromený kryptonitem a zrazený svou otevřeností Clark získá prsten jen díky Lois a zvolí návrat do anonymity. Tím ztratí i jediný okamžik, kdy ho Lois znala celého.
 
 ## Vedlejší linie
-- **Davis Bloome** zjistí, že zabití zastaví proměnu. Místo léků si najde jiné „řešení".
+- **Davis Bloome** zjistí, že zabití zastaví proměnu. Místo léků si najde jiné „řešení“.
 - **Chloe a Davis:** mezi nimi zůstává nevyřčená náklonnost.
 
 ## Vývoj postav a vztahů
@@ -63,7 +63,7 @@ Děj leží mezi redakcí Daily Planet, farmou, nemocnicí a Isis Foundation. Ka
 
 ## Mytologie, schopnosti, předměty
 - **Prsten Legie:** cesta v čase. Clark ho tu zničí.
-- **Doomsday a Clark:** Davis přijímá verzi, že má „druhého Kryptoňana" zabít.
+- **Doomsday a Clark:** Davis přijímá verzi, že má „druhého Kryptoňana“ zabít.
 - **Linda Lake:** mění se ve vodu; elektřina ji vrací do lidské podoby.
 - **Kryptonit** jako nastražená past.
 
@@ -75,7 +75,7 @@ Děj leží mezi redakcí Daily Planet, farmou, nemocnicí a Isis Foundation. Ka
 - S09E21: Lois znovu odhalí tajemství. S10E05: Clark řekne Lois, tehdy ovládané bohyní Isis, že jí ho už jednou prozradil.
 
 ## Problémy a nelogičnosti
-- `[R]` Podle Wikipedie Clarka stíhá policie, podle wiki federální agenti. Wikipedia navíc uvádí, že Lindu měli převézt do Belle Reve; wiki to nezmiňuje.
+- `[R]` Podle Wikipedie Clarka stíhá policie, podle wiki federální agenti. Wikipedie navíc uvádí, že Lindu měli převézt do Belle Reve; wiki to nezmiňuje.
 - Díl nevysvětluje, jak Linda přežila srážku s Laniným autem v S06E10.
 - Clark se vrátí jen o dva dny, a tak Laninu proměnu v S08E13 ani odchod nezmění. Wiki nabízí vysvětlení, že už se poučil a nechce měnit osud.
 - `[I]` Zničení prstenu nemá trvalé následky: v S08E22 dostane Clark od Rokka nový.

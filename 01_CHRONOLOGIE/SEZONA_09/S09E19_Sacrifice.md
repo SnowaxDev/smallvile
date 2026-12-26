@@ -39,7 +39,7 @@ Zod má kryptonské schopnosti od S09E14 a na konci S09E17 je vlastní krví př
 10. Ve Watchtower dochází vzduch. Tess Chloe řekne, že Watchtower je naprogramovaná, aby jí nikdo nemohl ublížit, a že ze stejného důvodu si Chloe drží od těla i Olivera. Ujistí ji, že Oliver neodejde, protože s ní našel smysl.
 11. Když si Tess přiloží na čelo led, Chloe napadne řešení: dusíkové chlazení Watchtower. Zmrazí jím ocelové dveře a stolem je prorazí. Dostanou se ven, Chloe však svou pevnost obětuje.
 12. Clark ukáže Faoře Jor-Elovy zprávy, podle nichž zkázu Kryptonu zavinil právě Zod. Faora mu svěří, že s ním čeká dítě.
-13. Zod si šipku vytáhne, přemůže Olivera a tepelným pohledem mu na hruď vypálí velké „Z“. Pak zmizí a nechá ho v ohrožení života.
+13. Zod si šipku vytáhne, přemůže Olivera a tepelným zrakem mu na hruď vypálí velké „Z“. Pak zmizí a nechá ho v ohrožení života.
 
 ### Dvě operace naráz
 14. Waller nařídí Campbellovi, ať přestane hledat Tess, protože mimozemšťany už mají. Campbell odmítne, je to pro něj osobní.
@@ -50,12 +50,12 @@ Zod má kryptonské schopnosti od S09E14 a na konci S09E17 je vlastní krví př
 ### Vražda Faory a zkáza Checkmate
 18. Waller hovoří s Faorou, když se objeví Zod a mrští jí o čelní sklo auta. S Faorou zůstane sám (viz Vyvrcholení).
 19. V sídle Checkmate Waller konstatuje, že je válka: Zod zničil jejich metropoliskou pobočku a Black King, Maxwell Lord, je nezvěstný. Stuartovi nařídí spojit se s OSN. Vzápětí s ním uvidí všechny ostatní mrtvé, objeví se Zod a začne vše spalovat.
-20. Chloe přijde za Oliverem do nemocnice, před pokojem stojí Clark. V televizi sledují hořící hrad Checkmate a Chloe ho upozorní na pohyb v pevnosti.
+20. Chloe přijde za Oliverem do nemocnice, před pokojem stojí Clark. V televizi sledují hořící hrad Checkmate a Chloe ho upozorní na pohyb v Pevnosti.
 21. Ve Fortress of Solitude Zod svým vojákům lže, že Faoru i nenarozené dítě zabili lidé. Clark ho přeruší s tím, že ji živou nechal o samotě právě se Zodem. Zod ho obratem obviní, že pomáhal Waller.
 22. Clark se obrátí na Valu, Faořinu sestru, která nejlépe ví, že si Faora přála mír. Vala odpoví, že lidé mír nedopustí, a postaví se za Zoda. Ten prohlásí, že před ním pokleknou všichni lidé, kývne na Basqata a celá armáda odletí. Clark zůstává sám.
 
 ## Vyvrcholení
-Rozhodující je střet Zoda s Faorou. Zod jí připomíná společnou minulost a vyčítá jí zradu. Ona mu odpoví, že ví, že kvůli vlastnímu egu obětoval celý jeden svět. Když tvrdí, že o oběti nic neví, řekne mu, že o ní ví víc, než on kdy pochopí. Odmítne pokleknout a Zod ji uškrtí. Teprve pak si všimne květin v jedné její ruce a druhé ruky položené na břiše. Dojde mu, že je těhotná, a superslyšením poslouchá, jak srdce plodu slábne a utichá. Místo přiznání udělá z vlastního zločinu válečnou záminku.
+Rozhodující je střet Zoda s Faorou. Zod jí připomíná společnou minulost a vyčítá jí zradu. Ona mu odpoví, že ví, že kvůli vlastnímu egu obětoval celý jeden svět. Když tvrdí, že o oběti nic neví, řekne mu, že o ní ví víc, než on kdy pochopí. Odmítne pokleknout a Zod ji uškrtí. Teprve pak si všimne květin v jedné její ruce a druhé ruky položené na břiše. Dojde mu, že je těhotná, a supersluchem poslouchá, jak srdce plodu slábne a utichá. Místo přiznání udělá z vlastního zločinu válečnou záminku.
 
 ## Vedlejší linie
 - **Chloe a Tess:** z nepřítelkyň jsou nedobrovolné spojenkyně. Zachraňují si život, ale důvěra mezi nimi stojí na výhrůžce.
@@ -76,7 +76,7 @@ Watchtower se mění z útočiště ve vězení, které svou majitelku málem ud
 ## Mytologie, schopnosti, předměty
 - **Sledovací čip Checkmate:** živí se rytmy těla, při pokusu o vyjmutí se přemisťuje, zastaví se až se srdcem.
 - **Zelený kryptonit** v hrotu šipky Zoda jen dočasně oslabí. Po vytažení se schopnosti vracejí.
-- **Tepelný pohled** jako cejch: „Z“ na Oliverově hrudi.
+- **Tepelný zrak** jako cejch: „Z“ na Oliverově hrudi.
 - **Kryptonské rozmnožování:** klony Zoda a Faory dítě počaly, ačkoli původní Faora v S08E08 tvrdila, že s generálem Zodem děti mít nemohli.
 - **Důkazy o zániku Kryptonu:** v textu děje jde o zprávy od Jor-Ela, v sekci o kontinuitě téže wiki o zápis v deníku Dr. Swanna. [R]
 - **Book of Rao** se objevuje na Faořině kresbě.
@@ -95,9 +95,9 @@ Watchtower se mění z útočiště ve vězení, které svou majitelku málem ud
 - Osud Amandy Waller ani Stuarta Campbella není na obrazovce uzavřen. Wiki to u Waller vysvětluje chystaným filmem Green Lantern.
 - Heslo má připomínat datum Jimmyho smrti, jenže S09E01 klade události S08E22 do září 2009. Buď jde o chybu, nebo o náhodu.
 - Mrtvá Faora při Zodově poslechu jejího břicha viditelně pohybuje víčky.
-- Zod má superslyšení, a přesto těhotenství zjistí až po vraždě. Dá se to vyložit vztekem, epizoda to neřeší. [I]
+- Zod má supersluch, a přesto těhotenství zjistí až po vraždě. Dá se to vyložit vztekem, epizoda to neřeší. [I]
 - Systém určený k ochraně Chloe ji uzavře bez přívodu vzduchu a bez nouzového východu. [I]
-- Oliver vejde do Luthor Mansion bez zálohy a po zásahu nechá Zodovi možnost šipku vytáhnout, ačkoli ví o Chloině kryptonitovém arzenálu (S09E14). [I]
+- Oliver vejde do Luthor Mansion bez zálohy a po zásahu nechá Zodovi možnost šipku vytáhnout, ačkoli ví o Chloeině kryptonitovém arzenálu (S09E14). [I]
 - Sekce wiki o názvu epizody tvrdí, že Zod Faoru i dítě obětoval vypočítavě, aby získal podporu a očernil Blura. Děj téže wiki ale ukazuje, že o těhotenství se dozví až po vraždě. [R]
 
 ## Zdroje

@@ -39,7 +39,7 @@ V S05E01 Clark porušil slib Jor-Elovi a přišel o schopnosti. S Lanou se k sob
 
 9. **Sheriff u dveří.** V rozestavěném domě Kentových se objeví šerifka Adams, která našla poblíž ukradené auto. Lee si nechá Marthu jako pojistku a pošle Jonathana s Lanou, aby ji odbyli.
 
-10. **Šachta.** Clark leze ventilací a s Chloe mluví přes sluchátko. Popichují se a Clarkovi uklouzne, že svého času řekl pravdu Peteovi. Chloe nechce věřit, že to Pete věděl dřív než ona.
+10. **Šachta.** Clark leze ventilací a s Chloe mluví přes sluchátko. Popichují se a Clarkovi uklouzne, že svého času řekl pravdu Petovi. Chloe nechce věřit, že to Pete věděl dřív než ona.
 
 11. **Obklíčení.** Šerifka pozná, že na farmě něco není v pořádku, a chce zavolat posily. Lee ji odmrští výbojem a dvojčata postaví kolem domu silové pole. Přivolaná policie zůstane bezmocně stát venku.
 
@@ -49,7 +49,7 @@ V S05E01 Clark porušil slib Jor-Elovi a přišel o schopnosti. S Lanou se k sob
 
 14. **Stopa k Lexovi.** Policie odvádí trojici a Chloe Clarkovi pogratuluje. Zároveň mu řekne, že jejich vloupání někdo sledoval.
 
-15. **Rána mezi přáteli.** Lex si v sídle přehrává záznam a nechápe, že paprsek Clarka popálil. Clark stojí ve dveřích, vejde a srazí ho pěstí k zemi. Chce vědět, co mutantům slíbil, a řekne mu, že jestli ho chce zkoušet, má to udělat sám. Napřáhne se podruhé, ale to už Lex úder vrátí. Clarkovi teče krev z roztrženého rtu a ptá se, zda Lexovi tenhle důkaz stačí.
+15. **Rána mezi přáteli.** Lex si v sídle přehrává záznam a nechápe, že paprsek Clarka popálil. Clark stojí ve dveřích, vejde a srazí ho pěstí k zemi. Chce vědět, co nakaženým slíbil, a řekne mu, že jestli ho chce zkoušet, má to udělat sám. Napřáhne se podruhé, ale to už Lex úder vrátí. Clarkovi teče krev z roztrženého rtu a ptá se, zda Lexovi tenhle důkaz stačí.
 
 16. **Závěrečná scéna.** Clark přijde za Lanou do bytu v Talonu. O rvačce s Lexem mlčí, ale naznačí, že si život představoval jednodušší. Lana mu ošetří rány a poprvé se spolu milují.
 
@@ -65,11 +65,11 @@ Clark jde proti trojici s kladivem a zábleskovým granátem, který Chloe dosta
 - **Clark** zjišťuje, že bez schopností umí být hrdinou, ale také že mu normálnost klid nepřinese.
 - **Clark a Lana** se poprvé pomilují. Clark je uvolněnější, protože teď nemá schopnosti, které by musel skrývat, minulost však dál zamlčuje.
 - **Clark a Lex:** wiki i Wikipedie díl označují za konec jejich přátelství. Lexova zvědavost ohrozila Clarkovu rodinu.
-- **Clark a Chloe** jsou sehraný tým. Drobná žárlivost kvůli Peteovi ukazuje, jak moc Chloe na důvěře záleží.
+- **Clark a Chloe** jsou sehraný tým. Drobná žárlivost kvůli Petovi ukazuje, jak moc Chloe na důvěře záleží.
 - **Jonathan a Martha** synovu nejistotu poznají i ze špatné lži.
 
 ## Prostředí
-- **Kent Farm** se po meteorickém dešti opravuje. Společná stavba stodoly ukazuje soudržnost města.
+- **Kent Farm:** stodola Kentových stojí, Clark s Lanou si do ní jdou pro materiál. Společně zvedaná novostavba je tedy nejspíš jiná `[I]` a ukazuje soudržnost města.
 - **Belle Reve** je sběrna lidí, které Clark kdysi zastavil, a jeho jméno v ní koluje.
 - **LuthorCorp, Level Three:** chráněný sklad s biometrickým zámkem a lasery.
 - **Byt v Talonu** obývá Lana a je pro ni a Clarka soukromým útočištěm.
@@ -87,7 +87,7 @@ Clark jde proti trojici s kladivem a zábleskovým granátem, který Chloe dosta
 - **S05E10:** po návratu schopností se Clark bojí intimity s Lanou, což vztah rozkládá.
 - **S06E08:** Level 33.1 se stává průběžnou linií šesté sezony.
 - **S07E13:** Pete Ross se do seriálu vrátí.
-- Zpětně: Petea do tajemství zasvětila událost ze **S02E03**.
+- Zpětně: Peta do tajemství zasvětila událost ze **S02E03**.
 
 ## Problémy a nelogičnosti
 - `[R]` Wikipedie výslovně píše, že celou akci zosnoval Lex, aby Clarka vyzkoušel. Souhrn wiki to jen naznačuje: Lex sleduje záznam a Clark se ho ptá, co uprchlíkům slíbil. Přímé přiznání neuvádí.

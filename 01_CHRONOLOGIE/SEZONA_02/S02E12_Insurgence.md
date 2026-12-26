@@ -57,7 +57,7 @@ Clarkův skok z Daily Planet pojali tvůrci jako jeho první velký skok a nará
 Děj se z farmy přesouvá do LuthorCorp Plaza v Metropolis. Poprvé výrazně vystoupí budova Daily Planet. Příběh byl psán jako pocta filmu *Die Hard*; epizoda vznikla před S02E11 i S02E13, natočena byla až po nich, protože štáb dlouho řešil, jak ji produkčně zvládnout.
 
 ## Mytologie, schopnosti, předměty
-- **Super skok** z Daily Planet; dále síla, rychlost, rentgenové a tepelné vidění. Skok si seriál zkoušel už v S02E03.
+- **Superskok** z Daily Planet; dále síla, rychlost, rentgenový a tepelný zrak. Skok si seriál zkoušel už v S02E03.
 - **Kryptonitové cihly** jsou podle Wikipedie z rafinovaného meteoritu.
 - **Klíč** se vrací k Marthě, nikoli ke Clarkovi.
 - **Složky o Clarkovi** shoří, Lionel ale ví, co v nich bylo `[I]`.

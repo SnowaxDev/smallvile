@@ -21,7 +21,7 @@ Lucas je dítě Lionela a zdravotní sestry Rachel Dunleavy z S02E07, o němž L
 
 ## Děj
 1. V zapadlé herně v Edge City hraje mladík poker a podvádí s pomocí komplice Dirka, který mu z krovu kamerou sleduje karty soupeřů. Ochranka je odhalí a strhne se střelba. Mladík ujíždí na motorce, spadne a pronásledovatelé ho málem dostanou. Zastaví u něj černá limuzína a Lex se mu představí jako bratr.
-2. Clark žádá Lanu o práci v Talonu. Ta naráží na jeho nespolehlivost a posílá ho jinam. Clark v koši zahlédne svou růži a Lana mu v rozpacích aspoň podá přihlášku. Chloe později uhodne, že odmítnutí nesouvisí s jeho schopnostmi.
+2. Clark žádá Lanu o práci v Talonu. Ta naráží na jeho nespolehlivost a posílá ho jinam. Clark v koši zahlédne svou růži a Lana mu v rozpacích aspoň podá přihlášku. Chloe později uhodne, že ho Lana nechce zaměstnat z jiného důvodu, než že by práci nezvládl.
 3. Lex přivede Lucase do Lionelovy kanceláře. Otec ho vřele obejme, Lex v tu chvíli žárlí. Vyčte Lionelovi lež o smrti dítěte. Lionel zase prohlédne Lexův zájem: Lucasovi je právě osmnáct a má nárok na deset procent akcií LuthorCorpu, které stačí k jeho sesazení.
 4. Clark s Petem hrají basketbal a Lex jim Lucase představí. Když musí odjet, Lucas zůstane. Vypráví o dětství bez domova a rodičů, které ho podle něj zocelilo. Hra se vyostří, Clark si trochu pomůže schopnostmi a Lucas si o něj při úmyslném úderu loktem sám ublíží.
 5. Lexovi zmrazí účty. Lionel mu vysvětlí, že vše vložil do LexCorpu, který dnes patří LuthorCorpu, takže nemá nic a musí opustit i sídlo. Lex spoléhá na společné hlasování s Lucasem. Bratr se však objeví ve dveřích a přidá se k otci.

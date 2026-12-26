@@ -38,7 +38,7 @@ dulezitost: 3
 12. **Záchrana.** Lionel najde Clarka a odstraní kryptonit. Clark v superrychlosti omráčí Lexe i jeho muže a Peta odnese.
 13. **Smíření.** Pete s rukou v závěsu přizná, že Clarka obviňoval neprávem a hlavně mu záviděl. Světu chce pomáhat jinak. Chloe mu poděkuje za to, co pro ni riskoval; Pete naznačí, že o její schopnosti ví od Lexe, a ujistí ji, že mu nemusí říkat, o jakou jde. Rozhovor s Jimmym zruší.
 14. **Chloe a Jimmy.** Jimmy po Petově odchodu pozve Chloe na kávu. Chloe souhlasí a jejich vztah se začíná obnovovat.
-15. **Závěr.** Clark ukryje náramek pod podlahu stodoly. Asistentka ukáže Lexovi mapu hvězd: souhvězdí stojí jako naposledy v den prvního meteorického deště. Poté přijde Kara, prohlásí, že Clarkovi a Laně už nevěří, a požádá Lexe, zda může bydlet u něj.
+15. **Závěr.** Clark ukryje náramek pod podlahu stodoly. Asistentka ukáže Lexovi mapu hvězd: souhvězdí stojí jako naposledy v den prvního meteorického roje. Poté přijde Kara, prohlásí, že Clarkovi a Laně už nevěří, a požádá Lexe, zda může bydlet u něj.
 
 ## Vyvrcholení
 Konfrontace v továrně. Pete chce Lexe zastavit násilím, prohraje a pod mučením mlčí. Hrdinou se nestává díky pružným pažím, ale tím, že ani pod bitím neprozradí, kde náramek je. [I]
@@ -72,8 +72,8 @@ Továrna Stride je dějištěm úvodu i vyvrcholení; děj zároveň slouží re
 - Lexův zájem o erb přeroste v S07E14 a S07E15 v pátrání po Veritas.
 
 ## Problémy a nelogičnosti
-- [R] Fanouškovská wiki umisťuje koncert do továrny Stride a mluví o pádu části lešení. Wikipedia uvádí opuštěný sklad a padající reproduktor.
-- Datum prvního meteorického deště je zde 7. říjen 1989, jinde v seriálovém univerzu 16. říjen.
+- [R] Fanouškovská wiki umisťuje koncert do továrny Stride a mluví o pádu části lešení. Wikipedie uvádí opuštěný sklad a padající reproduktor.
+- Datum prvního meteorického roje je zde 7. říjen 1989, jinde v seriálovém univerzu 16. říjen.
 - Chloe používá světelný rok jako jednotku času.
 - Pete před Jimmym mluví o kryptonitu a Jimmy se směje, přestože ten výraz podle dosavadního děje nemá odkud znát.
 - Clark a Chloe tvrdí, že kryptonit mění osobnost a Chloe je výjimka. Seriál přitom ukázal i jiné nakažené s neporušenou osobností.

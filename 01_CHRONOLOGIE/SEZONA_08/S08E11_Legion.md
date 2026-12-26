@@ -38,7 +38,7 @@ dulezitost: 5
 11. Clark odnese Chloe do stodoly, daleko od počítačů, a rozdělí úkoly. Garth elektřinou Brainiaca oslabí, Rokk z ní magnetismem vytáhne kovové nanobyty, Clark a Imra ji budou držet a mluvit k ní. Brainiac z ní vyjde ústy jako černá koule. Chloe se probere a ví, že je pryč.
 12. V Pevnosti Davis otevře oči.
 13. Druhý den má Chloe zpět celou paměť včetně Clarkova tajemství. Požádá ho, aby příště dal přednost světu před ní. On odmítne. Chloe odjíždí za Jimmym a Lois do Star City.
-14. Imra Laně prozradí jen to, že má zvláštní poslání. Rokk, Garth a Clark opraví stodolu. Imra přinese Brainiacovu kouli s tím, že ho v budoucnosti přeprogramují a že „Brainiac 5" snad bude přátelštější. Clark dá Garthovi svůj legendární míč, do něhož vypálí iniciály. Rokk mu nechá prsten Legie určený jen k cestování časem a trojice se s koulí vrátí do 31. století.
+14. Imra Laně prozradí jen to, že má zvláštní poslání. Rokk, Garth a Clark opraví stodolu. Imra přinese Brainiacovu kouli s tím, že ho v budoucnosti přeprogramují a že „Brainiac 5“ snad bude přátelštější. Clark dá Garthovi svůj legendární míč, do něhož vypálí iniciály. Rokk mu nechá prsten Legie určený jen k cestování časem a trojice se s koulí vrátí do 31. století.
 15. Clark a Lana mluví o budoucnosti, ať budou spolu, nebo ne. V Pevnosti se Davis promění v Doomsdaye a rozbije kuklu.
 
 ## Vyvrcholení

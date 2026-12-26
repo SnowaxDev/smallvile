@@ -27,11 +27,11 @@ Clark Lois v S10E05 řekl, že je Blur, a mezitím jí pověděl i o Kryptonu. T
 4. **Ztráta sil.** Objeví se zástupce šerifa Ellis. Clark se řízne a zjistí, že je zranitelný. Najde prkno s hřebíky, tedy žádná nehoda, a stopy koňského povozu. Ellis slíbí pomoc.
 5. **Vesnice.** Lois jede s Charlotte, protože doufá, že ji její otec odveze na vlak do Metropolis a ona shromáždění stihne. Obec připomíná Amiše. Matka Ruth naléhá, aby zůstala na večeři. Otec Charlotte pochválí.
 6. **Narozeniny.** Tess pořádá Alexanderovi oslavu plnou dětí. Chlapec za poslední dva týdny povyrostl o čtyři roky. Christina Lamell, která dříve pracovala na klonech pro Lexe a Lionela, hledá lék. Obě si chtějí odčinit staré viny. Alexander zatím voskem ze svíčky kreslí na talíř znak rodu El a dostane záchvat.
-7. **Modrá skála.** U opuštěného domu Clark najde u pumpy modrý kryptonit. Ellis tvrdí, že od meteorického deště roku 1989 tu nikdo nestoná a úroda je dokonalá. Clark zaslechne zvony a chce za nimi. Ellis ho omráčí.
+7. **Modrá skála.** U opuštěného domu Clark najde u pumpy modrý kryptonit. Ellis tvrdí, že od meteorického roje roku 1989 tu nikdo nestoná a úroda je dokonalá. Clark zaslechne zvony a chce za nimi. Ellis ho omráčí.
 8. **Poslední večeře.** Joseph vynucuje u stolu mlčení, protože to žádá víra. Když rodiče odejdou s nádobím, Lois chce zmizet. Charlotte jí klidně řekne, že neodejde: tohle bylo její poslední jídlo a bude obětována.
 9. **Klíč.** Tess se ptá Alexandera na znaky, které kreslí už celé týdny, a ujišťuje ho, že je milovaný. On jí při rozhovoru vytáhne klíč z kapsy, zamkne ji a uteče.
 10. **Sklep.** Clark se v domě probere u Lois v bílých šatech. Vysvětlí jí, že vesničané vodou nasáli modrý kryptonit a jejich těla teď jeho síly tlumí. Lois mu přizná, že to ona mu vytáhla dýku po pádu (S10E01). Otevře zámek a vyjdou v převlečení. Prozradí je její růžový lak na nehty. Všimne si ho Ruth, a ačkoli ji Lois srazí ranou pěstí, k bráně už nedoběhnou. Obklopí je lidé v maskách strašáků.
-11. **Proč obětují.** Při meteorickém dešti zahynula Josephova nejstarší dcera a od té doby obec prosperuje. Lidé z toho odvodili, že Bůh chce každoroční oběť, a unášejí náhodné dívky. Clark se Lois snaží bránit, někdo ho však sekne kosou.
+11. **Proč obětují.** Při meteorickém roji zahynula Josephova nejstarší dcera a od té doby obec prosperuje. Lidé z toho odvodili, že Bůh chce každoroční oběť, a unášejí náhodné dívky. Clark se Lois snaží bránit, někdo ho však sekne kosou.
 12. **Druhý Lex.** Tessini lidé najdou Alexandera v Clarkově stodole. Tvrdí, že ho Clark zničí. Vybavuje si, jak mu Lex vázal motýlka před plesem (S01E21) a jak mělo jít o přátelství pro legendy (S01E11). Vysměje se Tess, že se vždy schovává za silné muže. Ona ho uhodí a hned se omlouvá. Odsekne jí, že se jmenuje Lex.
 
 ## Vyvrcholení
@@ -70,10 +70,10 @@ Vesnice připomínající amišskou osadu, s obětním sloupem na návsi a maska
 - Zmíněné minulé události: S07E02 (loď), S08E08 (Phantom Zone), S08E10 (svatba), S02E21 a S03E21 (Dinsmorovi).
 
 ## Problémy a nelogičnosti
-- `[R]` Rodinu wiki píše Cavanagh, Wikipedia Cavanaugh.
-- `[R]` Wikipedia tvrdí, že Clark přenesl sebe i Lois do Metropolis. Wiki uvádí jen, že zmizel, a další scéna je už na farmě Kentů.
+- `[R]` Rodinu wiki píše Cavanagh, Wikipedie Cavanaugh.
+- `[R]` Wikipedie tvrdí, že Clark přenesl sebe i Lois do Metropolis. Wiki uvádí jen, že zmizel, a další scéna je už na farmě Kentů.
 - Charlotte stojí u auta, aniž by Clark poznal oslabení. Síly ztratí až s Ellisem `[I]`.
-- Modrý kryptonit lidem dodává zdraví. V Smallville tolik lidí zničil zelený, a rozdíl mezi nimi seriál nerozebírá `[I]`.
+- Modrý kryptonit lidem dodává zdraví. Ve Smallville tolik lidí zničil zelený, a rozdíl mezi nimi seriál nerozebírá `[I]`.
 - Dívky tu mizely celá léta a díl neřeší, proč je nikdo nevypátral `[I]`.
 - Tess spálí lék, který měl růst zastavit, přestože tím chlapce vystaví dalšímu zrychlenému stárnutí. Působí to jako zoufalství, ne jako promyšlené rozhodnutí `[I]`.
 - Díl nerozhodne, zda je Lexova nenávist v Alexanderovi dědičná, nebo ji přijal vlastní volbou `[I]`.

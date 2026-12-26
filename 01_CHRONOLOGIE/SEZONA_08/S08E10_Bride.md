@@ -28,7 +28,7 @@ dulezitost: 5
 2. O osm hodin dřív Lois s vojenskou přesností připravuje stodolu. Kameru obsluhuje Colin. Jimmy tvrdí, že nervózní není, a navrhuje Lois, aby to zkusila s Clarkem. Ona nevěří, že by o ni stál. V bytě Chloe uklidní Jimmyho, který se bojí smůly, když ji vidí před obřadem. O samotě si poslechne Davisův vzkaz, ať mu zavolá, a smaže ho.
 3. Oliver řekne Clarkovi, že Lex žije. Nedokáže však dohledat e-mail, který dostala Tess, a chce, aby Clark ukradl její router. Clark dává přednost svatbě. Oliver mu vytkne, že se cítí provinile kvůli Chloeině paměti, a varuje, že Lex zná jeho tajemství a udeří. To Clarka přesvědčí.
 4. Clark router přinese do Oliverova letadla. Zastihne ho nad fotografií rodičů a obává se, že jde o pomstu. Přístroj proto nevydá a chce letět s ním až po svatbě. Oliverův pilot mezitím data stáhl po wi-fi.
-5. V loftu přijde Chloe další Davisova zpráva. Lois řekne, že si Davis jejich přátelství špatně vyložil. Při hledání „něčeho půjčeného" Chloe otevře olověnou krabičku s kryptonitem a navrhne vzít si kousek Smallville s sebou. Clarkovi se udělá zle a přiměje ji kámen odložit. Místo něj jí půjčí květ do klopy, který od ní dostal v prvním ročníku a uchovává ho v ročence. Lois to dojme.
+5. V loftu přijde Chloe další Davisova zpráva. Lois řekne, že si Davis jejich přátelství špatně vyložil. Při hledání „něčeho půjčeného“ Chloe otevře olověnou krabičku s kryptonitem a navrhne vzít si kousek Smallville s sebou. Clarkovi se udělá zle a přiměje ji kámen odložit. Místo něj jí půjčí květ do klopy, který od ní dostal v prvním ročníku a uchovává ho v ročence. Lois to dojme.
 6. Na Kubě pronikne Green Arrow do zdánlivě opuštěné továrny a vystřelí na siluetu, v níž vidí Lexe. Je to figurína se vzkazem, že se bohužel minuli. Někdo Olivera napadne a strhne mu masku. Je to Lana Lang. Továrnu vypátrala podle velkého přenosu dat LuthorCorp. O Lexovi si myslí, že je mrtvý, zneklidní ji však, že zná Clarkovo tajemství. Oliver ji pozve na svatbu a po krátkém odporu ji přesvědčí.
 7. Clark a Lois se ve svatebních šatech navzájem obdivují. Zapne mu manžetové knoflíčky a dá mu Jimmyho slib. Clark začne nahlas číst vyznání člověku, kterého miloval od prvního setkání, a Lois se usměje. Pak se otočí a pochopí, že jen čte. Rozpaky přeruší Colin s kamerou.
 8. Davis je mezitím od krve stejně jako jeho sanitka. Zoufale ji stírá a nechá Chloe vzkaz, že udělal něco strašného. Odklízí lidské ostatky. Přistihne ho hlídač. Davis cítí, že se mění, a prosí ho, ať uteče. Muž však objeví obsah kontejneru a chce čekat na policii. Davis se promění v Doomsdaye a zabije ho.
@@ -49,7 +49,7 @@ Doomsday ve stodole porazí Clarka během několika vteřin. Hrubá síla na ně
 - **Oliver** ve dvou rozhovorech podpoří Lois i Lanu ve vztahu ke Clarkovi.
 
 ## Vývoj postav a vztahů
-- **Clark** se poprvé vážně přiblíží Lois a couvne, jakmile vejde Lana. Od Lany si vyslechne, že jeho „ochrana" Chloe byla svévole.
+- **Clark** se poprvé vážně přiblíží Lois a couvne, jakmile vejde Lana. Od Lany si vyslechne, že jeho „ochrana“ Chloe byla svévole.
 - **Lois** skryté city přizná alespoň Oliverovi a odchází zraněná.
 - **Lana** se vrací sebejistá, ale zamlčuje, čím si prošla.
 - **Jimmy** se proti monstru postaví bez jakékoli šance.
@@ -77,8 +77,8 @@ Kentova stodola, která dosud představovala bezpečí, se mění v sál a nakon
 
 ## Problémy a nelogičnosti
 - Clark tvrdí, že mu Chloe květ dala před Homecomingem. Podle S01E21 to bylo před jarním plesem.
-- [R] Proč Clark Oliverovi odmítne pomoc: podle wiki ho Oliver obviní z viny za Chloeinu paměť, Wikipedia uvádí Clarkův argument, že by Chloe nechápala, proč ji nedovedl k oltáři.
-- [R] Wikipedia označuje Lanin návrat za skutečný důvod Loisina odjezdu, zatímco Lois ve scéně uvádí péči o Jimmyho.
+- [R] Proč Clark Oliverovi odmítne pomoc: podle wiki ho Oliver obviní z viny za Chloeinu paměť, Wikipedie uvádí Clarkův argument, že by Chloe nechápala, proč ji nedovedl k oltáři.
+- [R] Wikipedie označuje Lanin návrat za skutečný důvod Loisina odjezdu, zatímco Lois ve scéně uvádí péči o Jimmyho.
 - Doomsday v jediném dni zvládne vraždu v Metropolis a útok ve Smallville, aniž by bylo jasné, jak Chloe našel. [I]
 - Doomsday hosty napadá a zraňuje, ale podle Clarkova výčtu v S08E12 ve stodole nikdo nezemřel. Vzhledem k síle útoku je to málo pravděpodobné. [I]
 

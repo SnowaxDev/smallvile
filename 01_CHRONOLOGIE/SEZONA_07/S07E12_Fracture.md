@@ -43,7 +43,7 @@ Kara je od S07E08 nezvěstná, bez paměti a schopností. Lana se dočasně odst
 
 11. **Lois všechno vyfotí.** V další vzpomínce Lex dá Kaře náhrdelník a ona ho pokládá za dobrodince. Když se jde rozloučit s Finleym, Lois Lexovi ukáže fotografii a hrozí, že ji předá Clarkovi. Lex telefon schová. Vtom uslyší Kařin křik.
 
-12. **„Prohlídka" od Lexe.** Technik Lionelovi hlásí, že je Clark příliš hluboko a z tohoto bodu se nikdo nevrátil. Lex Clarka chytí a donutí ho sledovat, jak se miluje s Lanou, která mu slibuje věčnou lásku. Clark uteče za Alexanderem, ten mu ukáže detroitské vrakoviště. Clark uvidí střelbu a z Lexova mobilu si přečte Kařinu polohu.
+12. **„Prohlídka“ od Lexe.** Technik Lionelovi hlásí, že je Clark příliš hluboko a z tohoto bodu se nikdo nevrátil. Lex Clarka chytí a donutí ho sledovat, jak se miluje s Lanou, která mu slibuje věčnou lásku. Clark uteče za Alexanderem, ten mu ukáže detroitské vrakoviště. Clark uvidí střelbu a z Lexova mobilu si přečte Kařinu polohu.
 
 13. **Volba u dveří.** Clark může odejít, jenže Lex právě dusí Alexandera. Vrátí se pro něj. Ve stejnou chvíli se ve skutečné laboratoři Lexovi zastaví srdce. Rány defibrilátoru zasahují i Clarka a Lionel Chloe řekne, že s Lexem zemře i on. Dál viz Vyvrcholení.
 
@@ -82,7 +82,7 @@ Lexova mysl je bludiště tmavých chodeb a zamčených dveří. Vzpomínky jsou
 
 ## Důsledky a návaznosti
 - Rozpolcení Lexe navazuje na S04E17. V S07E16 Lex dětskou podobu svého svědomí ve své představě zabije, a Clarkův slib se tak nenaplní.
-- V S07E13 si Lex prohlíží vojáčka spojeného s Alexanderem a Kara se přikloní k němu. Kvůli jejímu náramku vydírá Lex Petea Rosse.
+- V S07E13 si Lex prohlíží vojáčka spojeného s Alexanderem a Kara se přikloní k němu. Kvůli jejímu náramku vydírá Lex Peta Rosse.
 - V S07E14 Kara získá zpět paměť a schopnosti.
 - Lexovi se po zranění vracejí dětské vzpomínky, z nichž v S07E15 skládá tajemství Veritas.
 - V S08E01 Clark opět odmítne, aby ho Chloe léčila, a její moc se ukáže jako ztracená.
@@ -92,7 +92,7 @@ Lexova mysl je bludiště tmavých chodeb a zamčených dveří. Vzpomínky jsou
 ## Problémy a nelogičnosti
 - Lex lže, že Laně volal. Ta už na farmě nebydlela, takže to Clark může poznat. Přesto ho nekonfrontuje.
 - Zázračné uzdravení po střele do hlavy Lex přijme s jednoduchým vysvětlením. [I]
-- Není jasné, zda byl Lex opravdu mrtvý: Wikipedia píše, že ho Chloe vrátila ze smrti, wiki popisuje zástavu srdce a pokusy o oživení.
+- Není jasné, zda byl Lex opravdu mrtvý: Wikipedie píše, že ho Chloe vrátila ze smrti, wiki popisuje zástavu srdce a pokusy o oživení.
 - Lex střelu mezi oči přežije a s tak těžkým zraněním je ještě převezen z Detroitu až do Smallville. Popisy to nijak nevysvětlují. [I]
 
 ## Zdroje

@@ -1,6 +1,6 @@
 # Katalog protivníků po epizodách
 
-Katalog má jeden řádek pro každou z 217 epizod seriálu. Zachycuje, kdo nebo co hrdiny ohrožuje, čím, proč, jak hrozba skončí a co se stane s jejím nositelem. Vychází z ověřených epizodních souborů, především z oddílů Vyvrcholení a Důsledky. Komiksové pokračování ani romány do něj nepatří.
+Katalog má jeden řádek pro každou z 217 epizod seriálu. Zachycuje, kdo nebo co hrdiny ohrožuje, čím, proč, jak hrozba skončí a co se stane s jejím nositelem. Vychází z ověřených rozborů epizod, především z oddílů Vyvrcholení a Důsledky. Komiksové pokračování ani romány do něj nepatří.
 
 ## Jak tabulky číst
 
@@ -11,9 +11,9 @@ Katalog má jeden řádek pro každou z 217 epizod seriálu. Zachycuje, kdo nebo
 - **Značky.** `[N]` znamená, že údaj zdroje výslovně nepotvrzují, `[R]` rozpor zdrojů, `[I]` výklad.
 
 
-## Sezóna 1
+## Sezona 1
 
-Přehled řady: [Sezóna 1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md)
+Přehled řady: [Sezona 1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -39,9 +39,9 @@ Přehled řady: [Sezóna 1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md)
 | S01E20 | Gary Watts | člověk | únosy, policejní krytí | proslavit se „záchranou“ oběti | Společně: Clark ho odhodí, policie zastřelí | Smrt |
 | S01E21 | Roger Nixon, Lionel Luthor | člověk | odposlechy a krádež klíče; likvidace továrny | senzace; moc nad Lexem | Nikdo: vše přeruší tornáda | Volný: rozuzlí S02E01 |
 
-## Sezóna 2
+## Sezona 2
 
-Přehled řady: [Sezóna 2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md)
+Přehled řady: [Sezona 2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -69,9 +69,9 @@ Přehled řady: [Sezóna 2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md)
 | S02E22 | Dr. Frederick Walden | technologie | kryptonská energie z klíče | zachránit Zemi před Clarkem | Clark: uhne, paprsek zapálí plyn | Smrt: uhoří |
 | S02E23 | Jor-El, Lionel Luthor | Kryptoňan | hlas z lodi vypaluje znamení | donutit Clarka splnit osud | Clark: zničí loď kryptonitovým klíčem | Volný: Jor-Elův vliv trvá |
 
-## Sezóna 3
+## Sezona 3
 
-Přehled řady: [Sezóna 3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md)
+Přehled řady: [Sezona 3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -98,9 +98,9 @@ Přehled řady: [Sezóna 3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md)
 | S03E21 | Emily Dinsmore; Frank Loder | technologie | rychlost, průchod hmotou; mučení | žárlivost na Lanu; úplatek | Společně: Clark ji omráčí vodou, Lex zastaví Lodera | Volný: Emily utekla; Loder zabit v S03E22 |
 | S03E22 | Jor-El, Lionel Luthor | Kryptoňan | falešná Kara, smrtící vydírání | vymoci Jonathanův dluh | Nikdo: Clark se vydá za otcův život | Volný: Lionel ve vazbě |
 
-## Sezóna 4
+## Sezona 4
 
-Přehled řady: [Sezóna 4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md)
+Přehled řady: [Sezona 4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -110,7 +110,7 @@ Přehled řady: [Sezóna 4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md)
 | S04E04 | Mandy Walsh a roztleskávačky | člověk | nápoj lásky s kryptonitem | poslušní přátelé | Společně: horko ruší účinek | Nejasné |
 | S04E05 | Hanison | člověk | překupnictví, násilí | zisk, rukopis s mapou | Clark: přemůže gang | Nejasné: přijíždí policie |
 | S04E06 | Lionel Luthor | člověk | kámen vymění těla | uniknout nemoci | Clark: dotyk s kamenem vrátí těla | Náprava: uzdraven, zůstává ve vězení |
-| S04E07 | Mikhail Mxyzptlk | jiné | dědičná moc příkazu slovem | sázky a zisk | Společně: Chloin tón ho ochromí, Clark ho srazí | Vazba: později u Lexe `[R]` |
+| S04E07 | Mikhail Mxyzptlk | jiné | dědičná moc příkazu slovem | sázky a zisk | Společně: Chloein tón ho ochromí, Clark ho srazí | Vazba: později u Lexe `[R]` |
 | S04E08 | Isobel Thoreaux, Madelyn, Brianna | magie | posednutí a kouzla | pomsta a kámen | Clark: spálí knihu kouzel | Volný: Isobel zůstává v Laně |
 | S04E09 | Shannon Bell | člověk | vraždy, nastražené důkazy | zhrzená láska k Lexovi | Clark: omráčí ji a uhasí oheň | Nejasné: omráčena, další osud zdroje neuvádějí |
 | S04E10 | toxin strachu | technologie | halucinace a kóma | únik z vojenského projektu | Společně: Clark urychlí protilék, Lex ho zkusí | Zničeno: nemocní vyléčeni |
@@ -125,11 +125,11 @@ Přehled řady: [Sezóna 4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md)
 | S04E19 | Lawrence Grady | člověk | přístroj na mazání paměti | skrýt podíl na smrti syna | Clark: přeruší proceduru | Vazba |
 | S04E20 | nestabilní Evan; Genevieve | jiné | energie při skocích ve věku | žádný; Genevieve chce kameny | Clark: zakryje poslední výboj | Smrt: Evan |
 | S04E21 | Brendan Nash; Teagueovi | meteoritem nakažený | dotykem mění lidi ve vosk | nenechat školu skončit | Clark: účinek se od něj odrazí | Smrt: roztříští se |
-| S04E22 | Genevieve a Jason Teagueovi | člověk | vydírání, zbraně | kameny moci | Jiní: Isobel zabije Genevieve, Jasona meteorit | Smrt: oba |
+| S04E22 | Genevieve a Jason Teagueovi | člověk | vydírání, zbraně | Kameny moci | Jiní: Isobel zabije Genevieve, Jasona meteorit | Smrt: oba |
 
-## Sezóna 5
+## Sezona 5
 
-Přehled řady: [Sezóna 5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md)
+Přehled řady: [Sezona 5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -156,9 +156,9 @@ Přehled řady: [Sezóna 5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md)
 | S05E21 | Milton Fine (Brainiac) | technologie | podoba mrtvého Jonathana | dohnat Clarka k vraždě Lionela | Společně: Clark odolá, Lionel ho odhalí | Volný |
 | S05E22 | Brainiac, generál Zod | technologie | virus, Lex jako nádoba | vládnout Zemi | Nikdo: Clark sám otevře portál | Volný: Clark uvězněn |
 
-## Sezóna 6
+## Sezona 6
 
-Přehled řady: [Sezóna 6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md)
+Přehled řady: [Sezona 6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -185,9 +185,9 @@ Přehled řady: [Sezóna 6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md)
 | S06E21 | Wes Keenan; Lex | technologie | voják s umělými schopnostmi | řízen programem | Clark: tepelným zrakem | Smrt; Lex volný |
 | S06E22 | Bizarro; Lex | Phantom Zone | kopie Clarka, sílí kryptonitem | vlastní tělo | Nikdo: boj pokračuje | Volný; Lex zatčen |
 
-## Sezóna 7
+## Sezona 7
 
-Přehled řady: [Sezóna 7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md)
+Přehled řady: [Sezona 7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -212,9 +212,9 @@ Přehled řady: [Sezóna 7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md)
 | S07E19 | Edward Teague; Lex | člověk | tekutý kryptonit, rituál | obětovat Poutníka | Společně: Chloe osvobodí Clarka | Volný: Teague zabit v S07E20 |
 | S07E20 | Lex Luthor, Brainiac | člověk | koule k ovládnutí Poutníka | „zachránit“ lidstvo | Clark: zkratuje Brainiaca; Lex koulí zboří Pevnost | Nejasné: Lex zmizí |
 
-## Sezóna 8
+## Sezona 8
 
-Přehled řady: [Sezóna 8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md)
+Přehled řady: [Sezona 8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -241,9 +241,9 @@ Přehled řady: [Sezóna 8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md)
 | S08E21 | Tess, Parasite, Plastique | člověk | tým se schopnostmi, vysátí Clarkových sil | donutit Clarka zabít Davise | Společně: Oliver s kryptonitovým prstenem | Vazba: Parasite a Plastique; Tess volná |
 | S08E22 | Doomsday, Davis Bloome | Kryptoňan | bestie; lidský vrah | zkáza; žárlivost | Společně: Clark bestii pohřbí, Jimmy probodne Davise | Smrt: Davis; bestie pohřbena |
 
-## Sezóna 9
+## Sezona 9
 
-Přehled řady: [Sezóna 9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md)
+Přehled řady: [Sezona 9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -269,9 +269,9 @@ Přehled řady: [Sezóna 9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md)
 | S09E20 | Maxwell Lord | jiné | mučivé iluze | Book of Rao pro Red Queen | Jiní: Tess prokoukne iluzi | Nejasné: zhroutí se |
 | S09E21 | Zod | Kryptoňan | armáda s kryptonskými silami | vládnout Zemi | Clark: nechá se bodnout modrým kryptonitem | Vyhnání: portálem s armádou |
 
-## Sezóna 10
+## Sezona 10
 
-Přehled řady: [Sezóna 10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)
+Přehled řady: [Sezona 10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)
 
 | Kód | Protivník / hrozba | Typ | Schopnost či metoda | Motiv | Jak je poražen | Osud |
 |---|---|---|---|---|---|---|
@@ -302,7 +302,7 @@ Přehled řady: [Sezóna 10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)
 
 Všechna čísla jsou spočítaná z tabulek výše. Podíly se vztahují k 214 epizodám s protivníkem; tři epizody (S02E17, S05E09, S10E04) žádného v pravém smyslu nemají.
 
-### Typy podle sezón
+### Typy podle sezon
 
 | Typ | S1 | S2 | S3 | S4 | S5 | S6 | S7 | S8 | S9 | S10 | Celkem |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -316,9 +316,9 @@ Všechna čísla jsou spočítaná z tabulek výše. Podíly se vztahují k 214 
 | žádný | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 3 |
 | **Epizod** | 21 | 23 | 22 | 22 | 22 | 22 | 20 | 22 | 21 | 22 | 217 |
 
-- **Nejčastějším protivníkem je obyčejný člověk.** Má 93 epizod (43 %), víc než dvakrát tolik než lidé nakažení meteoritem (37, 17 %). Nejhustší je ve třetí sezóně (12 z 22).
-- **Pověst seriálu o „padouchovi týdne“ s meteoritovou mocí sedí hlavně na první sezónu.** Nakažení v ní vedou 14 epizod z 21. Ve druhé až šesté jich je po třech až čtyřech, v sedmé jediná, v osmé tři a v posledních dvou žádný.
-- **Kryptonská hrozba vrcholí v deváté sezóně.** Připadá na ni 8 z 22 epizod tohoto typu, většinou kvůli Zodovi a kandorským vojákům. Phantom Zone naopak patří šesté sezóně (6 z 10), v níž Clark loví uprchlé fantomy.
+- **Nejčastějším protivníkem je obyčejný člověk.** Má 93 epizod (43 %), víc než dvakrát tolik než lidé nakažení meteoritem (37, 17 %). Nejhustší je ve třetí sezoně (12 z 22).
+- **Pověst seriálu o „padouchovi týdne“ s meteoritovou mocí sedí hlavně na první sezonu.** Nakažení v ní vedou 14 epizod z 21. Ve druhé až šesté jich je po třech až čtyřech, v sedmé jediná, v osmé tři a v posledních dvou žádný.
+- **Kryptonská hrozba vrcholí v deváté sezoně.** Připadá na ni 8 z 22 epizod tohoto typu, většinou kvůli Zodovi a kandorským vojákům. Phantom Zone naopak patří šesté sezoně (6 z 10), v níž Clark loví uprchlé fantomy.
 
 ### Kdo hrozbu zastaví
 
@@ -330,10 +330,10 @@ Všechna čísla jsou spočítaná z tabulek výše. Podíly se vztahují k 214 
 | Sám | 5 | 2 % | 4 | 1 |
 | Nikdo | 18 | 8 % | 8 | 10 |
 
-- **Ze samotáře se stává člen týmu.** V první polovině seriálu Clark rozhoduje sám v 50 epizodách a společně s někým ve 31. Ve druhé se poměr obrací na 32 ku 47. V desáté sezóně je společných vítězství 14 z 21 epizod s protivníkem.
+- **Ze samotáře se stává člen týmu.** V první polovině seriálu Clark rozhoduje sám v 50 epizodách a společně s někým ve 31. Ve druhé se poměr obrací na 32 ku 47. V desáté sezoně je společných vítězství 14 z 21 epizod s protivníkem.
 - **Nakažené zastavuje hlavně Clark sám:** 24 z 37 případů. Proti lidem naopak vede spolupráce (44 z 93), protože důkaz, stopu nebo poslední ránu často dodají Chloe, Lois, Lex, Oliver či policie.
-- **Vlastní zbraní nebo mocí se zničí či zastaví pět protivníků,** z toho čtyři v první sezóně (S01E03, S01E07, S01E13, S01E17) a Alia v S09E01.
-- **V 18 epizodách hrozba na konci trvá nebo zvítězí.** Často jde o Lionela (S03E08, S03E17, S05E12, S06E16), Brainiaca (S05E07, S07E15, S08E09) a Zoda (S09E07, S09E19), tedy o postavy, které nesou celosezónní linii.
+- **Vlastní zbraní nebo mocí se zničí či zastaví pět protivníků,** z toho čtyři v první sezoně (S01E03, S01E07, S01E13, S01E17) a Alia v S09E01.
+- **V 18 epizodách hrozba na konci trvá nebo zvítězí.** Často jde o Lionela (S03E08, S03E17, S05E12, S06E16), Brainiaca (S05E07, S07E15, S08E09) a Zoda (S09E07, S09E19), tedy o postavy, které nesou celosezonní linii.
 
 ### Jak protivníci končí
 
@@ -375,7 +375,7 @@ Počítají se epizody, v nichž je postava uvedená ve sloupci protivníků. Jd
 
 - **Rodina Luthorových je stálejší hrozba než kterýkoli mimozemšťan.** Lex figuruje ve sloupci protivníků 19krát, Lionel 18krát. Lex se tam pod svým jménem poprvé dostává až v S05E02 (jeho odštěpená temná polovina Alexander už v S04E17); do té doby stojí většinou na straně obětí nebo spojenců.
 - **Belle Reve funguje jako sklad návratů.** Ian Randall (S02E09), Eric Summers (S01E12) a Van McNulty (S03E03) se tam v S03E09 spojí proti Clarkovi. Van tu ale pomůže jen radou a kryptonitem, pak ho Ian zabije. I Tina Greer, poražená v S01E04, přichází v S02E11 z ústavu. Emily Dinsmore (S02E21) naopak v S03E21 uniká z Lionelovy laboratoře a z Belle Reve utíká až na konci dílu.
-- **Motivy se mění méně než moci.** Pomsta, posedlost blízkou osobou a peníze pohánějí protivníky od první sezóny do poslední. Od páté sezóny přibývají ti, kdo chtějí ovládnout svět nebo „zachránit“ lidstvo před Clarkem `[I]`.
+- **Motivy se mění méně než moci.** Pomsta, posedlost blízkou osobou a peníze pohánějí protivníky od první sezony do poslední. Od páté sezony přibývají ti, kdo chtějí ovládnout svět nebo „zachránit“ lidstvo před Clarkem `[I]`.
 
 ---
 

@@ -27,7 +27,7 @@ Lana se po předstírané smrti vrátila do Smallville (S07E03) a žije s Clarke
 
 3. **Zaslechnuté varování.** Chloe Clarkovi připomene, jak dopadli jiní, kdo jeho schopnosti získali: Eric Summers a také Jonathan. Clark ji požádá, ať na Lanu dohlédne. Lana je nahoře slyší supersluchem a vzteky rozbije zrcadlo. Když ji Chloe v Talonu varuje i přímo, Lana odpoví, že moc využije k tomu, aby pověděla svůj příběh.
 
-4. **Živá tekutina.** Dr. Jansen Lexovi hlásí výsledek projektu Scion: prach z Fineovy lodi zkapalněl, je živý, má vědomí a drží ho v klidu jen kryptonit. Lex vzorek zamkne do trezoru. Netuší, že ho Lana pozoruje skrytými kamerami. Ta vzápětí přiběhne, trezor propálí tepelným viděním a odnese data o projektu.
+4. **Živá tekutina.** Dr. Jansen Lexovi hlásí výsledek projektu Scion: prach z Fineovy lodi zkapalněl, je živý, má vědomí a drží ho v klidu jen kryptonit. Lex vzorek zamkne do trezoru. Netuší, že ho Lana pozoruje skrytými kamerami. Ta vzápětí přiběhne, trezor propálí tepelným zrakem a odnese data o projektu.
 
 5. **Lionelovo varování.** Clark se jde poradit s Lionelem. Ten ho upozorní na nebezpečí, přirovná jeho situaci k Samsonovi a Dalile a prozradí mu, že ho po protržení přehrady věznila právě Lana. Clark tomu nechce uvěřit. Doma Lanu nenajde, jen v její knize objeví leták Isis Foundation. Vtom vtrhne Lex a chce vysvětlení, protože ví, kdo ho vykradl. Když se ho Clark zeptá na nadaci, Lex poznamená, že Lana má před Clarkem tajemství.
 
@@ -70,7 +70,7 @@ Bouřka a větrný mlýn na farmě spouštějí celou zápletku. Závod číslo 
 
 ## Mytologie, schopnosti, předměty
 - **Přenos schopností:** kryptonit, blesk a dotyk s Clarkem, stejný princip jako u Erica Summerse v S01E12. Přenos je jen částečný, Clark o své schopnosti nepřijde.
-- **Lanin rozsah:** superrychlost, supersíla, rentgenový zrak, supersluch a tepelné vidění.
+- **Lanin rozsah:** superrychlost, supersíla, rentgenový zrak, supersluch a tepelný zrak.
 - **Project Scion:** černá tekutina vzniklá z popela kryptonské černé skříňky (S06E06). Kryptonit ji tlumí.
 - **Lexovy stopy:** symboly spojené se S02E17, S03E22, S05E03 a S05E22.
 
@@ -86,7 +86,7 @@ Bouřka a větrný mlýn na farmě spouštějí celou zápletku. Závod číslo 
 - Lana zadrží mlýn, ačkoli by poblízku měl ležet kryptonit, který přenos způsobil. Wiki to vysvětluje tím, že ho úder odhodil dál.
 - Brainiac byl dříve vůči kryptonitu odolný, tady ho kryptonit tlumí.
 - Lois se po zranění v Metropolis ošetřuje v nemocnici ve Smallville, vzdáleném podle wiki asi tři hodiny cesty, respektive zhruba 100 mil.
-- [R] Kdy Lex Lanu políbí: podle wiki ještě před Clarkovým příchodem, Wikipedia polibek klade do boje, aniž upřesňuje, do které jeho části.
+- [R] Kdy Lex Lanu políbí: podle wiki ještě před Clarkovým příchodem, Wikipedie polibek klade do boje, aniž upřesňuje, do které jeho části.
 - Epizoda neřeší následky ublížení Lois a Grantovi, Lana za útok v redakci nenese žádnou odpovědnost. [I]
 
 ## Zdroje

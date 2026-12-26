@@ -38,14 +38,14 @@ Podrobný popis pochází z článku fanouškovské wiki, který jej skládá ze
 
 ### Obecný vzhled
 
-Dubové a palisandrové obložení, týkové podlahy, tapiserie, starožitnosti a umění z celého světa. Kámen a dřevo tvoří základ, sklo a barvy přidávají okna. Kromě pracovny wiki jmenuje zbrojnici se středověkými zbraněmi, posilovnu, taneční sál, slavnostní jídelnu, krytý bazén, vinný sklep, suterén vysoký asi dvě patra, pokoje pro služebnictvo a garáž na sportovní vozy a limuzíny. Z ní pochází i Porsche, které si Clark vezme jako cenu do závodu, aby zachránil Petea (S03E13).
+Dubové a palisandrové obložení, týkové podlahy, tapiserie, starožitnosti a umění z celého světa. Kámen a dřevo tvoří základ, sklo a barvy přidávají okna. Kromě pracovny wiki jmenuje zbrojnici se středověkými zbraněmi, posilovnu, taneční sál, slavnostní jídelnu, krytý bazén, vinný sklep, suterén vysoký asi dvě patra, pokoje pro služebnictvo a garáž na sportovní vozy a limuzíny. Z ní pochází i Porsche, které si Clark vezme jako cenu do závodu, aby zachránil Peta (S03E13).
 
 ### Pracovna s knihovnou
 
 Srdce domu a jeho nejčastější kulisa. Seriál místnost nazývá střídavě pracovnou, knihovnou a kanceláří.
 
 - **Stěny a podlaha.** Hladký kámen, dole dřevěné obložení. Na podlaze mramorové dlaždice a parkety, na stěnách svícnová světla.
-- **Okna.** Řada vitráží s různobarevnými tabulkami. Největší je za psacím stolem, míří na západ a denní světlo jí silně prochází. Je na ní rodová heraldika a výš gotické „L". Od S07E12 je v okně znak Veritas.
+- **Okna.** Řada vitráží s různobarevnými tabulkami. Největší je za psacím stolem, míří na západ a denní světlo jí silně prochází. Je na ní rodová heraldika a výš gotické „L“. Od S07E12 je v okně znak Veritas.
 - **Strop.** Čtvercový světlík přímo uprostřed, nad ochozem další, podlouhlý.
 - **Psací stůl.** Skleněná deska a otočné křeslo. Vedle nízká skříň s bustou císaře Augusta ve vojenské zbroji. Na stole leží osmihranný kotouč, když si ho Clark všimne (S01E21).
 - **Krb.** Zdobený pískovec přes celou výšku místnosti, před ním pohovky a křesla. Skryté tlačítko na krbu otevírá tajnou chodbu.
@@ -102,12 +102,12 @@ V S01E10 žije u Lexe rodina Palmerových, kterou si podle wiki přivezl z Metro
 
 ## Atmosféra a význam
 
-- **Hrad bez rodiny.** Tess to na spáleništi shrne větou: „They may have lived here, but it never housed a family" (citát uvádí článek wiki bez kódu; scéna odpovídá S10E17 a posluchačem je Clark Luthor z Earth-2, ne Clark Kent `[I]`). Článek o Lexovi popisuje dům jako chladný a plný tajemství.
+- **Hrad bez rodiny.** Tess to na spáleništi shrne větou: „They may have lived here, but it never housed a family“ (citát uvádí článek wiki bez kódu; scéna odpovídá S10E17 a posluchačem je Clark Luthor z Earth-2, ne Clark Kent `[I]`). Článek o Lexovi popisuje dům jako chladný a plný tajemství.
 - **Cizí v krajině.** Clark si pamatuje náklaďáky, které kameny vozily celé týdny, a dům, do něhož se nikdo nenastěhoval (S01E01). Dovezená minulost má nahradit skutečné kořeny `[I]`.
 - **Světlo.** Doložené jsou barevné vitráže, prosluněné západní okno, světlík a krb. Zdroje výslovně nepopisují žádnou stálou barevnou paletu sídla `[N]`. Oheň provází důvěrné i ničivé scény.
 - **Tma.** Jakmile dům přijde o proud, mění se v past: Sean (S01E05), stříbrným kryptonitem nakažený Clark (S05E07), nepříčetný dav (S09E03).
 - **Viditelnost.** Prosklený stůl a barevná okna, a přitom za knihovnami trezory. Dům předstírá průhlednost `[I]`.
-- **Doma i v obležení.** Lionel z Earth-2 láká Alexandera slovy „a Luthor's home is his castle" (S10E13). Krátce nato tentýž chlapec dům zapálí.
+- **Doma i v obležení.** Lionel z Earth-2 láká Alexandera slovy „a Luthor's home is his castle“ (S10E13). Krátce nato tentýž chlapec dům zapálí.
 
 ## Kdo tu žije, pracuje a chodí
 
@@ -199,7 +199,7 @@ V S01E10 žije u Lexe rodina Palmerových, kterou si podle wiki přivezl z Metro
 | S08E12 | Tess se odřízne od Lexe rušičkou | Lex ztrácí její oči |
 | S08E13 | Lana v pracovně pálí spisy projektu Prometheus | varuje Tess před nenávistí k Lexovi |
 | S08E18 | Davis tu leží zajatý, vzpomíná na dětství; Tess vytáhne Orb | odhalen druhý chlapec z roku 1989 |
-| S08E21 | Parasite mučí Tess; Orb promluví | „zachránkyně Kandoru" |
+| S08E21 | Parasite mučí Tess; Orb promluví | „zachránkyně Kandoru“ |
 | S08E22 | trezor s Orbem je vyhozen do vzduchu; Orb pak před domem vypálí do země Zodův znak | na Zemi stane Zod |
 | S09E01 | Zodovi vojáci soudí jeho i Tess | armáda zmizí beze stop |
 | S09E03 | po výpadku proudu vtrhnou dovnitř nakažení | Tess je pokousána |
@@ -216,9 +216,9 @@ V S01E10 žije u Lexe rodina Palmerových, kterou si podle wiki přivezl z Metro
 | S10E16 | v ruinách Conner přijme od Lionela červený kryptonit a drží tu Lois | zasáhne Clark |
 | S10E17 | u ruin se Tess ptá na cenu demolice, objeví se Clark Luthor | plán stržení se později změní v obnovu |
 | S10E21 | nad plány obnovy nabídne Granny Goodness Tess záchranu duše | Tess odmítne |
-| S10E22 | Lex vyjde ze stínu: „Hello, Clark." | poslední rozhovor obou |
+| S10E22 | Lex vyjde ze stínu: „Hello, Clark.“ | poslední rozhovor obou |
 
-## Proměny místa po sezónách
+## Proměny místa po sezonách
 
 - **1.–2. sezona.** Mladý dědic v příliš velkém domě. Po tornádu následuje podle wiki rozsáhlá oprava pracovny, pak Lionelovy úpravy, které Lex zase vrátí (S02E04).
 - **3. sezona.** Štáb rozšířil druhou úroveň Lexovy pracovny, odkryl dřív skryté schodiště a přidal světlík. Místnost působí větší (produkční oddíl Wikipedie).
@@ -264,9 +264,9 @@ Zaminované chodby ze S06E19 vedou k Reeves Dam a zdroje je s domem nespojují. 
 5. Clark mívá přístup volný. Změna vztahu se pozná podle toho, jak vejde, ne podle dveří `[I]`.
 6. Sklep používat pro zadržování, střechu a ochoz pro pády, krb pro ničení důkazů i svědomí.
 7. Po S10E13 psát dům jako ruinu. Zda se obnova uskutečnila, seriál neukáže.
-8. Neplést s [LuthorCorp Plaza](09_LuthorCorp_a_laboratore.md) v [Metropolis](../02_Metropolis_a_svet.md), kde mají Lionel i Lex další kanceláře. U scén „v Lexově kanceláři" (například S06E07) ověřit, o kterou jde.
+8. Neplést s [LuthorCorp Plaza](09_LuthorCorp_a_laboratore.md) v [Metropolis](../02_Metropolis_a_svet.md), kde mají Lionel i Lex další kanceláře. U scén „v Lexově kanceláři“ (například S06E07) ověřit, o kterou jde.
 
-**Poznámka k pokračování:** komiksová Season Eleven není zdrojem tohoto souboru.
+**Poznámka k pokračování:** komiksová Season Eleven se zde nezohledňuje.
 
 ## Zdroje
 

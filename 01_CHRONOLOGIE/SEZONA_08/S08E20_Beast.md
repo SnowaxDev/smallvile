@@ -73,15 +73,15 @@ V poničené Fortress se střetnou tři neslučitelná pojetí záchrany. Clark 
 - **Předchozí díly:** S05E08 (původ krystalu), S08E10 (Doomsday na svatbě), S08E11 (zničená Fortress), S08E16 (Jimmyho varování), S08E18 a S08E19.
 - **S08E21:** Tess nechá Davise a Chloe pronásledovat vlastním týmem. Clark plán upraví o černý kryptonit, ale Tess krystal zničí.
 - **S08E22:** Rokk Krinn označí Chloein zásah ve Fortress za jednu z příčin Clarkovy budoucí smrti. Jimmy pracuje pro Olivera a Davis zabije právě toho, koho tady ušetřil.
-- **S09E13:** Chloe sama navrhne přesunout Kandorians do Phantom Zone, tedy řešení, které zde Clarkovi zmařila.
+- **S09E13:** Chloe sama navrhne přesunout Kandořany do Phantom Zone, tedy řešení, které zde Clarkovi zmařila.
 - **S09E17:** Klíč k Fortress použije John Corben.
 
 ## Problémy a nelogičnosti
 - V S05E08 Brainiac naznačil, že Fortress může tímto krystalem ovlivnit jen Clark. Chloe ho přesto vyjme. Vysvětlením může být poškození Fortress po S08E11, seriál to však nepotvrzuje.
 - Chloe tvrdí, že její přítomnost zabíjení brání, Davis ale vraždil i pod její ochranou (S08E19). Plán je od začátku nespolehlivý `[I]`.
-- Clark odejde na falešnou stopu na Aljašku a vzápětí je zpět v Talonu. Recap neříká, zda tam vůbec byl a kdy lež prohlédl `[N]`.
+- Clark odejde na falešnou stopu na Aljašku a vzápětí je zpět v Talonu. Souhrn neříká, zda tam vůbec byl a kdy lež prohlédl `[N]`.
 - Oliver v S08E18 převzal péči o Davisovo tělo, a přesto si probuzení a prázdného hrobu nikdo z týmu nevšiml `[I]`.
-- `[R]` Důvod útěku: Wikipedia uvádí celoměstské pátrání metropoliské policie po Davisovi, wiki zdůrazňuje článek Tess v Daily Planet a Davisovo slábnoucí sebeovládání. Údaje se doplňují, liší se důrazem.
+- `[R]` Důvod útěku: Wikipedie uvádí celoměstské pátrání metropoliské policie po Davisovi, wiki zdůrazňuje článek Tess v Daily Planet a Davisovo slábnoucí sebeovládání. Údaje se doplňují, liší se důrazem.
 
 ## Zdroje
 - https://smallville.fandom.com/wiki/Beast

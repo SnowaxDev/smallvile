@@ -1,6 +1,6 @@
 # Díry v ději a rozpory
 
-Katalog míst, kde seriál odporuje sám sobě, zapomene na vlastní pravidlo nebo nechá rozjetou linii bez konce. Podkladem jsou sekce „Problémy a nelogičnosti“ ze všech 217 souborů epizod. Dohromady obsahují 1 230 bodů. Z toho 264 nese značku `[R]`. Většinou jde o neshody mezi prameny a ty jsou stranou v kapitole 9; pokud takto označený bod popisuje i rozpor uvnitř seriálu, v katalogu zůstává. Zbytek jsem sloučil a vybral případy, které se opakují napříč díly nebo zasahují něco podstatného.
+Katalog míst, kde seriál odporuje sám sobě, zapomene na vlastní pravidlo nebo nechá rozjetou linii bez konce. Podkladem jsou sekce „Problémy a nelogičnosti“ u všech 217 epizod. Dohromady obsahují 1 230 bodů. Z toho 264 nese značku `[R]`. Většinou jde o neshody mezi prameny a ty jsou stranou v kapitole 9; pokud takto označený bod popisuje i rozpor uvnitř seriálu, v katalogu zůstává. Ostatní body jsou sloučené a vybrané jsou případy, které se opakují napříč díly nebo zasahují něco podstatného.
 
 ## Jak katalog číst
 
@@ -126,7 +126,7 @@ Modrý kryptonit vypíná schopnosti v okolí. V S09E21 má ale Zod dýku celou 
 | S6c | Obnovené síly by měly zahojit odřené dlaně, které Perryho přesvědčí. | S03E05 | 2 | Clark ruce skrývá; Perry chtěl uvěřit. |
 | S6d | Únosci z LuthorCorpu zneškodní Aquamana obyčejnou šipkou, ačkoli jeho kůže odolává kulkám. | S08E01 | 1 | Dobré vysvětlení chybí. |
 | S6e | Superdech jako jediný nemoci odolá. | S06E02 | 1 | Wiki: nová síla, kterou Clark ještě neumí krotit. |
-| S6f | Supersluch i rentgenový zrak mlčí, kdykoli by vyřešily zápletku: Peteův únos, prázdné auto, Oliverova Omega. | S03E21, S04E12, S10E14 | 2 | Clark se schopnostmi doma ani mezi přáteli záměrně nenahlíží. U auta to neplatí. |
+| S6f | Supersluch i rentgenový zrak mlčí, kdykoli by vyřešily zápletku: Petův únos, prázdné auto, Oliverova Omega. | S03E21, S04E12, S10E14 | 2 | Clark se schopnostmi doma ani mezi přáteli záměrně nenahlíží. U auta to neplatí. |
 | S6g | Chloe své léčení ztratí, aniž by to někdo pojmenoval. | S08E01, S08E22 | 2 | Zničil je Brainiacův útok z S07E20. |
 | S6h | Martian Manhunter přijde o síly ve Slunci, a přesto Clarka donese zpět. | S08E01 | 2 | Slábl postupně. |
 | S6i | Proti neviditelnému vrahovi Clarka ani nenapadne zkusit rentgenový zrak. | S05E20 | 1 | Není jisté, že by na takovou neviditelnost stačil. |
@@ -203,7 +203,7 @@ Tady seriál selhává nejčastěji. Dvě příčiny se míchají: postava zapom
 3. V S05E19 řekne, že pravdu zná od chvíle, kdy se ho dotkl kámen v S04E22.
 4. S08E18 najde jeho deník. O dítěti z hvězd podle něj tušil už při Clarkově adopci v roce 1989.
 
-Podle čtvrtého bodu si Lionel spojil Travelera s dítětem, s jehož adopcí mu Martha pět dní po roji zavolala. Muž s takovou stopou by o třináct let později nemusel o Clarkově původu sbírat informace přes Chloe (S02E23).
+Podle čtvrtého bodu si Lionel spojil Poutníka s dítětem, s jehož adopcí mu Martha pět dní po roji zavolala. Muž s takovou stopou by o třináct let později nemusel o Clarkově původu sbírat informace přes Chloe (S02E23).
 
 **Vysvětlení:** v roce 1989 měl jen domněnku a hledal pro ni důkaz. Výměna těl mu vzpomínku nenechala a jistotu přinesl až krystal. Vyžaduje to předpoklad, že v S05E19 řekl jen část pravdy, což u Lionela není nic mimořádného.
 
@@ -217,7 +217,7 @@ Každé vymazání je samo o sobě zdůvodněné. V součtu však vzniká dojem,
 
 ### M3. Lucas neexistuje · závažnost 2
 
-Lex má od S02E15 nevlastního bratra a společně porazili otce. V S04E16 říká, že by bratra chtěl, a Clark mu to nepřipomene. V S07E09 touží po rodině tak, že si dal naklonovat Juliana. O Lucasovi ani slovo.
+Lex má od S02E15 polorodého bratra a společně porazili otce. V S04E16 říká, že by bratra chtěl, a Clark mu to nepřipomene. V S07E09 touží po rodině tak, že si dal naklonovat Juliana. O Lucasovi ani slovo.
 
 **Vysvětlení:** Lex ho z rodiny vyškrtl a o cizím dospělém nemluví. Clark by si ale vzpomenout měl.
 
@@ -433,7 +433,7 @@ Opakuje se pět příčin. `[I]`
 
 ## Zdroje
 
-- Sekce „Problémy a nelogičnosti“ ze všech 217 souborů epizod ve složce `01_CHRONOLOGIE`, vytěžené skriptem; počty v kapitole 10 pocházejí z téhož výpisu.
+- Sekce „Problémy a nelogičnosti“ ze všech 217 souborů epizod ve složce `01_CHRONOLOGIE`; počty v kapitole 10 pocházejí z téhož výpisu.
 - Oddíly o rozporech v profilech [Clarka Kenta](../02_POSTAVY/01_Clark_Kent.md), [Lexe Luthora](../02_POSTAVY/02_Lex_Luthor.md), [Lany Lang](../02_POSTAVY/03_Lana_Lang.md), [Chloe Sullivan](../02_POSTAVY/04_Chloe_Sullivan.md), [Lionela Luthora](../02_POSTAVY/06_Lionel_Luthor.md), [Brainiaca](../02_POSTAVY/16_Brainiac.md), [Zoda](../02_POSTAVY/17_Zod.md) a [Justice League](../02_POSTAVY/21_Justice_League.md).
 - [Schopnosti a pravidla](../03_SVET/06_Schopnosti_a_pravidla.md), [Časová osa](../03_SVET/08_Casova_osa.md), [Dějové linie](02_Dejove_linie.md).
 - Tyto soubory vycházejí z anglické Smallville Wiki (Fandom) a z Wikipedie. Závažnost, řazení a neoznačená vysvětlení jsou vlastní `[I]`.

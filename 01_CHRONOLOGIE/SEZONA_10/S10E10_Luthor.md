@@ -25,8 +25,8 @@ Tess ví, že je Lionelovou dcerou (S10E08), ale Clarkovi to neřekla. Zamlčela
 
 1. Od právníka Luthorů dostane Tess balíček určený Lionelovu dědici. Je v něm kryptonský předmět, zrcadlová skříňka. Clark ji telefonicky volá do Cadmus Labs a ona si ji vezme v kabelce s sebou.
 2. V Cadmusu Clark oznámí, že jeden Lexův klon chybí, a předpokládá, že je za olověnou stěnou. Tess se přimlouvá za druhou šanci. Clark prohlásí, že luthorovská krev je jed, a netuší, že tím zraňuje i ji.
-3. V neuklizené místnosti je postel, vyškrábaný znak rodu El a kniha o Peteru Panovi. Vzkaz pro Tess oznamuje, že „Lex" dospěl. Clark ji obviní, že zradila jeho i Olivera. Potom si všimne skříňky, vezme ji a nechtěně ji spustí.
-4. [E2] Clark se probudí v posteli se dvěma ženami, na oblečení má cizí symbol. Vejde živý Lionel, osloví ho „synu" a žádá, aby se choval jako Luthor. Vysvětlí mu, že ho kdysi našel v kukuřičném poli a vychoval. Clark pochopí, že je v jiném světě, a hraje roli dál. Lionel ho přitom podle poznámek wiki nutí šermovat a dá mu do ruky meč s modrým kryptonitem.
+3. V neuklizené místnosti je postel, vyškrábaný znak rodu El a kniha o Peteru Panovi. Vzkaz pro Tess oznamuje, že „Lex“ dospěl. Clark ji obviní, že zradila jeho i Olivera. Potom si všimne skříňky, vezme ji a nechtěně ji spustí.
+4. [E2] Clark se probudí v posteli se dvěma ženami, na oblečení má cizí symbol. Vejde živý Lionel, osloví ho „synu“ a žádá, aby se choval jako Luthor. Vysvětlí mu, že ho kdysi našel v kukuřičném poli a vychoval. Clark pochopí, že je v jiném světě, a hraje roli dál. Lionel ho přitom podle poznámek wiki nutí šermovat a dá mu do ruky meč s modrým kryptonitem.
 5. [E2] V podkroví ho čeká Tess, začne se svlékat a líbat ho, protože tady je otec nenajde. Clark je v šoku: Tess je tedy také Luthor. Přizná jí, že není tím, za koho ho má. Tess si všimne, že mu chybí jizva, a pochopí, že její Clark použil skříňku a lhal jí. Varuje, že do Clarkova světa právě vtrhl Clark Luthor.
 6. [E2] U budovy Daily Planet, tady LuthorCorp Media, Clarka srazí autem Lois. Jedná s ním s odporem a nemíní se kvůli němu nechat vyhodit. Clark zjistí, že je zasnoubená s Oliverem. Poté chytí zloděje, který se k smrti bojí: nikdo, kdo spatřil tvář Ultramana, prý nepřežil.
 7. Clark Luthor přijde do kanceláře Tess a v domnění, že je to jeho Tess, ji políbí. Ona ho přelstí: nahmatá jizvu, kterou mu způsobil Lex zlatým kryptonitem, a hraje s ním. Clark Luthor se raduje, že Lionel je tu dávno mrtvý. Skříňku chce zničit, aby se nemusel vracet. Tess mu slíbí schůzku v sídle.
@@ -36,7 +36,7 @@ Tess ví, že je Lionelovou dcerou (S10E08), ale Clarkovi to neřekla. Zamlčela
 11. [E2] Clark unese Lois z její zásnubní oslavy, aby skříňku vyměnil za ni. Aby ji přesvědčil, že není Clark Luthor, vyjmenuje vlastnosti, které na své Lois miluje. Zdá se, že mu uvěří. Clark odchází s předsevzetím, že něco takového jejich vztahu nikdy nedovolí.
 
 ## Vyvrcholení
-[E2] Oliver o žádné skříňce neví. Je to nenáviděný muž, který farmářům bere půdu kvůli meteorickým kamenům, a Clarka kryptonitem málem zabije. Srazí ho Lionel, který skříňku měl po celou dobu. Místo pomoci ale Clarka začne bít opaskem. Kdyby prý byl pravý Luthor, dávno by otce zabil, a silný má přežít v tomto i kterémkoli jiném světě. Oliver si uvědomí, že před ním stojí „ten dobrý", a kryptonit vypne. Clark ho požádá, aby ho po návratu Clarka Luthora okamžitě zapnul znovu, a ujistí ho, že v jeho světě zachraňují lidi spolu. Aktivuje skříňku ve chvíli, kdy se k němu Lionel rozběhne.
+[E2] Oliver o žádné skříňce neví. Je to nenáviděný muž, který farmářům bere půdu kvůli meteorickým kamenům, a Clarka kryptonitem málem zabije. Srazí ho Lionel, který skříňku měl po celou dobu. Místo pomoci ale Clarka začne bít opaskem. Kdyby prý byl pravý Luthor, dávno by otce zabil, a silný má přežít v tomto i kterémkoli jiném světě. Oliver si uvědomí, že před ním stojí „ten dobrý“, a kryptonit vypne. Clark ho požádá, aby ho po návratu Clarka Luthora okamžitě zapnul znovu, a ujistí ho, že v jeho světě zachraňují lidi spolu. Aktivuje skříňku ve chvíli, kdy se k němu Lionel rozběhne.
 
 Ve Watchtower mezitím bojují s Clarkem Luthorem Tess, Lois a Oliver. Po výměně stojí nad Clarkem s kryptonitovými zbraněmi připravenými ke střelbě. Lois se mu podívá do očí, pozná ho a obejme.
 
@@ -73,7 +73,7 @@ V poslední scéně si u stánku v Metropolis kupuje noviny Lionel z Earth-2. Pr
 - Motiv výchovy proti krvi se v S10E16 vrací u téhož klona, který přijme jméno Conner a dostane domov u Kentových.
 
 ## Problémy a nelogičnosti
-- Vraždu Lexe v Earth-2 uvádí výslovně Wikipedia, recap na wiki ji v této epizodě nelíčí. Potvrzuje ji však dialog v S10E13, zdroje si tedy neodporují.
+- Vraždu Lexe v Earth-2 uvádí výslovně Wikipedie, souhrn na wiki ji v této epizodě nelíčí. Potvrzuje ji však dialog v S10E13, zdroje si tedy neodporují.
 - [I] Oliver se do boje ve Watchtower dostane mimo záběr, ačkoli předtím Tess nikoho nesehnala.
 - [I] Lionel se u Clarka Luthora odchyluje od rodinné tradice jmen na L a přitom chlapci dá jméno Clark, které v hlavním světě vychází z Marthina rodného příjmení. Seriál to nevysvětluje, wiki na to upozorňuje.
 - Epizoda nezmíní, zda Lionel v Earth-2 našel i Davise Blooma jako v S08E18. Upozorňuje na to wiki.

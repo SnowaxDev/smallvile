@@ -54,7 +54,7 @@ Fan-wiki ho popisuje jako přitažlivého staršího muže vysokého 185 cm, na 
 
 **Záliba v kráse.** Fan-wiki ho popisuje jako znalce vína a milovníka opery a klavíru. V zapadlém sídle si pouští Pucciniho *Madame Butterfly* (S02E07), nad zaplacením vlastního vyděrače zní „Casta diva“ z Belliniho *Normy* (S05E15) a stejnou árii poslouchá v kanceláři i dvojník (S10E16). *Rozpor:* krása mu nezjemňuje svědomí. Whitmanovy verše čte synovi při téže návštěvě, při níž mu očerňuje umírající Pamelu (S01E19).
 
-**Opožděná oddanost.** V Coleově výtahu dá přednost Marthině životu (S05E19) a Lexovi zapře pravdu o Travelerovi, i když na něj míří zbraní (S07E16). *Rozpor:* obětavost u něj nenahradila manipulaci, jen jí dala jiný účel. Marthinu důvěru získá podvodem (S05E15), Lanu vydírá Clarkovým životem (S06E16).
+**Opožděná oddanost.** V Coleově výtahu dá přednost Marthině životu (S05E19) a Lexovi zapře pravdu o Poutníkovi, i když na něj míří zbraní (S07E16). *Rozpor:* obětavost u něj nenahradila manipulaci, jen jí dala jiný účel. Marthinu důvěru získá podvodem (S05E15), Lanu vydírá Clarkovým životem (S06E16).
 
 ### Psychologie
 
@@ -115,16 +115,16 @@ Fan-wiki ho popisuje jako přitažlivého staršího muže vysokého 185 cm, na 
 | 3. řada | stále hříva; na konci oholená hlava (S03E22) | spěch umírajícího | lék a beztrestnost (S03E09, S03E16) | každý je nástroj |
 | 4. řada | kombinéza, pak znovu oblek; vlasy dorůstají | pokora, po S04E17 návrat dravce | odpuštění, potom Kameny moci (S04E20) | prosí Lexe, pak ho vydírá |
 | 5.–6. řada | v transu bílé oči; střih viz výše `[R]` | rádce s tajnou agendou | ochránit Clarka, získat Marthu | pomáhá a současně vydírá (S05E15, S06E16) |
-| 7. řada | krátké vlasy, medailon, rukavice (S07E06) | kajícník bez důvěryhodnosti | uchránit Travelera před Lexem | opuštěný, prosí (S07E15) |
+| 7. řada | krátké vlasy, medailon, rukavice (S07E06) | kajícník bez důvěryhodnosti | uchránit Poutníka před Lexem | opuštěný, prosí (S07E15) |
 | Dvojník, 10. řada | samostatný popis zdroje nemají `[N]` | otevřený tyran | dokonalého dědice, nakonec Lexův život (S10E22) | uráží Tess, bije Clarka (S10E10) |
 
 ### Jeho místa
 
-- **Kancelář v LuthorCorp Plaza.** Podle fan-wiki ve čtyřicátém patře: kov, kůže, černý stůl, studené modré a černé tóny, vstup na kartu a skrytý trezor. Tváří se nedobytně, a přesto se do ní dostane kdekdo: lupiči (S02E12), Andrea (S05E13), Cole (S05E19). Trezor prozrazuje Lionela přesněji než řeč. Nejdřív je v něm kryptonit a spisy o Clarkovi (S02E12), nakonec vzkaz pro Clarka (S07E16). U okna té kanceláře také umírá. Více v [Metropolis](../03_SVET/02_Metropolis_a_svet.md#luthorcorp-plaza).
-- **[Luthor Mansion](../03_SVET/01_Smallville_mesto.md#luthor-mansion).** Hrad převezený po kamenech ze Skotska je kulisou k vymyšlenému rodokmenu `[I]` (S03E06). Dá ho Lexovi, ale nikdy se nechová jako host: přestaví mu pracovnu (S02E04) a jindy ho z domu vyžene (S02E15).
+- **[Kancelář v LuthorCorp Plaza](../03_SVET/MISTA/09_LuthorCorp_a_laboratore.md).** Podle fan-wiki ve čtyřicátém patře: kov, kůže, černý stůl, studené modré a černé tóny, vstup na kartu a skrytý trezor. Tváří se nedobytně, a přesto se do ní dostane kdekdo: lupiči (S02E12), Andrea (S05E13), Cole (S05E19). Trezor prozrazuje Lionela přesněji než řeč. Nejdřív je v něm kryptonit a spisy o Clarkovi (S02E12), nakonec vzkaz pro Clarka (S07E16). U okna té kanceláře také umírá. Více v [Metropolis](../03_SVET/02_Metropolis_a_svet.md#luthorcorp-plaza).
+- **[Luthor Mansion](../03_SVET/MISTA/02_Luthor_Mansion.md).** Hrad převezený po kamenech ze Skotska je kulisou k vymyšlenému rodokmenu `[I]` (S03E06). Dá ho Lexovi, ale nikdy se nechová jako host: přestaví mu pracovnu (S02E04) a jindy ho z domu vyžene (S02E15).
 - **Suicide Slums.** Čtvrť, odkud podle fan-wiki pochází a kterou zamlčuje. Dvojník hledá v opuštěném domě právě tady ztraceného syna (S10E13).
-- **Kawatche Caves.** Pro Clarka místo původu, pro Lionela nejprve kořist a pak kaple umírajícího `[I]` (S02E21, S03E17).
-- **Farma Kentových.** Cizí území. Přichází neohlášen, Martha ho žádá, aby používal přední vchod (S05E14). O pár let později tu s Lanou a Clarkem probírá Kařinu ztrátu paměti a Pete ve dveřích nevěří vlastním očím (S07E13).
+- **[Kawatche Caves](../03_SVET/MISTA/05_Kawatche_Caves.md).** Pro Clarka místo původu, pro Lionela nejprve kořist a pak kaple umírajícího `[I]` (S02E21, S03E17).
+- **[Farma Kentových](../03_SVET/MISTA/01_Kent_Farm.md).** Cizí území. Přichází neohlášen, Martha ho žádá, aby používal přední vchod (S05E14). O pár let později tu s Lanou a Clarkem probírá Kařinu ztrátu paměti a Pete ve dveřích nevěří vlastním očím (S07E13).
 
 ### Zásady pro další psaní
 
@@ -144,20 +144,20 @@ Fan-wiki ho popisuje jako přitažlivého staršího muže vysokého 185 cm, na 
 
 ## Kdo to je a co chce
 
-**Vnější cíl.** Mění předmět, ne podstatu. Nejdřív chce mít syna pod dohledem a Smallville v hrsti (S01E21), pak lék na smrtelnou nemoc a tajemství jeskyní (S03E16, S03E17), potom Kameny moci (S04E20) a nakonec ochránit Clarka před Lexem i před těmi, kdo hledají Travelera (S07E14, S07E16). Teprve sedmá řada zpětně prozradí, že do Smallville v den meteorického roje nejel kvůli továrně, ale právě kvůli Travelerovi (S07E16).
+**Vnější cíl.** Mění předmět, ne podstatu. Nejdřív chce mít syna pod dohledem a Smallville v hrsti (S01E21), pak lék na smrtelnou nemoc a tajemství jeskyní (S03E16, S03E17), potom Kameny moci (S04E20) a nakonec ochránit Clarka před Lexem i před těmi, kdo hledají Poutníka (S07E14, S07E16). Teprve sedmá řada zpětně prozradí, že do Smallville v den meteorického roje nejel kvůli továrně, ale právě kvůli Poutníkovi (S07E16).
 
 **Slabina.** Věří, že každého lze koupit nebo zahnat do kouta. Protivníky si proto vyrábí sám: šerifa, který po něm střílí (S02E13), Chloe, která ho dostane do vězení (S03E21), technika Colea (S05E19) i vlastního syna (S07E16).
 
-## Příběh po sezónách
+## Příběh po sezonách
 
 ### Před začátkem
-S kamarádem z dětství Morganem Edgem si objedná smrt svých rodičů. Zahynou při požáru a z pojistného vznikne LuthorCorp (S03E06, S03E08, S03E18). Později patří k uzavřené společnosti Veritas, která očekává příchod mimozemského Travelera. Ostatní členové ho chtějí chránit, Lionel ho chce ovládat. Když skupina odmítne otevřít obálku s návodem a uloží ji v Curychu pod dva klíče (S07E15), nechá poškodit letadlo Roberta a Laury Queenových (S08E03) a jejich klíč získá (S07E15).
+S kamarádem z dětství Morganem Edgem si objedná smrt svých rodičů. Zahynou při požáru a z pojistného vznikne LuthorCorp (S03E06, S03E08, S03E18). Později patří k uzavřené společnosti Veritas, která očekává příchod mimozemského Poutníka. Ostatní členové ho chtějí chránit, Lionel ho chce ovládat. Když skupina odmítne otevřít obálku s návodem a uloží ji v Curychu pod dva klíče (S07E15), nechá poškodit letadlo Roberta a Laury Queenových (S08E03) a jejich klíč získá (S07E15).
 
 Doma je násilník. Malého Lexe hodí na stůl a Lillian srazí na zem, když se ptá na Veritas (S07E12). Po smrti Juliana uhodí Lexe, který vinu vzal na sebe, aby zachránil matku (S03E19).
 
 V úvodní scéně seriálu čte ve vrtulníku noviny s titulkem o pohřešovaném šéfovi Queen Industries (S01E01). Smysl té rekvizity vyjde najevo až po letech: je to jeho vlastní zločin (S07E15).
 
-V říjnu 1989 přiletí s devítiletým Lexem do Smallville, oficiálně koupit konzervárnu bratrů Rossových (S01E01). Lexe po dopadu meteoritů najde bez vlasů a couvne před ním. Do nemocnice je odveze Jonathan Kent (S02E07). Lionelovi lidé zatím chytí v kukuřici chlapce, kterého pokládá za Travelera: je to Davis Bloome. Pět dní ho testuje. Když mu Martha zavolá kvůli adopci jiného nalezeného dítěte, Davise nechá vyhodit na ulici (S08E18). Kentovým opatří falešné papíry. Jonathana pak hrozbou, že by je někdo mohl zpochybnit, přinutí přemluvit Rossovy k prodeji továrny (S02E07).
+V říjnu 1989 přiletí s devítiletým Lexem do Smallville, oficiálně koupit konzervárnu bratrů Rossových (S01E01). Lexe po dopadu meteoritů najde bez vlasů a couvne před ním. Do nemocnice je odveze Jonathan Kent (S02E07). Lionelovi lidé zatím chytí v kukuřici chlapce, kterého pokládá za Poutníka: je to Davis Bloome. Pět dní ho testuje. Když mu Martha zavolá kvůli adopci jiného nalezeného dítěte, Davise nechá vyhodit na ulici (S08E18). Kentovým opatří falešné papíry. Jonathana pak hrozbou, že by je někdo mohl zpochybnit, přinutí přemluvit Rossovy k prodeji továrny (S02E07).
 
 Lex dospívá pod dohledem, který neví o mezích. Lionel zažene jeho chůvu Pamelu a synovi nechá dojem, že odešla sama (S01E19). Ututlá nehodu Lexova spolužáka Duncana, umlčí svědky a chlapce deset let tajně drží při životě pokusnou léčbou (S06E05). Ředitele školy, který chtěl Lexe vyloučit, dá vyhodit (S02E06).
 
@@ -204,10 +204,10 @@ Nejhorší čin této fáze spáchá údajně z ochrany. Lana chce v den svatby 
 ### 7. řada: pravda, které nikdo nevěří
 Po protržení přehrady ho vězní Lana jako odplatu a najde ho až Lex (S07E05). Střelbou na agenta Cartera zachrání Clarka a Karu (S07E06). Clarkovi prozradí, kdo ho věznil, a varuje ho před Lanou příměrem o Samsonovi a Dalile (S07E07). Odmítne se spojit se Zor-Elem (S07E08) a přilne ke Grantovi, klonu Juliana. Lex ho nechá před Lionelem zastřelit (S07E10). V S07E12 řekne Lexovi, že ho miluje, poprvé bez postranního úmyslu `[I]`; syn beze slova odejde.
 
-Pak se ozve Veritas (S07E11). Patricia Swann mu vyhrožuje, že zveřejní důkazy o vraždách členů, pokud jí neukáže Travelera. Lionel Clarka „pro jeho bezpečí“ unese do kryptonitové klece, lže Laně i Chloe a kontrolu ztratí: najatý Pierce chce Clarka zabít. Lionel ho odstraní, ale Clark ho odepíše (S07E14). Když Lex dá Patricii zavraždit, všichni viní Lionela. Klečí před Chloe, nabízí Clarkovi medailon s klíčem, marně (S07E15). Klíč schová v Chloeině stole, Lexovi zapře pravdu a tvrdí, že Travelerem je on sám. Lex prostřelí okno a otce vystrčí ven (S07E16).
+Pak se ozve Veritas (S07E11). Patricia Swann mu vyhrožuje, že zveřejní důkazy o vraždách členů, pokud jí neukáže Poutníka. Lionel Clarka „pro jeho bezpečí“ unese do kryptonitové klece, lže Laně i Chloe a kontrolu ztratí: najatý Pierce chce Clarka zabít. Lionel ho odstraní, ale Clark ho odepíše (S07E14). Když Lex dá Patricii zavraždit, všichni viní Lionela. Klečí před Chloe, nabízí Clarkovi medailon s klíčem, marně (S07E15). Klíč schová v Chloeině stole, Lexovi zapře pravdu a tvrdí, že Poutníkem je on sám. Lex prostřelí okno a otce vystrčí ven (S07E16).
 
 ### Dozvuky a 10. řada: Lionel z Earth-2
-Mrtvý Lionel působí dál. Oliver zjistí, kdo zabil jeho rodiče (S08E03), Tess z jeho deníku odvodí, že s Travelerem přiletěl i ničitel (S08E18), Martha zdědí jeho kryptonskou knihovnu (S09E21) a Tess najde svůj rodný list (S10E08).
+Mrtvý Lionel působí dál. Oliver zjistí, kdo zabil jeho rodiče (S08E03), Tess z jeho deníku odvodí, že s Poutníkem přiletěl i ničitel (S08E18), Martha zdědí jeho kryptonskou knihovnu (S09E21) a Tess najde svůj rodný list (S10E08).
 
 **Jiná postava, stejný herec.** Na Earth-2 našel Clarka v poli Lionel místo Kentových. Z Clarka Luthora udělal obávaného vraha, jeho Lexe Clark Luthor zabil a dceru Tess uráží, že nikdy nebyla dost výjimečná. Když pochopí, že má před sebou jiného Clarka, bije ho opaskem a prohlásí, že pravý Luthor by otce dávno zabil. Zrcadlovou skříňkou se dostane do našeho světa (S10E10).
 
@@ -233,6 +233,8 @@ Vydává se za původního Lionela, který smrt jen předstíral, získá zpět 
 | S07E16 | Klíč svěří Chloe, Lex ho zabije | Clark přichází o dalšího otce, Lex o poslední zábranu `[I]` |
 
 ## Vztahy
+
+*Profily druhých stran: [Clark](01_Clark_Kent.md), [Lex](02_Lex_Luthor.md), [Lana](03_Lana_Lang.md), [Chloe](04_Chloe_Sullivan.md), [Jonathan](07_Jonathan_Kent.md), [Martha](08_Martha_Kent.md), [Oliver](09_Oliver_Queen.md), [Tess](10_Tess_Mercer.md). Vývoj po sezonách ukazuje [mapa vztahů](27_Vztahy_a_mapa_postav.md).*
 
 **Lex.** Osa celé postavy. Začínají zkouškami (S01E03) a pokračují obchodní válkou (S02E13), uvězněním a vymazáním paměti (S03E09). Lex pod vlivem plynu přizná, že od otce chtěl jen lásku (S03E18). Lionel se o ni pokusí vícekrát: lítostí po odhalení o Julianovi (S03E19), tvrzením, že chce být jen jeho otcem (S04E09), nakonec vyznáním (S07E12). Pokaždé pozdě, a Lex má dost důvodů slyšet v tom další tah. Lionel syna přitom i brání: otráví Genevieve za výhrůžku (S04E20) a postřelí Jasona (S04E21). Zabije ho žák, kterého si sám vychoval `[I]`.
 
@@ -305,6 +307,6 @@ Vydává se za původního Lionela, který smrt jen předstíral, získá zpět 
 
 ## Zdroje
 
-- Ověřené soubory epizod a přehledy sezón ve složce [01_CHRONOLOGIE](../01_CHRONOLOGIE/), zejména [S02E15](../01_CHRONOLOGIE/SEZONA_02/S02E15_Prodigal.md), [S03E18](../01_CHRONOLOGIE/SEZONA_03/S03E18_Truth.md), [S05E19](../01_CHRONOLOGIE/SEZONA_05/S05E19_Mercy.md), [S07E16](../01_CHRONOLOGIE/SEZONA_07/S07E16_Descent.md) a [S10E16](../01_CHRONOLOGIE/SEZONA_10/S10E16_Scion.md).
+- Ověřené soubory epizod a přehledy sezon ve složce [01_CHRONOLOGIE](../01_CHRONOLOGIE/), zejména [S02E15](../01_CHRONOLOGIE/SEZONA_02/S02E15_Prodigal.md), [S03E18](../01_CHRONOLOGIE/SEZONA_03/S03E18_Truth.md), [S05E19](../01_CHRONOLOGIE/SEZONA_05/S05E19_Mercy.md), [S07E16](../01_CHRONOLOGIE/SEZONA_07/S07E16_Descent.md) a [S10E16](../01_CHRONOLOGIE/SEZONA_10/S10E16_Scion.md).
 - Smallville Wiki (Fandom): články Lionel Luthor (Physical Appearance, Personality, Trivia), Veritas, LuthorCorp Plaza a Luthor Mansion; oddíly Quotes u epizod citovaných v portrétu; články epizod S01E01, S01E19, S02E07, S02E12, S04E06, S05E12, S05E15, S07E13, S07E14, S07E16, S08E03, S08E18, S10E04, S10E08, S10E10, S10E16.
-- Wikipedia: stránky 2.–8. a 10. řady (obsazení, odchod a návraty Johna Glovera, vznik scény s holením hlavy).
+- Wikipedie: stránky 2.–8. a 10. řady (obsazení, odchod a návraty Johna Glovera, vznik scény s holením hlavy).

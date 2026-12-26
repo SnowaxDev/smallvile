@@ -36,7 +36,7 @@ dulezitost: 5
 11. **Pierce a Clark.** Pierce býval šéfem bezpečnosti projektu 33.1. Clarka nazve zrůdou a záření znovu zesílí.
 12. **Pevnost.** Chloe prosí Jor-Ela, aby Kaře vrátil paměť a schopnosti kvůli Clarkovi. Jor-El mlčí, Chloe však nepřestává mluvit. Pevnost potemní, světlo Karu zvedne a obojí se jí vrátí. Nepamatuje si jen samotný přesun do Pevnosti.
 13. **Dohoda se hroutí.** Patricia chce Poutníka nejdřív vidět. Pohled na klec ji zděsí a prohlásí, že ho odveze. Pierce ji omráčí a Lionel si vezme důkazy. Přikáže Clarka nenápadně vrátit domů, Pierce se mu ale postaví: tvor v kleci je hrozbou pro národní bezpečnost. Srazí Lionela a pustí smrtící dávku.
-14. **Kařin zásah.** Kara vyrazí dveře, zničí ovládání tepelným pohledem a klec odhodí. Pierce na ně míří zbraní s kryptonitovými šipkami. Lionel ho strčí dolů a zabije. Clark až teď vidí, kdo v řídicí místnosti stojí.
+14. **Kařin zásah.** Kara vyrazí dveře, zničí ovládání tepelným zrakem a klec odhodí. Pierce na ně míří zbraní s kryptonitovými šipkami. Lionel ho strčí dolů a zabije. Clark až teď vidí, kdo v řídicí místnosti stojí.
 15. **Swannův deník.** Patricia předá Clarkovi otcův deník a řekne, že si ho otec velmi vážil. Zopakuje obvinění: Lionel vraždil, aby měl Poutníka jen pro sebe. Clark s ní odejít nechce, ona zůstává v Metropolis, aby mu byla nablízku.
 16. **Roztržka s Lionelem.** Lionel tvrdí, že dostal výhrůžky únosem a Clarka zavřel pro jeho bezpečí. Klec původně stavěl pro nebezpečné Kryptoňany. Prohlašuje, že je jiný člověk. Clark mu nevěří.
 17. **Kara doma.** Clark vrátí Kaře náramek. Kara se stydí za důvěru v Lexe, ale připomene, že je oba Luthorové už zachránili. Clark je má za ztracené: dobro prý konají, jen když se jim to hodí.
@@ -61,11 +61,11 @@ Cela na letišti je Lionelovou technickou odpovědí na Kryptoňany. Protipólem
 
 ## Mytologie, schopnosti, předměty
 - **Veritas:** Swannovi, Queenovi, Teagueovi, Luthorovi. Cíl: přivítat Poutníka.
-- **Poutník:** Kryptoňan, který měl přijít s meteorickým deštěm; Patricia ho ztotožňuje s Clarkem.
+- **Poutník:** Kryptoňan, který měl přijít s meteorickým rojem; Patricia ho ztotožňuje s Clarkem.
 - **Swannův deník:** přepis Jor-Elových zpráv, klíčový v S07E17 a S07E18.
 - **Medailon Patricie Swann:** skrývá první z klíčů, viz S07E15.
 - **Klíč k Pevnosti:** uložený v knize The Adventures of Tom Sawyer. Lana ho nezná, protože den, kdy ji Clark do Pevnosti vzal, byl v S05E12 přepsán.
-- **Kara:** obnovené schopnosti, mimo jiné tepelný pohled.
+- **Kara:** obnovené schopnosti, mimo jiné tepelný zrak.
 
 ## Důsledky a návaznosti
 - Vraždu Patricie vyšetřují Lois a Jimmy v S07E15; Clark a Chloe z ní viní Lionela.
@@ -74,7 +74,7 @@ Cela na letišti je Lionelovou technickou odpovědí na Kryptoňany. Protipólem
 - Navazuje na S07E12 (Veritas v Lexově paměti), S07E08 (Kařina ztráta paměti) a S04E22 (Lionel poznává Clarkovo tajemství).
 
 ## Problémy a nelogičnosti
-- [R] Podle recapu wiki dostane Lionel vzkaz o „synovi Kryptonu“. Poznámky téže stránky uvádějí, že text známý z upoutávky byl z finální verze vystřižen. Přesné znění vzkazu v díle je tedy nejisté.
+- [R] Podle souhrnu na wiki dostane Lionel vzkaz o „synovi Kryptonu“. Poznámky téže stránky uvádějí, že text známý z upoutávky byl z finální verze vystřižen. Přesné znění vzkazu v díle je tedy nejisté.
 - Tvrzení, že o Clarkově slabině vědí jen Lana, Chloe a Lionel, je mylné; znají ji i Martha Kent, Pete Ross, Bart nebo Oliver.
 - Obvinění, že Lionel zabil Swanna, nesedí k S04E15: Swann zemřel v období, kdy byl Lionel po proměně z S04E06 upřímně kající.
 - Vystřižená scéna ukazuje, že Laně a Chloe pomohl do sídla Jimmy spínačem tajných chodeb; do děje epizody nepatří.

@@ -21,7 +21,7 @@ dulezitost: 4
 Clark v S05E16 Laně řekl, že ji nemiluje, a ona to považuje za definitivní konec. Bydlí na koleji s Chloe. Milton Fine od S05E08 platí mezi Clarkem a Chloe za zničeného, ve skutečnosti pracuje v Hondurasu. Martha převzala senátní úřad a Lionel je jí stále nablízku.
 
 ## Děj
-1. **Dávka v jídelně.** Lana v posteli netrpělivě čeká, až Chloe odejde. Pak vezme peníze a jde za studentem medicíny Lancem a jeho přítelkyní Ally. Ti jí za úplatu připraví sérum s příměsí kryptonitu. Lana žádá, aby ji nechali „dole" déle, jinak je nestihne najít. Lance svolí, připoutají ji a drogu píchnou.
+1. **Dávka v jídelně.** Lana v posteli netrpělivě čeká, až Chloe odejde. Pak vezme peníze a jde za studentem medicíny Lancem a jeho přítelkyní Ally. Ti jí za úplatu připraví sérum s příměsí kryptonitu. Lana žádá, aby ji nechali „dole“ déle, jinak je nestihne najít. Lance svolí, připoutají ji a drogu píchnou.
 
 2. **Setkání s rodiči.** Na druhé straně stojí Laura a Lewis Langovi, ujistí ji, že ji milují a že jsou s ní. Těsně před objetím ji to strhne zpět. Probere se v křečích. Lance přizná, že ji málem ztratili, ona se chce okamžitě vrátit.
 

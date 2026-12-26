@@ -90,7 +90,7 @@ Připoutají ho a k hlavě se blíží vrták. V tu chvíli Clark zaslechne vrč
 - **S07E18:** wiki řadí Labyrinth k epizodám s alternativní realitou spolu s S03E04, S05E09, S05E12 a S06E20.
 
 ## Problémy a nelogičnosti
-- `[R]` Podle Wikipedie si Clark v přeludu fantazii vytvořil kvůli smrti biologických rodičů při meteorickém dešti. Přehled na wiki tuto příčinu neuvádí.
+- `[R]` Podle Wikipedie si Clark v přeludu fantazii vytvořil kvůli smrti biologických rodičů při meteorickém roji. Přehled na wiki tuto příčinu neuvádí.
 - Není jasné, zda v přeludu existují Pete a Lois. Whitneyho osud zůstává nevysvětlen.
 - Lana mluví jednou o vztahu od prvního ročníku a jindy o vztahu od školky. `[I]` Lze to číst jako trhlinu v přeludu.
 - `[I]` Clark uvěří varování, a přesto se k léčbě nechá přemluvit. Vysvětluje to Lana, děj to však přechází rychle.
