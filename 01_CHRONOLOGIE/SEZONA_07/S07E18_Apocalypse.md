@@ -24,7 +24,7 @@ dulezitost: 5
 
 ## Děj
 1. **Odmítnutí.** Ve Swannově deníku se objeví další Kařina zpráva: Brainiac je blízko cíle. Chloe přispěchá na farmu, vyndá z knihy klíč a chce, aby Clark odešel na Krypton. Clark odmítne. Kdyby nikdy nepřiletěl, bylo by prý všem lépe. Chloe mu klíč vnutí do dlaně, Clark na ni křičí a vtom zmizí ve světle.
-2. **Jiný Clark Kent.** Probere se ve stodole. Chlapec ve školní bundě chce vědět, co dělá na jeho pozemku, a představí se jako Clark Kent. Na snímku v domě stojí s Jonathanem a Marthou. Jonathan žije a manželé jsou na plavbě k jeho narozeninám. Tento Clark je jejich vlastní syn a Lanu nezná.
+2. **Jiný Clark Kent.** Probere se ve stodole. Chlapec ve školní bundě chce vědět, co dělá na jeho pozemku, a představí se jako Clark Kent. Na snímku v domě stojí s Jonathanem a Marthou. Jonathan žije a manželé jsou na plavbě k jeho narozeninám. Tento Clark s nimi žije jako jejich syn (podle fan-wiki adoptovaný) a Lanu nezná.
 3. **Šťastná Chloe.** Ve městě Clark osloví Chloe jako spolužák. Nepamatuje si ho a Lanu zná jen jako roztleskávačku z jiné party. Přijde její snoubenec. Clark jim blahopřeje, i když ho bodne, že v jeho světě Chloe tak šťastná není.
 4. **Lana v Paříži.** Jimmy ho v Daily Planet pustí k archivu. Lana je vdaná, má dvě děti a žije v Paříži. Pro Clarka je to nejlepší možná zpráva, protože potvrzuje, co si myslel.
 5. **Lois.** U dveří se srazí s Lois Lane, novinářkou s Pulitzerovou cenou. Zalíbí se jí a pozve ho na skleničku. Jimmymu svěří dopis k doručení. Vtom ji zatknou agenti DDS. Vede je Kara jako „Linda Danvers“, ředitelka úřadu. Jimmy Clarkovi podá noviny: prezidentem Spojených států je Lex Luthor.

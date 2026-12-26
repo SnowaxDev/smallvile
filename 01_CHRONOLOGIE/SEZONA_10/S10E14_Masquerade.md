@@ -73,7 +73,7 @@ Po zrušení VRA (S10E13) mohou hrdinové znovu působit veřejně. Blur zasahuj
 ## Problémy a nelogičnosti
 - Kdo Chloe a Olivera unesl: úvodní shrnutí na wiki mluví o Desaadových pohůncích, podrobný děj výslovně o agentech FBI. Podrobný popis je vnitřně soudržnější. [R]
 - Agenti FBI nepoznají celosvětově známého miliardáře jen proto, že má jinou barvu vlasů.
-- Oliver nechá zbitého Desaada na místě a odejde. Co s ním hrdinové udělají dál, zdroje neuvádějí; na svobodě je znovu v S10E21. [I]
+- Oliver nechá zbitého Desaada na místě a odejde. Podle wiki (články Desaad a Belle Reve) skončí v podzemí Belle Reve; jak se dostal ven, seriál nevysvětluje, na svobodě je znovu v S10E21. [I]
 - Clark Oliverovo znamení neodhalí, přestože má rentgenový zrak a ví, že se Oliver s Desaadem právě střetl. [I]
 - Nasadit brýle teprve ve chvíli, kdy ho kolegové léta znají bez nich, je slabé krytí. [I]
 

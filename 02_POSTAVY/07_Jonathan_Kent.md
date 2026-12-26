@@ -1,0 +1,193 @@
+# Jonathan Kent
+
+Jonathan Kent je farmář ze Smallville, Marthin manžel a Clarkův adoptivní otec. V roce 1989 najde v poli dítě z vesmíru a od té chvíle všechno, co dělá, měří jedinou otázkou: neublíží to synovi? Je pracovitý, přímý, hrdý a prchlivý. Kvůli Clarkovi lže úřadům, vyhrožuje novináři, krade důkazy a uzavře dohodu s Jor-Elem, která mu poškodí srdce (S03E01, S03E13). Během pěti sezón přejde od zákazů k důvěře a stane se člověkem, který syna sám pošle čelit nebezpečí (S04E22). Zemře na dvoře vlastní farmy v noci, kdy vyhraje volby do státního senátu (S05E12). Do konce seriálu pak zůstává měřítkem, podle něhož Clark posuzuje sám sebe, a v posledním díle mu podává oblek Supermana (S10E22).
+
+## Základní údaje
+
+| Údaj | Hodnota |
+|---|---|
+| Herec | John Schneider, hlavní obsazení 1. až 5. sezóny, v 10. sezóně host |
+| První výskyt | S01E01 |
+| Poslední výskyt živého | S05E12 |
+| Poslední výskyt vůbec | S10E22, jako zjevení; podle wiki jeho 101. epizoda |
+| Status na konci | mrtvý, pohřben na hřbitově ve Smallville |
+| Datum narození a smrti | podle náhrobku 1. 9. 1954 – 26. 1. 2006 `[R]`, viz Rozpory |
+| Rodiče | Hiram a Jessica Kentovi, oba po smrti (S03E06, S03E17) |
+| Manželka | Martha Kent, rozená Clark |
+| Děti | adoptivní syn Clark; nenarozené dítě, o které Martha přijde (S02E23) |
+| Tchán | William Clark, dlouhá léta rozhádaný s Jonathanem (S02E06) |
+| Povolání | farmář na Kent Farm; zvolený státní senátor, úřadu se neujal (S05E12) |
+
+## Kdo to je a co chce
+
+- **Vnější cíl:** udržet Clarkův původ v tajnosti, uživit farmu a nepustit Luthorovy k rodině.
+- **Vnitřní potřeba:** uvěřit, že syna vychoval dobře, a pustit ho dřív, než mu ho někdo vezme `[I]`.
+- **Strach:** že Clarka odvedou úřady, vědci, nebo Jor-El. Nixonovi vysvětluje, že kdysi zvažovali odborníka, ale báli se, že o dítě přijdou (S02E01). Druhý strach je, že Clark někomu nechtěně ublíží (S01E01, S01E03).
+- **Slabina:** hrdost a vztek. Pomoc bere jako porážku (S01E05, S03E10) a jeho pověstná nenávist k Lionelovi z něj snadno udělá podezřelého (S02E13).
+- **Lež, které věří `[I]`:** že rodinu ochrání tím, že nejtěžší věci ponese sám a nikomu o nich neřekne. Mlčí o lodi (S01E01), o adopčních papírech (S02E07), o ceně dohody (S03E02 až S03E22), o výhrůžkách i o prášcích na srdce (S05E10). Pokaždé se to provalí a pokaždé to bolí víc, než kdyby promluvil hned.
+
+## Příběh
+
+### Před začátkem seriálu
+
+Jonathan vyrůstá na farmě a hraje fotbal za Smallville Crows (S01E03). Chodí s Nell Potter, která rozchod těžce nese (S01E10). S Marthou se podle její vzpomínky seznámí na Metropolis University (S01E15). Její otec William odmítne dát dceru farmáři, Jonathan ho udeří a oba muži spolu přestanou mluvit. Po adopci se William chce vrátit do rodiny, Kentovi ho však nepustí dovnitř, protože malý Clark své síly neovládá (S02E06). Vztah k vlastnímu otci Hiramovi podle wiki také zhořkl a Jonathan mu nestihl říct, co chtěl. U hrobu rodičů na něj po letech teskně vzpomíná (S03E17).
+
+V říjnu 1989 jim meteorický roj převrátí auto. Z trosek k nim přijde nahý chlapeček a opodál leží loď (S01E01). Cestou domů potkají Lionela a Jonathan vynese z kukuřice bezvědomého Lexe. Lionel mu z vděčnosti opatří falešné adopční papíry. Protislužbu si vybere vzápětí: Jonathan má přemluvit bratry Rossovy k prodeji továrny, a když váhá, Lionel připomene, jak křehké ty papíry jsou (S02E07). Jonathan ustoupí. Tím si zachrání syna a zároveň otevře Luthorům dveře do města. Jeho nenávist k nim je proto z velké části pocit viny.
+
+### 1. sezóna: ochrana zákazem
+
+Clark chce hrát fotbal a Jonathan to nedovolí. Když syn zachrání Lexe z řeky a dostane za to pickup, otec trvá na vrácení daru. Hádka skončí tím, že Clark strčí ruku do drtiče. Jonathan pochopí, že dál mlčet nejde, a ukáže mu loď ve sklepě. Clark je zraněný tím, že mu to tajili dvanáct let, ale večer se smíří a otec mu řekne, že to on si našel je (S01E01). Když se Clark obviňuje ze všeho, co roj způsobil, Jonathan mu odpoví, že právě schopnost cítit vinu z něj dělá člověka (S01E02).
+
+Clark se přesto do týmu přihlásí. Jonathan stojí na tribuně jako pojistka a odchází zklamaný. Na zápas ale přijde a právě on vytáhne syna ze sauny s meteority, kde ho trenér Arnold nechal bez sil. Martha ho mezitím upozorní, že bez důvěry Clark odejde sám (S01E03).
+
+Jeho druhá fronta jsou Luthorové. Lionelovi odmítne podat ruku (S01E08), Lexovu investici vymění za půjčku (S01E05). Policista Phelan, který Clarka vydírá, mu podstrčí do stodoly mrtvolu a Jonathan jde do vazby (S01E09). Rickman mu nadlidskou schopností vnutí podpis na prodej farmy (S01E11), sudy LuthorCorpu mu otráví stádo (S01E14) a květina Nicodemus ho zbaví zábran. Vyjede do banky s brokovnicí a skončí v kómatu (S01E15). Jed ukáže, co běžně drží na uzdě: únavu, strach o peníze a vztek `[I]`.
+
+S Lexem se pokusí o smír. Pak se od kontrolora dozví, že nechal Kentovy prověřovat a že to Clark věděl (S01E17). Přijme od něj i šek za škody, jenže cestou ho uvidí kopat na Miller's Field, kde Clarka našli, a peníze vrátí (S01E20). Sezónu uzavírá honička za Nixonem, který natočil Clarka a našel loď. Jonathan je kvůli tajemství poprvé připraven k násilí (S01E21).
+
+### 2. sezóna: učitel, který selže v nejhorší chvíli
+
+Tornádo ho s Nixonem zavalí v kryptě. Jonathan novináře dvakrát zachrání a snaží se mu vysvětlit, proč pravda Clarka zničí. Ve strachu o syna mu však sám prozradí, že mu škodí meteority. Nixon toho zneužije a Jonathana se pokusí probodnout. Zastřelí ho Lex (S02E01). Od té doby Kentovi dluží život muži, který si jejich pronásledovatele najal.
+
+Jonathan se mění v trpělivého učitele: na poli se strašáky naučí Clarka ovládat tepelný zrak (S02E02). Clark pod vlivem červeného kryptonitu prohlásí, že Jonathan jeho otcem nikdy nebyl. Jonathan mu perlíkem rozbije prsten a potom mu řekne, že omluvu přijímá, ale že pocity za tou větou byly skutečné (S02E04). Marthinu práci pro Lionela nese těžce (S02E05), po nálezu klíče v Lionelově trezoru jí však sám navrhne, ať zůstane (S02E12). Když někdo Lionela postřelí, stopy vedou k Jonathanovi: hádka, alkohol, rozbité hodinky, které Martha dostala od Lionela. Past nastražil šerif Ethan Miller, jeho starý přítel (S02E13).
+
+Nejvíc prostoru dostane v S02E16. Marthu i Clarka otráví kryptonitové spóry, vyjde najevo, že Martha čeká dítě, a Jonathan se vloupá do střeženého zařízení pro klíč, aby je mohla loď vyléčit. Prosí přitom Helen Bryce o mlčení a poprvé svěří část pravdy cizímu člověku, protože jinak by o rodinu přišel.
+
+Lex mezitím u Kentových pracuje a Jonathan ho začne hodnotit podle činů (S02E15). Na svatbě mu dá rodinný kompas (S02E23). Ve stejný den Clark zničí loď, tlaková vlna převrátí rodičům auto a Martha potratí. Jonathan nechá syna stát na chodbě nemocnice a odejde za ní. Pro Clarka je to rozsudek: nasadí si červený kryptonit a uteče do Metropolis na otcově motocyklu (S02E23).
+
+### 3. sezóna: dohoda
+
+Po třech měsících Martha stále věří, že se Clark vrátí sám. Jonathan nejdřív ustoupí, ale když syn do telefonu zopakuje, že rodiči nikdy nebyli, vezme klíč a jde do Kawatche Caves. Jor-Elovi, kterému dosud vzdoroval, řekne, že pro syna obětuje cokoli. Dostane kryptonské síly a s Clarkem prorazí okno mrakodrapu (S03E01). Souboj však nevyhraje silou. Přestane se bránit a vyzve Clarka, ať ho tedy zabije. Clark udeří do zdi a prsten praskne (S03E02). Na otázku po dohodě Jonathan uhne.
+
+Rodina mezitím přijde o farmu. Zpět ji získá díky Lexovi, který ji koupí a vrátí jako splátku za kompas; Jonathan slíbí, že peníze splatí (S03E02). Z poznání, že Jor-Ela kdysi ukrýval jeho otec Hiram, si odnese úlevu: Kentovi nebyli vybráni náhodou (S03E06). Odmítá pomocníky i vlastní vyčerpání (S03E10), až ho Clark najde zhrouceného ve stodole (S03E12). Nejdřív souvislost s Jor-Elem popře, po návratu z nemocnice ji připustí. O slibu dál mlčí (S03E13).
+
+Operace ho změní. Místo aby Clarka držel u lůžka, pošle ho zachránit jiného člověka a Marthě připomene, že syna slíbili jednou pustit (S03E15). Jenže klíč ho začne volat. Spadne ze střechy, osloví Clarka Kal-El, Jor-Ela nazve jeho skutečným otcem a v jeskyni málem uškrtí Lionela. U hrobu rodičů Clarkovi přizná vinu za to, že se k němu po potratu obrátil zády a vyhnal ho z domu (S03E17). Podle Marthy trpí depresemi (S03E18).
+
+Účet přijde ve finále. Dívka vydávající se za Karu oznámí, že Jonathan slíbil Clarka vrátit. Marthu raní dohoda i to, že o ní nevěděla. Jonathan zapojí Chloe, zjistí, že Kara je Lindsay Harrison, a Clarka zastaví. Jor-El ho proto začne škrtit. Jonathan prosí syna, aby nešel, Clark jde a dluh zaplatí za něj (S03E22).
+
+### 4. sezóna: rekonvalescent, který couvá
+
+Jonathan leží v kómatu a lékař ho má za mozkově mrtvého. Probere se ve chvíli, kdy v Clarkovi zvítězí lidská část nad Kal-Elem (S04E01). Účty za nemocnici přimějí Marthu převzít Talon a z živitele je pacient (S04E03).
+
+Spor o fotbal se vrací, tentokrát s jiným koncem. Clark hraje bez svolení a otci připomene, že jemu nikdo nebránil (S04E03). Později mu popíše, že se při každém zápase nechává schválně skládat, aby nikoho nezranil, a že takovou odpovědnost otec nezná. Jonathan to uzná a je na něj pyšný (S04E07). Clark nakonec sen o univerzitním fotbalu opustí sám (S04E13).
+
+Jonathan v této řadě spíš přijímá rány, než rozhoduje: Lionel v Clarkově těle s ním mrští přes místnost (S04E06), pokouše ho pes (S04E14), Alexander ho střelí do nohy (S04E17), posedlá Chloe ho shodí ze schodů. Vzápětí ale kryptonitem vyžene ducha z Clarka (S04E18). Důležitější je rozhovor o škole: nechce, aby syn kvůli farmě zůstal doma jako on (S04E21). Když se blíží druhý meteorický roj, přizná strach a přesto Clarka pošle splnit Jor-Elův úkol s tím, ať jim dělá čest (S04E22).
+
+### 5. sezóna: vítězství a smrt
+
+Dům je zničený, Clark je chvíli obyčejný člověk a s otcem staví novou stodolu (S05E01, S05E02). Po Clarkově smrti a oživení se Jonathan přímo zeptá, co za to Jor-El chtěl. Clark zalže, že nic (S05E03). Pravdu přizná až později: někdo blízký zemře. Jonathana zabolí lež, ne vlastní ohrožení, a poradí mu nežít tím, co může přijít (S05E08).
+
+Do politiky ho přivede cizí pád. Přítel Jack Jennings lže o poměru s mrtvou tanečnicí, odstoupí z voleb a navrhne Jonathana místo sebe (S05E06). Martha se bojí o jeho srdce i o pozornost médií. Jonathan zpočátku váhá také, Clark ho však podpoří s tím, že strach rodině nesmí vládnout (S05E07). Chloe jeho kandidaturu vysvětluje tím, že chce také něco změnit, když jeho syn denně zachraňuje životy (S05E10).
+
+Kampaň ho ničí. Tají výhrůžky, bere prášky na srdce, ve stodole ho zbijí Lexovi stoupenci a kulku od Samanthy Drake zachytí Clark. Martha tajně přijme peníze od Lionela (S05E10). Když to Jonathan zjistí, pohádá se s ní a rozhodne se peníze vrátit prodejem části půdy (S05E11).
+
+V první verzi volebního dne Clark řekne Laně pravdu, zasnoubí se a dostane otcovo požehnání: prý už otcovu radu nepotřebuje. Jonathan porazí Lexe. Cestou na schůzku, kterou si domluvil po telefonu, zastaví u Laniny nehody a odtáhne syna od jejího těla. Clark přesvědčí Jor-Ela, aby vrátil čas. V druhé verzi nehoda nenastane, Jonathana nic nezdrží a dojede k Lionelovi (S05E12). Zbytek viz Konec postavy.
+
+## Klíčové zlomy
+
+| Epizoda | Co se stalo | Co to změnilo |
+|---|---|---|
+| [S01E01](../01_CHRONOLOGIE/SEZONA_01/S01E01_Pilot.md) | Ukáže Clarkovi loď. | Z rodinného tajemství je Clarkovo břemeno; Jonathan se stává průvodcem. |
+| S01E20 | Vrátí Lexův šek. | Smír s Lexem padne kvůli výkopům na místě nálezu. |
+| S02E01 | V kryptě prozradí Nixonovi Clarkovu slabinu. | Láska k synovi může tajemství i ohrozit; Lexovi dluží život. |
+| [S02E07](../01_CHRONOLOGIE/SEZONA_02/S02E07_Lineage.md) | Přizná dohodu s Lionelem z roku 1989. | Nenávist k Luthorům se ukáže jako vina. |
+| S02E23 | Po potratu se od Clarka odvrátí. | Clark uteče a Jonathan bude muset zaplatit za jeho návrat. |
+| [S03E01](../01_CHRONOLOGIE/SEZONA_03/S03E01_Exile.md) | Dohoda s Jor-Elem. | Syn se vrátí, otcovo srdce je poškozené a rodina dluží. |
+| S03E15 | Před operací Clarka propustí. | Začíná pouštět syna z ruky. |
+| [S03E22](../01_CHRONOLOGIE/SEZONA_03/S03E22_Covenant.md) | Slib vyjde najevo. | Clark odejde k Jor-Elovi, Jonathan skončí v kómatu. |
+| S04E22 | Pošle Clarka do meteorického roje. | Končí role ochránce. |
+| S05E06 a S05E07 | Zvažuje kandidaturu. | Poprvé vystupuje z ústraní. |
+| [S05E12](../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md) | Vyhraje volby a zemře. | Clark přijde o oporu, Martha převezme křeslo (S05E14). |
+
+## Vztahy
+
+**Clark.** Vztah stojí na sporu mezi strachem a důvěrou. Nejdřív zákaz (S01E03), pak společné učení (S02E02), roztržka (S02E23) a výkupné (S03E01). Věta „nejsi můj otec“ zazní dvakrát a pokaždé pod červeným kryptonitem (S02E04, S03E01); potřetí si ji Clark v halucinaci přehraje obráceně, když slyší otce tvrdit, že je jen věc z kukuřice (S05E07). Od S04E07 spolu mluví jako dva dospělí. Jonathan po celou dobu opakuje, že o svém osudu rozhoduje Clark sám (S01E06, S02E17, S03E20).
+
+**Martha.** Pevné manželství, v němž ona vyjednává a on se vzpírá. Napětí vzniká vždy z peněz a z mlčení: práce pro Lionela (S02E05, S02E09), hodinky (S02E13), klíč a těhotenství (S02E16), dohoda (S03E22), Lionelův příspěvek (S05E11). Po jeho nemoci se Martha ze strachu odtahuje a pojmenuje to až Lana (S04E05). Sám farmu ani syna bez ní neudrží. Ukazuje to Jonathan z Earth-2, který přišel o obojí (S10E17) `[I]`.
+
+**Lex Luthor.** Opakovaný pokus, který končí stejně. Odmítnutá ruka (S01E01) se změní v podanou (S01E02), vyšetřování vše zkazí (S01E17), Lex mu zachrání život (S02E01), práce na farmě přinese uznání (S02E15) a kompas z něj skoro udělá člena rodiny (S02E23). Lex o jeho uznání stojí tolik, že si ho vysní i v kómatu (S05E09). Nakonec stojí proti sobě ve volbách (S05E12). Po letech Lex tvrdí, že oba otcové viděli ideálního syna v Clarkovi, a Clarka viní z Jonathanovy smrti (S07E16).
+
+**Lionel Luthor.** Vyděrač z roku 1989 (S02E07) a soupeř o rodinu: zaměstnává Marthu (S02E05), přetahuje se s ním o klíč (S03E17), financuje mu kampaň (S05E10). Jejich poslední setkání končí Jonathanovou smrtí (S05E12). Záznamy ukážou, že spolu telefonovali několik týdnů (S05E21).
+
+**Jor-El.** Konkurent o otcovství. Jonathan mu nevěří, ale obrátí se na něj, když lidské prostředky selžou (S03E01), a krátce mu své místo vzdá (S03E17). Jeho vztah ke Kryptoňanům zůstává podezřívavý (S05E08). Smír přijde až po smrti: pošle Clarka zpět k Jor-Elovi, protože pozemští rodiče ho dál nedovedou (S10E21), a v Pevnosti stojí na jeho straně (S10E22).
+
+**Lois Lane.** Vytáhne mu Marthu z trosek (S05E01). Ocení, že mu otevřeně řekne nepříjemnou věc, a svěří jí kampaň (S05E10). Lois mu pak přizná Lionelovy peníze (S05E11).
+
+**Chloe Sullivan.** Dlouho ji drží stranou. Poprvé ji o pomoc požádá kvůli otiskům „Kary“ (S03E22). Že zná Clarkovo tajemství, zjistí, když ho Chloe zachrání před Clarkem (S05E07).
+
+**Pete Ross.** Přijetí začíná výčitkou, že mu Clark tajemství prozradil (S02E03). Brzy spolu zasahují proti Clarkovi s prstenem (S02E04).
+
+**Hiram a William.** S otcem se podle wiki nestihl vyrovnat, tchána uhodil a nikdy to neurovnal (S02E06). Proto tolik stojí o to, aby Clark neodešel ve zlém `[I]`.
+
+## Schopnosti, zdroje, předměty
+
+- **Schopnosti:** žádné. Výjimkou je krátká doba po dohodě, kdy má supersílu, superrychlost a nezranitelnost (S03E01, S03E02). Cenou je srdce (S03E12, S03E13).
+- **Zdravotní stav:** kolaps (S03E12), trojitý bypass (S03E15), kóma (S04E01), kontroly u kardiologa (S04E05), prášky během kampaně (S05E10).
+- **Kent Farm:** živobytí, úkryt i důkaz, že nikomu nic nedluží. Je trvale zadlužená (S01E05, S01E15, S02E06, S03E02).
+- **Kompas:** rodová tradice, daruje ho Lexovi (S02E23). Lex se s ním zachrání na ostrově (S03E01, S03E02).
+- **Hodinky:** mají věnování od Marthy (S06E16). Clark je po otcově smrti odmítne a pak přijme (S05E13), v budoucnosti jimi vykoupí Loisino bezpečí (S09E09) a nakonec je zakope u hrobu (S10E04).
+- **Osmihranný klíč:** skrývá ho na farmě, použije ho k dohodě (S03E01), později klíč volá jeho (S03E17).
+- **Dalekohled a podkroví:** dalekohled dostal od svého otce (S01E01), Clarkovu pracovnu ve stodole pojmenoval „Fortress of Solitude“ (S01E02).
+- **Hnědá bunda:** Perry White v ní Marthu na okamžik zmate (S09E20).
+
+## Tajemství
+
+| Co skrývá | Před kým | Jak a kdy to vyjde najevo |
+|---|---|---|
+| Loď a Clarkův původ | Clark | Ukáže ji sám (S01E01). |
+| Clarkovy schopnosti | okolí | Nixonovi vysvětlí část sám (S02E01), Helen musí svěřit krev (S02E16). |
+| Falešné adopční papíry a tlak na Rossovy | Clark | Přizná je po příchodu Rachel Dunleavy (S02E07). |
+| Že Williama drželi stranou kvůli Clarkovým silám | Clark | Clark to zjistí od dědečka a rodiče to přiznají (S02E06). |
+| Příčina srdečních potíží | Clark | Popře ji a pak připustí (S03E13). |
+| Slib vrátit Clarka Jor-Elovi | Clark i Martha | Vyzradí ho „Kara“ (S03E22). |
+| Výhrůžky během kampaně | rodina | Přizná je v nemocnici (S05E10). |
+| Kontakty s Lionelem a poslední schůzka | Martha a Clark | Chloe najde hovory a Lionel se přizná (S05E21). |
+
+## Charakteristické rysy, mluva a chování
+
+- **Vzhled:** tmavší blond vlasy, kostkovaná košile, džíny, hnědá pracovní bunda; ruce pořád něco opravují. Těžké rozhovory vede u práce, nejčastěji ve stodole.
+- **Mluva `[I]`:** krátké věty, žádné ozdoby. Nejdřív řekne ne, důvod přidá až po chvíli. Synovi říká „synu“, zlehčuje suchým humorem. Na bouračku reaguje radou, ať Lex jezdí pomaleji (S01E01, připomenuto v S04E06), na zničený dům ironickým potleskem (S01E08).
+- **Oblíbený argument:** člověka neurčuje původ ani proroctví, ale volba (S01E06, S03E20, S10E01).
+- **Vztek:** přichází rychle a fyzicky. Uhodí tchána (S02E06), vrhne se na Nixona (S01E21) a na Lionela (S05E12).
+- **Omluva:** přichází oklikou, u hrobu rodičů nebo při řeči o jeho vlastním mládí (S03E17, S04E21) `[I]`.
+- **Peníze:** raději banka než Luthor (S01E05), raději prodaná půda než dluh (S05E11).
+- **Dvojí metr:** žádá od druhých upřímnost, ale sám mlčí, když by pravda někoho zatížila. Pro věrohodné psaní je tahle trhlina důležitější než jeho zásady `[I]`.
+- **Čeho by se nedopustil:** nepodrazil by přítele kvůli zisku a nechtěl by po synovi vraždu. Podle toho Clark pozná, že zjevení žádající Lionelovu smrt je falešné (S05E21).
+
+## Konec postavy
+
+V platné verzi volební noci Jonathan dojede na schůzku do vlastní stodoly. Lionel mu něco ukáže, Jonathan se rozzuří a začne ho bít. Pak ho vyžene, s těžkým dechem vyjde na dvůr a zhroutí se. Umírá Marthě a Clarkovi v náručí (S05E12). Lionel později tvrdí, že mu jen oznámil, že Clarkovo tajemství zná, a Jonathan ho nenechal nic vysvětlit (S05E21).
+
+Příčiny se vrství: srdce oslabené silami od Jor-Ela, vyčerpávající kampaň, rvačka a Jor-Elův požadavek výměny života za život (S05E03, S05E12). Clark se obviňuje, protože návratem času odstranil nehodu, která otce zdržela. Zpočátku truchlení odmítá a rozpláče se až nad domácím videem, na němž ho táta učí řídit traktor (S05E13).
+
+Po smrti se Jonathan vrací několikrát, pokaždé s jinou funkcí:
+
+- **S05E17:** na prahu smrti Clarka zbaví viny, varuje ho před Lionelem a pošle ho zpět.
+- **S05E21:** jeho podobu zneužije Fine. O skutečného Jonathana nejde.
+- **S10E01:** po Clarkově roztržce s Jor-Elem mu vyjádří hrdost, ale potvrdí, že přichází temnota.
+- **S10E04:** Brainiac 5 ukáže Clarkovi, že se otec do rvačky pustil z vlastní vůle, aby ho chránil. Clark se s ním u hrobu rozloučí.
+- **S10E17:** Clark potká dvojníka z Earth-2, zatrpklého muže bez farmy a bez Marthy. Připomene mu, co se od „svého“ Jonathana naučil, a dvojník nakonec zazvoní u Marthiných dveří.
+- **S10E21:** přihlíží svatbě a řekne Clarkovi, že minulost není přítěž.
+- **[S10E22](../01_CHRONOLOGIE/SEZONA_10/S10E22_Finale_Part_2.md):** podá synovi oblek a požádá ho, ať se Smallville vždycky drží. Clark tak odlétá s požehnáním obou otců.
+
+Vedle toho existuje verze světa, do níž Clark nikdy nedorazil. Jonathan v ní žije, je s Marthou na plavbě k narozeninám a mají syna, který se také jmenuje Clark Kent; podle wiki je adoptovaný (S07E18).
+
+## Rozpory a slabiny psaní
+
+- **`[R]` Rok narození.** Na náhrobku stojí 1954 (S10E04), ale jeho matka je v roce 1961 teprve těhotná (S03E06).
+- **Vzdělání.** Martha ho poznala na univerzitě (S01E15), on tvrdí, že na vysokou nešel (S04E21). Wiki to smiřuje domněnkou, že nastoupil až po otcově smrti; seriál to neřekne.
+- **Fotbalový post.** Jednou tailback (S01E03), jindy quarterback (S02E13, S04E07).
+- **Mizející zranění.** Po psím útoku (S04E14, S04E15) i průstřelu nohy (S04E17, S04E18) je v dalším díle v pořádku.
+- **`[I]` Beztrestnost.** Výstřel na Lexe pod vlivem Desirée nemá žádnou dohru (S02E02).
+- **`[I]` Neopatrnost.** Muž posedlý utajením mluví o lodi doma nahlas, i když ví o Nixonovi (S01E21).
+- **`[I]` Opakování.** Hádka kvůli zatajené věci je v každé sezóně postavená stejně a postava se z ní dlouho nepoučí. Obhájit se to dá tím, že právě mlčení je jeho vada.
+- **`[I]` Čtvrtá sezóna** pro něj nemá vlastní linii. Je hlavně terčem útoků a hlasem opatrnosti.
+- **`[I]` Rozmazaná smrt.** Není jasné, zda umírá na srdce, nebo z rozhodnutí osudu. Epizoda neukáže ani to, co mu Lionel předložil. Nabízí se záznam Clarkových schopností, který má Lionel podle S05E15.
+- **`[I]` Status zjevení.** Seriál nevysvětlí, čím Jonathan v 10. sezóně je. Wiki uvažuje o Jor-Elově zásahu, protože se objeví i v Pevnosti (S10E22).
+
+**Poznámka ke komiksům (mimo seriál):** podle wiki komiksová Season Eleven potvrzuje, že se syn Chloe a Olivera jmenuje Jonathan. V seriálu jeho jméno nezazní.
+
+## Zdroje
+
+- České soubory epizod 1. až 10. sezóny v `01_CHRONOLOGIE`, především S01E01, S01E03, S01E15, S01E17, S01E20, S01E21, S02E01, S02E04, S02E06, S02E07, S02E13, S02E16, S02E23, S03E01, S03E02, S03E06, S03E12, S03E13, S03E15, S03E17, S03E22, S04E01, S04E07, S04E21, S04E22, S05E03, S05E06 až S05E13, S05E17, S05E21, S07E18, S10E01, S10E04, S10E17, S10E21 a S10E22, a přehledy sezón.
+- Fanouškovská wiki: článek Jonathan Kent; články epizod S02E23, S03E12, S03E13, S05E06, S05E07, S05E12, S05E17, S07E18, S10E01, S10E17, S10E21, S10E22.
+- Wikipedie: stránky 5. a 10. sezóny (obsazení, návraty Johna Schneidera).
