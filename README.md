@@ -121,6 +121,10 @@ flowchart TD
 - [Protokol ověření analýzy a rychlých karet](05_KRITIKA/03_OVERENI_ANALYZY.md)
 - [Závěrečný panel](05_KRITIKA/04_ZAVERECNY_PANEL.md)
 
+### 06_FILM
+
+- [Film MOST: přehled souborů a stav](06_FILM/README.md)
+
 ## Jak číst značky
 
 - `S05E12` = sezona a díl; u tvrzení o ději říká, odkud pochází.
