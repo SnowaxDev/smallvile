@@ -7,12 +7,12 @@ Clark Kent je hlavní postava seriálu: kryptonský chlapec, kterého rodiče vy
 | Údaj | Hodnota |
 |---|---|
 | Kryptonské jméno | Kal-El; poprvé ho slyší od Virgila Swanna (S02E17) |
-| Další jména a masky | Kal (pod vlivem červeného kryptonitu, S02E04, S03E01), Red-Blue Blur (S08E07), Blur (od S09E01), Superman (S10E22); Lois mu říká „Smallville“ |
+| Další jména a masky | Kal (pod vlivem červeného kryptonitu, S02E04, S03E01), Good Samaritan (městská přezdívka neznámého zachránce, S08E06), Red-Blue Blur (S08E07), Blur (od S09E01), Superman (S10E22); Lois mu říká „Smallville“ |
 | Herec | Tom Welling; malého Clarka hraje Malkolm Alburquenque (S01E01, S02E07) a v pozdější vzpomínce Jackson Warris (S08E09) |
 | Zvláštní případ | Při výměně těl v S04E06 hraje Clarkovu mysl v Lionelově těle John Glover, zatímco Welling hraje Lionela v těle Clarka |
 | První výskyt | S01E01 |
 | Poslední výskyt | S10E22; objeví se ve všech 217 epizodách |
-| Status na konci | Žije. V roce 2018 je reportérem Daily Planet a Supermanem a právě se chystá na opakovaně odkládanou svatbu s Lois Lane (S10E22) |
+| Status na konci | Žije. V roce 2018 je reportérem Daily Planet a Supermanem a chystá se na svatbu s Lois Lane; první obřad přerušil příchod Apokolips (S10E21, S10E22) |
 | Biologická rodina | Otec Jor-El, matka Lara, strýc Zor-El, sestřenice Kara (S07E02, S07E08) |
 | Adoptivní rodina | Jonathan Kent (zemře v S05E12) a Martha Kent; dědeček z matčiny strany William Clark (S02E06) |
 | Další příbuzní | Conner Kent, klon z Clarkovy a Lexovy DNA, kterého Clark přijme jako bratra (S10E16) |
@@ -23,17 +23,166 @@ Clark Kent je hlavní postava seriálu: kryptonský chlapec, kterého rodiče vy
 
 Rok narození na Zemi je podle wiki 1987. `[R]` Věk ovšem nesedí úplně: pilot mluví o čtrnáctiletém Clarkovi (S01E01), wiki z tříletého dítěte v roce 1989 odvozuje patnáct. Zdroje si neodpovídají ani v tom, jak starý byl při odletu a jak dlouho cestoval.
 
+## Portrét postavy
+
+### Vzhled a styl
+
+**Tvář a postava.** Wiki uvádí výšku 6 stop a 3 palce, tedy asi 190 cm, široká ramena a svalnatou stavbu; převyšuje i vysoké muže typu Olivera Queena. Má vlnité tmavohnědé vlasy a tmavě modré oči. Kryptoňané v nich poznávají Jor-Ela, jehož mladou podobu ostatně hraje v retrospektivě týž herec (S03E06). V raných sezónách nosí ofinu, později vlasy uhlazuje gelem a ofina se vrací jen v dešti. Vlasy jsou stejně nezranitelné jako zbytek těla: hraběnka Isobel v Lanině těle o ně zlomí nůžky a pramen dostane, až když jí ho Clark dá sám (S04E08). Čím se holí, seriál nevysvětluje. Na bradě je v některých záběrech vidět jizva; patří herci, ne postavě (S03E15).
+
+O svůj vzhled se nestará a pozornost žen mu většinou uniká. Podle wiki mu na zevnějšku záleží jen tehdy, když se bojí, že bude směšný nebo nápadný.
+
+**Civilní oblečení.** Základem je farma: kostkované košile, trička, džíny a pevné boty. Kostka je natolik jeho, že si z ní Lois tropí žerty, a když ji vymění za dres, vytkne mu, že se přizpůsobuje ostatním (S04E04). Červenou bundu má poprvé v S01E11, dvojici červená bunda a modré tričko od S02E01; občas barvy prohodí. Mimo tuto paletu ho seriál obléká, když není sám sebou: Kal nosí černou koženou bundu a zelené tričko (S02E04, S03E01), Tina Greer v jeho podobě světle hnědou a šedou (S02E11), Bizarro přesně obrácené barvy, tedy tmavě modrou bundu a červené tričko (S07E01).
+
+**Redakce.** První den přijde do Daily Planet v kostkované košili a Lois ho v telefonní budce převlékne do vypůjčeného formálního oblečení (S08E02). Po S08E15 nosí do práce košili, kravatu a tmavý oblek, aby se odlišil od Red-Blue Blur. `[I]` Oblek je tedy první maska a zvolí ji dřív než brýle.
+
+**Hrdina.** Vývoj jde od náhodného oblečení k vědomému znaku:
+
+- *Red-Blue Blur* (S08E07): běžná bunda a tričko, které zachytil Jimmyho snímek. Později je nosí v batohu a převléká se v mžiku (S08E16).
+- *Blur v černém* (S09E01 až S10E01): dlouhý dvouřadý kabát s rozdělenými šosy, černé tričko se znakem rodu El, nejprve šedým, od S09E19 zářivě bílým. Wiki v něm čte smutek po Jimmym.
+- *Červená kožená bunda s erbem a modré tričko* (S10E02): změní ho Loisino i Catino přání po hrdinovi, který se neskrývá. `[R]` Soubor epizody uvádí k bundě džíny, wiki černé kalhoty.
+- *Oblek od Marthy*: modrý, s červeným pláštěm a botami, žlutým pásem a rudým znakem ve žlutém štítu. Existuje od S09E21, Clark ho oblékne až v S10E22.
+
+**Brýle.** Poprvé je potřebuje opravdu, když se mu vrací zrak (S03E10). V S09E08 mají zakrýt podezření Lois, od S10E14 jsou trvalým převlekem: silné černé obroučky, které mu sjíždějí po nose.
+
+**Herecké pojetí.** Tom Welling hraje i dvojníky. Lionela v Clarkově těle nacvičil tak, že mu John Glover scénu předvedl a on napodoboval jeho gesta (S04E06). Podle Allison Mack je dobrý tanečník a Clarkovu neohrabanost na večírku hrál schválně (S04E08). Podrobnější popis Clarkovy chůze, držení těla či hlasu použité zdroje nedávají `[N]`; výjimkou je maska reportéra, u níž je nešikovnost součástí děje (S10E18).
+
+### Povaha
+
+**1. Věří v dobro druhých.** Maddie, kterou jiní podezírají z vraždy, slíbí, že ji nebude soudit; Chloe vysvětlí, že bez Kentových mohl skončit stejně (S05E18). Davisovi nabídne druhou šanci a mluví o tom, že mohli být bratry (S08E18). Clarka Luthora v Pevnosti přesvědčuje, že své činy může odčinit, ačkoli tentýž muž předtím zlomil Lois ruku (S10E10, S10E17). *Rozpor:* cizím věří snáz než blízkým, u kterých se bojí zklamání. O Alicii zapochybuje právě tehdy, když ho potřebuje (S04E12), nad Luthory zlomí hůl (S07E14) a jejich krev nazve jedem, aniž ví, že tím zraňuje Tess (S10E10).
+
+**2. Bere na sebe vinu.** Po masakru v Ace of Clubs si vyčítá, že tam nebyl (S08E06), a po Lionelově smrti spočítá tři otce, kteří podle něj zemřeli kvůli němu (S07E16). Dovede to až k přání, aby na Zemi nikdy nepřišel (S07E18). *Rozpor:* `[I]` přehnaná vina je i skrytou pýchou. Staví ho do středu všech událostí a druhým bere podíl na jejich rozhodnutích. Jonathan mu suše připomene, že ne všechno, co se ve Smallville pokazí, zavinil on (S03E13).
+
+**3. Chrání.** Skočí za padajícím mužem v kostýmu Santa Clause (S05E09) a doma ukryje Javiera, i když tím přivede do potíží matku senátorku (S06E09). *Rozpor:* ochrana přerůstá v poručníkování. Chloe nechá vymazat vzpomínky (S08E09) a Lois vyláká na třešňový festival, aby nešla na nebezpečné shromáždění (S10E06).
+
+**4. Má smysl pro spravedlnost.** Lana mu řekne, že je na něm vidět, jak ho trápí každé příkoří (S01E18). Oliverovi nepromine krádež ani u boháčů (S06E04). *Rozpor:* pravidla hájí, dokud nejde o jeho lidi. Studenty, kteří napadli Lanu, rozhází po uličce (S02E19) a Sladea odsoudí bez soudu (S10E11).
+
+**5. Je skromný.** Darovanou velkou televizi vrátí (S05E20) a ještě po útěku z Phantom Zone odmítá slovo hrdina (S06E02). *Rozpor:* uznání mu chybí. Jako Red-Blue Blur zpomaluje, aby ho zachytily kamery (S08E16), a pod červeným kryptonitem vyjde najevo i závist vůči penězům (S02E04).
+
+**6. Upřímnost vyžaduje, ale sám ji nedává.** Tajnosti Chloe ho urazí, jakmile zjistí, že donášela Lionelovi (S03E10), a znovu, když vycítí, že mu něco zamlčela (S06E20). Sám přitom před Lanou mlčí tak dlouho, až ho kvůli tajnostem opustí (S05E12). *Rozpor:* obě polohy mají týž zdroj, strach ze ztráty `[I]`. Bez paměti by nejraději řekl pravdu všem (S04E19).
+
+**7. Dusí v sobě vztek.** Navenek je klidný. Martha mu řekne, že to, co vykřičel pod červeným kryptonitem, v něm bylo celou dobu (S06E13). Napětí prozradí věci kolem něj: láme nářadí (S05E13), vyhodí oknem rámeček s fotografií a rozhazuje balíky sena (S06E16). *Rozpor:* bojí se své síly, a přesto v ní najde zalíbení. Po smrti Titana neví, zda šlo o nehodu, a matce přizná, že zabít chtěl (S06E17). Po každém výbuchu následuje stud a stažení.
+
+**8. Je hravý, když je v bezpečí.** Doma žertuje, že by rodinu uživil jako profesionální sportovec (S01E05), a Lois nabídne, že jí při stěhování spálí houbu na mytí (S05E06). *Rozpor:* humor mizí ve chvíli, kdy by pomohl nejvíc, tedy ve vážném rozhovoru s Lanou `[I]`.
+
+K drobným paradoxům patří, že se bojí výšek (S01E15), ačkoli mu pád neublíží; kvůli umírajícímu Ryanovi strach překoná a vezme ho na let balonem (S02E08). Často také chodí pozdě, ačkoli běhá rychleji než zvuk (S01E07). Fine mu poradí, že má-li už přijít pozdě, ať to udělá s přesvědčením (S05E04).
+
+**Záliby a nadání.** Z podkroví pozoruje hvězdy dalekohledem, hraje fotbal (S04E04) a s Petem basketbal (S02E03). Jde mu počítání (S01E05). Tanec mu naopak nejde, při pomalém tanci šlape Lois na nohy (S10E04). S dětmi a mladšími si rozumí a přirozeně se staví do role staršího bratra, ať jde o Ryana (S01E16), nebo Connera (S10E16). K jeho domovu patří i retrívr Shelby, kterého si nechá poté, co mu pes zachrání život (S04E14).
+
+### Psychologie
+
+**Zranění.** Clark je dítě, které někdo poslal pryč. Jako malý mívá zlý sen, že jeho loď přistane v poli a nikdo ho nenajde (S08E18), a ve druhé třídě se bojí chodit do školy, aby mu matka mezitím nezmizela (S02E16). Odloučení se potvrdí Jonathanovou smrtí, za niž se cítí odpovědný (S05E12). Druhou ranou je viditelná vina: meteority, s nimiž přiletěl, zabily Laniny rodiče (S01E01).
+
+**Potřeba.** Chce být znám celý, a přesto milován. Proto se rychle upíná k lidem, před kterými nemusí hrát: ke Kyle (S02E10), Alicii (S03E14), Fineovi (S05E07) a Raye (S06E06). `[I]` Hlubší potřebou je sebepřijetí. Dokud se za původ stydí, vyrábí si odmítnutí druhých předem.
+
+**Strach.** Halucinogen mu neukáže vlastní smrt, ale Lanu, která ho odmítne, jakmile pozná pravdu (S04E10). Stříbrný kryptonit vyvolá obavu ze zrady nejbližších (S05E07). Třetí strach zasadí vzkaz z lodi: že byl poslán vládnout (S02E17). Ozve se vždy, když málem někoho zabije (S04E12, S05E21, S10E01). Lois to nakonec shrne sám: celý život se bál, že ho lidé po odhalení pravdy odmítnou nebo že o ně přijde, a vůbec všeho, co nemá pod kontrolou (S10E05).
+
+**Sebeklam.** `[I]` „Kdo mě pozná, bude trpět, a proto musím zůstat sám.“ Události mu dávají zdánlivé důkazy: Pete je kvůli tajemství zbit (S03E21), Lana umírá v den, kdy se ho dozví (S05E12), Lionela za něj zavraždí (S07E16). Neuznává přitom, že blízcí riskují dobrovolně. Chloe to dokáže, když odejde s Davisem, aby Clarka ochránila (S08E20). Protipříkladem klamu je i Lois z roku 2017, která jeho dvojí život podpírá a podává mu brýle (S10E04). Druhá podoba klamu zní, že musí být buď člověk, nebo Kryptoňan. Na konci osmé sezóny proto svou lidskou stránku prohlásí za nepřítele (S08E22), v desáté naopak umlčí Jor-Ela (S10E20). Obojí musí vzít zpět; oblek mu nakonec podají oba otcové (S10E22).
+
+**Slabina.** Rozhoduje za druhé, co smějí vědět, a jedná dřív, než se zeptá. Člověk v ohrožení pak netuší, čemu čelí. Vzorec se opakuje od Lany přes Lexe až k Chloe a Lois.
+
+**Morální hranice.** Nezabije člověka, ani kdyby tím zachránil mnohé. Odmítne tak zavraždit Lexe jako Zodovu schránku (S05E22), obětovat Chloe (S08E11) i dobít poraženého v aréně (S10E19). Stroj do té hranice nepočítá, a proto Brainiaca zničí (S07E20). `[I]` Hranici překračuje ve třech situacích:
+
+- v čerstvém žalu nebo strachu o blízké (Westcott v S04E12, Lionel v S05E21, výprava za Lexem v S06E22 a S08E14);
+- když mu kryptonit odebere zábrany (S06E13, S09E17);
+- když se přesvědčí, že trest je spravedlnost. Podnítí ho k tomu Zod proti domnělé vražedkyni Tess (S09E13), později bez soudu odešle Sladea (S10E11).
+
+Zastaví ho hlas otce v paměti (S05E13), přítomnost druhého člověka, nebo pohled na krev (S10E01). V závěru se zásada mění z „nezabiju tě“ na „nevzdám tě“ (S10E21).
+
+### Mluva a projev
+
+**Slovník.** `[I]` Mluví věcně, v krátkých větách a bez okázalých slov. O poslání hovoří jako o osobním závazku, ne jako o programu. S rodiči je přímý, s Lanou opatrný a nedopovídá, s Lexem zdvořilý s podtónem výčitky, s Chloe uvolněný, s Lois kousavý. Hrubší výrazy patří hlavně Kalovi. Jako Blur používá měnič hlasu, mluví slavnostněji, a přitom se svěřuje víc než naživo (S08E19, S09E18).
+
+**Humor.** Suchý a sebeironický. Na Chloinu výtku, že je mimozemšťan, s úsměvem odpoví, že dává přednost označení „mezigalaktický cestovatel“ (S06E10). Lois oplácí stejnou mincí: když se řeší nocleh pro její sestru, ochotně navrhne, že Lois může spát ve stodole (S04E16).
+
+**Čemu se vyhýbá.** Slovu hrdina o sobě (S06E02), přímé odpovědi na otázku, jak se někam dostal, a přiznání, že ho něco bolí. Lana i Martha ho opakovaně prosí, ať v sobě věci nedusí (S05E13, S06E13). O Kryptonu mluví zprvu jako o hrozbě, teprve později jako o domově.
+
+**Typické obraty** (parafráze): že to může vysvětlit (S02E14, S05E03); že jen chrání druhého (S06E16); že vždycky existuje jiná možnost (S08E18); že je mu líto, co se stalo. Rozhovor končí výmluvou na farmu, práci nebo psa (S08E19).
+
+**Citace:**
+
+- „I'd give anything to be normal.“ (Clark, S01E01) Výchozí přání celého seriálu.
+- „My name is Clark. And I'll always believe in my friends and my family.“ (Clark k Fineovi, S05E07) Volba jména je volbou strany.
+- „You already destroyed my first home. I won't let you take this one.“ (Clark k Zodovi, S09E21) Oba světy uznává za své.
+- „Just tell the minister I'm gonna be a few minutes late.“ (Clark, S10E22) Poslední věta seriálu vrací jeho nejstarší zlozvyk.
+
+### Chování v situacích
+
+| Situace | Co udělá | Doklady |
+|---|---|---|
+| Pod tlakem | Jedná hned a sám. Nejdřív dostane lidi do bezpečí, plán vymýšlí za běhu a pomoc přijímá až z nouze. | S08E06, S10E09, S10E19 |
+| Když lže | `[I]` Nabídne nejbližší banalitu nebo polopravdu a stočí řeč jinam. Kůly do žuly prý zatloukl kladivem, v batohu má spodní prádlo, je jen krátkozraký. Pod nátlakem je průhledný: před rodiči stojí s košilí naruby. | S01E07, S05E02, S08E16, S09E08 |
+| Když je zraněn | Odejde do loftu a dva dny hází míčkem o zeď. Tvrdí, že je v pořádku. | S04E12, S05E13 |
+| V hněvu | Zprvu varuje, pak vybuchne fyzicky: hází, tiskne ke zdi, škrtí. Po výbuchu se stydí. | S02E19, S05E21, S06E13, S10E01 |
+| V lásce | S Lanou váhá, idealizuje a ustupuje „pro její dobro“. S Lois se dobírá, žárlí i na vlastní masku a učí se dělit o rozhodnutí. | S05E16, S06E10, S09E20, S10E09 |
+| V moci | Brzdí se a mladší učí zdrženlivosti, často stejnými zákazy, jaké sám nesnášel. Obdiv ho ale dokáže ukolébat. | S07E03, S08E16, S10E16 |
+| Když prohraje | Obrátí porážku proti sobě a uteče: k prstenu, na sever, do role bez jména. Vrátí ho konkrétní člověk, ne argument. | S02E23, S08E22, S09E02 |
+| Bez schopností | Nejprve se mu uleví, potom zjistí, že zachraňuje dál. | S05E01, S05E02, S08E17 |
+
+V běžném boji se drží zpátky, odhazuje a odzbrojuje. Když přestane, je to varování pro diváka (S06E17, S09E17). Z rozhovoru se vytrácí, jakmile se druhý otočí; Chloe mu chce pověsit na krk zvonek (S07E04) a Lois si jeho odběhnutí jednou ozvučí sama (S10E14).
+
+### Jak ho vidí ostatní
+
+- **Lana** v něm vidí spolehlivost s mezerami: není tu vždy, když ho chce, ale vždy, když ho potřebuje (S01E10). Později jí vadí, že lže (S06E09).
+- **Chloe** ho nejprve kárá, že zachraňovat umí, ale citově je nedostupný (S01E19). Když zná pravdu, má ho za superhrdinu, který si nebere zásluhy (S05E01).
+- **Pete** ho bere jako člověka bez přetvářky, čistého jako voda z kohoutku (S01E14), a pak žije v jeho stínu (S03E18).
+- **Lex** ho včas varuje před mesiášským komplexem (S01E13). O roky později řekne, že ho Clark kdysi inspiroval a pak se k němu otočil zády (S07E16), a na konci ho označí za světlo (S10E22).
+- **Lois** si dělá legraci z jeho vkusu (S04E16) a plete si jeho zdrženlivost s nezájmem (S09E06). Teprve po odhalení čte staré články z Torche a chápe, koho roky zachraňoval (S10E01).
+- **Oliver** v něm vidí nezranitelného muže, který se všeho bojí (S08E03), a ve zlých časech kazisvěta, co se nechává uctívat (S09E03). Později mu stojí za svědka (S10E11).
+- **Martha** se bojí, že spasí svět a zapomene na vlastní srdce (S03E09).
+- **Tess** mu nejdřív vyčítá, že se za svou čistotu schovává před tím, co bude nutné (S08E21), nakonec v něm vidí toho, kdo jí změnil život (S10E13).
+- **Klon LX-13** nabízí nejtvrdší výklad: samolibý hoch, který uklízí pohromy, jež sám způsobil (S10E01). `[I]` Bolí to, protože to Clark slyší i od sebe.
+
+### Proměna po obdobích
+
+| Období | Vzhled | Postoj | Co chce | Vztah k okolí |
+|---|---|---|---|---|
+| 1.–2. sezóna, školák | Ofina, kostky, první červená bunda | Plachý, zvědavý, poslušný se vzdorem | Být normální, získat Lanu, znát původ (S01E01, S02E17) | Opírá se o rodiče, Lexovi věří proti jejich radě (S01E20) |
+| Kal, léto a podzim po S02E23 | Černá kůže, zelené tričko, jizva na hrudi | Hravý, sobecký, krutě upřímný | Necítit vinu (S03E01) | Lidi užívá a odhání |
+| 3.–4. sezóna, konec školy | Znovu červená a modrá, dres a týmová bunda (S04E04) | Vážnější, unavený tajemstvím | Kus vlastního života (S04E07) | Ztrácí Peta i Lexe, získává Chloe a protivnici v Lois |
+| 5.–7. sezóna, farmář a syn | Pracovní oblečení, tatáž barevná dvojice | Truchlící, protektivní, prudší | Udržet domov a napravit Phantom Zone (S06E01) | Lana středem, tým odmítá (S06E11), do redakce jen na návštěvu |
+| 8. sezóna, reportér | Košile a kravata, v batohu bunda | Otevřenější, místy ješitný | Pomáhat veřejně a zůstat v utajení (S08E07) | Partnerem mu je Lois, s Oliverem se rozchází (S08E22) |
+| 9. sezóna, Blur | Černý kabát, erb, vypálené znaky | Tvrdý, odtažitý, sebetrestající | Nechybovat jako člověk (S09E01) | Přes telefon blízký, naživo opatrný |
+| 10. sezóna, hrdina na světle | Červená kůže s erbem, brýle, nakonec oblek | Klidnější, vtipnější, ochotný se učit | Dávat naději a oženit se (S10E05, S10E13) | Dělí se s Lois i týmem (S10E09) |
+| 2018 | Oblek a brýle v práci, pod košilí erb | Hraje nešiku s chutí | Stihnout obojí (S10E22) | Tajemství drží pohromadě s Lois |
+
+Vedle toho stojí tři zkušební verze téže osoby. *Kal-El* je bez vazeb a vlastní matku nepoznává (S04E01). *Clark bez paměti* je důvěřivý a lhaní nechápe (S04E19). *Clark Luthor* z Earth-2 ukazuje stejnou krev vychovanou Lionelem (S10E10). `[I]` Společně dokládají, že laskavost je Clarkovi vlastní, zatímco skrývání se naučil.
+
+### Jeho místa
+
+- **Loft ve stodole** ([Kent Farm](../03_SVET/MISTA/01_Kent_Farm.md), souvislosti v přehledu [Smallville](../03_SVET/01_Smallville_mesto.md)). Postavil mu ho Jonathan a říkal mu „Fortress of Solitude“. Vedou tam dřevěné schody; uvnitř je pohovka, stůl, houpací síť, knihovny a dalekohled, kterým hledí na hvězdy i na Lanin dům. Stodola se nezamyká, takže ho přátelé běžně zaskočí. `[I]` Útočiště bez zámku vystihuje chlapce, který chce být sám a zároveň nalezen.
+- **Žlutý dům a pole Kentových.** Tady je synem a má povinnosti. Práci zvládne za pět minut, ale vztek si vybíjí ručně (S01E12, S06E16). Prodeje farmy se bojí, protože by bez ní mohl ztratit sám sebe (S10E17).
+- **Větrný mlýn na Chandler's Field.** Kvůli Lanině přání překoná strach z výšek (S01E15), později ho tu Kara učí létat (S10E03).
+- **Smallville High a redakce Torch** ([popis](../03_SVET/MISTA/04_Smallville_High_a_Torch.md)). `[I]` Tady je nejvíc obyčejným klukem, a zároveň nejvíc na očích: u Chloiny stěny podivností, na hřišti i na chodbě, kde poprvé ohluchne přívalem zvuků (S03E10).
+- **Talon** ([popis](../03_SVET/MISTA/03_Talon.md)). Místo přátel a rozchodů: omluva Laně (S03E02), zpráva o Petově únosu (S03E10), střet s Bette (S08E02).
+- **Kawatche Caves** ([popis](../03_SVET/MISTA/05_Kawatche_Caves.md)). Archiv jeho původu. Dostane tu kryptonské písmo (S02E17), kvůli Jonathanovi se zde vydá Jor-Elovi (S03E22) a jako Kal-El sem uloží první kámen (S04E01).
+- **Fortress of Solitude** ([popis](../03_SVET/MISTA/06_Fortress_of_Solitude.md), širší rámec v přehledu [Krypton a další světy](../03_SVET/03_Krypton_a_dalsi_svety.md)). Škola, soud i dům druhého otce (S05E01, S09E01). Domů si tu připadá až v okamžiku smíru (S10E22).
+- **Daily Planet** ([popis](../03_SVET/MISTA/07_Daily_Planet.md), širší rámec v přehledu [Metropolis a svět](../03_SVET/02_Metropolis_a_svet.md)). Stůl naproti Lois z něj dělá kolegu mezi lidmi (S08E01), telefonní budka převlékárnu (S08E02, S08E16) a místo žádosti o ruku (S10E11), střecha rozhlednu hrdiny (S10E22).
+- **Watchtower** ([popis](../03_SVET/MISTA/08_Watchtower_a_uzemi_hrdinu.md)). Základna, kde musí snášet cizí názor. Tady si nechá odebrat krev na protilátku (S09E03) a pod červeným kryptonitem vypálí na stěnu znak svého rodu (S09E17).
+- **Byt v Metropolis.** Cihlové studio, kam Lois přenáší červenou, žlutou a modrou i jeho starý dalekohled (S10E17, S10E19). `[I]` Domov už není tam, kde ho schovali, ale tam, kde ho znají.
+
+### Zásady pro další psaní
+
+**Dělat**
+- Nechat ho zachraňovat i ve scéně, která má být o něčem jiném, a dát tomu cenu ve vztahu.
+- Lži psát krátké, prosté a trochu trapné. Podezření má budit spíš načasování než obsah.
+- Hněv připravovat předmětem: prasklým nářadím, promáčknutou zárubní. Po něm vždy stud.
+- Rozhodující obrat svěřit člověku, který mu odporuje: Marthě, Chloe, Lois.
+- Barvy používat významově. Odklon od červené a modré znamená krizi nebo cizí vliv.
+- V pozdním období mu dopřát vtip a vědomou radost z masky.
+
+**Nedělat**
+- Nedělat z něj bezchybného světce ani chladného stratéga.
+- Nenechat ho zabít z výpočtu. Ohrožuje ho afekt, ne chladná úvaha.
+- Nepsat proslovy o osudu. Kdo tak mluví, je Kal-El, Jor-El nebo protivník.
+- Neřešit zápletku tím, že zapomene na své schopnosti, bez důvodu ve scéně.
+- Nenechat ho vědomě létat před S10E22; výjimkou je Kal-El (S04E01) a virtuální svět (S10E12).
+- Neopakovat po S10E05 zápletku, v níž Lois tají, kdo je.
+
 ## Kdo to je a co chce
 
 **Vnější cíl.** V prvních letech chce Clark obyčejný život: tým, dívku, přátele a rodiče, kteří se nemusejí bát (S01E01, S01E03, S04E03). Od Swannova odhalení chce navíc vědět, kdo je a proč ho poslali (S02E17). Od osmé sezóny hledá způsob, jak zachraňovat lidi veřejně a přitom si uchovat soukromý život (S08E01, S08E07). V desáté už má cíl jednoznačný: zastavit Darkseida a stát se nadějí, kterou v něm vidí druzí (S10E03, S10E22).
 
-**Vnitřní potřeba.** Potřebuje být znám celý a přesto milován. Proto se tak rychle upne k lidem, před kterými nemusí hrát: ke Kyle (S02E10), Alicii (S03E14), Fineovi (S05E07) nebo Raye (S06E06). `[I]` Druhá, méně zjevná potřeba je sebepřijetí. Dokud se za svůj původ stydí, nedokáže uvěřit, že ho přijmou jiní, a jejich odmítnutí si vyrobí předem.
-
-**Strach.** Když ho nákaza halucinogenem donutí prožít nejhorší představu, neuvidí vlastní smrt, ale Lanu, která ho odmítne, když pozná pravdu (S04E10). Pod vlivem stříbrného kryptonitu se bojí odhalení a zrady nejbližších (S05E07). Třetí strach přináší vzkaz z lodi: že byl poslán vládnout a že v něm dřímá dobyvatel (S02E17). Vrací se, kdykoli málem někoho zabije (S04E12, S05E21, S10E01).
-
-**Slabina.** Rozhoduje za druhé, co smějí vědět. Pokládá to za ochranu, výsledkem ale bývá, že člověk v ohrožení neví, čemu čelí. Vzorec se opakuje od Lany přes Lexe a Karu až k Chloe, které dokonce nechá vymazat vzpomínky (S08E09). K tomu přidává sklon brát každou smrt jako vlastní vinu a sklon jednat dřív, než se zeptá.
-
-**Lež, které věří.** `[I]` „Kdo mě pozná, bude trpět, a proto musím zůstat sám.“ Události mu ji zdánlivě potvrzují: Pete kvůli tajemství skončí zbitý (S03E21), Lana umírá v den, kdy se ho dozví (S05E12), Lionel je kvůli němu zavražděn (S07E16). Každý, kdo pravdu unese, je však důkazem opaku. Nejnázorněji to ukáže výlet do roku 2017, kde mu Lois podává brýle a drží nad ním ochrannou ruku (S10E04). Druhá podoba téže lži zní, že je buď člověk, nebo Kryptoňan. Osmou sezónu uzavře slovy, že Clark Kent je mrtvý (S08E22), desátou tím, že mu oblek podají oba otcové společně (S10E22).
+**Co mu v tom brání.** Chce být poznán, a přitom dělá vše pro to, aby poznán nebyl. Potřebu, strach, sebeklam i hranici, kterou nechce překročit, rozebírá oddíl Psychologie v portrétu výše.
 
 ## Příběh chronologicky
 
@@ -45,7 +194,7 @@ Sezóna ho učí, co smí a co ne. Zjistí, že ho zelený meteorit oslabuje a o
 
 Několikrát si musí vybrat, kým nebude. Zkorumpovaný policista Phelan ho vydírá a Clark se ovládne, ačkoli by ho mohl zabít (S01E09). Když jeho síly přejdou na spolužáka Erica Summerse, prožije pár dní jako člověk, jenže Eric moc zneužívá a Clark si ji vezme zpět. Napoprvé ji dostal, podruhé si ji vybral ([S01E12](../01_CHRONOLOGIE/SEZONA_01/S01E12_Leech.md)). Telepatický chlapec Ryan mu předvede, jaké by to bylo mít bratra a co se stane s výjimečným dítětem u špatných lidí (S01E16).
 
-Ve vztazích platí za dvojí život hned. Schůzku s Lanou opustí, aby zachránil Chloe (S01E05). Laniny narozeniny zmešká a vynahradí jí je autokinem ve stodole (S01E07). Na konci roku se odhodlá k Chloe, vezme ji na ples a slíbí jí celý večer. Pak uslyší o tornádech, nechá ji na parketu a běží za Lanou. Novinář Nixon mezitím natočí důkaz o jeho schopnostech a Jonathan se za ním vrhne do bouře (S01E21).
+Ve vztazích platí za dvojí život hned. Schůzku s Lanou opustí, aby zachránil Chloe (S01E05). Laniny narozeniny zmešká a vynahradí jí je soukromým autokinem s kreslenými filmy (S01E07). Na konci roku se odhodlá k Chloe, vezme ji na ples a slíbí jí celý večer. Pak uslyší o tornádech, nechá ji na parketu a běží za Lanou. Novinář Nixon mezitím natočí důkaz o jeho schopnostech a Jonathan se za ním vrhne do bouře (S01E21).
 
 ### 2. sezóna: pravda o původu
 
@@ -55,17 +204,17 @@ Prsten s červeným kryptonitem poprvé vypustí Kala: Clarka bez zábran, kter�
 
 Paralelně se skládá původ. V jeskyních Kawatche mu Kyla a její dědeček vyloží legendu o Namanovi, který spadl z nebe, a jeho budoucím nepříteli Sageethovi. Kyla jeho schopnosti přijme beze strachu a brzy zemře (S02E10). Disk mu předá kryptonské písmo, Swann jméno, planetu a rodičovský vzkaz plný lásky. Druhý vzkaz z lodi už zní jinak: má lidem vládnout silou. Clark se vyděsí, že byl poslán dobýt Zemi. Jonathan i Swann mu říkají totéž, totiž že o svém osudu rozhoduje sám ([S02E17](../01_CHRONOLOGIE/SEZONA_02/S02E17_Rosetta.md)).
 
-Touha po vlastním druhu ho svede k Cyrusovi, který o sobě tvrdí, že je mimozemšťan (S02E18). Prudkost ho dovede k žalobě, když zbije studenty, kteří ublížili Laně, a ohrozí tím farmu (S02E19). S Lanou se konečně stane párem, jenže Jor-El promluví z lodi: do západu slunce má opustit rodinu a přijmout osud (S02E22). Clark mu odpoví útokem. Loď zničí kryptonitovým klíčem, tlaková vlna převrátí auto rodičů a Martha přijde o dítě. Jonathan se od syna v hněvu odvrátí. Clark uvěří, že je pro všechny nebezpečný, nasadí si červený prsten a odjede na otcově motocyklu ([S02E23](../01_CHRONOLOGIE/SEZONA_02/S02E23_Exodus.md)).
+Touha po vlastním druhu ho svede k Cyrusovi, který o sobě tvrdí, že je mimozemšťan (S02E18). Prudkost ho dovede k žalobě, když zbije studenty, kteří ublížili Laně, a ohrozí tím farmu (S02E19). S Lanou se konečně stane párem, jenže ho začne volat hlas Jor-Ela (S02E22): do západu slunce má opustit rodinu a přijmout osud. Clark odmítne a hlas mu vypálí do hrudi znamení. Odpoví útokem. Loď zničí kryptonitovým klíčem, tlaková vlna převrátí auto rodičů a Martha přijde o dítě. Jonathan se od syna v hněvu odvrátí. Clark uvěří, že je pro všechny nebezpečný, nasadí si červený prsten a odjede na otcově motocyklu ([S02E23](../01_CHRONOLOGIE/SEZONA_02/S02E23_Exodus.md)).
 
 ### 3. sezóna: vina a ztráta spojenců
 
-Tři měsíce žije v Metropolis jako Kal a krade pro gangstera Morgana Edge. Bez prstenu se stydí, a tak si ho nasazuje znovu. Chloe mu právem vyčte, že vyhnanství je jeho volba (S03E01). Jonathan získá od Jor-Ela sílu výměnou za slib, že syna jednou vydá, a v souboji ho dovede k okamžiku, kdy ho Clark může zabít. Rána skončí ve zdi a prsten se roztříští. Clark se vrátí, ale potrestá se: řekne Laně, že Kal je jeho součástí a že spolu nemohou být ([S03E02](../01_CHRONOLOGIE/SEZONA_03/S03E02_Phoenix.md)).
+Tři měsíce žije v Metropolis jako Kal. Krade na vlastní pěst, vykrádá bankomaty i banku, a nakonec přijme zakázku gangstera Morgana Edge na vloupání do LuthorCorpu. Bez prstenu se stydí, a tak si ho nasazuje znovu. Chloe mu právem vyčte, že vyhnanství je jeho volba (S03E01). Jonathan získá od Jor-Ela sílu výměnou za slib, že syna jednou vydá, a v souboji ho dovede k okamžiku, kdy ho Clark může zabít. Rána skončí ve zdi a prsten se roztříští. Clark se vrátí, ale potrestá se: řekne Laně, že Kal je jeho součástí a že spolu nemohou být ([S03E02](../01_CHRONOLOGIE/SEZONA_03/S03E02_Phoenix.md)).
 
 Další měsíce ho učí mezím. Dozví se, že jeho sílu živí Slunce (S03E05), a pozná Jor-Ela jako mladíka, který roku 1961 ve Smallville miloval pozemskou ženu (S03E06). Lex uprostřed duševního zhroucení uvidí jeho schopnosti. Lionel ho dá zavřít a připravit o vzpomínky, Clark s pomocí zaváhá, a když přijde, už je pozdě. O sedmi vymazaných týdnech Lexovi mlčí, protože ztráta paměti chrání i jeho ([S03E09](../01_CHRONOLOGIE/SEZONA_03/S03E09_Asylum.md)). Tady se z ochranné lži stává spoluvina `[I]`.
 
 Když po úrazu dočasně oslepne, probudí se mu supersluch. Jedním z prvních rozhovorů, které zachytí, je ten, z něhož pozná, že o něm Chloe donášela Lionelovi (S03E10). Přátelství obnoví až dohoda, že Chloe přestane pátrat (S03E11). Pete naopak žádá, aby Clark své schopnosti půjčoval (S03E13), a nakonec odejde z města, protože tajemství neunese (S03E21). Alicia Baker je první dívka, s níž nemusí nic skrývat, jenže její láska se změní v pokus o vraždu Lany (S03E14).
 
-Finále mu odebere všechno. V Lexově sídle najde místnost plnou materiálů o sobě a přátelství ukončí. Lanu nestihne na letišti, protože ji uvidí s Lexem a odejde. Dívka, která se vydává za Karu z Kryptonu, ho láká do jeskyně. Jonathan její podvod odhalí a Jor-El ho začne škrtit. Clark nakonec nevstoupí do světla kvůli osudu, ale aby zachránil otce ([S03E22](../01_CHRONOLOGIE/SEZONA_03/S03E22_Covenant.md)).
+Finále mu odebere všechno. V Lexově sídle najde místnost plnou materiálů o sobě. Na letiště za Lanou dorazí ve chvíli, kdy se loučí s Lexem. Ona ho zahlédne, on však beze slova zmizí a zanechá jen bílou růži. U soudu pak ještě svědčí proti Lionelovi a Lexovi oznámí, že jejich přátelství skončilo. Dívka, která se vydává za Karu z Kryptonu, ho láká do jeskyně. Jonathan její podvod odhalí a Jor-El ho začne škrtit. Clark nakonec nevstoupí do světla kvůli osudu, ale aby zachránil otce ([S03E22](../01_CHRONOLOGIE/SEZONA_03/S03E22_Covenant.md)).
 
 ### 4. sezóna: poslední rok dětství
 
@@ -85,21 +234,21 @@ Profesor Milton Fine se mu představí jako spojenec z Kryptonu. Ve skutečnosti
 
 Pak přijde nejtěžší den jeho mládí. Vezme Lanu do Pevnosti, řekne jí pravdu a požádá ji o ruku. Ona souhlasí a ještě téže noci zahyne při honičce s Lexem. Clark si od Jor-Ela vyprosí návrat na začátek dne, pravdu tentokrát zamlčí, Lana se s ním rozejde a přežije. Zemře Jonathan ([S05E12](../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md)). Vědomost, že by ho Lana přijala, si nechává pro sebe.
 
-Zármutek ho mění. Chce zabít zloděje otcových hodinek a zastaví ho výchova, ne slabost (S05E13). O několik týdnů později Laně do očí řekne, že ji nemiluje, protože ji chce od sebe osvobodit (S05E16). Žene ji tím k Lexovi (S05E20). Fine v podobě Jonathana ho navede na Lionela a Clark Lionela bije, dokud mu nedojde, že skutečný otec by po něm vraždu nechtěl (S05E21). Jor-El mu dá dýku a příkaz zabít Lexe, budoucí Zodovu schránku. Clark odmítne vraždit člověka, vrhne ji po Fineovi a právě tím Zodovi otevře bránu. Skončí uvězněný v Phantom Zone ([S05E22](../01_CHRONOLOGIE/SEZONA_05/S05E22_Vessel.md)). Hodnoty si uhájil, svět ne.
+Zármutek ho mění. Chce zabít zloděje otcových hodinek a zastaví ho výchova, ne slabost (S05E13). O několik týdnů později Laně do očí řekne, že ji nemiluje, protože ji chce od sebe osvobodit (S05E16). Žene ji tím k Lexovi (S05E18) a dozví se to až později (S05E20). Fine v podobě Jonathana ho navede na Lionela a Clark Lionela bije, dokud mu nedojde, že skutečný otec by po něm vraždu nechtěl (S05E21). Jor-El mu dá dýku a příkaz zabít Lexe, budoucí Zodovu schránku. Clark odmítne vraždit člověka, vrhne ji po Fineovi a právě tím Zodovi otevře bránu. Skončí uvězněný v Phantom Zone ([S05E22](../01_CHRONOLOGIE/SEZONA_05/S05E22_Vessel.md)). Hodnoty si uhájil, svět ne.
 
 ### 6. sezóna: odpovědnost za uprchlíky
 
-Uteče s pomocí Rayi, společnice svého otce, a Zoda vyžene krystalem s erbem rodu El. Při útěku ale z Phantom Zone uniknou další vězni a Clark si jejich pochytání určí jako osobní dluh ([S06E01](../01_CHRONOLOGIE/SEZONA_06/S06E01_Zod.md)). Kvůli němu odloží výcvik i nabídku Olivera Queena. Raya, která mu o Jor-Elovi vypráví s obdivem, za tuto prodlevu zaplatí životem (S06E06).
+Uteče s pomocí Rayi, někdejší Jor-Elovy pomocnice, která tam zůstane, a Zoda vyžene krystalem s erbem rodu El. Při útěku ale z Phantom Zone uniknou další vězni a Clark si jejich pochytání určí jako osobní dluh ([S06E01](../01_CHRONOLOGIE/SEZONA_06/S06E01_Zod.md)). Kvůli němu odloží výcvik i nabídku Olivera Queena. Raya se dostane na Zemi, vypráví mu o Jor-Elovi s obdivem a zemře, když ho v Pevnosti kryje vlastním tělem před uprchlým Baernem (S06E06).
 
 Oliver, Green Arrow, je první hrdina, který mu nastaví zrcadlo: Clark hájí zákon, Oliver výsledky (S06E04). S jeho týmem poprvé zažije rovnocenné spolubojovníky, ale zůstat s nimi odmítne, dokud neuklidí po sobě (S06E11). Titana v aréně nechtěně zabije jeho vlastním hrotem a vyděsí ho, že se mu boj líbil (S06E17). V sezóně tak roste nejen odpovědnost, ale i záliba v síle `[I]`.
 
-Lana mezitím čeká dítě s Lexem a chystá se za něj provdat. Clark jí ustoupí (S06E10). V přeludu, kde je blázen bez schopností a s Lanou šťastný, si uvědomí, že by pro takový život obětoval téměř cokoli (S06E12). Pod červeným kryptonitem přeruší zásnubní oslavu a Lexe málem uškrtí (S06E13). Před svatbou sebere odvahu říct pravdu, jenže Lana ji už z vlastní zkoušky zná a Lionel ji vydíráním přinutí Lexe si vzít (S06E16). V zavalených tunelech si oba bývalí přátelé řeknou, co mezi nimi zůstalo, a navzájem si zachrání život. Přátelství to nevzkřísí (S06E19).
+Lana mezitím čeká dítě s Lexem a chystá se za něj provdat. Clark jí ustoupí (S06E10). V přeludu, kde je blázen bez schopností a s Lanou šťastný, si uvědomí, že by pro takový život obětoval téměř cokoli (S06E12). Pod červeným kryptonitem přeruší zásnubní oslavu a Lexe málem uškrtí (S06E13). Před svatbou sebere odvahu říct pravdu, Lana ho však zastaví dřív, než ji vysloví, a slíbí, že za ním přijde. Pak si ho sama vyzkouší a uvidí jeho schopnosti. Lionel jí pohrozí Clarkovou smrtí, a tak si Lexe vezme a Clarkovi důvod neřekne (S06E16). V zavalených tunelech si oba bývalí přátelé řeknou, co mezi nimi zůstalo, a navzájem si zachrání život. Přátelství to nevzkřísí (S06E19).
 
 Když Lana od Lexe odchází, Clark jí konečně sám poví, že není ze Země. Ona ho políbí. Krátce nato její auto exploduje a Clark jde Lexe zabít. V přehradě se místo toho střetne s posledním uprchlíkem, který z jeho DNA vytvoří dvojníka Bizarra ([S06E22](../01_CHRONOLOGIE/SEZONA_06/S06E22_Phantom.md)).
 
 ### 7. sezóna: domov místo osudu
 
-Bizarra porazí s pomocí slunečního světla (S07E01) a na dně přehrady najde stopu po sestřenici Kaře. Poprvé je učitelem on (S07E02) a opakuje Jonathanovy zákazy (S07E03). Lana se vrátí živá, nastěhuje se na farmu a Clark si chce hrát na klidný domov. Nese to s sebou lži z obou stran: ona tajně sleduje Lexe a vězní Lionela, on tají krystal s otiskem své matky (S07E04, S07E06). Když Lana na čas dostane jeho schopnosti, pozná, k čemu je sama ochotná (S07E07).
+Bizarra porazí s pomocí slunečního světla (S07E01) a na dně přehrady najde stopu po sestřenici Kaře. Poprvé je učitelem on (S07E02) a opakuje Jonathanovy zákazy (S07E03). Lana se vrátí živá, nastěhuje se na farmu a Clark si chce hrát na klidný domov. Klid stojí na lžích: ona tajně sleduje Lexe (S07E04) a nechala věznit Lionela (S07E05), on před Karou skrývá krystal s DNA své matky (S07E06). Když Lana na čas dostane jeho schopnosti, pozná, k čemu je sama ochotná (S07E07).
 
 Z krystalu zaslechne matčin hlas a navzdory Jor-Elovu zákazu ho použije. Obejme Laru, ale s ní ožije i Zor-El. Aby zachránil Zemi, musí Clark krystal zničit a matku ztratit znovu ([S07E08](../01_CHRONOLOGIE/SEZONA_07/S07E08_Blue.md)). Jor-El ho za neposlušnost zmrazí. Víc než měsíc žije místo něj na farmě Bizarro a Lana si s ním rozumí tak dobře, že rozdíl nepozná (S07E10). Pro Clarka je to rána, kterou nejde svést na nepřítele `[I]`.
 
@@ -121,9 +270,9 @@ Davis Bloome, lidská podoba Doomsdaye, rozloží jeho zásady. Clark ho chce po
 
 ### 9. sezóna: černý kabát
 
-Trénuje u Jor-Ela, nosí černý kabát s erbem a tvrdí, že pouta k lidem přeťal. Neletí, protože se podle Jor-Ela stále považuje za člověka. První, co po návratu Lois udělá, je zavolat jí jako Blur. Chloe ho prosí, aby vrátil čas a zachránil Jimmyho. Odmítne, protože posledně za takový zásah zaplatil otcem ([S09E01](../01_CHRONOLOGIE/SEZONA_09/S09E01_Savior.md)). Do redakce a k civilnímu životu se vrátí kvůli Lois i kvůli sobě (S09E02).
+Trénuje u Jor-Ela, nosí černý kabát s erbem a tvrdí, že pouta k lidem přeťal. Neletí, protože se podle Jor-Ela stále považuje za člověka. Když se Lois vrátí, zachrání ji z řítícího se vlaku a pak jí zavolá jako Blur, ačkoli sám uznává, že ji měl nechat být. Chloe ho prosí, aby vrátil čas a zachránil Jimmyho. Odmítne, protože posledně za takový zásah zaplatil otcem ([S09E01](../01_CHRONOLOGIE/SEZONA_09/S09E01_Savior.md)). Do redakce a k civilnímu životu se vrátí kvůli Lois i kvůli sobě (S09E02).
 
-Poprvé ji políbí bez kouzla, drogy a převleku (S09E06). Záhy ztratí i mladou podobu Jor-Ela, klona, který mu zemře v náručí a požádá ho, aby zachránil Zoda (S09E07). Lois mu na okamžik dojde na stopu a Chloe ji zmate hovorem s napodobeným hlasem Blura a Clark „přizná“ jen krátkozrakost (S09E08). Pak uvidí z jejích vzpomínek budoucnost, kde Zod vládne pod rudým sluncem, on sám je bez sil a přátelé ho nenávidí, protože je opustil. Vyvodí z toho dvě věci: Kandořanům nabídne pomoc a s Lois začne chodit ([S09E09](../01_CHRONOLOGIE/SEZONA_09/S09E09_Pandora.md)).
+Poprvé ji políbí bez kouzla, drogy a převleku (S09E06). Záhy ztratí i mladou podobu Jor-Ela, klona, který mu zemře v náručí a požádá ho, aby zachránil Zoda (S09E07). Lois mu na okamžik přijde na stopu. Chloe ji zmate hovorem s napodobeným hlasem Blura a Clark se „přizná“ jen ke krátkozrakosti (S09E08). Pak uvidí z jejích vzpomínek budoucnost, kde Zod vládne pod rudým sluncem, on sám je bez sil a Chloe mu nedokáže odpustit, že odešel bojovat sám. Vyvodí z toho dvě věci: Kandořanům nabídne pomoc a s Lois začne chodit ([S09E09](../01_CHRONOLOGIE/SEZONA_09/S09E09_Pandora.md)).
 
 Důvěra k Zodovi se rozsype. Clark mu sice pohrozí, když ohrozí Lois (S09E10), ale oživí ho vlastní krví a tím mu nevědomky vrátí schopnosti (S09E14). Doctor Fate a Hawkman mu mezitím řeknou, že jeho úkolem je vést ostatní, ne bojovat sám (S09E11). Vztah s Lois se láme na tom, že Clark žárlí sám na sebe: Blurovi se svěřuje, s Clarkem se rozejde ([S09E20](../01_CHRONOLOGIE/SEZONA_09/S09E20_Hostage.md)).
 
@@ -131,11 +280,11 @@ Aby Kandořané opustili Zemi, musí použít Book of Rao, která odnese i jeho.
 
 ### 10. sezóna: hrdina na světle
 
-Lois vytáhne dýku a on ožije, aniž tuší, kdo mu pomohl. Euforii ukončí Lexův klon LX-13: Clark ho v hněvu začne škrtit. Jor-El mu vyčte pýchu, odepře mu oblek a prohlásí, že spasitelem nebude. Jonathan se mu zjeví a věří mu ([S10E01](../01_CHRONOLOGIE/SEZONA_10/S10E01_Lazarus.md)). Clark vymění černou za červenou bundu a modré tričko (S10E02). Darkseid ho napadne skrze pochybnosti a Kara mu řekne, že v tomto stavu bojovat nesmí (S10E03).
+Lois vytáhne dýku a on ožije, aniž tuší, kdo mu pomohl. Lexův klon LX-13 ho vyprovokuje tak, že ho Clark v hněvu začne škrtit. Vzápětí stihne zachránit Lois i zachytit padající glóbus Daily Planet a opojí ho vlastní moc. Euforii ukončí Jor-El: vyčte mu pýchu, odepře mu oblek a prohlásí, že spasitelem nebude. Jonathan se mu zjeví a věří mu ([S10E01](../01_CHRONOLOGIE/SEZONA_10/S10E01_Lazarus.md)). Clark vymění černou za červenou bundu a modré tričko (S10E02). Darkseid ho napadne skrze pochybnosti a Kara mu řekne, že v tomto stavu bojovat nesmí (S10E03).
 
 Brainiac 5 ho provede třemi zastávkami. V minulosti se dozví, že Jonathan zemřel vlastní volbou, když ho bránil před Lionelem. V přítomnosti uvidí opuštěného Olivera. V roce 2017 potká své nemotorné obrýlené já a Lois, která o všem ví. Zakope otcovy hodinky, řekne Lois, že ji miluje, a při tanci se s ní nevědomky vznese ([S10E04](../01_CHRONOLOGIE/SEZONA_10/S10E04_Homecoming.md)). Hned v dalším díle se jí přizná a ona se zeptá, proč mu to tak dlouho trvalo ([S10E05](../01_CHRONOLOGIE/SEZONA_10/S10E05_Isis.md)).
 
-Teď se učí partnerství. Musí přestat Lois odklízet z cesty (S10E06), sdílet s ní i strach (S10E09) a pustit ji do týmu. Na Earth-2 potká svou podobu vychovanou Lionelem, Ultramana, a pochopí, že hrdinu z něj neudělala krev, ale Kentovi (S10E10). Požádá Lois o ruku a brzy nato ve zlosti odešle Sladea do Phantom Zone bez soudu (S10E11). Od Chloe se ve virtuální realitě učí, jaké je stát na druhé straně tajemství (S10E12). Nakonec obrátí vlastní masku: hrdina bude ukazovat tvář, převlekem se stane civilista s brýlemi (S10E14).
+Teď se učí partnerství. Musí přestat Lois odklízet z cesty (S10E06), sdílet s ní i strach (S10E09) a pustit ji do týmu. Zrcadlová skříňka ho prohodí s Clarkem Luthorem, dvojníkem z Earth-2, kterého vychoval Lionel a kterému se tam říká Ultraman. Clark se octne v jeho životě a pochopí, že hrdinu z něj neudělala krev, ale Kentovi (S10E10); tváří v tvář se střetnou až později (S10E17). Požádá Lois o ruku a brzy nato ve zlosti odešle Sladea do Phantom Zone bez soudu (S10E11). Od Chloe se ve virtuální realitě učí, jaké je stát na druhé straně tajemství (S10E12). Nakonec obrátí vlastní masku: hrdina bude ukazovat tvář, převlekem se stane civilista s brýlemi (S10E14).
 
 Conner mu umožní zopakovat Kentovské rodičovství i jeho chyby (S10E16). Jonathan z Earth-2 mu předvede, čím by otec byl bez něj, a Clark se rozhodne farmu prodat (S10E17). Kvůli zkoušce, v níž málem zemřel, vypne Jor-Elovu konzoli a prohlásí, že už ho nemůže vést žádný z otců (S10E20). Je to poslední omyl. U oltáře odmítne bojovat s ovládnutým Oliverem a vírou v něj ho vrátí zpět, nad Zemí však stane Apokolips a Clark uzná, že minulost nesmí zahodit ([S10E21](../01_CHRONOLOGIE/SEZONA_10/S10E21_Finale_Part_1.md)). Závěr rozebírá oddíl „Konec postavy“.
 
@@ -180,7 +329,7 @@ Jor-El vstupuje jako hlas, který rozkazuje, vyhrožuje a vypálí synovi znamen
 Nejdelší a nejzacyklenější vztah. Začíná pohledem z podkroví a kamenem, který mu brání přiblížit se (S01E01). Dvakrát ji získá a brzy se jí vzdá z viny (S02E22, S03E02). Lana opakovaně nežádá dokonalost, ale upřímnost (S03E07, S03E22). Po společném začátku v páté sezóně (S05E01) se pravdu dozví jen v dni, který byl vrácen (S05E12), a Clark ji od sebe nakonec odežene lží (S05E16). Její manželství s Lexem je zčásti důsledkem jeho mlčení `[I]`. Když už pravdu zná, vyjde najevo, že tajemství nebylo jediným problémem: na farmě si lžou navzájem (S07E04, S07E07) a oba to nakonec přiznají (S07E11). Loučí se dvakrát, nejprve nahrávkou (S07E20), potom s kryptonitem v těle (S08E14). Fotografii uloží a kapitolu uzavře (S09E03).
 
 ### Lex Luthor
-Zachrání mu život a zalže mu v téže scéně (S01E01). Lex nabízí přátelství, dary i pomoc a zároveň Clarka zkoumá, Clark přátelství přijímá a zároveň tají, čeho si všiml. Oba mají pravdu a oba klamou. Po bilanci v Lexově tajné místnosti (S03E22) se ještě jednou smíří (S04E04) a Lex ho nazve bratrem (S04E16). Definitivně se rozejdou, když Lexova zvědavost ohrozí rodinu (S05E02) a jejich spor se spojí s bojem o Lanu. Clark ho přesto odmítne zabít na Jor-Elův rozkaz (S05E22), chce ho však zabít v afektu dvakrát (S06E22, S08E14). Poslední upřímný pokus o záchranu platí dítěti v Lexově mysli (S07E12). V sídle Luthorů se mu nakonec omluví, že ho nedokázal zachránit, a slíbí, že ho vždy zastaví (S10E22).
+Zachrání mu život a zalže mu v téže scéně (S01E01). Lex nabízí přátelství, dary i pomoc a zároveň Clarka zkoumá, Clark přátelství přijímá a zároveň tají, čeho si všiml. Oba mají pravdu a oba klamou. Po bilanci v Lexově tajné místnosti (S03E22) se ještě jednou smíří (S04E04) a Lex ho nazve bratrem (S04E16). Definitivně se rozejdou v páté sezóně, když Lexova zvědavost ohrozí rodinu a jejich spor se spojí s bojem o Lanu. Clark ho přesto odmítne zabít na Jor-Elův rozkaz (S05E22), chce ho však zabít v afektu dvakrát (S06E22, S08E14). Poslední upřímný pokus o záchranu platí dítěti v Lexově mysli (S07E12). V sídle Luthorů se mu nakonec omluví, že ho nedokázal zachránit, a slíbí, že ho vždy zastaví (S10E22).
 
 ### Lionel Luthor
 Hrozba, vězeňský spoluhráč, prostředník a nakonec téměř otec. Lionel ho dá zkoumat Garnerem (S03E19), prožije s ním výměnu těl, z níž vyjde částečně proměněn (S04E06), a jako Jor-Elova schránka mu pomáhá (S05E03, S05E19). Laně zničí život vydíráním, aby chránil Clarka (S06E16). Clark mu přestane věřit právě ve chvíli, kdy mluví pravdu (S07E14, S07E15), a jeho smrt si vyčítá (S07E16). Lionel z Earth-2 mu později ukáže, co by z něj vychoval (S10E10).
@@ -189,16 +338,16 @@ Hrozba, vězeňský spoluhráč, prostředník a nakonec téměř otec. Lionel h
 Zprvu je do něj zamilovaná a Clark ji zraní bez zlého úmyslu (S01E21, S02E16). Žárlivost ji dovede k dohodě s Lionelem (S02E23, S03E10). Obrat přijde, když jeho sílu uvidí a místo článku mlčí (S04E12). Od přiznání v Yukonu je jeho hlavní spojenkyní (S05E01). Dynamika se v osmé sezóně převrátí: on jí vezme vzpomínky (S08E09), ona kvůli němu odejde s vrahem (S08E20). Po Jimmyho smrti je mezi nimi chlad (S09E01), Watchtower z ní dělá strážkyni, která rozhoduje i proti němu (S09E13). Smíří se v deváté (S09E16) i desáté sezóně, kdy Clark konečně pozná, jaké je být tím, komu se tají (S10E12).
 
 ### Lois Lane
-Najde ho nahého v poli a od první chvíle si s ním neví rady (S04E01). Dobírají se a v nebezpečí okamžitě fungují (S04E02). Zastaví ho, když málem zabije (S04E12), a stará se o něj, aniž zná důvod jeho smutku. V Daily Planet ho učí řemeslu (S08E02). Jeho city k ní odhalí dřív cizí síla než on sám (S08E08). Následuje podivný trojúhelník se dvěma muži v jedné osobě (S08E19, S09E18), rozchod (S09E20) a polibek, po němž ví (S09E21). Tajemství ji neodradí, naopak si ho řekne o rovnocennost (S10E06, S10E09). Před svatbou se bojí, že krade jeho čas světu (S10E20). Clark v ní vidí svou největší sílu, zatímco Lana pro něj byla hlavně ztracený normální život `[I]`.
+Najde ho nahého v poli a od první chvíle si s ním neví rady (S04E01). Dobírají se a v nebezpečí okamžitě fungují (S04E02). Zastaví ho, když málem zabije (S04E12), a stará se o něj, aniž zná důvod jeho smutku. V Daily Planet ho první den převlékne a zaučuje po svém (S08E02). Jeho city k ní odhalí dřív cizí síla než on sám (S08E08). Následuje podivný trojúhelník se dvěma muži v jedné osobě (S08E19, S09E18), rozchod (S09E20) a polibek, po němž ví (S09E21). Tajemství ji neodradí, naopak si ho řekne o rovnocennost (S10E06, S10E09). Před svatbou se bojí, že krade jeho čas světu (S10E20). Clark v ní vidí svou největší sílu, zatímco Lana pro něj byla hlavně ztracený normální život `[I]`.
 
 ### Pete Ross
-Nejlepší přítel, první zasvěcený spolužák (S02E03). Unese pravdu, ale ne její tíhu: závidí (S03E13), kvůli tajemství ho mučí a z města odchází, aby ho neprozradil (S03E21). Po letech mu vyčte, co ho mlčení stálo (S07E13).
+Nejlepší přítel, první zasvěcený spolužák (S02E03). Unese pravdu, ale ne její tíhu: závidí (S03E13), kvůli tajemství ho mučí a z města odchází, aby ho neprozradil (S03E21). Po letech mu vyčte, co ho mlčení stálo, nakonec ale uzná, že z něj mluvila žárlivost, a omluví se (S07E13).
 
 ### Oliver Queen a tým
 Rivalové kvůli Lois i metodám (S06E04), později spojenci (S06E11). Clark mu zatají, že jeho rodiče dal zabít Lionel (S08E03), Oliver jemu, že zavraždil Lexe (S08E21). Po Jimmyho smrti se oba rozpadnou. Smíří se (S09E05), Oliver jde Clarkovi za svědka (S10E11) a Clark mu na svatbě vrátí svobodnou vůli jen tím, že se ho nevzdá (S10E21). Arthur, Victor, Bart, Dinah, Courtney a Carter mu postupně ukazují, že na poslání nemusí být sám (S06E11, S09E11, S10E09).
 
 ### Kara, Tess, Conner a další
-Kaře je nejdřív přísným opatrovníkem (S07E03) a nechá ji v nevědomosti, když ztratí paměť (S07E13). V desáté sezóně učí ona jeho (S10E03). Tess nedůvěřuje, protože ho sleduje a zradila Kandořanům Zemi, ale omluví se jí za to, že ji soudil (S10E10); ještě předtím jí s Oliverem svěří Watchtower (S10E05). Conner je zkouška, zda umí být otcem (S10E16). Alicia je láska bez masky, kterou neochránil (S04E12), Ryan první bratr, kterého nezachránil (S02E08). Jimmy se o Clarkovi dozví pravdu až v den své smrti (S08E22).
+Kaře je nejdřív přísným opatrovníkem (S07E03) a nechá ji v nevědomosti, když ztratí paměť (S07E13). V desáté sezóně učí ona jeho (S10E03). Tess nedůvěřuje, protože ho sleduje a vypustila na Zemi Kandořany, ale omluví se jí za to, že ji soudil (S10E10); ještě předtím jí s Oliverem svěří Watchtower (S10E05). Conner je zkouška, zda umí být otcem (S10E16). Alicia je láska bez masky, kterou neochránil (S04E12), Ryan první bratr, kterého nezachránil (S02E08). Jimmy se o Clarkovi dozví pravdu až v den své smrti (S08E22).
 
 ## Schopnosti, slabiny a předměty
 
@@ -212,7 +361,8 @@ Zdrojem Clarkovy síly je žluté Slunce (S03E05). Schopnosti se objevují skoke
 | Dlouhý skok | S02E12 | Dlouho mu nahrazuje let |
 | Supersluch | S03E10 | Probudí se při slepotě |
 | Superdech | S06E02 | Objeví se s rýmou |
-| Mrazivý dech | S09E17 | |
+| Mrazivý dech | S09E03 | Zchladí Loisinu kávu; naplno ho použije v S09E17 |
+| Telepatie | S09E04 | Dočasný dar od Jor-Ela, týž díl o něj přijde |
 | Mikroskopický zrak | S10E14 | Najde stopu inkoustu na mrtvém |
 | Let | S04E01 jako Kal-El, vědomě S10E22 | Bezděčné vznášení S01E02 a S10E04, ve virtuálním světě S10E12 |
 
@@ -221,8 +371,6 @@ Zdrojem Clarkovy síly je žluté Slunce (S03E05). Schopnosti se objevují skoke
 **Krev a tělo.** Jeho krev léčí a oživuje. Proto o ni usilují Luthorové (S03E15), proto z ní vznikne protilátka (S09E03), Zod s obnovenými silami (S09E14) i Conner (S10E16).
 
 **Předměty.** Loď (S01E01, zničena S02E23), osmihranný klíč (S02E17), tři kameny spojené v Crystal of Knowledge (S04E22), krystal s erbem rodu El (S06E01, S10E11), prsten Legie (S08E11), otcovy hodinky (S05E13, pohřbené v S10E04), Book of Rao (S09E20) a brýle (jako převlek od S10E14). Oblek od Marthy poprvé uvidí v S09E21, Jor-El ho zadrží v S10E01 a Clark ho přijme v S10E22.
-
-**Místa.** Podkroví stodoly je jeho útočiště a zpovědnice (S01E01). Pevnost je školou, soudem i domovem druhého otce (S05E01, S10E22). Suterén a střecha Daily Planet jsou místa, kde se obě jeho totožnosti střídají (S08E15, S10E22).
 
 ## Tajemství
 
@@ -252,29 +400,7 @@ Clark skrývá tři vrstvy: že má schopnosti, že není člověk a že mu vzka
 | Zod | S09E07, zřejmě při Jor-Elově pohřbu `[I]` | Zneužije jeho soucit (S09E14) |
 | Lois Lane | Několikrát zapomene (S04E19, S06E13, S08E15); natrvalo S09E21 | Čeká, až jí to řekne sám (S10E05) |
 
-Z tabulky plyne vzorec užitečný pro psaní: dobrovolně řekne Clark pravdu málokdy. Většinu lidí předběhne náhoda, a když pravdu sám nabídne, bývá to z lásky (Pete, Lana, Lois), nikdy z výpočtu `[I]`.
-
-## Charakteristické rysy, mluva a chování
-
-**Povaha.** Věří, že v každém je něco dobrého, a dává druhé i třetí šance: Lexovi, Lionelovi, Davisovi, Zodovi, Tess, Oliverovi. Někdy tím zachrání člověka (S10E10, S10E21), jindy umožní vraždu (S08E22, S09E14). Je skromný, vázaný na domov a k dětem i mladším přistupuje jako starší bratr (S01E16, S04E05, S04E20).
-
-**Jak zachází s emocemi.** Polyká je. Martha mu řekne, že to, co vykřičel pod červeným kryptonitem, v něm bylo celou dobu (S06E13). Dusí-li je dlouho, vybuchne násilím, téměř vždy kvůli blízkým: zbije studenty (S02E19), škrtí Westcotta (S04E12), bije Lionela (S05E21) a dusí Lexův klon (S10E01). Po výbuchu následuje stud a stažení.
-
-**Jak lže.** Špatně a stručně. `[I]` Místo propracované historky nabídne nejbližší banalitu, uhne očima nebo přejde na starost o druhého. Pracuje s polopravdou: Lois se přizná ke krátkozrakosti (S09E08), Laně k pocitům, ale ne k důvodu (S03E14). Bez paměti mu lhaní připadá nesmyslné (S04E19), takže tajnůstkářství není jeho povaha, ale zvyk `[I]`. Zároveň těžce nese, když se tají něco jemu (S03E10, S09E20). Wiki ho v tom otevřeně nazývá pokrytcem.
-
-**Mluva.** `[I]` Mluví klidně, v krátkých větách a bez cizích slov. S rodiči je přímý, s Lanou opatrný a nedokončuje věty, s Lexem zdvořilý s podtónem výčitky, s Chloe věcný a pobavený, s Lois ironický. Nenadává. Vážné věci sděluje jako osobní závazek, ne jako program. Dobře to ukazuje jeho poslední replika k Zodovi: „You already destroyed my first home. I won't let you take this one.“ (Clark, S09E21). Jako Blur mluví přes měnič hlasu slavnostněji a upřímněji než naživo (S08E19, S09E01).
-
-**Tělo a zvyky.**
-- Zmizí uprostřed rozhovoru, jakmile se druhý otočí (S01E01, S06E13). Lois mu zvuk odběhnutí jednou sama předvede (S10E14).
-- Chodí pozdě, nebo nepřijde vůbec, protože zachraňoval (S01E07, S08E15).
-- Bojí se výšek, k čemuž se přizná Laně (S01E15), a přesto vzlétne balonem kvůli Ryanovi (S02E08).
-- S tíhou odchází do stodoly, rozebírá ji prací na farmě: překládá balíky sena, dokud ho vztek nepřejde (S06E16).
-- Nosí červenou bundu a modré tričko, tak nápadně, že ho podle nich Jimmy pozná (S08E07). Po devátou sezónu volí černou (S09E01), pak se k barvám vrátí (S10E02).
-- V boji se drží zpátky, odhazuje a odzbrojuje. Když přestane, je to signál, že něco není v pořádku (S06E17, S09E17).
-
-**Kal, Kal-El a „Clark Kent“ s brýlemi.** Pro psaní je užitečné rozlišit čtyři tváře. *Kal* je hravý, sobecký a krutě upřímný (S02E04, S03E01). *Kal-El* je bez vazeb, mluví o osudu a nezná matku (S04E01). *Clark bez paměti* je otevřený a důvěřivý (S04E19). *Maska reportéra* z desáté sezóny přidává nešikovnost, omluvy a sehnutá ramena, která Clark po Boosterově vystoupení hraje už s chutí (S10E14, S10E18).
-
-**Zásada nezabíjet.** Vysloví ji mnohokrát, naposledy v aréně, kde odhodí zbraň pod nohy poraženého (S10E19). Hranicí je pro něj člověk či bytost s duší. Brainiaca zničí s odůvodněním, že je to stroj (S07E20). Od desáté sezóny už neplatí jen „nezabiju tě“, ale i „nevzdám tě“ (S10E21).
+Z tabulky plyne vzorec užitečný pro psaní: dobrovolně řekne Clark pravdu málokdy. Většinu lidí předběhne náhoda, a když pravdu sám nabídne, bývá to z lásky nebo přátelství (Pete, Lana, Lois). Jediným tahem z nouze je veřejné přiznání pod Lindiným vydíráním, a to vezme zpět (S08E15) `[I]`.
 
 ## Konec postavy
 
@@ -305,3 +431,5 @@ V Pevnosti mu Jor-El řekne, že je na něj hrdý, a dodá, že hrdinu z něj ud
 
 - Ověřené soubory epizod a přehledy sezón: [1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md), [2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md), [3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md), [4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md), [5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md), [6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md), [7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md), [8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md), [9](../01_CHRONOLOGIE/SEZONA_09/00_PREHLED.md), [10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)
 - https://smallville.fandom.com/wiki/Clark_Kent (povahové rysy, rok narození, poznámky k obleku a brýlím, komiksové pokračování)
+- https://smallville.fandom.com/wiki/Loft, https://smallville.fandom.com/wiki/Kent_house, https://smallville.fandom.com/wiki/Clark_and_Lois%27_apartment (popis Clarkových míst)
+- Oddíly Quotes, Notes a Trivia u jednotlivých epizod na Smallville Wiki (výroky, oblečení, herecké poznámky)

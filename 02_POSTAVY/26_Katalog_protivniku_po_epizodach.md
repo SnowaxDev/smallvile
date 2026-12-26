@@ -26,11 +26,11 @@ Přehled řady: [Sezóna 1](../01_CHRONOLOGIE/SEZONA_01/00_PREHLED.md)
 | S01E07 | Jodi Melville | meteoritem nakažený | vysává tuk z živých tvorů | nezvladatelný hlad po hubnutí | Sám: zarazí ji vlastní odraz, Clark ji kryje při výbuchu | Nejasné: jede do nemocnice |
 | S01E08 | Earl Jenkins | meteoritem nakažený | ničivé třesy | najít Level Three a lék | Clark: vytáhne ho z hroutící se lávky | Vazba: v péči lékařů |
 | S01E09 | Sam Phelan | člověk | vydírání, nastražená vražda | využít Clarkovy schopnosti | Společně: Clark ho vydá strážím muzea | Smrt: v přestřelce |
-| S01E10 | Jeff Palmer | meteoritem nakažený | neviditelnost z krému ze zelené růže | vynutit Amy místo u Lexe | Clark: zviditelní ho vylitá barva | Vazba: sanitka, nebo zatčení `[R]` |
+| S01E10 | Jeff Palmer | meteoritem nakažený | neviditelnost z krému ze zelené růže | prosadit sestru Amy u Lexe | Clark: zviditelní ho vylitá barva | Vazba: sanitka, nebo zatčení `[R]` |
 | S01E11 | Bob Rickman | meteoritem nakažený | podání ruky podrobí vůli | získat půdu pro továrnu | Jiní: Kyle Tippet jej přetlačí stejnou mocí | Smrt: zastřelí se |
 | S01E12 | Eric Summers | jiné | Clarkovy schopnosti přenesené bleskem | vzdor proti otci a šikaně | Clark: náhrdelník a proud vrátí moc | Náprava: přijde o síly, později Belle Reve |
 | S01E13 | Wade Mahaney, Derek Fox, Scott Bowman | meteoritem nakažený | tetováním získaný průchod hmotou | loupeže, vydírání Lexe | Sám: Wadeovi vyprchá moc pod padajícím autem | Smrt: Wade; ostatní zatčeni |
-| S01E14 | Roy Rothman | člověk | únos a mučení | odplata za sestru Amandu | Clark: mrští jím o sloup | Nejasné |
+| S01E14 | Roy Rothman | člověk | únos a mučení | odplata za sestru Amandu | Clark: mrští jím o sloup | Nejasné: zdroje mlčí |
 | S01E15 | květ Nicodemus (Steven Hamilton) | jiné | pyl ruší zábrany, pak zabíjí | vedlejší účinek Lexova výzkumu | Společně: Clark a lék z rukopisu | Zničeno: Hamilton bádá dál |
 | S01E16 | James Gibson a Debra | člověk | zneužívají Ryanovu telepatii ke krádežím | peníze | Společně: Ryan dvojici rozeštve, Clark srazí Jamese koulí | Smrt: Debra; James dopaden |
 | S01E17 | Tyler Randall | meteoritem nakažený | vzkříšený, dotykem mění lidi v prach | „milosrdné“ ukončení bolesti | Sám: spojí dlaně | Smrt: rozpadne se |
@@ -56,7 +56,7 @@ Přehled řady: [Sezóna 2](../01_CHRONOLOGIE/SEZONA_02/00_PREHLED.md)
 | S02E09 | Ian Randall | meteoritem nakažený | rozdvojuje se | mít dvě dívky a skrýt podvod | Clark: vyhraje souboj na přehradě | Vazba: Belle Reve (S03E09) |
 | S02E10 | Kyla Willowbrook | jiné | proměna v bílého vlka | chránit jeskyně | Clark: zaplaší ji od Lionela, zraní se sklem | Smrt |
 | S02E11 | Tina Greer | meteoritem nakažený | přebírá podobu, velká síla | být s Lanou | Clark: uhne jí, nabodne se | Smrt |
-| S02E12 | Earl Pyne a parta | člověk | ozbrojené přepadení LuthorCorpu | peníze za obsah trezoru | Společně: Clark a policie | Vazba `[N]`: zasahuje policie |
+| S02E12 | Earl Pyne a parta | člověk | ozbrojené přepadení LuthorCorpu | peníze za obsah trezoru | Společně: Clark a policie | Nejasné: na místo vtrhne policie, zatčení zdroje nepopisují |
 | S02E13 | Ethan Miller | člověk | falšuje důkazy, střílí | vymanit se z Lionelova vydírání | Společně: past Clarka a přátel v nemocnici | Vazba |
 | S02E14 | paraziti z jeskyně | jiné | v hostiteli ruší strach a zábrany | žádný | Společně: jak jsou odstraněni, zdroje neříkají `[N]` | Nejasné: vzorky má Lex |
 | S02E15 | Lionel a Lucas Luthorovi | člověk | vydírání, předstíraná slepota | ovládnout Lexe a firmu | Jiní: Lex s Lucasem inscenují popravu | Volný: Lionel vrátí firmu |
@@ -77,13 +77,13 @@ Přehled řady: [Sezóna 3](../01_CHRONOLOGIE/SEZONA_03/00_PREHLED.md)
 |---|---|---|---|---|---|---|
 | S03E01 | Kal (Clark); přelud Louis Leery | Kryptoňan | zločin pod červeným kryptonitem | útěk před vinou | Nikdo: s Jonathanem padá z mrakodrapu | Volný: řeší S03E02 |
 | S03E02 | Morgan Edge, Helen Bryce | člověk | obchod s Clarkovou krví; sabotáž letadla | zisk; Lexovy peníze | Společně: Clark odpálí nádrž, Lex usvědčí Helen | Nejasné: Edge přežil; Helen vyskočila padákem |
-| S03E03 | Van McNulty | člověk | kryptonitové střely | pomsta za otce na nakažených | Společně: Clark má olověný plát, Lana Vana srazí | Vazba: psychiatrie, pak S03E09 |
-| S03E04 | Nicholas Conroy | člověk | udržuje neteř v kómatu | dědictví `[N]` | Clark: chytí zapalovač, mrští jím o strom | Nejasné |
+| S03E03 | Van McNulty | člověk | kryptonitové střely | pomsta za otce na nakažených | Společně: Clark má olověný plát, Lana Vana srazí | Vazba: psychiatrie, zemře v S03E09 |
+| S03E04 | Nicholas Conroy | člověk | udržuje neteř v kómatu | dědictví, které spravuje | Clark: chytí zapalovač, mrští jím o strom | Nejasné |
 | S03E05 | Perry White | člověk | slídění, vlastní skok do propasti | dokázat Clarkovu moc | Společně: Clark s Petem ho vytáhnou | Náprava: návrat k novinařině |
 | S03E06 | William Tate, Lachlan Luthor | člověk | vražda Louise v roce 1961 | krytí činu; loupež | Clark: jako „duch“ vynutí přiznání | Vazba: Tate |
 | S03E07 | Seth Nelson | meteoritem nakažený | magnetismus, dotykem mění city | získat Lanu | Clark: pustí proud do vozíku | Vazba: kóma |
 | S03E08 | Lionel Luthor, Morgan Edge | člověk | drogy a inscenace šílenství | umlčet Lexe | Nikdo: plán vyjde | Volný: Lionel; Edgeův konec nejasný `[R]` |
-| S03E09 | Ian Randall, Eric Summers, Van McNulty | meteoritem nakažený | kryptonit a přenos Clarkových sil | pomsta Clarkovi | Clark: vezme si síly zpět | Vazba; Lionel dál volný |
+| S03E09 | Ian Randall, Eric Summers, Van McNulty | meteoritem nakažený | kryptonit a přenos Clarkových sil | pomsta Clarkovi | Clark: vezme si síly zpět | Vazba: Ian a Eric; Vana zabil Ian |
 | S03E10 | Nathan Dean, Walt Masterson | jiné | ultrazvukový jekot | loupež, vynutit zrušení obžaloby | Clark: uskočí před vraky | Smrt: Nathan rozdrcen |
 | S03E11 | Molly Griggs, Dr. Garner | člověk | e-maily dělají z lidí vrahy | umlčet Chloein článek | Společně: Clark, Chloe a Lex | Vazba: Molly u Lexe; Garner volný |
 | S03E12 | Joseph Altman | člověk | únos a žhářství | pomsta za dceru | Clark: vynese oběti z hořícího domu | Smrt: výbuch |
@@ -112,12 +112,12 @@ Přehled řady: [Sezóna 4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md)
 | S04E06 | Lionel Luthor | člověk | kámen vymění těla | uniknout nemoci | Clark: dotyk s kamenem vrátí těla | Náprava: uzdraven, zůstává ve vězení |
 | S04E07 | Mikhail Mxyzptlk | jiné | dědičná moc příkazu slovem | sázky a zisk | Společně: Chloin tón ho ochromí, Clark ho srazí | Vazba: později u Lexe `[R]` |
 | S04E08 | Isobel Thoreaux, Madelyn, Brianna | magie | posednutí a kouzla | pomsta a kámen | Clark: spálí knihu kouzel | Volný: Isobel zůstává v Laně |
-| S04E09 | Shannon Bell | člověk | vraždy, nastražené důkazy | zhrzená láska k Lexovi | Clark: omráčí ji a uhasí oheň | Vazba `[N]` |
+| S04E09 | Shannon Bell | člověk | vraždy, nastražené důkazy | zhrzená láska k Lexovi | Clark: omráčí ji a uhasí oheň | Nejasné: omráčena, další osud zdroje neuvádějí |
 | S04E10 | toxin strachu | technologie | halucinace a kóma | únik z vojenského projektu | Společně: Clark urychlí protilék, Lex ho zkusí | Zničeno: nemocní vyléčeni |
 | S04E11 | Dr. William McBride | člověk | zbraň, tlak na pacientku | posedlost Alicií | Clark: odhodí ho ze stodoly | Nejasné |
-| S04E12 | Tim Westcott | meteoritem nakažený | mění se v písek | trestat „nemravné“ | Clark: popálí ho, Lois zabrání zabití | Vazba `[N]`; Alicia mrtvá |
-| S04E13 | Geoff Johns | meteoritem nakažený | ochromuje dotykem | chránit sportovní kariéru | Clark: je vůči němu imunní | Vazba `[N]` |
-| S04E14 | Zack a Josh Greenfieldovi | člověk | psi posílení kryptonitem | loupeže | Společně: Clark a pes | Smrt `[N]`: výbuch dodávky |
+| S04E12 | Tim Westcott | meteoritem nakažený | mění se v písek | trestat „nemravné“ | Clark: popálí ho, Lois zabrání zabití | Nejasné: těžce popálen; Alicia mrtvá |
+| S04E13 | Geoff Johns | meteoritem nakažený | ochromuje dotykem | chránit sportovní kariéru | Clark: je vůči němu imunní | Nejasné: přizná se Clarkovi, další osud zdroje neuvádějí |
+| S04E14 | Zack a Josh Greenfieldovi | člověk | psi posílení kryptonitem | loupeže | Společně: Clark je omráčí, pes ho vytáhne z klece | Nejasné: omráčeni, další osud zdroje neuvádějí |
 | S04E15 | Isobel Thoreaux; velitel Cheng | magie | kouzla v Lanině těle; mučení | kámen moci | Clark: souboj v chrámu | Volný: Isobel se vrátí v S04E22 |
 | S04E16 | Marcus Becker, Lucy Lane | člověk | falešný únos | výkupné od Lexe | Clark: vyřadí Beckera | Volný: Lucy; Becker dopaden |
 | S04E17 | Alexander Luthor | jiné | Lexova temná půle, kryptonitový prsten | nahradit Lexe | Clark: žárem promění prsten v černý kryptonit | Náprava: půle splynou, zlo přetrvá |
@@ -125,7 +125,7 @@ Přehled řady: [Sezóna 4](../01_CHRONOLOGIE/SEZONA_04/00_PREHLED.md)
 | S04E19 | Lawrence Grady | člověk | přístroj na mazání paměti | skrýt podíl na smrti syna | Clark: přeruší proceduru | Vazba |
 | S04E20 | nestabilní Evan; Genevieve | jiné | energie při skocích ve věku | žádný; Genevieve chce kameny | Clark: zakryje poslední výboj | Smrt: Evan |
 | S04E21 | Brendan Nash; Teagueovi | meteoritem nakažený | dotykem mění lidi ve vosk | nenechat školu skončit | Clark: účinek se od něj odrazí | Smrt: roztříští se |
-| S04E22 | Genevieve a Jason Teagueovi | člověk | vydírání, zbraně | kameny moci | Jiní: Isobel zabije Genevieve, Jasona meteor | Smrt: oba |
+| S04E22 | Genevieve a Jason Teagueovi | člověk | vydírání, zbraně | kameny moci | Jiní: Isobel zabije Genevieve, Jasona meteorit | Smrt: oba |
 
 ## Sezóna 5
 
@@ -142,14 +142,14 @@ Přehled řady: [Sezóna 5](../01_CHRONOLOGIE/SEZONA_05/00_PREHLED.md)
 | S05E07 | Milton Fine (Brainiac) | technologie | tříska stříbrného kryptonitu, bludy | získat Clarkovu důvěru | Nikdo: hraje zachránce | Volný |
 | S05E08 | Milton Fine (Brainiac) | technologie | nemoc Marthy, lest | osvobodit Zoda | Společně: Chloe odstraní kryptonit, Clark ho probodne | Volný: zničen jen zdánlivě |
 | S05E09 | žádný (Lexova volba) | žádný | vize v bezvědomí | — | — | — |
-| S05E10 | Samantha Drake | člověk | vraždy, puška | posedlost Lexem | Společně: Clark chytí kulku, Lois ji přemůže | Vazba `[N]` |
+| S05E10 | Samantha Drake | člověk | vraždy, puška | posedlost Lexem | Společně: Clark chytí kulku, Lois ji přemůže | Vazba: zadrží ji Lois |
 | S05E11 | Greg Flynn, zástupkyně Harris | člověk | rukojmí, bomba | dokázat existenci lodi | Clark: vynese Lanu před výbuchem | Vazba |
-| S05E12 | Lionel Luthor; osud | člověk | nátlak na Jonathana, v první verzi noci i Lexův | znalost tajemství | Nikdo | Volný: umírá Jonathan |
+| S05E12 | Lionel Luthor; osud | člověk | nátlak na Jonathana, v první verzi noci i Lexův | znalost tajemství | Nikdo | Volný; Jonathan umírá |
 | S05E13 | Snake a gang 13. ulice | člověk | přepadení | kořist | Společně: Clark ho dopadne, Andrea zabije | Smrt: Snake |
 | S05E14 | Michael Westmore | člověk | vraždy maskované za sebevraždy | rituální posedlost ženami `[I]` | Jiní: duch Gretchen jeho vlastní rukou | Smrt |
 | S05E15 | Dr. Alistair Kreig; Lex | člověk | kybernetická přestavba, vydírání | výroba zbraně | Clark: odnese Victora | Volný |
 | S05E16 | Simone Chesterman; Lex | jiné | hypnotický amulet | zakázka, pak touha po Clarkovi | Jiní: Chloe a Lex, rána při zápase | Smrt |
-| S05E17 | Lance | člověk | droga navozující smrt | peníze, zahladit stopy | Jiní: Lana ho strčí na pilu | Smrt `[N]` |
+| S05E17 | Lance | člověk | droga navozující smrt | peníze, zahladit stopy | Jiní: Lana ho udeří kádinkou, spadne na pilu | Smrt `[N]` |
 | S05E18 | Tyler McKnight | meteoritem nakažený | ovládá sklo | diamanty a dcera | Společně: Maddie, Clark ji odradí od zabití | Vazba |
 | S05E19 | Lincoln Cole | člověk | smrtící hry s nástrahami | odplata za Lionelovy křivdy | Clark: zachytí padající výtah | Nejasné `[N]` |
 | S05E20 | Graham Garrett | meteoritem nakažený | neviditelnost | nájemná vražda „z vděku“ | Společně: Lex ho postřelí, Clark chytí kulku | Smrt |
@@ -170,7 +170,7 @@ Přehled řady: [Sezóna 6](../01_CHRONOLOGIE/SEZONA_06/00_PREHLED.md)
 | S06E06 | Baern | Phantom Zone | živí se radiací | vláda a pomsta | Společně: Raya se obětuje, Clark ho odsaje | Vyhnání: Phantom Zone |
 | S06E07 | Oliver Queen pod RL65 | člověk | droga hojí a rozzuří | nenávist k Lexovi | Clark: odhodí ho, Lexe vyléčí | Náprava: přestane s drogou |
 | S06E08 | Bronson; Aldar | meteoritem nakažený | mění frekvence; Aldar trhá kosti | pomsta za 33.1; lov | Jiní: Lex Bronsona ubodá, Aldara zabije Jones | Smrt: oba |
-| S06E09 | Jed McNally | meteoritem nakažený | pohyb pod zemí | vraždit dělníky z Mexika | Clark: porazí ho pod zemí | Vazba: Level 33.1 |
+| S06E09 | Jed McNally | meteoritem nakažený | pohyb pod zemí | udržet dělníky v nucené práci | Clark: porazí ho pod zemí | Vazba: Level 33.1 |
 | S06E10 | Linda Lake | meteoritem nakažený | mění se ve vodu | bulvární sláva | Jiní: Chloe zničí článek, Lana ji srazí autem | Volný: vrací se v S08E15 |
 | S06E11 | Lex Luthor | člověk | vězní Barta v 33.1 | armáda schopných | Společně: tým Olivera Queena | Volný: laboratoř zničena |
 | S06E12 | „Dr. Hudson“ | Phantom Zone | iluze léčebny | získat Clarkovo tělo | Společně: Clark procitne, Jones ho polapí | Vyhnání: v krystalu |
@@ -193,24 +193,24 @@ Přehled řady: [Sezóna 7](../01_CHRONOLOGIE/SEZONA_07/00_PREHLED.md)
 |---|---|---|---|---|---|---|
 | S07E01 | Bizarro | Phantom Zone | obrácené Clarkovy slabiny | nahradit Clarka | Společně: slunce, úder a Jones | Vyhnání: vrátí se v S07E09 |
 | S07E02 | Agent Carter; loď Kary | člověk | vládní zásah, autodestrukce lodi | zmocnit se lodi | Jiní: Kara zadrží výbuch | Volný: Carter hledá Karu |
-| S07E03 | Tyler, Tempest, Carly | meteoritem nakažený | mráz, vítr, oheň | ukrytý poklad | Společně: Kara zachrání Clarka a obě zneškodní | Nejasné: Carly mrtvá |
+| S07E03 | Tyler, Tempest, Carly | meteoritem nakažený | mráz, vítr, oheň | ukrytý poklad | Jiní: Kara zničí meteority kolem Clarka a obě zneškodní | Nejasné; Carly zabila Tyler |
 | S07E04 | Curtis Knox | jiné | nesmrtelnost, sbírá orgány | učinit ženu nesmrtelnou | Clark: rvačka zastaví přístroje ženy | Nejasné `[N]`: ujme se ho John Jones |
 | S07E05 | Ben Meyers | člověk | sabotáže, taser | probudit v Clarkovi hrdinu | Clark: chytí padající Lanu | Vazba: Belle Reve |
 | S07E06 | Agent Carter | člověk | kryptonitové sérum paměti | odhalit invazi | Jiní: Lionel ho postřelí | Nejasné `[N]` |
 | S07E07 | Lana Lang | jiné | Clarkovy síly přenesené bleskem | pomsta Lexovi | Clark: proud přes kryptonit | Náprava: ztratí síly |
 | S07E08 | Zor-El | Kryptoňan | replikant, umělé zatmění | ovládnout Zemi | Clark: rozbije krystal, ztratí i Laru | Zničeno: zaniká |
-| S07E09 | Adrian Cross | technologie | umírající klon, bomba | donutit Lexe k přiznání | Společně: Lex ho zastřelí, bombu odhodí Bizarro | Smrt |
+| S07E09 | Adrian Cross | technologie | umírající klon, bomba | donutit Lexe k přiznání | Jiní: Lex ho zastřelí, bombu odhodí Bizarro místo Clarka | Smrt |
 | S07E10 | Bizarro | Phantom Zone | žije Clarkův život | láska k Laně, lék | Společně: Clark přinese modrý kryptonit, Lana ho použije | Smrt: exploduje |
 | S07E11 | Lex; Black Canary | člověk | zvukový křik najaté Dinah | dopadnout Green Arrowa | Společně: Clark a Oliver | Volný: Dinah přejde k Oliverovi |
-| S07E12 | Finley; Lexova temná mysl | člověk | únos; boj ve vzpomínkách | posedlost Karou | Clark: shodí mezi ně vraky | Nejasné: Lexe zachrání Chloe |
+| S07E12 | Finley; Lexova temná mysl | člověk | únos; boj ve vzpomínkách | posedlost Karou | Clark: oddělí ho vraky aut a omráčí | Nejasné; Lexe zachrání Chloe |
 | S07E13 | Lex Luthor | člověk | vydírání, mučení Peta | Kařin náramek | Clark: osvobozen Lionelem omráčí Lexe | Volný |
 | S07E14 | Pierce; Lionel | člověk | kryptonitová klec | zničit „hrozbu“ | Společně: Kara rozbije klec, Lionel Pierce shodí | Smrt: Pierce |
 | S07E15 | Brainiac | technologie | katatonie Lany | vynutit Kařinu pomoc | Nikdo: odejde s Karou | Volný |
-| S07E16 | Lex Luthor, Gina | člověk | vražda Lionela | ovládnout Poutníka | Nikdo | Volný: Gina otrávena |
+| S07E16 | Lex Luthor, Gina | člověk | vražda Lionela | ovládnout Poutníka | Nikdo | Volný: Lex; Ginu otráví neznámý muž |
 | S07E17 | Vanessa Webber | člověk | vydírání, zatčení | usvědčit Chloe | Jiní: Jimmy ji omráčí | Volný: Lex zruší zatykač |
 | S07E18 | Brainiac; prezident Lex | technologie | zásah do minulosti | zabít malého Kal-Ela | Společně: Clark s Karou | Volný: vrátí se jako „Kara“ |
 | S07E19 | Edward Teague; Lex | člověk | tekutý kryptonit, rituál | obětovat Poutníka | Společně: Chloe osvobodí Clarka | Volný: Teague zabit v S07E20 |
-| S07E20 | Lex Luthor, Brainiac | člověk | koule k ovládnutí Poutníka | „zachránit“ lidstvo | Clark: zkratuje Brainiaca; Lex koulí zboří Fortress | Nejasné: Lex zmizí |
+| S07E20 | Lex Luthor, Brainiac | člověk | koule k ovládnutí Poutníka | „zachránit“ lidstvo | Clark: zkratuje Brainiaca; Lex koulí zboří Pevnost | Nejasné: Lex zmizí |
 
 ## Sezóna 8
 
@@ -222,15 +222,15 @@ Přehled řady: [Sezóna 8](../01_CHRONOLOGIE/SEZONA_08/00_PREHLED.md)
 | S08E02 | Bette Sans Souci | meteoritem nakažený | vyvolává výbuchy | strach z návratu do vězení | Clark: odrazí její ránu | Volný: najme ji Tess |
 | S08E03 | Marcos | člověk | jed, přepadení | pomsta Oliverovi | Clark: shodí elektrické vedení | Smrt `[N]`: Tess ho otráví |
 | S08E04 | Maxima | jiné | vražedný polibek, síla | najít druha | Clark: aktivuje její náramek | Vyhnání: Almerac |
-| S08E05 | Macy | člověk | detektor lži s výboji | trestat nevěru | Clark: strhne mu řemínek s kryptonitem a srazí ho | Nejasné |
+| S08E05 | Macy | člověk | detektor lži s výboji | trestat nevěru | Clark: strhne mu řemínek s kryptonitem a srazí ho | Nejasné: podle Lois se přizná |
 | S08E06 | Randy Klein | meteoritem nakažený | temná kouřová podoba | pocit moci, napodobuje vraha | Clark: srazí ho pneumatikou | Vazba |
 | S08E07 | Sebastian Kane; Tess | jiné | dotykem čte vzpomínky | splnit úkol pro Tess | Společně: Clark ho omráčí, Chloe mu přetíží mozek | Smrt `[R]` |
 | S08E08 | Faora | Phantom Zone | posedne Lois | najít syna Davise | Společně: Kara krystalem | Vyhnání: Phantom Zone |
-| S08E09 | Brainiac | technologie | maže Chloe paměť | ovládnout Chloe | Nikdo: Clark ho omylem pustí do Fortress | Volný |
+| S08E09 | Brainiac | technologie | maže Chloe paměť | ovládnout Chloe | Nikdo: Clark ho omylem pustí do Pevnosti | Volný |
 | S08E10 | Doomsday (Davis Bloome) | Kryptoňan | nezranitelná bestie | naprogramované ničení | Nikdo: Clark prohraje | Volný: unese Chloe |
 | S08E11 | Brainiac; Persuader | technologie | posedlost Chloe; atomová sekera | zničit Clarka a svět | Společně: Clark a Legie | Vazba: jádro odneseno do 31. století |
 | S08E12 | Talbert, Joe Simmons | člověk | policejní vražedný spolek | vlastní spravedlnost | Společně: odražená kulka, Dan je zatkne | Vazba |
-| S08E13 | Tess, Regan Matthews; Lex | člověk | únos, sabotáž Prometheovy látky | získat oblek pro Lexe | Společně: Lana se ubrání sama, Clark pomáhá | Volný |
+| S08E13 | Tess, Regan Matthews; Lex | člověk | přepadení laboratoře, vražda strážného | Regan chrání Lexe, Tess chce Prometheus zničit | Společně: Lana se ubrání sama, Clark pomáhá | Volný |
 | S08E14 | Lex Luthor, Winslow Schott | člověk | kryptonitová bomba, dálkové ovládání | oddělit Clarka a Lanu | Společně: Lana pohltí bombu, Oliver zabije Lexe | Smrt `[R]`: Lex do S10E22; Schott volný |
 | S08E15 | Linda Lake | meteoritem nakažený | mění se ve vodu, vydírá | sláva | Clark: po návratu v čase ji udrží elektřinou | Smrt: udusí ji Davis |
 | S08E16 | Tess; Davis Bloome | člověk | zinscenovaná havárie letadla | donutit Clarka odhalit se | Společně: Clark odolá, Chloe utiší Davise | Volný |
@@ -286,7 +286,7 @@ Přehled řady: [Sezóna 10](../01_CHRONOLOGIE/SEZONA_10/00_PREHLED.md)
 | S10E09 | Slade Wilson | člověk | mučírna pro registrované | zlomit hrdiny, vliv Darkseida | Společně: Clark, Mera, Oliver, Lois | Volný: přežije výbuch |
 | S10E10 | Clark Luthor; Lionel z Earth-2 | Kryptoňan | Clarkovy síly bez zábran | moc | Společně: výměna skříňkou, Oliver z Earth-2 | Vyhnání: domů; Lionel pronikne sem |
 | S10E11 | Slade Wilson | člověk | vojenský hon, meč | zničit vigilanty | Clark: krystalem rodu El | Vyhnání: Phantom Zone; Hawkman mrtev |
-| S10E12 | poručík Trotter | člověk | virtuální vězení | zlomit hrdiny pro VRA | Společně: Chloe, Suicide Squad, Clark skočí | Vazba: v téže simulaci |
+| S10E12 | poručice Trotter | člověk | virtuální vězení | zlomit hrdiny pro VRA | Společně: Chloe, Suicide Squad, Clark skočí | Vazba: v téže simulaci |
 | S10E13 | Alexander Luthor, Lionel z Earth-2 | technologie | kryptonitová zbraň, atentát | Lexova nenávist; ovládnout firmu | Společně: Tess a Clark ho přemluví | Náprava: Alexander; Lionel volný |
 | S10E14 | Desaad | jiné | iluze, vraždění skrze hříchy | získat duše Darkseidovi | Společně: Clark zachrání Chloe, Oliver ho zbije | Vazba: Belle Reve, unikne |
 | S10E15 | Amos Fortune | člověk | falešná loupež, pojistný podvod | peníze | Společně: Clark a přátelé | Nejasné |
@@ -316,7 +316,7 @@ Všechna čísla jsou spočítaná z tabulek výše. Podíly se vztahují k 214 
 | žádný | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 3 |
 | **Epizod** | 21 | 23 | 22 | 22 | 22 | 22 | 20 | 22 | 21 | 22 | 217 |
 
-- **Nejčastějším protivníkem je obyčejný člověk.** Má 93 epizod (43 %), víc než dvojnásobek proti lidem nakaženým meteoritem (37, 17 %). Nejhustší je ve třetí sezóně (12 z 22).
+- **Nejčastějším protivníkem je obyčejný člověk.** Má 93 epizod (43 %), víc než dvakrát tolik než lidé nakažení meteoritem (37, 17 %). Nejhustší je ve třetí sezóně (12 z 22).
 - **Pověst seriálu o „padouchovi týdne“ s meteoritovou mocí sedí hlavně na první sezónu.** Nakažení v ní vedou 14 epizod z 21. Ve druhé až šesté jich je po třech až čtyřech, v sedmé jediná, v osmé tři a v posledních dvou žádný.
 - **Kryptonská hrozba vrcholí v deváté sezóně.** Připadá na ni 8 z 22 epizod tohoto typu, většinou kvůli Zodovi a kandorským vojákům. Phantom Zone naopak patří šesté sezóně (6 z 10), v níž Clark loví uprchlé fantomy.
 
@@ -325,13 +325,13 @@ Všechna čísla jsou spočítaná z tabulek výše. Podíly se vztahují k 214 
 | Rozhodující činitel | Epizod | Podíl | S1–S5 | S6–S10 |
 |---|---|---|---|---|
 | Clark | 82 | 38 % | 50 | 32 |
-| Společně | 80 | 37 % | 31 | 49 |
-| Jiní | 29 | 14 % | 15 | 14 |
+| Společně | 78 | 36 % | 31 | 47 |
+| Jiní | 31 | 14 % | 15 | 16 |
 | Sám | 5 | 2 % | 4 | 1 |
 | Nikdo | 18 | 8 % | 8 | 10 |
 
-- **Ze samotáře se stává člen týmu.** V první polovině seriálu Clark rozhoduje sám v 50 epizodách a společně s někým ve 31. Ve druhé se poměr obrací na 32 ku 49. V desáté sezóně je společných vítězství 14 z 21 epizod s protivníkem.
-- **Nakažené zastavuje hlavně Clark sám:** 24 z 37 případů. Proti lidem naopak převažuje spolupráce (44 z 93), protože důkaz, stopu nebo poslední ránu často dodají Chloe, Lois, Lex, Oliver či policie.
+- **Ze samotáře se stává člen týmu.** V první polovině seriálu Clark rozhoduje sám v 50 epizodách a společně s někým ve 31. Ve druhé se poměr obrací na 32 ku 47. V desáté sezóně je společných vítězství 14 z 21 epizod s protivníkem.
+- **Nakažené zastavuje hlavně Clark sám:** 24 z 37 případů. Proti lidem naopak vede spolupráce (44 z 93), protože důkaz, stopu nebo poslední ránu často dodají Chloe, Lois, Lex, Oliver či policie.
 - **Vlastní zbraní nebo mocí se zničí či zastaví pět protivníků,** z toho čtyři v první sezóně (S01E03, S01E07, S01E13, S01E17) a Alia v S09E01.
 - **V 18 epizodách hrozba na konci trvá nebo zvítězí.** Často jde o Lionela (S03E08, S03E17, S05E12, S06E16), Brainiaca (S05E07, S07E15, S08E09) a Zoda (S09E07, S09E19), tedy o postavy, které nesou celosezónní linii.
 
@@ -339,18 +339,18 @@ Všechna čísla jsou spočítaná z tabulek výše. Podíly se vztahují k 214 
 
 | Osud | Epizod | Podíl |
 |---|---|---|
-| Smrt | 56 | 26 % |
-| Vazba | 46 | 21 % |
+| Smrt | 55 | 26 % |
+| Vazba | 42 | 20 % |
 | Náprava | 19 | 9 % |
 | Vyhnání | 14 | 7 % |
 | Volný | 53 | 25 % |
 | Zničeno | 4 | 2 % |
-| Nejasné | 22 | 10 % |
+| Nejasné | 27 | 13 % |
 
-- **Smrt je nejčastější konec, ale jen těsně** (56 epizod proti 53, v nichž protivník zůstává na svobodě). Clark přitom málokdy zabíjí úmyslně; typická je nehoda, obrácená moc nebo cizí ruka `[I]`.
-- **Nakažení končí nejčastěji ve vazbě či ústavu** (17 z 37), smrtí ve 13 případech. Skutečná náprava je u nich výjimka (1, Jeremy Creek v S01E01).
-- **Lidé nejčastěji zůstávají volní** (26 z 93), což je z velké části zásluha Lexe, Lionela a Tess, na které zákon nestačí.
-- **Ve 22 epizodách zůstává osud nejasný.** Zdroje u nich popisují porážku, ne to, co následovalo, nebo protivník prostě zmizí.
+- **Smrt je nejčastější konec, ale jen těsně** (55 epizod proti 53, v nichž protivník zůstává na svobodě). Clark přitom málokdy zabíjí úmyslně; typická je nehoda, obrácená moc nebo cizí ruka `[I]`.
+- **Nakažení končí nejčastěji ve vazbě či ústavu** (15 z 37), smrtí ve 13 případech. Skutečná náprava je u nich výjimka (1, Jeremy Creek v S01E01).
+- **Lidé nejčastěji zůstávají volní** (26 z 93), z velké části kvůli Lexovi, Lionelovi a Tess, na které zákon nestačí `[I]`.
+- **Ve 27 epizodách zůstává osud nejasný.** Zdroje u nich popisují porážku, ne to, co následovalo, nebo protivník prostě zmizí.
 
 ### Kdo se vrací
 
@@ -370,9 +370,11 @@ Počítají se epizody, v nichž je postava uvedená ve sloupci protivníků. Jd
 | Winslow Schott / Toyman | 3 | S08E14, S09E04, S10E20 |
 | Lawrence Garner | 3 | S02E08, S03E11, S03E19 |
 | Granny Goodness | 3 | S10E08, S10E20, S10E21 |
+| Genevieve Teague | 3 | S04E20, S04E21, S04E22 |
+| Amanda Waller / Checkmate | 3 | S09E11, S09E16, S09E19 |
 
-- **Rodina Luthorových je stálejší hrozba než kterýkoli mimozemšťan.** Lex figuruje ve sloupci protivníků 19krát, Lionel 18krát. Lex se tam poprvé dostává až v S05E02; do té doby stojí většinou na straně obětí nebo spojenců.
-- **Belle Reve funguje jako sklad návratů.** Ian Randall (S02E09), Eric Summers (S01E12) a Van McNulty (S03E03) se odtamtud v S03E09 společně obrátí proti Clarkovi. Tina Greer se po S01E04 vrací v S02E11 a Emily Dinsmore po S02E21 v S03E21.
+- **Rodina Luthorových je stálejší hrozba než kterýkoli mimozemšťan.** Lex figuruje ve sloupci protivníků 19krát, Lionel 18krát. Lex se tam pod svým jménem poprvé dostává až v S05E02 (jeho odštěpená temná polovina Alexander už v S04E17); do té doby stojí většinou na straně obětí nebo spojenců.
+- **Belle Reve funguje jako sklad návratů.** Ian Randall (S02E09), Eric Summers (S01E12) a Van McNulty (S03E03) se tam v S03E09 spojí proti Clarkovi. Van tu ale pomůže jen radou a kryptonitem, pak ho Ian zabije. I Tina Greer, poražená v S01E04, přichází v S02E11 z ústavu. Emily Dinsmore (S02E21) naopak v S03E21 uniká z Lionelovy laboratoře a z Belle Reve utíká až na konci dílu.
 - **Motivy se mění méně než moci.** Pomsta, posedlost blízkou osobou a peníze pohánějí protivníky od první sezóny do poslední. Od páté sezóny přibývají ti, kdo chtějí ovládnout svět nebo „zachránit“ lidstvo před Clarkem `[I]`.
 
 ---

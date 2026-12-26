@@ -6,17 +6,20 @@ O Clarkově osudu psali jiní dávno před ním: na stěnu jeskyně, do kryptons
 
 | Předpověď | Kdo ji vysloví | Výsledek |
 |---|---|---|
-| Lex v bílém obleku v Oválné pracovně, květiny a kosti | Cassandra Carver (S01E06) | prezidentem zvolen (S10E22); zkáza jen v odvrácené realitě (S07E18) |
-| Naman ochrání svět, bratr Sageeth se proti němu obrátí | Kawatchové (S02E10) | Naman ano (S10E22); Sageeth má tři kandidáty a žádný výrok |
+| Lex v bílém obleku v Oválné pracovně, květiny a kosti | Cassandra Carver (S01E06) | prezidentem zvolen (S10E22); zkázu způsobí jen ve světě bez Clarka, který ukáže Jor-El (S07E18) |
+| Naman ochrání svět, bratr Sageeth se proti němu obrátí | Kawatchové (S02E10) | Naman ano (S10E22) `[I]`; na Sageetha jsou tři kandidáti a seriál mezi nimi nerozhodne |
 | Žena souzená Namanovi, která dostane náramek | Kawatchové (S02E10) | náramek v seriálu nikomu nepředán |
 | Poslední syn povede výpravu za vládou nad třetí planetou | znaky v jeskyni a Walden (S02E22) | nenaplněno |
 | Isobel vstane z mrtvých, získá kameny a pomstí se | Isobel na hranici (S04E08) | návrat a pomsta ano, kameny ne (S04E22) |
 | Kameny v lidských rukou přivodí zkázu | Jor-El (S04E15) | druhý meteorický roj (S04E22) |
+| Za Clarkův vrácený život zemře někdo, koho miluje | Jor-El (S05E03) | Jonathan (S05E12) |
+| „Zod is coming“ | Jor-El skrze Lionelovy zápisky (S05E21) | Zod vstoupí do Lexova těla (S05E22) |
 | Z nebe přijde The Traveler | Virgil Swann a Veritas (S07E14, S07E15) | splněno; spor o jeho ovládnutí stojí životy |
-| Davis se stane konečným ničitelem Země | Faora (S08E08), Brainiac (S08E11) | Doomsday pohřben zaživa (S08E22) |
+| Davis se stane konečným ničitelem Země | Faora (S08E08), nepřímo Jor-El (S08E09), Brainiac (S08E11) | nenaplněno, Doomsday pohřben zaživa (S08E22) |
 | Doomsday Clarka zabije | Rokk Krinn (S08E22) | Clark přežije |
 | Zkázu Země způsobí Clark | Alia (S09E01) | odvráceno (S09E13, S09E21) |
 | Clark povede novou generaci hrdinů a porazí Lexe | Doctor Fate (S09E11) | vedení ano, vítězství nad Lexem zůstává otevřené |
+| Kal-El se od Jor-Ela odvrátí a nakonec se rozhodne správně | Jor-El Kaře (S10E20) | splněno (S10E20, S10E22) |
 | Spasitel vyvede svět z temnoty | deníky Veritas (S10E22) | splněno (S10E22) |
 
 ## Naman a Sageeth
@@ -31,9 +34,9 @@ Kmen má i vlastní doklad, že na legendě něco je. Návštěvník prý přine
 
 ### Zkouška čepelí
 
-O dva roky později se v jeskyni najde Palak, hvězdná čepel. Kdo ji drží jako strážce, dostane sílu, rychlost, nezranitelnost a tepelný zrak, a má ji předat pravému Namanovi. Dotkne-li se jí Sageeth, rozpadne se. Student Jeremiah Holdsclaw, budoucí vůdce kmene, si ji nechá a usoudí, že Namanem je on. Za Sageetha pokládá Lionela a chystá se ho obětovat ([S03E20](../01_CHRONOLOGIE/SEZONA_03/S03E20_Talisman.md)).
+V následující sezoně se v jeskyni najde Palak, hvězdná čepel. Kdo ji drží jako strážce, dostane sílu, rychlost, nezranitelnost a tepelný zrak, a má ji předat pravému Namanovi. Dotkne-li se jí Sageeth, rozpadne se. Student Jeremiah Holdsclaw, budoucí vůdce kmene, si ji nechá a usoudí, že Namanem je on. Za Sageetha pokládá Lionela a chystá se ho obětovat ([S03E20](../01_CHRONOLOGIE/SEZONA_03/S03E20_Talisman.md)).
 
-Clark Jeremiaha odzbrojí a čepel dopadne mezi Lionela a Lexe. Oba po ní sáhnou naráz a ona se jim pod prsty rozpadne. Legenda se tím potvrdí a Clark přesto odejde bez odpovědi, protože neviděl, kdo se dotkl první. Otci přizná, že na Lexe v té roli pomyslet nedokáže. Lex sám si proroctví ve stejné epizodě obrátí: Naman by se svou mocí mohl ovládnout svět, takže skutečným hrdinou je možná Sageeth, který ho drží na uzdě (S03E20). V této větě je zárodek všeho, čím se později ospravedlní `[I]`.
+Clark Jeremiaha, který ho předtím čepelí těžce zranil, odzbrojí a Palak dopadne mezi Lionela a Lexe. Oba po něm sáhnou naráz a nůž se jim pod prsty rozpadne. Legenda se tím potvrdí a Clark přesto odejde bez odpovědi, protože neviděl, kdo se ho dotkl první. Otci přizná, že na Lexe v té roli pomyslet nedokáže. Lex sám si proroctví ve stejné epizodě obrátí: Naman by se svou mocí mohl ovládnout svět, takže skutečným hrdinou je možná Sageeth, který ho drží na uzdě (S03E20). V této větě je zárodek všeho, čím se později ospravedlní `[I]`.
 
 ### Tři kandidáti na Sageetha
 
@@ -57,7 +60,7 @@ Naplnění nepřijde, ale strach z něj Clarka provází roky. V S02E23 kvůli n
 
 ## Isobel a čarodějnice
 
-Hraběnka Margaret Isobel Thoreaux slouží francouzské vévodkyni Gertrude, předkyni Teagueových, posedlé třemi kameny. Ukradne jí mapu čínského chrámu a vévodkyně ji nechá upálit (S04E15). Roku 1604 stojí Isobel na hranici s Madelyn Hibbins a Briannou Withridge. Plivne krev na stránku knihy kouzel, na zádech jí vyskočí znamení a ona přísahá, že povstane, získá kameny a pomstí se ([S04E08](../01_CHRONOLOGIE/SEZONA_04/S04E08_Spell.md)). Podle Genevieve Teague slíbila vyhubit všechny Gertrudiny potomky (S04E14).
+Hraběnka Margaret Isobel Thoreaux je soupeřkou francouzské vévodkyně Gertrude, předkyně Jasona Teaguea po matce, posedlé třemi kameny. Ukradne jí mapu čínského chrámu a vévodkyně ji nechá upálit (S04E15). Že pro ni předtím kameny sama hledala, uvádí jen fan-wiki podle časopisu k seriálu. Roku 1604 stojí Isobel na hranici s Madelyn Hibbins a Briannou Withridge. Plivne krev na stránku knihy kouzel, na zádech jí vyskočí znamení a ona přísahá, že povstane, získá kameny a pomstí se ([S04E08](../01_CHRONOLOGIE/SEZONA_04/S04E08_Spell.md)). Podle Genevieve Teague slíbila vyhubit všechny Gertrudiny potomky (S04E14).
 
 Na rozdíl od ostatních proroctví je to spíš kletba: Isobel svou předpověď sama zařídila `[I]`. Plní se po krocích.
 
@@ -66,7 +69,7 @@ Na rozdíl od ostatních proroctví je to spíš kletba: Isobel svou předpově�
 3. V Šanghaji Isobel v Lanině těle procitne při mučení, vykope kámen vzduchu a bojuje o něj s Clarkem. Po magickém výboji zmizí a kámen potají odnese Jason ([S04E15](../01_CHRONOLOGIE/SEZONA_04/S04E15_Sacred.md)).
 4. Genevieve přijde Laně kámen vzít a Isobel ji jím probodne. Znamení zmizí ([S04E22](../01_CHRONOLOGIE/SEZONA_04/S04E22_Commencement.md)).
 
-Kletba se tedy splní zčásti. Genevieve zemře Isobelinou rukou, Jasona o několik hodin později zabije meteorický roj (S04E22, S05E01). Edward Teague přežívá v úkrytu a zemře až v letadle zničeném Brainiacem (S07E20). Kameny čarodějnice nezíská. Pravidlo, že bez knihy nemůže kouzlit, platí v S04E08 a v S04E15 už ne.
+Kletba se tedy splní zčásti. Genevieve zemře Isobelinou rukou, Jasona týž den zabije meteorický roj (S04E22, S05E01), který přivolala právě krev jeho matky na kameni. Tím vymřou oba známí Gertrudini potomci, aniž by Isobel druhou smrt způsobila přímo `[I]`. Edward Teague, který se do rodu podle fan-wiki jen přiženil, zemře až v letadle zničeném Brainiacem (S07E20). Kameny čarodějnice nezíská. Pravidlo, že bez knihy nemůže kouzlit, platí v S04E08 a v S04E15 už ne.
 
 Nevysvětlené zůstane i Lionelovo slovo „vyvolená“, kterým Lanu označí před Teagueovými (S04E21). Fan-wiki nabízí Isobelinu nositelku, sjednotitelku kamenů i pouhý klam.
 
@@ -86,6 +89,14 @@ Lidé je po staletí hledají jako magické předměty. Isobel věří, že maji
 
 Clark kameny spojí v Crystal of Knowledge, který ho přenese do Arktidy. Z odhozeného krystalu vyroste Fortress of Solitude ([S05E01](../01_CHRONOLOGIE/SEZONA_05/S05E01_Arrival.md)). Vedlejším účinkem je Lionelova proměna: výboj kamene z něj udělá schránku Jor-Ela (S04E22, S05E03). Muž, který chtěl moc kamenů pro sebe, se tak stane hlasem jejich tvůrce `[I]`.
 
+## Dluh života a příchod Zoda
+
+**Jor-Elův účet.** Clark v S05E01 nedodrží slib, že se vrátí do západu slunce, a přijde o schopnosti. Když ho jako smrtelníka zastřelí, Jor-El ho vzkřísí a Lionelovými ústy oznámí cenu: za vrácený život bude vzat jiný, a to někomu, koho Clark miluje ([S05E03](../01_CHRONOLOGIE/SEZONA_05/S05E03_Hidden.md)). Rodičům to Clark nejdřív zapře. Milton Fine jeho strachu zneužije, když Marthě sám způsobí smrtelnou nemoc a nechá ho věřit, že se dluh právě vybírá (S05E08).
+
+**Pokus obejít osud.** První zemře Lana. Clark dostane krystal, který vrátí den, i s varováním, že přežije-li ona, zemře někdo jiný. Lanu zachrání a téhož večera umírá Jonathan ([S05E12](../01_CHRONOLOGIE/SEZONA_05/S05E12_Reckoning.md)). Clark tu předpověď zná předem, bojuje s ní, a přesto prohraje. Jeho vina se uzavře až v S10E04, kde mu Brainiac 5 ukáže, že Jonathan se do osudné rvačky s Lionelem pustil z vlastní vůle.
+
+**Zápisky v transu.** Lionel jako Jor-Elova schránka popisuje kryptonskými znaky list za listem a neví, co znamenají. Clark v nich přečte opakované „Zod is coming“ ([S05E21](../01_CHRONOLOGIE/SEZONA_05/S05E21_Oracle.md)). Varování přijde pozdě: Fine má Lexe téměř připraveného a Zod do něj vstoupí hned v dalším díle (S05E22).
+
 ## The Traveler a Veritas
 
 ### Společnost
@@ -101,47 +112,48 @@ Seriál jméno poprvé vysloví až v S07E12, ale zpětně přepisuje začátek.
 - **Swann** chce Travelera chránit. Clarkovi totožnost potvrdí, zachová ji v tajnosti a poradí mu, ať si svůj osud píše sám (S02E17).
 - **Lionel** ho chce ovládat, jinak je mu k ničemu. Získá klíč Queenových po jejich smrti ([S07E15](../01_CHRONOLOGIE/SEZONA_07/S07E15_Veritas.md)); Patricia Swann ho viní, že je dal zabít (S07E14). Na konci života Clarka brání, byť způsobem, který vypadá jako věznění: zavře ho do kryptonitové klece (S07E14).
 - **Edward Teague** se prohlásí za Travelerova služebníka a vzápětí ho přiváže k oltáři. Spasitele lze podle něj snadno proměnit v ničitele, takže je bezpečnější ho obětovat ([S07E19](../01_CHRONOLOGIE/SEZONA_07/S07E19_Quest.md)).
-- **Lex** zdědí hádanku bez vysvětlení. Skládá ji z dětských vzpomínek, zabije kvůli ní Patricii (S07E14) i otce (S07E16) a nakonec Travelera pozná v bývalém příteli (S07E20).
+- **Lex** zdědí hádanku bez vysvětlení. Skládá ji z dětských vzpomínek, nechá kvůli ní zastřelit Patricii (S07E14), otce vlastníma rukama shodí z okna (S07E16) a nakonec Travelera pozná v bývalém příteli (S07E20).
 
 ### Cesta k zařízení
 
 Pojistka proti Travelerovi je rozdělená, aby ji nikdo nezískal sám. Dva klíče ukryté v medailonech otevřou schránku v Curychu (S07E15), v ní leží kryptograf (S07E17). Ten patří do hodin v montrealské katedrále svatého Kryštofa a hodiny vydají pětiúhelníkový klíč. Zapadne do mechanismu v krbu Lexova vlastního sídla a koule nad ním ukáže místo v Arktidě (S07E19).
 
-Brainiac v podobě Kary mezitím Lexovi přidá falešné proroctví: Traveler prý vyhladí lidstvo a Lex je předurčen ho porazit. Lex uvěří, vloží Orb do konzole a Pevnost zboří (S07E20). Jor-El později potvrdí, že šlo o pojistku pro případ, že by se Clark stal hrozbou (S08E09).
+Brainiac v podobě Kary mezitím Lexovi přidá falešné proroctví: Traveler prý vyhladí lidstvo a Lex je předurčen ho porazit. Lex uvěří, vloží Orb do konzole a Pevnost zboří (S07E20). Jor-El později potvrdí, že Pevnost byla naprogramována tak, aby se zničila a zbavila Clarka schopností, kdyby Zemi ohrožoval (S08E09).
 
 ### Co z proroctví zbylo
 
-Lionel v deníku zapsal i druhého chlapce z roje (S08E18). Tess z něj odvodí své poslání a kvůli vynucenému souboji obětuje i vlastní lidi, třebaže jejich vraždu popírá (S08E21). Z deníků Veritas pocházejí i souřadnice Orionova luku (S10E19). A z posledních stránek cituje Lex Clarkovi větu o vyvoleném spasiteli, který lidi inspirací vyvede z temnoty (S10E22). Tím se z hesla tajného spolku stane popis Supermana.
+Lionel v deníku zapsal i druhého chlapce z roje (S08E18). Tess z něj odvodí své poslání a kvůli vynucenému souboji obětuje i vlastní lidi, třebaže jejich vraždu popírá. Utvrzuje ji hlas z Orbu, který se ptá, zda je Clark připraven naplnit proroctví. Sama věří, že zachrání Kandor (S08E21). Orb místo spásy vypustí Zoda (S08E22). Z deníků Veritas pocházejí i souřadnice Orionova luku (S10E19). A z posledních stránek cituje Lex Clarkovi větu o vyvoleném spasiteli, který lidi inspirací vyvede z temnoty (S10E22). Tím se z hesla tajného spolku stane popis Supermana `[I]`.
 
-`[R]` Kdy Lionel Clarkův původ odhalil, seriál vypráví dvojmo: podle S05E19 po výboji kamene (S04E22), podle S08E18 ho tušil už při adopci. Neshoda je i u Swannovy smrti. Patricia a Edward ji kladou za vinu Lionelovi, časově ale spadá do doby, kdy se snažil polepšit (S04E15, S07E19).
+`[R]` Kdy Lionel Clarkův původ odhalil, seriál vypráví dvojmo: podle S05E19 po výboji kamene (S04E22), podle S08E18 ho tušil už při adopci. Neshoda je i u Swannovy smrti. Patricia (S07E14) a Edward (S07E19) ji kladou za vinu Lionelovi, časově ale spadá do doby, kdy se snažil polepšit (S04E15).
 
 ## Doomsday: proroctví, kterému chce ničitel uniknout
 
-**Kdo předpovídá.** Faora, Zodova žena, Davisovi řekne, že ho se Zodem stvořili a že se stane konečným ničitelem Země. Co ho zabije, to ho posílí (S08E08). Brainiac v Chloeině těle to potvrdí: Davis je jen lidská maska ([S08E11](../01_CHRONOLOGIE/SEZONA_08/S08E11_Legion.md)). Tess z toho udělá náboženství. Mluví o Jidášovi, bez něhož by nebylo vzkříšení, a naznačí, že se mají s Clarkem navzájem zničit (S08E18).
+**Kdo předpovídá.** Faora, Zodova žena, Davisovi řekne, že ho se Zodem stvořili a že se stane konečným ničitelem Země. Co ho zabije, to ho posílí (S08E08). Jor-El vyloží Clarkovi znak zkázy jako označení téměř nezastavitelného kryptonského tvora, který už na Zemi je (S08E09). Brainiac v Chloeině těle to potvrdí: Davis je jen lidská maska ([S08E11](../01_CHRONOLOGIE/SEZONA_08/S08E11_Legion.md)). Tess z toho udělá náboženství. Mluví o Jidášovi, bez něhož by nebylo vzkříšení, a Davisovi naznačí, že se mají s Clarkem navzájem zničit (S08E18).
 
 **Obrana.** Davis nechce. Prosí Chloe, aby ho zabila, a ta ho zalije tekutým kryptonitem. Faořina poučka platí doslova, vstane a kryptonit už mu neublíží (S08E18). Pokus zmařit osud ho tedy přiblíží.
 
-**Předpověď smrti.** Rokk Krinn přijde z 31. století se zprávou, že Doomsday druhý den Clarka zabije ([S08E22](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md)). Clark odmítne prsten, kterým by bestii poslal do budoucnosti, a rozloučí se s městem dopisem.
+**Předpověď smrti.** Rokk Krinn přijde z 31. století se zprávou, že Doomsday druhý den Clarka zabije ([S08E22](../01_CHRONOLOGIE/SEZONA_08/S08E22_Doomsday.md)). Clark prsten, kterým by mohl bestii poslat do budoucnosti, odloží do zásuvky a rozloučí se s městem dopisem.
 
 **Výsledek.** Chloe černým kryptonitem oddělí Davise od bestie, Clark Doomsdaye strhne do geotermálního tunelu a tým ho zasype. Clark přežije a sám neví jak. Odpověď epizoda nedá. Nabízí se obrazné čtení: na konci prohlásí, že Clark Kent je mrtvý, a odejde (S08E22) `[I]`. Skutečnou cenu zaplatí Jimmy, kterého zabije oddělený Davis. Proroctví varovalo před bestií a vražda přišla od člověka.
 
 ## Budoucnost podle Legie
 
-Legion of Super-Heroes nepředpovídá, zná dějiny. Trojice Rokk, Imra a Garth z roku 3009 mluví o Clarkově slávě jako o látce ze školy a Garth se musí krotit, aby neprozradil víc (S08E11). Chloe v záznamech chybí, a legionáři proto usoudí, že musí zemřít. Clark odmítne a najde způsob, jak Brainiaca vyjmout bez vraždy.
+Legion of Super-Heroes nepředpovídá, zná dějiny. Trojice Rokk, Imra a Garth z roku 3009 přichází k někomu, koho znají jako legendu. Garth začne o jeho slavné budoucnosti vyprávět, dokud ho Rokk neumlčí (S08E11). Chloe v záznamech chybí, a legionáři proto usoudí, že musí zemřít. Clark odmítne a najde způsob, jak Brainiaca vyjmout bez vraždy.
 
-Budoucnost se skutečně změní, a k horšímu: Rokk v S08E22 vysvětlí, že zachráněná Chloe si udržela pouto k Doomsdayovi a svět, který znal, zmizel. Milosrdenství má účet. Zmizení Chloe ze záznamů má později možné prostší vysvětlení: své stopy nejspíš smazala sama (S10E02).
+Budoucnost se skutečně změní, a k horšímu: Rokk v S08E22 vysvětlí, že zachráněná Chloe si udržela pouto k Doomsdayovi a svět, který znal, zmizel. Milosrdenství má účet. Zmizení Chloe ze záznamů má později možné prostší vysvětlení: své stopy smazala sama s Tessinou pomocí (S10E02). Epizoda S08E11 s tím ovšem nepočítá `[I]`.
 
 Další pohledy dopředu:
 
 - **Rok pod rudým sluncem.** Lois a po ní Clark vidí svět, který ovládl Zod se solární věží ([S09E09](../01_CHRONOLOGIE/SEZONA_09/S09E09_Pandora.md)). Alia z něj přišla Clarka zabít jako viníka (S09E01). Clark pochopí, že ke katastrofě vedl jeho osamělý boj, a zkusí Zodovi věřit. Důvěra selže, věž však zničí (S09E13) a budoucnost padne odchodem Kandořanů (S09E21).
 - **Rok 2017.** Vyléčený Brainiac 5 provází Clarka jeho vlastním životem. V roce 2017 potká starší já s brýlemi a Lois, která o všem ví ([S10E04](../01_CHRONOLOGIE/SEZONA_10/S10E04_Homecoming.md)). Epilog finále z roku 2018 tomu odpovídá (S10E22).
 - **Odchod Kary.** Ta si prsten Legie nasadí a vydá se do budoucnosti, když jí Jor-El řekne, že boj patří Kal-Elovi (S10E20).
+- **Booster Gold.** Hrdina z 25. století ví z dějin, že mužem z oceli se stane ten, kdo převezme klíč od města, a chce Clarka předběhnout. Clark ho odbude tím, že hrdinu nedělá oblek (S10E18).
 
-Budoucnost je v seriálu závazná jen tehdy, když se jí postava podvolí `[I]`. Výjimkou je zákon výměny: Clark vrátí den, aby zachránil Lanu, a místo ní zemře Jonathan (S05E12).
+Zlou budoucnost lze v seriálu odvrátit, když se jí postava nepodvolí `[I]`. Výjimkou je zákon výměny ze S05E12, který se splní i přes vrácený den.
 
 ## Book of Rao
 
-Zod s Faorou věří, že jim pomůže obarvit slunce doruda a získat schopnosti (S09E10). Zod v ní vidí moc bez hranic (S09E17). Faora ji nakreslí Clarkovi (S09E19). Teprve Martha, tajná Red Queen, vysvětlí skutečný účel: disk přenese všechny Kryptoňany ze Země, včetně Clarka ([S09E20](../01_CHRONOLOGIE/SEZONA_09/S09E20_Hostage.md)).
+Zod s Faorou věří, že jim pomůže obarvit slunce doruda a získat schopnosti (S09E10). Zod v ní vidí moc bez hranic (S09E17). Faora ji nakreslí Clarkovi (S09E19). Vala prozradí, že kniha může ukončit pobyt Kryptoňanů na Zemi, a Martha, tajná Red Queen, k tomu dodá rozhodující háček: disk přenese všechny Kryptoňany ze Země, včetně Clarka ([S09E20](../01_CHRONOLOGIE/SEZONA_09/S09E20_Hostage.md)).
 
 Chloe z toho vyvodí nový výklad jeho osudu. Jor-El prý nikdy neřekl, že má být strážcem Země, a zkoušky ho možná chystaly na vedení vlastního lidu ([S09E21](../01_CHRONOLOGIE/SEZONA_09/S09E21_Salvation.md)). Clark to přijme. Kandořany pošle do nového světa, sám však zůstane, protože se nechá probodnout dýkou z modrého kryptonitu. Jakmile ji v těle odnese ze střechy, Zod přijde o ochranu a světlo ho strhne za jeho vojáky (S09E21).
 
@@ -156,10 +168,10 @@ Kent Nelson vidí pod helmou Nabu osudy všech kromě svého. Clarkovi řekne n�
 | Povede svou generaci hrdinů, jako vedl svou Hawkman. | S09E21: srovná rozhádaný tým před střetem s Kandořany; Hawkman padne v S10E11 a vedení zůstane na něm `[I]` |
 | Až se ukáže lidstvu, ponese symbol naděje a začne nový věk hrdinů. | S10E22, vzlétne v obleku |
 | Zvítězí nad svým největším soupeřem Lexem Luthorem. | Lex se vrací v S10E22; přichází o paměť Tessinou rukou, a v roce 2018 je prezidentem |
-| Lois je „klíč“ a Clark ji bude potřebovat. | S10E14: láska k ní ho činí pro temnotu nedosažitelným |
-| Chloe kráčí stejnou cestou jako on. | S10E01: nasadí si helmu a nabídne za Olivera svůj zdravý rozum |
+| Lois je „klíč“ a Clark ji bude potřebovat. | S10E14: láska k ní ho činí pro temnotu nedosažitelným `[I]` |
+| Chloe kráčí stejnou cestou jako on. | S10E01: nasadí si helmu a nabídne za Olivera svůj zdravý rozum `[I]` |
 
-O Lexovi mluví ve chvíli, kdy je pro Clarka mrtvý. Fate tak rok předem ohlásí jeho návrat. O samotném vítězství seriál mlčí `[I]`. Dovětkem k vizi je Clarkův sen o roce 2013 s padajícím letadlem, Supermanem a Fateovým hlasem. Podle scenáristy Ala Septiena jde o budoucnost, kterou Fate zahlédl (S09E21).
+O Lexovi mluví ve chvíli, kdy je pro Clarka mrtvý. Fate tak o sezonu dřív ohlásí jeho návrat. O samotném vítězství seriál mlčí `[I]`. Dovětkem k vizi je Clarkův sen o roce 2013 s padajícím letadlem, Supermanem a Fateovým hlasem. Podle scenáristy Ala Septiena jde o budoucnost, kterou Fate zahlédl (S09E21).
 
 Helma promluví ještě jednou. Chloe v ní uvidí, že Oliver bude v pořádku a že se Clark stane hrdinou světa, který nenosí černou ([S10E01](../01_CHRONOLOGIE/SEZONA_10/S10E01_Lazarus.md)). Varuje ji také, ať se drží stranou, a Chloe proto zmizí (S10E12).
 
@@ -167,13 +179,13 @@ Helma promluví ještě jednou. Chloe v ní uvidí, že Oliver bude v pořádku 
 
 ### Předzvěsti
 
-Amanda Waller prohlásí, že oba týmy mají být armádou pro blížící se apokalypsu (S09E11). Mistr lukostřelec Vordigan Oliverovi předpoví, že ho temnota pohltí (S09E10). Obojí se zpočátku čte jako obraz. O rok později je apokalypsa planetou na obloze a Oliverovi se zalijí oči černí (S10E21).
+Amanda Waller prohlásí, že oba týmy mají být armádou pro blížící se apokalypsu (S09E11). Mistr lukostřelec Vordigan Oliverovi předpoví, že ho temnota pohltí (S09E10). Martha jako Red Queen varuje Tess, že v nadcházejícím zápase může stát na špatné straně (S09E20); zda přitom mluví o apokalypse, nebo přímo o planetě Apokolips, zapisuje fan-wiki dvojím způsobem `[R]`. Wallerové i Vordiganova slova se zpočátku čtou jako obraz. Na konci další sezony je apokalypsa planetou na obloze a Oliverovi se zalijí oči černí (S10E21).
 
 Jor-El Clarkovi oznámí, že se blížící síla živí temnotou v srdcích, že si z jeho pýchy udělá nástroj a že spasitelem Země nikdy nebude (S10E01). Je to nejtvrdší předpověď, jakou od otce slyší, a zároveň ta, kterou vlastní proměnou vyvrátí `[I]`.
 
 ### Omega
 
-Znamení, které Darkseid vtiskne těm, kdo mu propadli, je vidět jen na rentgenu lebky. Clark ho poprvé spatří u Sladea Wilsona (S10E09). Tess a Clark ho podle fan-wiki přirovnají k biblickému znamení šelmy: označení budou ušetřeni, ostatní zahynou. Desaad tvrdí, že znamení nevypaluje, jen vyvolává, co v lidech bylo (S10E14). Jeho druhý účel odhalí až finále. Clark usoudí, že označení lidé přitahují Apokolips k Zemi jako magnet (S10E22).
+Znamení, které Darkseid vtiskne těm, kdo mu propadli, odhalí na lebce jen rentgen. Clark ho poprvé spatří u Sladea Wilsona (S10E09). Tess a Clark ho podle fan-wiki přirovnají k biblickému znamení šelmy: označení budou ušetřeni, ostatní zahynou. Kterou epizodu má na mysli, článek neuvádí `[N]`. Desaad tvrdí, že znamení nevypaluje, jen vyvolává, co v lidech bylo (S10E14). Jeho druhý účel odhalí až finále. Clark usoudí, že označení lidé přitahují Apokolips k Zemi jako magnet (S10E22).
 
 Oliver znamení získá při střetu s Desaadem (S10E14) a dozví se o něm od Zoda (S10E19). Clark na jeho opatrný dotaz odpoví, že lék podle něj neexistuje (S10E19). Mýlí se.
 
@@ -181,24 +193,27 @@ Oliver znamení získá při střetu s Desaadem (S10E14) a dozví se o něm od Z
 
 V podzemí přeloží Kara Oliverovi nápis o konci světa, který napsal sám lovec Orion: světlo a tma musí být v rovnováze. Oliver z toho odvodí, že past zruší znak Omega, a uspěje ([S10E20](../01_CHRONOLOGIE/SEZONA_10/S10E20_Prophecy.md)). Hlavní naděje vzápětí skončí. Granny Goodness luk, jímž byl Darkseid kdysi poražen, zničí dřív, než ho Oliver vezme do ruky.
 
-Tím padá i představa, že proroctví splní správný předmět. Olivera osvobodí Clarkova důvěra a vlastní vzdor ([S10E21](../01_CHRONOLOGIE/SEZONA_10/S10E21_Finale_Part_1.md)).
+Tím padá i představa, že proroctví splní správný předmět. Napovídá to už nápis na luku, podle něhož skutečná moc přichází jen zevnitř (S10E20). Olivera osvobodí Clarkova důvěra a vlastní vzdor ([S10E21](../01_CHRONOLOGIE/SEZONA_10/S10E21_Finale_Part_1.md)).
 
 ### Naplnění
 
-Jor-El Kaře předpověděl, že se od něj Kal-El odvrátí a nakonec se rozhodne správně (S10E20). Clark ho v téže epizodě skutečně umlčí a ve finále krystal vrátí. Přijme oba otce, vzlétne, zničí Darkseidovo hostitelské tělo a odtlačí Apokolips. Lidé se probouzejí z temnoty (S10E22). V jednom výstupu se tak potkají Naman, The Traveler i Fateův nositel naděje.
+Jor-El Kaře předpověděl, že se od něj Kal-El odvrátí a nakonec se rozhodne správně (S10E20). Clark ho v téže epizodě skutečně umlčí a ve finále krystal vrátí. Přijme oba otce, vzlétne, zničí Darkseidovo hostitelské tělo a odtlačí Apokolips. Lidé se probouzejí z temnoty (S10E22). V jednom výstupu se tak potkají Naman, The Traveler i Fateův nositel naděje `[I]`.
 
 ## Menší předpovědi
 
 - **Cassandra Carver.** Clarkovi ukáže řady náhrobků jeho blízkých. Lexovi budoucnost popsat nestihne, vidinou zemře ([S01E06](../01_CHRONOLOGIE/SEZONA_01/S01E06_Hourglass.md)). Jeho bílý oblek a černou rukavici seriál připomene v S07E18 a uzavře v S10E22.
-- **Jordan Cross.** Při doteku vidí smrt lidí. U Clarka spatří rudý plášť mezi hvězdami (S03E12). Podle tvůrců to má naznačovat možnou nesmrtelnost.
+- **Jordan Cross.** Při doteku vidí smrt lidí a žádnou nedokázal odvrátit, dokud Clark neodstrčil kouče Altmana před jedoucím autem. U Clarka místo smrti spatří rudý plášť a nekonečný prostor plný hvězd ([S03E12](../01_CHRONOLOGIE/SEZONA_03/S03E12_Hereafter.md)). Podle tvůrců to má naznačovat možnou nesmrtelnost i schopnost měnit osud.
+- **Clarkův strach.** V halucinaci po toxinu vidí druhý meteorický roj (S04E10). Ten v S04E22 skutečně přijde a předznamená ho i sen o třech barevných světlech spojených v meteor.
+- **Lillian Luthor.** Postřelenému Lexovi ukáže šťastný život s Lanou a dětmi, který může mít, pokud se správně rozhodne. Když v něm Lana zemře, Lex si odnese opačné poučení: jistotu dají jen peníze a moc (S05E09). Zda jde o zjevení, nebo o sen umírajícího, díl nerozhodne.
+- **Věštkyně.** Lois předpoví muže, který hodně létá a rád nosí trikot (S08E07). Ona sama netuší, na koho to sedí.
 - **Carter Hall.** Živé vidiny zemřelé Shayery pokládá za znamení blízké smrti (S10E02). Zemře v S10E11 při záchraně Lois.
 
 ## Jak seriál s proroctvím zachází `[I]`
 
 1. **Text je pravdivý, výklad ne.** Kyla, Jeremiah, Tess i Edward čtou správné znamení a dosadí si do něj sebe nebo svůj strach.
 2. **Kdo chce osud vynutit, škodí.** Teagueova oběť, Lexův Orb i Tessin tým přinesou jen mrtvé.
-3. **Volba má přednost.** Jonathan to říká od S01E06 a finále mu dá za pravdu. Osud se splní, až když ho Clark přijme dobrovolně.
-4. **Nepřítel je vždy blízko.** Sageeth je bratr, Davis spolucestující, Lex přítel.
+3. **Volba má přednost.** Jonathan to říká od S01E06 a finále mu dá za pravdu. Už v S07E18 Clark na umírajícím Kryptonu sám uloží své dětské já do lodi, a svůj příchod na Zemi tak zvolí. Osud se splní, až když ho Clark přijme dobrovolně.
+4. **Nepřítel bývá blízko.** Sageeth je bratr, Davis spolucestující, Lex přítel.
 
 Pro psaní z toho plyne praktické pravidlo: proroctví má postavám vnutit rozhodnutí, ne oznámit výsledek.
 
@@ -211,11 +226,11 @@ Pro psaní z toho plyne praktické pravidlo: proroctví má postavám vnutit roz
 
 ## Mimo seriál (komiksy)
 
-Komiksová jedenáctá řada podle fan-wiki rozšiřuje Veritas: Lionel se marně snažil získat Thomase Wayna. Kmen Kawatche vymyslel seriál a do hlavního světa DC ho převzal až sešit *Fire & Ice: Welcome to Smallville* č. 4 z února 2024. Do kánonu této bible to nepatří.
+Komiksová jedenáctá řada podle fan-wiki rozšiřuje Veritas: Lionel se marně snažil získat Thomase Wayna. Kmen Kawatche vymyslel seriál a do hlavního světa DC ho převzal až sešit *Fire & Ice: Welcome to Smallville* č. 4 z února 2024. Do kánonu této bible nepatří nic z toho.
 
 ## Zdroje
 
-- Soubory epizod v [01_CHRONOLOGIE](../01_CHRONOLOGIE/) podle uvedených kódů; související postavy: [Darkseid a temnota](../02_POSTAVY/18_Darkseid_a_temnota.md), [Davis Bloome / Doomsday](../02_POSTAVY/14_Davis_Bloome_Doomsday.md), [Jor-El](../02_POSTAVY/15_Jor-El.md); svět: [Krypton a další světy](03_Krypton_a_dalsi_svety.md)
+- Soubory epizod v [01_CHRONOLOGIE](../01_CHRONOLOGIE/) podle uvedených kódů; související postavy: [Darkseid a temnota](../02_POSTAVY/18_Darkseid_a_temnota.md), [Davis Bloome / Doomsday](../02_POSTAVY/14_Davis_Bloome_Doomsday.md), [Jor-El](../02_POSTAVY/15_Jor-El.md); svět: [Krypton a další světy](03_Krypton_a_dalsi_svety.md), [Kawatche Caves](MISTA/05_Kawatche_Caves.md)
 - https://smallville.fandom.com/wiki/Kawatche
 - https://smallville.fandom.com/wiki/The_Traveler
 - https://smallville.fandom.com/wiki/Veritas
@@ -223,3 +238,5 @@ Komiksová jedenáctá řada podle fan-wiki rozšiřuje Veritas: Lionel se marn�
 - https://smallville.fandom.com/wiki/Omega_Symbol
 - https://smallville.fandom.com/wiki/Book_of_Rao
 - https://smallville.fandom.com/wiki/Margaret_Isobel_Thoreaux
+- https://smallville.fandom.com/wiki/Bow_of_Orion
+- https://smallville.fandom.com/wiki/Genevieve_Teague
