@@ -1,0 +1,918 @@
+# Protokol ověření epizod
+
+Nezávislý kritik porovnal každý soubor epizody se zdrojovými texty. Níže jsou opravené chyby a body, které ze zdrojů rozhodnout nejde.
+
+## Sezóna 1
+Zkontrolováno 21 epizod, opraveno 69 chyb.
+
+### Opravené chyby
+- **S01E01:** Whitney údajně Clarka srazil knihou „schválně“, tento úmysl zdroj neuvádí. Vymyšlené bylo i „technické zázemí školy“ jako místo střetu. → Přeformulováno podle rekapitulace.
+- **S01E01:** Tvrzení o slově kryptonit mělo značku [N], přestože ho lze ve zdrojích ověřit. → Doplněno, že slovo poprvé zazní v S02E18, značka odstraněna.
+- **S01E01:** Výklady (vyhnanství Lexe, vina jako hlavní motor Clarka) byly podané jako fakta. → Označeno [I], případně zmírněno.
+- **S01E01:** Odkaz na S10E01 byl vágní a u Davise chyběla epizoda S08E08. → S10E01 upřesněno (Clark na místě Strašáka, Lexův klon tam přiváže Lois), S08E08 doplněno.
+- **S01E01:** Chyběly rozpory: Jeremyho věk (14 + 12 není 25) a obrácené použití stupnice DEFCON. Chyběl také počet obyvatel, původ dalekohledu a Lanina zmínka o záchraně Lexe. → Doplněno.
+- **S01E02:** Nesrozumitelná čeština: „cítí studené svědomí“ a „neodpouštějí si ostrost“. → Přepsáno a opřeno o skutečný dialog Lexe s Lanou.
+- **S01E02:** Chyběl osud Grega v komiksu č. 8, podání ruky mezi Jonathanem a Lexem a to, co si Whitney pamatuje. Původ olověné krabičky byl nepřesný. → Doplněno a upřesněno.
+- **S01E03:** S04E17: výhra Alexandera nad Lionelem byla uvedena jako fakt, ale rekapitulace na wiki tvrdí opak. → Označeno [R] a rozpor popsán.
+- **S01E03:** S10E10: Lionel nebyl odlišen jako Lionel z alternativního světa. → Opraveno.
+- **S01E03:** Školská rada měla trenéra „odvolat“, zdroj mluví o postavení mimo službu. U Clarkova návratu k fotbalu chyběla S04E07 a stipendium. → Opraveno a doplněno. Přidána i nesrovnalost [I] s fotografiemi, které Chloe pořídila.
+- **S01E04:** Objev Henryho Smalla byl připsán jen S02E07, fotografii však Lana najde už v S02E06. → Uvedeny obě epizody.
+- **S01E04:** Tina škrtila Lanu v podobě Whitneyho. Podle zdroje se předtím promění zpět v sebe. → Opraveno. Dále opraveni „strážníci“ na zástupce šerifa a „Clarkovo patro“ na podkroví stodoly.
+- **S01E05:** Vymyšlené tvrzení, že epizoda končí větou, která Clarka zasáhne. → Nahrazeno střízlivou poznámkou označenou [I].
+- **S01E05:** Chloe měla poruchu najít „v novinách a archivech“ a rozvodna měla být „zničená“. Ani jedno zdroj neuvádí. → Opraveno na rešerši v redakci Torche a na vysátý generátor.
+- **S01E06:** Zoe byla označena za Harryho první cíl, ale jako první je napaden Jim Gage. → Opraveno. Doplněno, že Harry přeje přátelům štěstí při hledání.
+- **S01E06:** Ve vizi se Lex květu „dotkne“, ve zdroji se skloní a přivoní. Nejasné bylo i to, kdo vizi vidí. → Opraveno.
+- **S01E06:** Harryho smrt byla bez uvedení, že ji výslovně dokládá jen Wikipedie. → Rozdíl mezi zdroji popsán. Doplněno, že podle wiki padoucha poprvé nezastavil Clark.
+- **S01E06:** Chyběly návaznosti na S02E07, S03E06 a S09E21 a nevysvětlené zpětné zestárnutí Harryho. → Doplněno, postřeh o zestárnutí označen [I].
+- **S01E02, S01E04, S01E05:** Chybný tvar „Martu“. → Opraveno na „Marthu“.
+- **S01E07:** Domyšlený mechanismus („zrychlí spalování“) a neoznačený závěr, že výbuch zničil zdroj Jodiny proměny. → Nahrazeno doloženým popisem: prudký úbytek váhy, nenasytný hlad, roztažená čelist, zničený skleník.
+- **S01E07:** Návaznost na S02E03 zamlčela, že Hamilton v tom dílu umírá. → Doplněno.
+- **S01E08:** Nejasná věta o smrti údržbáře Willa: nebylo poznat, kdo komu zlomil vaz. → Přepsáno podle wiki: Earl ho při záchvatu svírá a zlomí mu vaz nechtěně.
+- **S01E08:** V Ději chyběla domluva večírku s Chloe a Petem, záchrana podlahy superrychlostí, cesta Jonathana s Clarkem do nemocnice a Jonathanovo odmítnutí podat Lionelovi ruku. → Doplněno do kroků 3, 8 a 17.
+- **S01E08:** Vymyšlený přívlastek „ocelová“ lávka, nepřesná výška pádu a nepřesné „zabíjejí dotykem“. → Přívlastek odstraněn, výška opravena na asi devět metrů (30 stop), účinek záchvatu upřesněn.
+- **S01E08:** Chyběl rozpor zdrojů o Lexově slibu (nejlepší péče podle wiki, lék podle Wikipedie) a návaznost Level Three v S05E02. → Doplněna značka [R] a odkaz na S05E02, v lokacích přibyla Smallville High School.
+- **S01E09:** Nedoložené tvrzení, že Clark Lexe na galavečer doprovází a že rodina má v muzeu vlastní sál. → Opraveno na prostou přítomnost Clarka, Lexe, Lany a Whitneyho v expozici Luthor Hall.
+- **S01E09:** Logline říkala, že Phelan Jonathana sám uvězní. Chybělo, že Victoria je Lexova bývalá přítelkyně, a dvě interpretace nebyly označené. → Logline přeformulována, vztah doplněn, přidány značky [I]. K problémům doplněno, že záznam existuje i přes vyřazené zabezpečení.
+- **S01E10:** Clark měl odmítnout o Lanu bojovat. Podle wiki své rozhodnutí v tu chvíli jen přehodnocuje. → Opraven krok 15.
+- **S01E10:** Nedoložené „poprvé má reálnou šanci“, „stále otevřenější náklonnost“ a Lexův „suchý“ tón. → Nahrazeno doloženými událostmi.
+- **S01E10:** S05E20 uvedeno jako fakt, že Clark neviditelného protivníka rentgenem nenajde. Článek k S05E20 říká jen, že ho nepoužil. → Rozpor popsán a označen [R].
+- **S01E10:** Chyběly schopnosti, které uvádějí poznámky wiki (paměť, teleskopické a vícespektrální vidění). → Doplněno se značkou [N], protože popis děje je nedokládá.
+- **S01E11:** Chybný čas „byli bývalí společníci“, chybějící zmínka o Rickmanově vlivu na Whitneyho a bezejmenný deputy. → Opraveno, vliv doplněn, doplněn Deputy Markowitz (i do YAML).
+- **S01E11:** Nedoložené „prořekne se“ u Dr. Tobyho a „zbohatli“ u Rickmana s Kylem. → Změněno na „zmíní“ a „udělali kariéru“. Doplněna Clarkova narážka na oblek a létání.
+- **S01E12:** Domyšlený důvod, proč Lex odmítl Nixonův závěr, byl podán jako fakt. Neoznačena byla i interpretace Lanina vývoje. → Označeno [I] a doplněno, že jde podle wiki o poslední díl, kde Lana náhrdelník nosí pravidelně.
+- **S01E12:** Toporná věta o olověné krabičce v závěru. → Přeformulováno přirozenou češtinou.
+- **S01E13:** Pád Chloe z okna byl podán jako jednoznačná nehoda; recap je sám rozporný (vyhodí ji i náhodně vypadne). → Děj formulován neutrálně a rozpor doplněn se značkou [R].
+- **S01E13:** Tvrzení, že policie po Lexovi nechce vysvětlit obsah disku, a že kvůli disku málem zemřeli dva lidé, nemá oporu: Lex krádež vůbec nenahlásil. → Nahrazeno doložitelným postřehem o Clarkovi, označeno [I].
+- **S01E13:** Peníze na Lexův projekt byly připsány LuthorCorp, zdroj mluví o otcových penězích; odkaz na S01E17 tvrdil, že zápas zprostředkoval Clark. → Opraveno na otcovy peníze; v S01E17 zařizuje zápas Lex na Clarkovu žádost.
+- **S01E13:** Nepřesná scéna s Nell a kupcem Talonu, chyběla Lexova hádka s bezpečnostní firmou, vymyšlený motiv „za trest“. → Scény upřesněny a doplněny, motiv odstraněn.
+- **S01E14:** Logline mluvil o vraždě a první verze střelby byla podána jako fakt. → Změněno na smrt a doplněno „podle této verze“.
+- **S01E14:** Vymyšlený detail, že se Clark Chloe „vymluví“; nedoložená návaznost na S01E15 o Lexově roli v Talonu. → Opraveno na „odběhne“, nedoložená návaznost odstraněna.
+- **S01E14:** Nebylo uvedeno, že dodavatel nalezený v bezvědomí je Roy, že třetí Lexova verze není potvrzená a že Lana zjevně vynechává školu; chybělo Clarkovo zrychlené vnímání. → Doplněno, vlastní postřehy se značkou [I].
+- **S01E15:** Beels údajně chtěl Lionelovi nález nabídnout; zdroj říká jen, že mu chtěl oznámit, že něco našel. → Opraveno.
+- **S01E15:** Výchozí situace tvrdila, že se Pete s Clarkovým přátelstvím s Lexem nikdy nesmířil, bez opory ve zdroji. → Přeformulováno na rodinný účet s Luthory, o kterém Clark neví.
+- **S01E15:** V zápasu v sídle chybělo, že Hamilton vyrazí Peteovi zbraň a Pete po něm pak čtyřikrát vystřelí. → Doplněno; dále opraven kostrbatý překlad věty o Clarkových schopnostech a doplněny značky [I].
+- **S01E15:** Chyběl rozpor s Clarkovým strachem z výšek (poznámka u S10E03). → Doplněno do nelogičností.
+- **S01E16:** Nevlastní rodiče byli označováni jako „pěstouni“ a měli Ryana zneužívat „léta“, což zdroj neuvádí. → Opraveno na nevlastní rodiče / Gibson s Debrou, „léta“ odstraněno.
+- **S01E16:** Odkaz na S01E19 tvrdil, že Chloe čeká na pozvání na ples; Pete říká, že chce sama pozvat Clarka. → Opraveno a doplněna návaznost na S01E21 (společný tanec).
+- **S01E16:** Chybělo, že James s Debrou dorazí právě při Marthině odjezdu a že se James v nemocnici dozví jen Ryanovu nepřítomnost. → Doplněno.
+- **S01E17:** Smrt psa byla popsána nejasně (jen „umlčí“); rozpor o Metropolis Sharks neměl značku. → Upřesněno na smrtící dotyk, doplněno [R].
+- **S01E18:** Návaznost na S07E04 končila Sashiným únosem a zamlčela, že ji Knox zabije vyjmutím orgánu. → Doplněno.
+- **S01E18:** Chybělo odstoupení Felice a Sashy z voleb, Clarkova žádost o pomoc s plakáty, kód S01E09 u Chloina návratu do čela Torch a pravděpodobná návaznost na S04E04 (Rhonda). → Vše doplněno; hod šroubovákem popsán přesněji.
+- **S01E19:** Vyvrcholení: Justin prý Chloe mrští o zem a „pošle na ni" motorovou pilu. → Podle zdroje ji mrští přes místnost, zvedne a upustí (vyvrtnutý kotník), omráčí podkovou a sám na ni jde s pilou. Upřesněno i to, že se Chloe probrala ještě před Clarkovým příchodem k ní.
+- **S01E19:** V Lexově radě chyběla poznámka, že někteří lidé jsou souzeni samotě, a Clarkovo zklamání. → Doplněno.
+- **S01E19:** Nebylo jasné, kam dorazil fax se shodou značky. → Doplněno, že do redakce, kde zůstal Justin.
+- **S01E19:** Tess Mercer označena za „nevlastní" sestru Lexe, věta o rodičích byla kostrbatá. → Opraveno na „polorodá" a věta přeformulována.
+- **S01E19:** Rozpor o zraněné ruce popsán neúplně: Wikipedia si odporuje i sama (ruka, pak ruce). → Bod [R] upřesněn.
+- **S01E19:** Chybělo jednání o odškodnění Kentových, komiks „Flaming Crows Feet" a jméno Wellsovy společnice Renée. → Doplněno podle poznámek a seznamu postav na wiki.
+- **S01E20:** Lexův nález označen bez značky za důkaz mimozemského původu. → Přeformulováno na hmotnou stopu potvrzující svědectví o lodi, označeno [I].
+- **S01E20:** Wattsův motiv popsán jen jako touha proslavit se. → Opraveno na připsání zásluhy, doplněna touha po povýšení podle Wikipedie.
+- **S01E20:** Věta o sestřenici a Lois Lane byla nejednoznačná (nejasné „tato"). → Studuje sestřenice, Lois na vysokou školu nastoupí až v roce 2005.
+- **S01E20:** Jméno „Erica Fox" se lišilo od S01E21, výraz „na projížďce koňmo" zněl nepřirozeně. → Sjednoceno na Erika Fox, jazyk opraven.
+- **S01E20:** Chyběla tloušťka klíče, první zvuk kulek odrážejících se od Clarka a Jonathanovo večerní váhání nad šekem. → Doplněno.
+- **S01E21:** Logline kladl celý děj do dne plesu a obsahoval vadnou vazbu „tornáda, za nimiž Clark opouští Chloe". → Logline přepsán.
+- **S01E21:** Vymyšlený detail, že Nixon natáčel výbuch „z dálky". → Odstraněn.
+- **S01E21:** Nedoložené tvrzení, že Lex svolal zaměstnance na otcovo přání. → Opraveno: Lex zaměstnance svolal pro otce, který mu účel návštěvy neprozradil.
+- **S01E21:** Energie z lodi v S02E16 vydávána za pouhou poznámku wiki a chybně označena [R]. → Martha to v S02E16 sama tvrdí v ději. Bod přepsán, značka odstraněna.
+- **S01E21:** Nejasné „jeho" medaile a absolutní „nikdy" u Laniny odpovědi Whitneymu. → Upřesněno na otcovy medaile a omezeno na tento díl.
+- **S01E21:** Chybělo, že jde o poslední pravidelné vystoupení Whitneyho. → Doplněno.
+
+### Nedořešeno
+- S01E01: přesné datum roje (7., 16. nebo 25. října 1989) a místo dopadu lodi zůstávají v pramenech rozporné, v souboru jsou označeny [R].
+- S01E03: výsledek šermu Lexe s Lionelem rekapitulace neuvádí, opírá se jen o poznámku k S04E17.
+- S01E04: způsob dopadení Tiny (omráčení a zatčení) dokládá pouze Wikipedie.
+- S01E05: konečný osud Seana je sporný. Komiks ho ukazuje uchovaného v zařízení, poznámky k S03E03 mluví o smrti.
+- S01E06: rok Volkovy vraždy nesedí. „Před 60 lety“ odpovídá zhruba roku 1941, Chloe uvádí 1945.
+- Kontrola proběhla jen proti textovým zdrojům na disku, ne proti samotným epizodám. Některé výklady v sekcích Vývoj postav a Prostředí zůstaly bez značky [I].
+- S01E08: wiki klade setkání Lionela s Jonathanem jen „po“ rukojmím dramatu. Přesné místo scény (zařazena do kroku 17) nelze ze zdrojů ověřit.
+- S01E09: zdroje neuvádějí, čí tělo Phelan nastražil do stodoly. V souboru zůstává [N].
+- S01E10: zdroje se rozcházejí, zda Clark v S05E20 rentgenový zrak použil. Ponecháno jako [R].
+- S01E12: ze zdroje není jasné, jak se Clark dostal pod přehradu a jak přesně skok proběhl.
+- Obecně: šablona nemá sekci pro produkční zajímavosti a obsazení, proto zůstávají v „Problémy a nelogičnosti“.
+- S01E13: zdroj přesně neříká, koho Lex omráčil paralyzérem; Derek zůstává jako [I].
+- S01E14: není doloženo, kdo zabil Maxe, proč dvojník spolupracoval a kdo dopravil sudy na pole ([N]).
+- S01E15: Wikipedia uvádí kóma u Jonathana, Lany i Petea, wiki jen u Beelse a Jonathana ([R]).
+- S01E16: proč heslo „Julian“ nefungovalo ([N]) a původ telepatie: od narození, nebo nádor ([R]).
+- S01E17: odlišný motiv Tylerovy sebevraždy a odlišný popis jeho pádu ve Wikipedii a na wiki ([R]).
+- S01E18: Sashino kóma uvádí jen Wikipedia; Carrie Castle je zde z Metropolis Journal, v S01E20 z Inquisitoru ([R]).
+- Kontrola proběhla jen proti textovým zdrojům na disku, ne proti samotným epizodám.
+- S01E20: list Carrie Castle si zdroje odporují (Metropolis Journal v S01E18, Metropolis Inquisitor v S01E20). V souboru zůstává jako [R].
+- S01E20: osud Eddieho Colea zdroje nevysvětlují.
+- S01E21: zdroje nesjednocují důvod, kterým Lionel zdůvodnil zavření závodu (nízký zisk podle Wikipedie, „management problems" podle wiki). Zůstává jako [R].
+- S01E19: není doloženo, v které scéně Lionel předčítá z Leaves of Grass ani kdy přesně Lex na farmě jedná o odškodnění. Wiki to uvádí jen v poznámkách.
+
+## Sezóna 2
+Zkontrolováno 23 epizod, opraveno 56 chyb.
+
+### Opravené chyby
+- **S02E01:** Nesprávný popis tornáda („trojitý vír“) a zkreslená Lexova verze o Nixonovi (označen za „vetřelce“). → Tornádo vzniklo spojením tří vírů; podle Lexe se Nixon vnucoval sám a Lex ho od Kentových odháněl.
+- **S02E01:** Nespisovné „Kentovic sklep“, neoznačená interpretace motivu Chloe, chybějící alternativní vysvětlení selhání lodi. → Opraven název kroku, doplněna značka [I] a možnost zásahu bleskem se značkou [N].
+- **S02E02:** Chyběl motiv Desirée (zdědit Lexův majetek) i důvod, proč je Martha v Talonu (hledá Nell). → Obojí doplněno do kroků 12 a 14; v Lexově vývoji doplněna značka [I].
+- **S02E03:** Krok nazvaný „První vražda“, ačkoli Hamilton zabije jen Raye; chybná vazba „chce od Clarka půjčit pickup“; Chloe údajně s Petem „chystá článek“. → Přejmenováno na „Vražda svědka“, opravena čeština; Chloe chce s Petem rozhovor a ptá se ho na loď, o níž mluví Ray.
+- **S02E03:** Tvrzení, že není jasné, jak Hamilton na Petovu kůlnu přišel, ačkoli mu Petovo jméno prozradí Ray. → Bod v problémech přepsán, nejasný zůstává jen způsob odvozu lodi.
+- **S02E04:** Významová chyba „cestou svede Jessie“ místo „sveze“. → Opraveno na „sveze do školy Jessie“.
+- **S02E04:** Vymyšlený detail, že Lex dostane vysvětlení, že Clark „nebyl svůj“. → Nahrazeno konstatováním, že zdroje vysvětlení vůči Lexovi neuvádějí.
+- **S02E04:** Chyběla scéna v Talonu: Lana přizná Chloe, že ji nový Clark přitahoval, a Palmer tam zjišťuje majitele ferrari. → Doplněn nový krok 16, další krok přečíslován.
+- **S02E04:** Kulky měly zůstat Lionelovi už na konci první společné scény s Clarkem; neúplný rozpor o polibku s Lanou; nedoložené „poprvé“ u zeleného kryptonitu; kalk v citaci o „zemědělském stroji“ a chybné „jen ony“. → Formulace zpřesněny, k polibku doplněn údaj z Wikipedie o záměru scenáristy Loeba, čeština opravena.
+- **S02E05:** Nedoložené tvrzení, že rodiče Byrona sami prohlásili za mrtvého. → Podle zdroje si ho odvezli domů a zamkli do sklepa (úmrtní list podepsal Dr. Jenkins).
+- **S02E05:** Prométheus označen za boha, Pete měl „poprvé“ doplatit na Clarkovy akce, ačkoli byl unesen už v S02E03, a dvě vazby byly nesrozumitelné (Lionelova páska, trezor v S02E12). → Opraveno na „nesmrtelného“, doplněn odkaz na S02E03, věty přestavěny; přidána přezdívka „Man of Steel“.
+- **S02E06:** Značka [R] u pátrání Lany, kde si zdroje neodporují; nedoložené „poprvé“ u novinářské dráhy; dvojznačný logline o dědečkovi. → Značka odstraněna, formulace opraveny.
+- **S02E06:** Kalky „zlá krev“ a „školní týden“; v rozhovoru s ředitelem chyběla zmínka o odchodu z fotbalového týmu. → Čeština opravena, doplněn odkaz na S01E03.
+- **S02E07:** Chybný překlad „továrna na kukuřičný krém“ (creamed corn). → Opraveno na „továrna na krémovou kukuřici“, shodně s S01E15.
+- **S02E07:** Odkaz na S08E18 podával jako jistý fakt, že Lionel znal Clarkovo tajemství od adopce; sama fan-wiki to zpochybňuje. → Přepsáno podle děje S08E18, doplněna značka [R] a rozpor s S05E19 a S04E22.
+- **S02E07:** Chyběl výsledek testu DNA, takže nebylo jasné, proč Rachel viní Lionela z výměny vzorků. → Doplněno, že test dopadl negativně (Wikipedie).
+- **S02E07:** Neurčitý údaj o Chloině matce v S06E18; Metropolis United popsána jako „Lionelův nástroj“. → Upřesněno na osm let; charita popsána jako adopční organizace, kterou Lionel založil.
+- **S02E08:** Marthino tajemství bylo bez výhrady ztotožněno s těhotenstvím, zdroj to uvádí jen jako pravděpodobné. → Formulace zmírněna podle fan-wiki.
+- **S02E08:** U Garnerova příjezdu na farmu chyběl šerif; chyběla scéna, kde Clark doma těžce nese svou bezmoc; let balonem byl popsán nejasně. → Doplněno a přeformulováno; vlastní dedukce označeny [I].
+- **S02E08:** Chybělo Garnerovo kóma po S03E19 a to, že S06E16 je zároveň posledním vystoupením Nell. → Doplněno.
+- **S02E09:** Z parkovací kontrolorky se stal muž a chyběl motiv Lexova výbuchu. → Opraveno na kontrolorku, doplněn spor s otcem.
+- **S02E09:** Druhý Ian označen za „zadrženého“, zdroj říká jen, že byl omráčen. → Opraveno na „omráčeného“; výklad finále na přehradě označen [I].
+- **S02E10:** Chyběla Kylina narážka na vlastní odlišnost, Josephův vzkaz, že s Lionelem bude mluvit u soudu, a to, že se Chloe přidala k záchraně jeskyní; příkaz k zastavení prací byl bez opory označen za soudní. → Doplněno, slovo „soudní“ odstraněno.
+- **S02E10:** Nezachycený rozpor ohledně dopisů s Whitneym a chybějící část legendy o Namanových potomcích. → Doplněna položka [R] a údaj z Wikipedie.
+- **S02E11:** Jazykově vadná věta „pohledem rentgenovým viděním rozpozná“; nejasné, v koho se Tina před paní Fordman mění. → Přepsáno: Whitney Clarka srazí ze schodů, Clark pozná Tinu a ta se promění do vlastní podoby.
+- **S02E11:** Věta o rozpoznání pravého Clarka měla nejasný podmět; Lionelova platba Helen byla nepřesná; rozpor mezi zdroji o Helen byl neúplný. → Podmětem je Lana, Lionel Helen zaplatil i bez rozchodu, položka [R] rozšířena o místo Helenina přiznání.
+- **S02E11:** Tinin pobyt v ústavu byl připsán epizodě S01E04, jejíž zdroj ho neuvádí. → Upřesněno, že to vyplývá až z S02E11.
+- **S02E12:** Vynechán přesun autem před žádostí o vrtulník; Clark údajně Jonathana „přesvědčil“; Lionel údajně „ví“, kdo partu poslal. → Opraveno podle zdroje: chtějí jet autem, Clark otci plán jen oznámí, Lionel si původce domyslel.
+- **S02E12:** Nedoložené tvrzení o prvním skoku mezi mrakodrapy v seriálu. → Přeformulováno podle Wikipedie: tvůrci scénu pojali jako jeho první velký skok.
+- **S02E12:** U Lionelova výstřelu chybělo druhé vysvětlení fan-wiki; nepřesné údaje o hodinkách v S02E13 a o důvodu odložení natáčení. → Doplněna alternativa, že zrak získal až po postřelení [R]; hodinky a natáčení zpřesněny.
+- **S02E13:** Skupování podílů v LexCorpu bylo označeno jako tajné, zdroj to neuvádí. → Formulace opravena podle recapu: Lionel obchází investory a skupuje jejich podíly.
+- **S02E13:** Závěr nejasně rozlišoval členy vedení a vydírané akcionáře, jako by šlo o dvě skupiny. → Upřesněno, že vydíraní členové správní rady byli sami prodávajícími.
+- **S02E13:** Nedoložené tvrzení, že Dominic slouží Lionelovi po léta; matoucí obrat „rozchod Marthy s Lionelem“. → Obojí přepsáno. Doplněno z Wikipedie, že pachatelem měl být původně Dominic, a zmínka o Marthině výpovědi z S02E12.
+- **S02E14:** Chyběl důvod Peteovy rady ohledně Lany (Whitneyho smrt); sloveso „ukáže“ neodpovídalo tomu, že Chloe informaci jen sdělí; nedůvěra Lany byla podaná jako jistota. → Všechna tři místa upřesněna podle recapu.
+- **S02E15:** Dirk sledoval karty jediného soupeře; chyběla přímluva Chloe za Clarkovo místo; vymyšlené „prosklené sídlo“; „neprůstřelnost“ místo nezranitelnosti. → Opraveno a doplněno.
+- **S02E15:** Článek k S02E07 nepotvrzuje, že i Chloe považovala Clarka za Rachelina syna; vlastní úsudek o věku neměl značku. → Tvrzení omezeno na Rachel a označeno [I]. Doplněna návaznost na S04E16.
+- **S02E16:** Trenton byl veden jako kolega Moorea, podle zdroje je jeho asistent. → Opraveno na asistenta.
+- **S02E16:** Přehnané tvrzení, že se Helen vzdá kariéry, a nedoložené, že Clark onemocní poprvé. → Upraveno na vzdání se výzkumného stipendia; slovo „poprvé“ odstraněno.
+- **S02E17:** První výskyt srdce lodi byl kladen do S01E01, článek o pilotu to nedokládá. → Opřeno o S02E10, údaj o S01E01 označen [N].
+- **S02E17:** Chybný překlad: wiki u letu ve spánku píše „apparently“ (zřejmě), soubor uváděl, že to označuje za zjevné. → Opraveno na „pokládá za pravděpodobné“.
+- **S02E17:** Tvrzení, že S07E02 objasňuje zánik Kryptonu, recap S07E02 nepotvrzuje; Swann byl bez opory označen za prvního cizího člověka, který zná pravdu. → Zánik Kryptonu připsán poznámce wiki a zmírněn, charakteristika Swanna přepsána.
+- **S02E17:** Neoznačený rozpor mezi vraty a stěnou stodoly; výraz „upoutaný na vozík“; chyběla nominace na cenu Hugo. → Doplněna značka [R], výraz změněn, nominace přidána.
+- **S02E18:** „Rozchod“ Clarka a Lany v S02E14, ačkoli spolu nechodili; kalk „metalidi“. → Opraveno na roztržku a metahumany.
+- **S02E18:** Nepřesná návaznost na S02E22: Lex nákup Marthiny složky přizná a zapře jen krádež krve. → Opraveno podle recapu S02E22.
+- **S02E18:** Návaznosti nebyly chronologicky; dvojznačné „tu“ u schopnosti Chloe v S06E22. → Seřazeno podle epizod a formulace upřesněna.
+- **S02E19:** Chyběla scéna, kde si Chloe a Pete dobírají Clarka, a šerifčino varování Clarkovi v nemocnici; výklady ve Výchozí situaci a Vývoji postav byly bez značky, tvrzení „poprvé v tomto oblouku“ nemělo oporu. → Scény doplněny, výklady označeny [I], nedoložené „poprvé“ odstraněno.
+- **S02E19:** Jméno „Desirée“ proti pramenům, „ve vile“ místo jednotného označení sídla, návraty šerifky Adams omezené jen na S02E20 a S02E21. → Opraveno na Desiree a „v sídle“, doplněna třetí série.
+- **S02E20:** Logline tvrdil, že loupež páchají Clarkovi spolužáci; doložený spolužák je jen Eric Marsh. → Přeformulováno na gang spolužáka Erica Marshe.
+- **S02E20:** Nedoložené tvrzení, že roste Lexovo podezření vůči Clarkovi; Lex jen říká, že má podezření, a nikoho nejmenuje. → Přepsáno podle zdroje.
+- **S02E20:** Zavádějící „nelogičnost“, že policii loupež a výhrůžky nezajímají; šerifka přitom Erica zatkla. → Odstraněno, nahrazeno doloženou poznámkou o zmizení Henryho Smalla (S04E10, S05E17).
+- **S02E20:** Chyběl Lionelův vzkaz řidiči, článek na titulní straně, podezření ze steroidů a Lionelovo svalování vandalismu na lupiče; nejasná věta „Chloe je uvidí líbat“. → Doplněno a věta zpřesněna.
+- **S02E21:** Procházení zdmi bylo označeno [R], ačkoli si zdroje neodporují; výklady bez [I]. → Značka odstraněna a text zpřesněn, výklady označeny [I].
+- **S02E22:** Tvrzení, že po Waldenově obvinění nikdo nezačne Clarka vyšetřovat, odporovalo ději: Lionel hned zadá Chloe jeho profil. → Přepsáno: Lionel jedná oklikou přes Chloe, Lex Clarka varuje.
+- **S02E22:** Neoznačená domněnka, že klíč volně ležel na farmě; ve výčtu dřívějších falešných sblížení Clarka a Lany chyběl S01E04. → Klíč označen [N] jako nevysvětlený, odkaz doplněn; přidána i původní verze úvodní scény s kometou.
+- **S02E23:** „Pete: jediný, kdo zná celou pravdu“ je chybné, znají ji i rodiče; „pár vydrží jediný den“ a „poprvé se otec odvrátí“ nemají oporu. → Opraveno na „jediný z přátel“, ostatní tvrzení přeformulována.
+- **S02E23:** Chybělo, že si lásku vyznají oba, že rodiče odjeli na svatbu napřed a že z letadla zmizeli Helen i pilot; sídlo Luthorů bylo nazváno „zámek“. → Doplněno, terminologie sjednocena; výklad o prstenu označen [I] a smíření Lexe s Helen propojeno s odhalením v S03E02.
+
+### Nedořešeno
+- S02E01: Wiki a Wikipedie si odporují v tom, zda Clark kryptu našel rentgenovým zrakem, a v účelu Lionelovy operace. V textu ponecháno jako [R].
+- S02E03: Zdroje se liší v tom, zda chtěl Pete příběh prodat médiím a zda Hamilton hledal klíč, nebo majitele lodi. Ponecháno jako [R].
+- S02E04: Polibek Clarka a Lany dokládají poznámky wiki a záměr scenáristy, shrnutí děje ho ale nepopisuje. Přesné místo scény nelze z dostupných zdrojů určit.
+- S02E04: Další osud Teda Palmera zdroje neuvádějí.
+- S02E05: Zdroje se liší v tom, zda byl Byron léčen pro asociální chování, nebo pro smrtelnou nemoc. Ponecháno jako [R].
+- S02E06: Datum úvodu 20. června 2002 nesedí s pořadím epizod a wiki si odporuje v tom, zda se v díle objeví sídlo Luthorů. V textu popsáno.
+- Ověřováno jen proti textovým zdrojům na disku, ne proti samotným epizodám.
+- S02E12: přesné místo Lionelova výstřelu a totožnost zastřeleného lupiče zdroje v převyprávění děje neuvádějí; ponecháno [N].
+- S02E12: zdroje neříkají, jak Lionel získal osmihranný klíč; ponecháno [I].
+- S02E09: osud omráčeného druhého Iana hned po finále zdroje nepopisují; znovu se objeví až v S03E09.
+- S02E10: původ krve na Josephově ručníku zdroje výslovně neuzavírají; ponecháno [I].
+- S02E11: Wikipedie a fan-wiki se rozcházejí v tom, zda se Tina jako Clark s Lanou políbí a kdy se usmíří Lex s Helen; ponecháno [R].
+- S02E13: zdroje neříkají, jakou stopu Clark ve Wild Coyote našel ani kdo řídil kamion. V souboru je to uvedeno.
+- S02E14: zdroje neuvádějí, jak byli paraziti z Peta a Chloe odstraněni.
+- S02E15: není doloženo, od kdy Lex s Lucasem spolupracovali ani zda byl útok na Jonathana domluvený.
+- S02E17: výskyt srdce lodi v S01E01 zůstává [N], je potřeba ho ověřit přímo v epizodě.
+- S02E17: rok zániku Kryptonu 1986 údajně od Swanna zůstává [N], recap ho neobsahuje.
+- S02E17: návrat Jor-Elovy věty v S10E01 stojí jen na poznámce wiki k S02E17, recap S10E01 ho nezmiňuje.
+- S02E18: totožnost Cyruse s Williamem Burnetem wiki jen naznačuje.
+- S02E19: rozpor zdrojů, zda Paul Helen zbil (wiki), nebo pobodal (Wikipedia), a kdo Andyho odhalil; ponecháno jako [R].
+- S02E20: pachatel zničení redakce Torch není ve zdrojích určen.
+- S02E21: není jasné, ve kterém domě (Granville, nebo Smallville) laboratoř stála; ponecháno [N].
+- S02E22: zdroje se liší v tom, kdy se Chloe o páru dozví ([R]), a neuvádějí, jak se Walden dostal ke klíči ([N]).
+- S02E23: posun lhůty ze západu slunce na poledne zdroje nevysvětlují ([N]); povaha výbuchu zůstává [R].
+- Kontrola proběhla jen proti staženým textům wiki a Wikipedie, ne proti samotným dílům.
+
+## Sezóna 3
+Zkontrolováno 22 epizod, opraveno 59 chyb.
+
+### Opravené chyby
+- **S03E01:** Vedlejší linie tvrdila, že Helen i Lionel oba veřejně truchlí a obvinění padne až v soukromí; ve zdroji ji Lionel napadne už na pohřbu. → Přepsáno podle zdroje.
+- **S03E01:** Motiv, proč si Clark znovu nasadí prsten, a výklad Louise jako symbolu byly podány jako fakt. → Doplněna značka [I] a záměr tvůrců podle Wikipedie (Lex zápasí sám se sebou).
+- **S03E01:** Vágní návaznost na S10E10 a chybějící chyba kontinuity se znamením na hrudi z S02E23. → Návaznost zpřesněna (opakuje se sekvence, která představila Kala), chyba kontinuity doplněna.
+- **S03E02:** Edge měl hodnotu čerstvého vzorku krve pochopit až po testu; ve skutečnosti ho přinesl vědomě a Lionelovi to vyjevil. → Opraven děj kroku 13; Lia Teng označena jako vědkyně pojmenovaná až později.
+- **S03E02:** Helen měla vystřídat tři verze havárie; sama podá jen dvě, třetí odhalí Lex. → Opraveno.
+- **S03E02:** Přátelství Edge a Lionela popsáno jako vzájemné vydírání; zdroj dokládá jen Lionelovu hrozbu a Edgeovu snahu prodat balíček. → Přeformulováno.
+- **S03E02:** Boj ve stodole vynechal, že muž míří na Marthu; chyběla Lexova věta o povstání z popela. → Doplněno včetně návaznosti na S10E22.
+- **S03E03:** Lana údajně viděla Jakea naposledy s Vanem a meteority ležely obětem u ruky; Vanova taška byla označena jako batoh. → Opraveno: Jake byl v den útoku s Vanem, meteorit ležel vedle těl, kameny se vysypaly z tašky.
+- **S03E03:** Chybělo, že Tina Greer zabila McNultyho v podobě Whitneyho; výklad olověného plátu bez [I]; rozpor o počtu kryptonitových kulek popsán nepřesně. → Doplněno a zpřesněno.
+- **S03E04:** Text vyzníval, že zkoušku z dějepisu zmeškal Pete; zmeškal ji Clark. → Opraveno, doplněna váha zkoušky a to, že Pete postavu neviděl.
+- **S03E04:** Druhý sen neměl značku snu a vynechal otázku na Travelera a pád z balkonu; chybělo, že Pete vystupuje jen ve snu. → Doplněno.
+- **S03E05:** Jonathan měl od farmy odlákat štáb; zdroj uvádí Perryho. → Opraveno.
+- **S03E05:** Závěr mluvil o neprůstřelném zachránci, ačkoli Perry má podezření na nadlidské schopnosti; zneužití terapie bylo bez kódu epizody. → Přeformulováno, doplněn S03E08 a spolupráce s Lois v S09E20.
+- **S03E06:** Tate se měl doznat jen k podílu na smrti Louise; podle zdroje se doznal k vraždě. → Opraveno.
+- **S03E06:** Chloeina zdrženlivost byla vysvětlena mlhavě (něco ji to stálo); důvodem je, že při posledním pátrání Lex málem zemřel. → Opraveno na obou místech.
+- **S03E06:** Chybělo, že Jor-El nechal koženou bundu Jessice, kvůli čemuž ji Clark později má; formulace 'v první řadě' místo 'v první sezoně'. → Doplněno a opraveno.
+- **S03E07:** Mason byl uveden jako aktivní policista; podle wiki (S03E11, Continuity) je vysloužilý. → Doplněno „vysloužilý policista Mason“.
+- **S03E07:** Neobratná formulace o „prožívání touhy po upřímném vztahu“ s Adamem Knightem. → Věta přepsána do přirozené češtiny.
+- **S03E08:** Nepodložené tvrzení, že Mason případ znovu otevřel; zdroje říkají, že vedl původní vyšetřování a pomáhal Lexovi. → Opravena Masonova role.
+- **S03E08:** Domyšlený detail, že korálky srazily Clarka na kolena. → Nahrazeno doloženým „ochromí“.
+- **S03E08:** Vágní odkaz na S05E13 („dávná vina se připomíná“) a chybějící odkaz na S05E19. → Upřesněno, že Lionel mluví o smrti rodičů, a doplněn S05E19 s Lincolnem Colem.
+- **S03E09:** Rozpor se S03E22 byl popsán nepřesně: Clark tam nabízí svědectví, že Lionel nařídil zvýšit napětí navzdory lékařovu varování. → Položka [R] přepsána podle recapu i poznámek S03E22.
+- **S03E09:** Domyšlené detaily: ženské pohlaví fyzioterapeuta, „tajné“ cvičení, kovové cely. → Nahrazeno neutrálním nebo doloženým zněním.
+- **S03E10:** Nathanův jekot prý Clarka odhodil na věž vozů; podle zdroje ho ochromil a Clark do ní sám zacouval. → Opraven průběh vyvrcholení.
+- **S03E10:** Soudkyně Ross prý oznámila požadavek „šerifce i Kentovým“; zdroj mluví jen o šerifce, která sepisuje Clarkovu výpověď. → Scéna opravena a doplněno, že jde o požadavek únosce.
+- **S03E10:** Seriál Tarzan byl připsán tvůrcům Smallville. → Opraveno na seriál téže stanice The WB.
+- **S03E10:** U S06E20 chybělo, že brýle má Clark jen v Jimmyho snu; „broušený“ kámen byl nedoložený přívlastek. → Doplněno upřesnění a přívlastek odstraněn.
+- **S03E11:** Nesrozumitelná věta v sekci Problémy („Po Clarkovi, který v tranzu řídí auto…“). → Přeformulováno, značka [I] zachována.
+- **S03E12:** Výklad, že S10E22 naplňuje obraz rudého pláště, nebyl označen jako interpretace; formulace „křísí mrtvou tkáň“ byla nepřesná. → Doplněno [I] a opraveno na „křísí mrtvé“.
+- **S03E13:** U postavy Mara chyběl její návrat v S04E04, uveden byl jen S04E11. → Doplněno S04E04 a S04E11 podle wiki.
+- **S03E13:** Dante označen za „gangstera“, což zdroj neříká; interpretace o Peteovi, o vztahu Lany s Adamem a o trvalé ztrátě důvěry byly podány jako fakta. → Dante je pořadatel závodů a zloděj aut; interpretace mají značku [I].
+- **S03E13:** Pronájem bytu nad Talonem neměl kód epizody a chyběla zmínka o vymazaných scénách. → Doplněn kód S03E11 a poznámka o dvou scénách z DVD.
+- **S03E14:** Text tvrdil, že se Alicia Laně „vysmívá“ a že Clark „vyrazí za nimi“, ačkoli jde jen za Alicií. → Opraveno podle recapu: Alicia vyhrožuje nožem a tvrdí, že se jí Clark svěřil; Clark vyrazí za ní.
+- **S03E14:** Nebylo vysvětleno, jak Adam zmizel z bytu. → Doplněna vymazaná scéna z DVD, v níž ho uspí a unesou muži z LuthorCorp. Závěrečná metafora o kleci má značku [I].
+- **S03E15:** Název kroku „Dva synové v čekárně“ neodpovídal ději, Garrett čeká na bratra, ne na otce. → Změněno na „Dva spolužáci v čekárně“.
+- **S03E15:** Nejasná položka „Diagnóza“ o nemoci Hopkis bez vysvětlení. → Uvedeno, že wiki pojem jen vypisuje u S03E15, S03E16, S03E22 a S04E06; souvislost s Lionelovými játry je označena [I].
+- **S03E15:** Nepřesné formulace: Lex Chloe „nechá doma“ a Lana neví, že Adam „žije“. → Lex trvá na tom, že půjde sám; Lana neví, kde Adam je a co se s ním děje.
+- **S03E16:** Vymyšlené tvrzení, že Lana věří, že má od Adama pokoj. → Nahrazeno tím, co jí Lex řekl v S03E15: že po Adamovi stále pátrá.
+- **S03E16:** Kulka se od Clarka měla „odrazit“ a potok měl být „rozvodněný“; zdroje to neuvádějí. → Clark kulku zachytí vlastním tělem; Jonathan půjčuje auto, aby Chloe při bouřce neuvázla na přejezdu přes potok.
+- **S03E16:** Lex a Lionel měli být v „otevřené válce“, i když Lex s FBI spolupracuje tajně. → Změněno na skrytou válku, kterou Lionel odhalí až v S03E21.
+- **S03E16:** Wikipedii bylo připsáno, že Adam Lanu „zastřelí“; píše jen, že na ni vystřelí a zasáhne ji. Smíření rozporu o vrazích bylo bez značky. → Opraveno na „postřelí“; výklad o nastrčených důkazech je označen [I]. Lexova „podepsaná sdělení“ jsou popsána jako údajná.
+- **S03E17:** Prohlídku měli provést muži „s doklady FBI“; zdroj mluví jen o agentech s povolením k prohlídce. → Přeformulováno na muže, kteří vystupují jako agenti FBI a mají povolení.
+- **S03E17:** Lex měl Clarka „varovat před Swannem“ a Swann měl Lionelovi rovnou „pomoci“. → Lex Clarka jen upozorní na Lionelovu návštěvu u Swanna; Swann Lionelovi pomoc slíbí.
+- **S03E17:** Zmizení osmihranné prohlubně nemělo kód epizody a „newyorská Public Library“ byl kalk. → Doplněn S03E01, zpřesněna vazba na S02E23, použito „v Newyorské veřejné knihovně“.
+- **S03E18:** Ve výchozí situaci chyběly kódy epizod i to, že byl Gabe z LuthorCorp propuštěn. Lionel s Edgem měl rodiče přímo „zavraždit“. → Doplněny S03E10 a S03E08; Lionel vraždu zosnoval.
+- **S03E18:** Formulace „změnila si jméno z Marianne Lewis“ byla nečeská. → Přeformulováno: změnila si jméno, původně se jmenovala Marianne Lewis.
+- **S03E18:** Chyběla návaznost Lexova přiznání, že od otce chtěl jen lásku. → Doplněna S07E12, kde mu Lionel poprvé řekne, že ho miluje.
+- **S03E19:** Hrozba zavřením v Belle Reve byla jednoznačně vztažená na Lexe, zdroj je však dvojznačný. → Přeformulováno a označeno [N].
+- **S03E19:** Lex měl otce po zhroucení „vyhodit“ a Lionel byl popsán jako „vyděšený“. Chybělo, že Lex přišel do Summerholtu zrušit své sezení. → Lex tvrdí, že mu nic není, a pošle otce pryč. Důvod příchodu do institutu je doplněn.
+- **S03E19:** Tvrzení, že Jor-El dosud znamenal jen rozkazy a hrozby, opomíjelo S03E06. Nedoložený byl i popis účinků kryptonitu na člověka a „předimenzované“ prostory v sídle. → Doplněn odkaz na S03E06, účinky omezeny na doložené, interpretace prostředí označena [I].
+- **S03E19:** Chyběly rozpory: krabička údajně od matky (S01E02), ředitel a zvonice proti Lionelovi a balkonu (S03E08) a vysvětlení wiki k devítiletému Lexovi v S08E18. → Doplněno do Problémů a nelogičností, dva rozpory se značkou [R]. Mezi návaznosti přidán odkaz na S02E17 (Clark spící na Route 8).
+- **S03E20:** Vymyšlené nebo přehnané detaily: „kaluž krve“, „člověk, který mu ublížil nejvíc“, Lionelův motiv v nemocnici. → Nahrazeno zněním podle zdroje; doplněno, že Jeremiah upadl do kómatu.
+- **S03E20:** Clarkovo předstírání před Willowbrookem nebylo doložené a některým interpretacím chyběla značka [I]. → Opřeno o poznámku wiki k S07E16, tento odkaz přidán do návazností, značky [I] doplněny.
+- **S03E21:** Chyběla Clarkova vzpomínka, že si dívky hrávaly u Emily doma, a věta o adrese byla nesrozumitelná. Emily byla označena za „utonulou dívku“, ačkoli je klon. → Opraveno a doplněno; osud Peta Dinsmora po útoku označen [N].
+- **S03E21:** „Korunní svědkyně“ je věcně chybný termín. Popis Talonu byl gramaticky rozbitý, motiv Loderova obratu nejasný a skleněná místnost nebyla umístěna do stodoly. → Změněno na „klíčovou svědkyni“, věty přepsány.
+- **S03E21:** Poznámka o Clarkově sluchu neměla kód epizody. → Doplněn S03E10 a věta zpřesněna.
+- **S03E22:** Logline tvrdil, že se vše stane během jediného dne; děj trvá několik dnů. → Opraveno na „během několika dnů“.
+- **S03E22:** V klíčové scéně v jeskyni chybělo, že Jonathan Clarkovi prozradí pravou totožnost Kary jako Lindsay Harrison. Scéna s růží měla nejasný podmět. → Doplněno a přeformulováno.
+- **S03E22:** Nepřesný popis výskytů Lindsay v S05E03 a S08E15 („odkazy na její případ“) a krkolomná věta o Lexově otravě. → Upřesněno na fotografii v novinovém článku a v dokumentech nadace Isis; věta o otravě přepsána podle S04E01.
+
+### Nedořešeno
+- S03E04: zdroj výslovně neříká, zda je Clarkův rozhovor s Lexem po druhém snu bdělý (píše 'presumably'); ponecháno s [N].
+- S03E05: údaj z poznámek k S03E03, že Claire Foster označila Lexovu malárii za výplod mysli, dějový souhrn epizody nepotvrzuje; ponecháno s [N].
+- S03E01: rozpory zdrojů o délce Clarkovy nepřítomnosti, hodnosti Maggie Sawyer a okamžiku zmizení znamení zůstávají označené [R].
+- S03E02: Wikipedie tvrdí, že Edge zahynul, encyklopedie a S03E08 to vyvracejí; ponecháno s [R].
+- S03E06: autorství dopisu podepsaného 'T' (Clark ho připisuje tulákovi, rukopis ukazuje na Tatea) epizoda výslovně neuzavírá; ponecháno s [I].
+- S03E07: střet zdrojů, zda se Lana Clarka pokusí zabít (Wikipedia), nebo mu jen hrozí a střílí Seth (wiki); v souboru ponecháno jako [R].
+- S03E08: zdroje neuvádějí Edgeův osud po nárazu auta; v souboru vedeno jako [I].
+- S03E09: motiv elektrošoku se liší – podle wiki neúčinné léky, podle Wikipedie Lexův pokus o útěk; ponecháno jako [R].
+- S03E11: možnost doložit Garnerovo spojení s Molly a první zmínka o Level 33.1 zůstávají jako [R]; podle textových zdrojů je nelze rozhodnout.
+- S03E12: Wikipedia a wiki popisují Jordanovo varování před Laninou smrtí odlišně; ponecháno jako [R].
+- Kontrola vychází jen z textových zdrojů na disku, ne ze zhlédnutí epizod.
+- S03E14: zdroje neuvádějí, co se s Alicií stalo hned po polití barvou; v souboru je [N].
+- S03E15: Vinceův konečný osud recap výslovně neuvádí; v souboru je [N].
+- S03E15 a S04E06: význam pojmu Hopkis wiki nevysvětluje, vazba na Lionelovu nemoc jater je jen odvozená [I].
+- S03E16: wiki a Wikipedie se rozcházejí v místě závěru a v tom, zda kulka Lanu zasáhne; v souboru je [R].
+- S03E17: wiki a Wikipedie se rozcházejí v průběhu střetu v jeskyních i v tom, co Jonathan Clarkovi nakonec řekne; v souboru je [R].
+- S03E17: kdo Lionelovi zavolal při pokusu o sebevraždu, zdroje neuvádějí; v souboru je [N].
+- S03E18: název mostu (Coughlin Bridge, nebo Loeb Bridge) si na wiki odporuje [R]; Willův další osud není uveden [N].
+- S03E19: na koho přesně míří Lionelova hrozba Belle Reve (Lex, nebo Clark), z textu recapu nelze určit; označeno [N].
+- S03E19: co si Lex skutečně vybavil, když tvrdil, že si vzpomněl na všechno, zdroj neupřesňuje; ponecháno jako [I].
+- S03E19: tvrzení, že Lex podle S07E14 (Traveler) vytěsnil vzpomínky, stojí jen na poznámce wiki k S08E18; v samotném článku k S07E14 potvrzení není.
+- S03E19: výrok o Julianovi jako druhé šanci v S01E16 uvádí jen článek k Memorii, recap S01E16 ho neobsahuje.
+- S03E21: zda Pete Dinsmore útok Emily přežil, zdroj neříká; označeno [N].
+
+## Sezóna 4
+Zkontrolováno 22 epizod, opraveno 66 chyb.
+
+### Opravené chyby
+- **S04E01:** Výchozí situace tvrdila, že se Clark s Lanou před odletem do Paříže nestihl rozloučit. → Opraveno podle S03E22: na letiště dorazil včas, ale když ji uviděl s Lexem, zmizel bez rozloučení.
+- **S04E01:** Objev znamení na zádech byl zařazen hned po Lanině probuzení, tedy před souboj v jeskyni. → Doplněno, že podle sledu scén ho najde až po Marthině zásahu.
+- **S04E01:** Chyběly údaje o titulcích bez Allison Mack a o prvním výskytu Durance a Acklese; vadná formulace u vývoje Clarka („potřetí se ukazuje jako někdo jiný“). → Údaje doplněny do sekce Mytologie, věta přepsána.
+- **S04E02:** Lana podle textu útočníka lopatou praštila; zdroj mluví jen o pokusu. → Změněno na „ožene se lopatou“.
+- **S04E02:** Clark měl po nálezu doutníku jistotu, že Lex spolupracuje s armádou. → Oslabeno na podezření, že je Lex s generálem ve spojení; doutník je nyní stopa, ne důkaz.
+- **S04E02:** Z textu nebylo jasné, kdo má sledovací náramek a že Chloe v úkrytu už není. → Výslovně uvedeno, že náramek má Chloe a že v domě není.
+- **S04E02:** Lexova návštěva u odvozu Lionela stála před scénou Clarka a Lany v jeskyni. → Pořadí závěrečných scén srovnáno podle recapu.
+- **S04E02:** Nepodložené „vloupá se“, krkolomné nadpisy „Pevnost Fort Ryan“ a „Tři v jednom dvoře“, chybějící chyba s duhou. → Formulace a nadpisy opraveny, duha doplněna do Problémů.
+- **S04E03:** Lois měla Clarka shodit „první ranou“, což zdroj neuvádí. → Změněno na „hodem míče snadno shodí“.
+- **S04E03:** Chybělo Lanino bezvědomí po pádu zrcadla, bylo nejasné, kdo Clarkovi lže, a výklad chyby s náhrdelníkem byl neúplný. → Vše doplněno, včetně alternativních vysvětlení z wiki.
+- **S04E04:** Překlep v nadpisu „Nebezpečná nepatrnost“. → Opraveno na „Nebezpečná neopatrnost“.
+- **S04E04:** Clark měl Lexovi postoj k dresům „vzkázat“; chyběla žádost, aby Lois vyzpovídala Dannyho. → Clark to Lexovi říká přímo; Chloeina žádost a Loisino odmítnutí doplněny.
+- **S04E04:** Nejednoznačná věta o Jasonovi a S04E07. → Upřesněno: Jason se bojí, že vztah vyjde najevo.
+- **S04E05:** Clark se měl po otevření krabičky s meteoritem „zhroutit“, zdroj uvádí jen, že na něj působí. → Změněno na „udělá se mu zle“.
+- **S04E05:** Chybný překlad „Look deeper“ (hledej hlouběji), chybná vokalizace „ve Suicide Slums“, neurčité odkazy na Ryana Jamese a Chrissy Parker. → Překlad a předložka opraveny, doplněny ověřené kódy S01E16, S02E08 a S02E06.
+- **S04E06:** Lexova zkušební otázka byla podána nepřesně: šlo o Jonathanovu odpověď na Lexovu nabídku odvděčit se po záchraně z řeky (S01E01). → Přepsáno podle recapu a sekce Continuity.
+- **S04E06:** Obava, že Lionel zná tajemství, byla připsána Clarkovi, ačkoli ho varují rodiče. → Mluvčí opraveni; Clark namítá, že Lionel umírá.
+- **S04E06:** Nesmyslné formulace („neskutečný Clark“, „cela s mapou posedlosti“, „Lionelův hněv na vlastní kůži“) a citace bez překladu. → Přepsáno do srozumitelné češtiny, citace přeložena, doplněno, z čeho byl Edgar křivě obviněn.
+- **S04E07:** Věta tvrdila, že Clark hraje za Crows od S04E04; doloženo je jen místo quarterbacka od S04E04. → Upřesněno: od S04E04 hraje na postu quarterbacka. Kostrbatý popis přepojení reproduktorů je přeformulován.
+- **S04E08:** Chyběly fialově zářící oči při posednutí a důvod, proč byl vlas Lois nepoužitelný (není panna). → Oba údaje doplněny do děje.
+- **S04E08:** Lex prý přiznal vinu „až po tlaku“; zdroj o tlaku Lany ani o vynuceném přiznání nemluví. → Upřesněno: přizná se Laně dodatečně, poté co ho obvinil Clark (S04E07).
+- **S04E08:** Neuvedeno, že Chloe poznává Clarkovo tajemství už podruhé (poprvé v S02E14); chybný výraz „posednutí“ mezi kouzly a neobratná věta o S04E19. → Doplněn odkaz na S02E14 a opravena čeština.
+- **S04E09:** Clark prý jen „připouští“, že se Lionel změnil; podle zdroje je o tom přesvědčený. → Opraveno.
+- **S04E09:** Oheň byl jednoznačně připsán vínu; wiki považuje obsah lahví za neznámý a plameny za příliš velké na alkohol. → Přeformulováno podle zdroje. Opraven i kalk „první díl důvěryhodnosti“.
+- **S04E10:** Tvrzení, že Chloe v S04E12 zjistí Clarkovo tajemství sama; ve skutečnosti jí ho předvede Alicia. → Opraveno na odhalení přičiněním Alicie Baker a na rozhodnutí počkat, až se Clark svěří.
+- **S04E10:** Rozpor [R] o Lexově nákaze zamlčel, že se Lex látce vystavil roztrženým oblekem. → Rozpor popsán přesněji.
+- **S04E10:** Chyběly nůžky jako zbraň v Jasonově halucinaci a vystřižená varianta Lexova snu; formulace o „předčasně ohřátém protiléku“ byla matoucí. → Doplněno a přeformulováno.
+- **S04E11:** Hodnocení, že Martha je nepřiměřeně přísná, nemělo značku interpretace; u potvrzení Jimmyho chyběl odkaz na S06E03, který uvádí wiki. → Přidána značka [I] a kód S06E03.
+- **S04E11:** Chyběla nelogičnost: Kal náramek rozlomí, ale Clark ho později Alicii vrací k nošení. → Doplněno jako [I] do sekce Problémy a nelogičnosti.
+- **S04E12:** Alicia prý měla jediné provinění, odhalení Clarka; přitom zamlčela, že náramek nenosila, a unesla Chloe. → Opraveno, její skutečná provinění jsou vyjmenována.
+- **S04E12:** Odkaz na S04E14 tvrdil, že Genevieve Lexe žádá, aby Jasona nezneužil; podle zdroje mu vytýká, že ho ke hledání kamenů využívá. → Opraveno.
+- **S04E12:** U hrobu dá Chloe Clarkovi „najevo“, že mu rozumí; zdroj mluví jen o jemných náznacích. → Opraveno na náznak.
+- **S04E12:** Chyběla neochota Lois přijmout schůzku a návaznost na S04E18, kde Chloe zjistí Clarkovu slabost vůči kryptonitu. → Obojí doplněno; zpřesněna i poznámka [I] o Clarkově výpovědi šerifce.
+- **S04E17:** Mučení Arthura Curryho bylo přiřazeno k S05E05 (Thirst). → Opraveno na S05E04 (Aqua), ověřeno v článku epizody.
+- **S04E17:** Ztráta Lexovy paměti byla spojena jen s S03E08 a chyběl snový Lex ze S03E04. → Upřesněno: odhalení v S03E08, vymazání paměti v S03E09; doplněn S03E04 podle fan wiki.
+- **S04E17:** Kalk "teplota přeroste mez", neoznačená interpretace a přehnaně jisté tvrzení, že fan wiki díl považuje za zlom. → Jazyk opraven, doplněno [I], tvrzení o fan wiki zmírněno na možný výklad.
+- **S04E14:** Podle textu se Clark vracel do hořícího vozu pro agresivního Hercula; zdroj to neříká. Popsáno i ve Vyvrcholení. → Přepsáno: v plamenech uvázl jeden pes, který konkrétně je označeno [N]; Vyvrcholení upraveno.
+- **S04E14:** Rod "Jasonovy babičky": zdroj mluví o babičce Genevieve. → Opraveno na babičku Genevieve, za niž Chloe rod nedohledala.
+- **S04E14:** Výklady (dávná msta, útulek jako zástěrka) neměly značku; věta o Kryptovi byla nejasná. → Doplněno [I], věta přeformulována.
+- **S04E18:** Text tvrdil, že Clark přizná, že se plesu vyhýbal kvůli Laně. → Opraveno: uhodne to Martha a později Lois, on sám to nepřizná.
+- **S04E18:** Jason a Genevieve prý prověřovali, jak Lex s nálezem těla naloží; podle zdroje šlo vše podle plánu. → Přepsáno: počítali s tím, že Lex tělo odstraní.
+- **S04E18:** Chyběla zmínka o artefaktu v Lexově e-mailu a o tom, že Lex Jasona přistihl. Setkání Dawn s Marthou bylo popsáno nepřesně ("zastaví auto"). → Scény doplněny a upřesněny.
+- **S04E18:** Neexistence záznamů o Crosby ve "státních záznamech" a šaty označené jako "výstřední" neodpovídaly zdroji. → Změněno na šerifčino sdělení, že žádná databáze jméno nezná, a na odvážné růžové šaty.
+- **S04E16:** Nejasná věta o muži v Talonu (kdo se otočí) a nesprávný údaj, že se na silnicích odehrává výkupné. → Upřesněno, že se ohlédne Lucy; na silnicích probíhá únos a honba za kamionem.
+- **S04E16:** Odkaz na S04E21 vyzníval, jako by byl mučen Lionel. → Upřesněno, že Lionel promluví, když Teagueovi mučí Lexe.
+- **S04E16:** Bezobsažná odrážka o srážce hvězd v Mytologii. → Odstraněna; scéna zůstává v Ději.
+- **S04E15:** Jako fakt bylo uvedeno, že Isobel v Laně stále je; mezi schopnostmi chyběla teleportace; věta o Lexovi byla neobratná. → Zmírněno, teleportace doplněna, věta opravena.
+- **S04E13:** Chyběla výměna mezi Geoffem a Lois, nedoložené tvrzení, že díl univerzitu ukazuje poprvé, a neoznačené interpretace. → Scéna doplněna, tvrzení odstraněno, doplněno [I].
+- **S04E19:** Děj tvrdil, že Chloe s Clarkem zůstane doma; podle recapu ho vezme do podkroví stodoly. → Opraveno v kroku 4.
+- **S04E19:** Večerní scéna Lois a Clarka byla neúplná: chyběl Clarkův výbuch vzteku a otázka Lois na jejich vztah. → Scéna doplněna a převyprávěna.
+- **S04E19:** Nedoložená tvrzení podaná jako fakt: Jasonův výbuch jako první násilí v této části sezony a Lois potvrzující přátelství. → Slovo „poprvé“ odstraněno, výklady označeny [I], u Lois uvedeno, co skutečně řekne.
+- **S04E19:** Kalk „padacími dveřmi“ (trap door). → Nahrazeno slovem „poklopem“.
+- **S04E20:** Soubor tvrdil, že zdroje neřeší, proč se Lana nepozastaví nad Clarkovým přežitím výbuchu, a že není jasné, zda ví o hrozbě. Poznámka na fan wiki přitom říká, že nevěděla, že Evan zemře. → Oba body přepsány podle fan wiki.
+- **S04E20:** „Guardian“ byl označen [N] jako neznámý titul; jde o příběh z komiksového pokračování Season Eleven. → Upřesněno a značka odstraněna.
+- **S04E20:** Nepřesný původ Crystal of Water. → Doplněno, že ho Bridgette Crosby získala v S04E06 a že Jason matce v S04E18 hlásil získání artefaktu.
+- **S04E20:** Chyběla porada Clarka s rodiči před cestou do laboratoře a zmínka o nejasném osudu Karen Gallagher. → Porada doplněna do kroku 7, Karen přidána do Problémů s [N].
+- **S04E20:** Nedoložené „poprvé prožije roli otce“, přehnané „lže do očí“ o Lexovi a neobratný logline. → Formulace opraveny podle zdroje.
+- **S04E21:** Vymyšlený detail, že střela srazí Lionela ze svahu. → Opraveno: Lionel se po těsné střele skutálí k zemi.
+- **S04E21:** Vymyšlené tvrzení, že Lex po mučení nabyl jistoty o otcových tajemstvích. → Nahrazeno doloženou nedůvěrou k otci a varováním kvůli Laně.
+- **S04E21:** Chyběl rozpor zdrojů: podle recapu Lionel prozradí, že kámen má Lana, podle hesla Genevieve Teague lže o Crystal of Water. → Doplněno [R] v ději i v Problémech.
+- **S04E21:** Chyběl údaj, že jde o poslední výskyt redakce Torch do S10E04. → Doplněno do návazností.
+- **S04E22:** Vysvětlení, že se Lionel stal schránkou Jor-Ela, bylo připsáno S05E21; zazní už v S05E03. → Přesunuto k S05E03, položka S05E21 přepsána.
+- **S04E22:** Dům Kentových byl uveden jako zničený; podle S05E01 je těžce poškozený. → Opraveno v sekci Prostředí.
+- **S04E22:** Soubor tvrdil, že smrt Teagueových vydává za nehodu Lex; za náhodnou ji označuje novinový článek a Lex jen přiložil vzkaz. → Opraveno. Jasonovu smrt nyní „oznámí noviny“, ne „potvrdí S05E01“.
+- **S04E22:** Nesprávný význam věty „ať jsou na něj hrdí“, nedoložené „dosud Jor-Elovi nevěřil“ a vágní „vyvolá trest“. → Přeformulováno podle recapu.
+- **S04E22:** Logline zaměňoval maturitu se slavnostním vyřazením a měl kostrbatou formulaci. → Přepsáno.
+
+### Nedořešeno
+- S04E03: zdroje neuvádějí další osud Abby a Dr. Fine ani způsob vyléčení obětí (v souboru značeno [N]).
+- S04E03 a S04E04: rozpor produkčních kódů mezi wiki a Wikipedií; S04E03 také příjmení chirurgyně Fine/Brown (značeno [R]).
+- S04E02: rozpor MacGowen/MacGowan [R]; není jasné, zda byl útok na Lionela skutečný, nebo nastrojený [I].
+- S04E02: návrat Trenta v S04E19 je doložen jen v seznamu postav (flashback), recap ho nepopisuje.
+- S04E06: zdroje nevysvětlují, jak se kámen dostal k Lionelovi a jak ho Edgar vynesl, ani zda byl Edgar nasazen úmyslně [N]. Tvrzení, že se Lionel později chová, jako by Clarkovo tajemství neznal, zůstává interpretací [I].
+- Žádná z epizod nebyla ověřena přímým zhlédnutím, jen podle článků wiki a Wikipedie.
+- S04E07: zdroje nevysvětlují, jak se zatčený Mikhail dostal od policie k Lexovi, a liší se v podmínkách sázky (v souboru vedeno jako [R]).
+- S04E09: příjmení právničky (Hartford, nebo Harper) a role Cobie Smulders se ve zdrojích liší (ponecháno jako [R]).
+- S04E10: wiki si odporuje v průběhu Clarkovy vize a v tom, co řekl Chloe o svém strachu (ponecháno jako [R]).
+- S04E11: není doloženo, odkud pochází Aliciin prsten s červeným kryptonitem, jak Alicia zná jeho účinek a jak se opravil náramek.
+- Všech šest souborů se opírá o fanouškovskou wiki; Wikipedia má jen krátká shrnutí, takže většinu detailů scén nelze ověřit druhým zdrojem.
+- S04E14: zdroj neříká jednoznačně, který pes uvázl v plamenech; v textu označeno [N].
+- S04E14: zdroj neuvádí, kde Lana zahlédne Jasona s Genevieve; lokace Talon v YAML není zdrojem výslovně doložená.
+- S04E17: rozpor o vítězi šermířského souboje (recap: Lionel, poznámky: Alexander) zůstává jako [R].
+- S04E17: rozpor v pojmenování obou polovin Lexe (fan wiki proti Wikipedii) zůstává jako [R].
+- S04E13: rozpor, zda byla Lois zatčena za ochrnutí, nebo za vraždu Coopa, zůstává jako [R].
+- S04E19: Wikipedia a fan wiki se liší v tom, zda Lex od Clarka získal tajemství jeskyní, a v délce amnézie; v souboru označeno [R].
+- S04E20: Evanův věk po druhém skoku je 14, nebo 16 let podle zdroje [R]; osud Karen Gallagher recap výslovně neuvádí [N].
+- S04E21: není jasné, zda se Haley po Brendanově smrti vrátila do normálu [N], ani zda Lionel o Laně a kameni mluvil pravdu [R].
+- S04E22: totožnost ředitele školy s Terrencem Reynoldsem fan wiki pouze odvozuje [N]; rozpor o tom, odkdy Lionel zná Clarkovo tajemství (S05E19 proti S08E18), trvá [R].
+
+## Sezóna 5
+Zkontrolováno 22 epizod, opraveno 63 chyb.
+
+### Opravené chyby
+- **S05E01:** Nesmyslné tvrzení, že se děj Yukonem poprvé v dílu dostává daleko od Kansasu, ačkoli díl začíná v Arktidě. → Nahrazeno skutečnou funkcí místa: Clark tam nechá Chloe v péči lékařů a Lex si pro ni přijede.
+- **S05E01:** Chyběl rozpor zdrojů o místě úkrytu lodi (Warehouse 15 proti LuthorCorpu), chybělo, že jméno Kal-El poprvé slyší i Lois a Lana, a chyběl kód epizody, v níž Chloe viděla Clarka chytit auto. → Doplněno [R], doplněna informace o jménu a kód S04E12 (Pariah). Opravena i neobratná věta o vzkazu od Lexe.
+- **S05E02:** Lionel podle textu v Belle Reve leží, ve zdroji ale chodí po cele ve svěrací kazajce. → Opraveno na „je zavřený“.
+- **S05E02:** Rvačka s Lexem: chyběl Clarkův druhý pokus o úder a jeho výzva byla zkreslená. → Doplněno a zpřesněno podle Recapu. Upraveny i dvě neobratné formulace.
+- **S05E03:** Nesrozumitelná věta o Gabrielovi, Chloe a redakci Torche. → Přepsáno: Chloe ho zná ze střední školy, v Torchi měl na starosti počítače.
+- **S05E03:** Nedoložené tvrzení, že Jor-El „poprvé“ působí jako otec, a nejasný výklad o tom, že se Chloe svou radou od Clarka vzdálí. → První přeformulováno a označeno [I], druhé nahrazeno doloženým obsahem její rady.
+- **S05E03:** Odkaz na S05E19 byl neúplný: vynechal, že tam Lionel přizná znalost Clarkova tajemství. → Doplněno podle článku k S05E19.
+- **S05E04:** Tvrzení, že Clark poprvé spolupracuje s rovnocenným hrdinou, přehlíželo Barta Allena ze S04E05. Nedoložené bylo i to, že poprvé zažil někoho rychlejšího ve vodě. → První opraveno s odkazem na S04E05, druhé odstraněno.
+- **S05E04:** Vymyšlený detail, že Lex vidí dvě šmouhy „na záznamu“. Podle zdroje kamery vypadly a šmouhy zahlédl až potom. → Opraveno ve Vyvrcholení i v Problémech.
+- **S05E04:** Nedoložené tvrzení, že spojení rychlosti Clarka a Arthura je v ději nové. → Nahrazeno poznámkou wiki o podobnosti se Speed Sharing z komiksů. Doplněna nepřítomnost Jonathana, Marthy a Lionela.
+- **S05E05:** Kontrast „Chloe v Metropolis, Clark v Kansasu“ je chybný, Metropolis v seriálu leží také v Kansasu. → Uvedena konkrétní škola Central Kansas A&M University.
+- **S05E05:** Posunutý význam: „členky dům téměř neopouštějí“. Zdroj říká, že sesterstvo nikdy nikdo neopustil a že je nejvýlučnější na škole. → Opraveno.
+- **S05E05:** Prázdná fráze „Fine, který lže vším, co neříká“ a neoznačená interpretace. Ve Vyvrcholení nebylo řečeno, že Lana nechce Clarka zabít. → Přeformulováno, označeno [I] a motiv doplněn.
+- **S05E06:** Nedoložené tvrzení, že Jonathan chce Jenningsovi pomoci hned při první návštěvě. → Odstraněno.
+- **S05E06:** Rozpor o vrahovi byl popsán nepřesně. Souhrn wiki Lyona výslovně označuje za vraha, přehled děje ale jeho přiznání ani důkaz neuvádí. → Položka [R] přepsána.
+- **S05E06:** Vymyšlený popis Daily Planet jako v noci opuštěného pracoviště a neobratné formulace („Dopadení adresy“, věta o uvolněném místě soupeře). → Opraveno podle zdroje a přepsáno do přirozené češtiny.
+- **S05E07:** Jako fakt bylo uvedeno, že Fine zmatek jen předstírá; wiki to uvádí pouze jako možnost. → Přeformulováno a označeno [I], stejně tak věta o popřeném rozhovoru v kroku 4.
+- **S05E07:** Zásilka podle textu ležela „za dveřmi“; chyběl Chloein pokyn Laně, první označení „poslední syn Kryptonu“ a možný cíl útěku na sever. → Opraveno na „přede dveřmi“, chybějící údaje doplněny (Fortress of Solitude jako cíl s [I]).
+- **S05E08:** Logline tvrdil, že Fine Marthu otrávil; ve skutečnosti jí energetickým výbojem způsobil nemoc. → Změněno na „způsobí Marthě smrtelnou nemoc“.
+- **S05E08:** Dvojznačná věta „ohrožení sám vyvolal“ (Clark, nebo Fine), krkolomný „krystalický černý hrot“, neoznačená interpretace o Lexově jediném důkazu. → Viník výslovně pojmenován, hrot popsán jako z černého krystalu, doplněno [I]; upřesněno, že v S08E20 jde o týž krystal.
+- **S05E09:** Tvrzení, že následky operace nejsou na Lexovi znát ani v S05E11, zdroj nedokládá (uvádí jen S05E10). → Odkaz na S05E11 odstraněn.
+- **S05E09:** Neoznačená interpretace vztahu Lexe k Jonathanovi, nedoložená „úspěšná“ operace a chybějící paralela se S02E01. → Doplněno [I], slovo „úspěšné“ vypuštěno, doplněno obrácení rolí s S02E01.
+- **S05E10:** Chybělo, že Lionel od Griffa koupil obálku s důkazem; nevhodný výraz „zpacifikuje“. → Věta přepsána, Lois střelkyni „přemůže a drží na zemi“.
+- **S05E11:** Vymyšlený detail, že Lex útočníky dráždí „přes kameru“; „místo havárie“ místo místa přistání lodi. → Opraveno podle zdroje.
+- **S05E11:** Dvojznačná věta, podle níž šerifka našla mrtvého asistenta „i Flynna“ (působilo to, že je Flynn mrtvý). → Přeformulováno: uvidí Flynna a tělo asistenta.
+- **S05E12:** Špatné pořadí: Clark měl Lois vynést před zkratem; podle zdroje zkrat nastane ve chvíli, kdy ji zvedá. Chyběl její převoz do nemocnice. → Opraveno a doplněno.
+- **S05E12:** Falešný rozpor [R] v počítání Lexových odhalení: články S05E12 a S05E22 se ve skutečnosti shodují (páté a šesté včetně snu v S03E04). → Značka [R] odstraněna a počítání vysvětleno.
+- **S05E12:** U S10E04 chybělo, že Brainiac 5 Clarka zbaví viny za otcovu smrt. → Doplněno do návazností.
+- **S05E13:** Přikrášlená Marthina obava („jediný výbuch může zabít") a zastavárny umístěné do Suicide Slums bez opory ve zdroji → Formulace vráceny k tomu, co zdroj dokládá
+- **S05E13:** Chyběl rozpor zdrojů o míře Lionelovy viny na vraždě Andreiny matky → Přidána značka [R]: podle wiki prostředník, kterému Lionel volal, podle Wikipedie přímo Lionel
+- **S05E13:** Chyběly návaznosti: pozemky (S06E21), Clarkova vzpomínka na chvíli, kdy málem zabil (S08E10), a narážka „muž z oceli" na videu → Doplněno a ověřeno ve zdrojích
+- **S05E14:** Text tvrdil, že Chloe matčinu nemoc tají. Clarkovi se s ní ale svěřila už v S04E10 → Výchozí situace opravena, přidána návaznost na S04E10 a rozpor [R]: Clark se ptá, jako by o nemoci slyšel poprvé
+- **S05E14:** Neúplný výčet pozdějších posednutí Chloe (chyběl S08E10) → Doplněn kód S08E10
+- **S05E14:** Chyběla vystřižená scéna se šerifem Carsonem a zmínkou o druhém místě činu → Doplněna do problémů s poznámkou [I] o nejasném počtu obětí
+- **S05E15:** Balíček s přehrávačem byl „za dveřmi" → Opraveno na „přede dveřmi"
+- **S05E15:** Důvod Lanina odchodu uveden jako fakt → Přeformulováno a označeno [I]
+- **S05E15:** Lionelovo zinscenování vydírání podáno bez zdroje. Wiki ukazuje jen platbu, celé zosnování uvádí Wikipedie → Tvrzení rozlišeno podle zdrojů
+- **S05E15:** Vydírání údajně tvoří druhou polovinu dílu a neshoda je jedinou příčinou rozchodu v S05E16 → Vydírání běží celým dílem souběžně, neshoda k rozchodu jen přispívá
+- **S05E16:** Clarkův strach z intimity odkazoval na S05E03, kde o něm nic není → Odkaz opraven na S05E10 (rozhovor s Chloe)
+- **S05E16:** Z děje vypadlo Chloino varování Clarka, uhořelý hlavní svědek v Hondurasu a odstranění kryptonitu po výstřelu → Doplněno do děje a vyvrcholení
+- **S05E16:** „Vesnice zasažená nákazou" a „nakažené vzorky" nejsou v tomto díle doloženy → Nahrazeno doloženým popisem, vznik viru odkázán na S05E21
+- **S05E16:** Obsah injekce v S05E21 popsán jako směs viru a vakcíny → Uvedeno podle zdrojů: wiki virus upravený Fineovou látkou, Wikipedie vakcína
+- **S05E16:** Neúplný výčet Brainiacových schopností → Doplněna odolnost, superrychlost, noční vidění a tvorba zbraní
+- **S05E17:** Kostrbaté formulace u návaznosti na S05E09 a u Laniných rodičů → Přepsáno do přirozené češtiny
+- **S05E17:** Chyběl motiv Lexovy černé rukavice → Doplněn s kódy S01E06, S04E10 a S10E22
+- **S05E18:** „První důkaz" o Fineových kopiích nemá ve zdroji oporu → Změněno na shromažďování svědectví
+- **S05E18:** Vymyšlený popis farmy „plné oken, zářivek a sklenic" → Nahrazeno doloženými světly ve stodole a sklenicemi v kůlně
+- **S05E18:** Výklad Clarkových slov o biologickém otci bez značky → Doplněno [I]
+- **S05E22:** Zděšení po odhození Lionela na auto bylo připsáno Lexovi; podle zdroje je zděšený Lionel. → Scéna opravena: Lex se k otci superrychlostí přesune a před jeho očima zmizí do sídla.
+- **S05E22:** Zod ze S09E01 byl popsán jen jako „mladší verze“. → Upřesněno na majora Zoda, mladší klon generála.
+- **S05E22:** Chloe a Lionel označeni za dva lidi, kteří vědí o Clarkovi nejvíc (neplatí, tajemství zná i Martha). → Změněno na dva z mála lidí, kteří znají Clarkovo tajemství.
+- **S05E22:** Nedoložené tvrzení, že se Clark a Lex „poprvé bijí jako rovnocenní soupeři“. → Nahrazeno doloženým popisem souboje dvou lidí s nadlidskou silou.
+- **S05E22:** Chybělo, že Lex Clarkovo tajemství neodhalil poprvé; u S08E08 bylo nepřesně, že Faora „předá schopnosti sama“. → Doplněna dřívější odhalení podle wiki (S01E11, S03E04, S03E08, S04E17, S05E12) a přeformulován rozpor se S08E08.
+- **S05E20:** Vymyšlený detail, že se Graham v loftu ptá na dívku z fotografie; chyběla zmínka, že Smallville zná z pracovní cesty. → Opraveno: všimne si snímku a ptá se, proč si Clark televizi nenechal; doplněna zmínka o loňské cestě.
+- **S05E20:** Scéna ve sprše nevysvětlovala, jak se tam Clark ocitl, a chyběl kontext pozvání na koncert. → Doplněn supersluch, setkání s nahou Lois a pozvání v Talonu.
+- **S05E21:** Project Mercury byl bez značky uveden jako krycí název výzkumu vakcíny, zdroje to výslovně neříkají. → Přeformulováno a označeno [I].
+- **S05E21:** Nejasná věta o „zdejší prohře“ Finea jako jednom ze dvou zničení (nebylo zřejmé, že jde o S05E08). → Přeformulováno s [I]; druhé zničení označeno [N].
+- **S05E21:** V ději chybělo, že Clark nechal lístky u hrobu, ač na to odkazují návaznosti, a že Lex neví, kde Fine je. → Obojí doplněno; u lístků uveden zdroj (wiki k S10E04).
+- **S05E19:** Nedoložené tvrzení, že se Lex a Lana v S05E18 políbili „poprvé z vlastní vůle“. → Zkráceno na doložený fakt polibku.
+- **S05E19:** Nejednoznačná věta o „smrti vlastních rodičů“ (mohlo jít o rodiče únosce). → Upřesněno: únosce Lionela obviňuje, že zabil své rodiče.
+- **S05E19:** Ve scéně po únosu chybělo, že si Lionel prohlíží zbraň a že Coleovi šlo jen o jeho smrt. → Doplněno do kroku 16.
+- **S05E19:** Odkaz na S08E18 nepřesně tvrdil, že Lionel dávno podezíral přímo Clarka. → Opraveno podle deníku: od meteorického roje pátral po Travelerovi; závěr označen [I].
+- **S05E19:** Nedoložený typ zbraně („Revolver“) a neoznačená interpretace ve vyvrcholení. → Titulek změněn na „Prázdná zbraň“, k interpretaci přidáno [I].
+
+### Nedořešeno
+- S05E06: Vrah Melissy Paige není v přehledu děje jednoznačně doložen, jmenuje ho jen souhrn wiki. Ponecháno jako [R].
+- S05E05: Zdroje si odporují v tom, zda Buffy přímo kousl netopýr a koho Fine ve skladu zabil. Ponecháno jako [R].
+- S05E05: Anglická věta „None of the sisters ever leave the sorority“ je dvojznačná (vystoupit ze sesterstva, nebo opustit dům). Zvolen první význam, ověřit by ho šlo jen v epizodě.
+- S05E02: Není jasné, zda Lex svou roli ve zkoušce výslovně přizná. Wikipedie ji tvrdí, wiki ji jen naznačuje. Ponecháno jako [R].
+- S05E04: Produkční kódy se u zdrojů liší (2T6404 proti 2T6406). Stejný rozpor je u S05E05 (2T6405 proti 2T6404) a S05E06 (2T6406 proti 2T6405), v těchto dvou souborech ale není uveden, protože nemá vliv na děj.
+- S05E07/S05E08: wiki a Wikipedie mají prohozené produkční kódy 2T6407 a 2T6408; ponecháno jako [R].
+- S05E10: zdroje neuvádějí, co bylo na snímku, který Lionel spálil.
+- S05E11: zdroje se liší v tom, zda je Flynn současný, nebo bývalý policista a zda Lana žádala Lexe o prozrazení místa lodi; ponecháno jako [R].
+- S05E12: díl neukáže, co Lionel ve stodole Jonathanovi předložil. Možnost, že šlo o záznam z výbuchu, zůstává jako [I].
+- Ověřeno pouze podle textových zdrojů (wiki a Wikipedie), ne podle samotných epizod.
+- S05E14: zdroje nepopisují, jak se Clark a Lana po rozchodu v S05E12 dali znovu dohromady (v souboru označeno [I]).
+- S05E14: počet Westmoreových obětí a to, jak přesně vznikla Chloina zranění na zápěstích, zdroje neuvádějí.
+- S05E15: zda byl Dr. Hong zavražděn, nebo spáchal sebevraždu, zůstává otevřené.
+- S05E16: kdo Lexe varoval před Finem, zdroje neuvádějí ([N]).
+- S05E17: Lanceova smrt není výslovně potvrzena ([N]) a není jasné, proč se Clark probral bez druhé látky ([I]).
+- S05E18: jméno sociálního pracovníka (zřejmě Frank Colbert) není jednoznačně doloženo ([N]).
+- Kontrola proběhla jen proti textovým zdrojům (wiki a Wikipedie), ne proti samotným epizodám.
+- S05E19: osud Lincolna Colea po odpálení lan zdroje neuvádějí [N].
+- S05E20 a S05E21: produkční kódy 2T6420 a 2T6421 mají wiki a Wikipedia prohozené [R].
+- S05E21: zdroje si odporují, zda Lex dostal virus, nebo vakcínu [R]; druhé „zničení“ Finea není určeno [N].
+- S05E22: datování Dark Thursday (květen, nebo konec září) a účel počítačového viru se ve zdrojích liší [R].
+
+## Sezóna 6
+Zkontrolováno 22 epizod, opraveno 65 chyb.
+
+### Opravené chyby
+- **S06E01:** Chybělo, že Zod nejdřív obnoví proud kvůli satelitu Pentagonu (Wikipedie), a že Aethyr a Nam-Ek jsou Zodovi učedníci, které Clark vykázal v S05E01. → Doplněno do kroků 6 a 10.
+- **S06E01:** Výklad Chloeiny motivace byl podán jako fakt. Značka [R] stála u chyby v titulku, kde si zdroje neodporují. Rozpor o datu Dark Thursday byl popsán neúplně. → Motivace označena [I], [R] u Iguazú odstraněno, rozpor o květnu popsán přesně (S05E21, S05E22 a S06E01). U S08E22 doplněno, že Major Zod je podle S09E01 klon.
+- **S06E02:** Chybělo, že Clark nemá horečku. → Doplněno. Jinak soubor odpovídá zdroji.
+- **S06E03:** Jimmyho měli najít zdravotníci. Ve zdroji Clark řekne Chloe, kde je, a ona zavolá záchranku. Chybělo i to, že Chloe Clarkovi prozradí účinek elektřiny. → Krok 12 přepsán.
+- **S06E03:** Vyvrcholení tvrdilo, že Clark pochopí svou vinu na úniku vězňů až porážkou Glorie. Ve skutečnosti mu to Gloria řekla předtím. → Opraveno.
+- **S06E03:** Lois prý Olivera s Green Arrowem později nespojí, v S06E10 ho ale podezírá. Popisek v novinách byl bez opory označen za posměšný. V ultimátu chyběl požadavek být víc než spolubydlící a u Clarkova probodení chybělo pořadí událostí. → Opraveno a doplněno.
+- **S06E04:** Nedoložené superlativy: Clark prý poprvé chrání tajemství jiného hrdiny a střechy jsou poprvé místem střetu dvou maskovaných. Odhalení totožnosti bylo umístěno na střechu, i když to zdroj neuvádí. → Přeformulováno podle zdroje, krok 13 přejmenován.
+- **S06E04:** Chyběly části scén: staveniště LuthorCorpu a Lionelova výmluva na publicitu, Lanina otázka na vládu, Clarkovo podezření, že Lois unesl Green Arrow, její trvání na jeho dopadení a Clarkova rada říct jí pravdu. → Doplněno do kroků 3, 7, 10 a 16 a do lokací.
+- **S06E04:** Poznámka wiki o rentgenovém zraku byla značena [I]. Clark a Oliver byli v závěru označeni za partnery, ač Clark nabídku nepřijal. → Značka odstraněna, vztah popsán přesněji.
+- **S06E05:** Pulzní šíp měl letět na Lexe i Olivera, zdroj uvádí jen Olivera. → Vyvrcholení opraveno, doplněn Clarkův návrat na kliniku.
+- **S06E05:** Vymyšlená síť Lionelových utajených zařízení, nedoložené tvrzení, že Clark svou vinu vůči Laně přiznává poprvé, a zdánlivý rozpor [R] ohledně Duncana. → Opraveno nebo odstraněno. Přidán rozpor s S04E12 a návaznost na S10E15.
+- **S06E06:** Návaznost na S07E02 byla chybná: Clarka měla od výcviku vyrušit Kara. Podle zdroje mu Jor-El řekne, že výcvik začíná dohledem nad ní. → Opraveno.
+- **S06E06:** Lex prý na Laninu volbu mlčí, ale odpověď přeruší Baernův útok. Hádka byla označena za první roztržku, spor o kamery je však už v S06E02. → Opraveno.
+- **S06E06:** Nedoložené tvrzení, že Chloe zatajila Jimmymu pravdu o snímcích i v závěrečné scéně, a že se Lamar o Yanceově smrti v dílu nedozví. Chybělo [R] u rozporu s Wikipedií. Clark měl aktivně pronásledovat všechny vězně včetně Dr. Hudsona, který ale napadl jeho. → Opraveno, [R] doplněno. Doplněno také, že Lex o Lanině schůzce s Grollem ví a že skříňka by Baernovi dala sílu zabít Rayu i Clarka.
+- **S06E07:** Návaznost tvrdila, že v S07E12 Lionel vyléčil Lexe dávkou RL65. → Opraveno: RL65 byla jen Lionelova krycí historka, Lexe zachránila Chloe svou schopností.
+- **S06E07:** U S08E05 stálo, že Jimmyho matka odešla, když byl malý. Podle článku S08E05 se s ní nikdy nesetkal. → Opraveno a doplněno vysvětlení z wiki, že svátek možná strávil s otcem a bratrem.
+- **S06E07:** Lékař z azylového domu byl označen za zdroj Oliverovy drogy. Podle zdroje od něj měl drogu lupič. → Přeformulováno v kroku 5, doplněn odkaz na rozpor o financování a opravena vazba „k němuž má prsty“.
+- **S06E07:** Vymyšlené detaily: střelec přišel z boku, Lois proletěla stolem, Chloe objala Lanu beze slov. → Srovnáno se zdrojem: nepozorované přiblížení, sražení na skleněný stůl, pevné a účastné objetí.
+- **S06E07:** Chyběl rozpor o Lexově stavu: Wikipedie píše, že ho Oliver zabil, wiki že byl vážně zraněn. → Doplněno se značkou [R].
+- **S06E08:** Clarkovi byl přisouzen motiv, že před Chloe mlčí, aby ji uchránil. Zdroj důvod neuvádí. → Nahrazeno tím, že je vyhýbavý a Chloe nechápe proč.
+- **S06E08:** U S06E17 stálo, že krystal na Titana nestačí. Zdroj epizody S06E17 to neříká. → Nahrazeno doloženým údajem: Titan je poslední uprchlík s vlastním tělem a při souboji zemře.
+- **S06E08:** Bronson byl označen za jediného svědka Level 33.1, ačkoli o něm ví i Lionel. Závěr, že neznámý ví, kde Clark bydlí, neměl značku. → Tvrzení o svědkovi zmírněno, závěr o bydlišti označen [I].
+- **S06E08:** Aldar byl popsán jako silnější než Clark, což zdroj neříká. → Změněno na to, že Clarka fyzicky přemůže.
+- **S06E09:** Výklad produkčního kódu byl podán jako fakt a chyběla Jimmyho narážka na Glorii. → Výklad označen [I], doplněn odkaz na S06E03. Zpřesněn popis McNallyho schopnosti.
+- **S06E10:** Nebylo řečeno, že záměnu v kostýmu Green Arrowa Clark domluvil s Oliverem. Lest tak nedávala smysl. → Domluva doplněna do kroku 11, stejně jako to, že Lois led zapomněla schválně.
+- **S06E10:** Text tvrdil, že Clark po zprávě o dítěti odešel, což zdroj neuvádí. Slova o Lindině konci nesouhlasila s jejím návratem v S08E15. → Obojí opraveno, doplněn výhled na Gotham City z Lindiny kanceláře.
+- **S06E11:** Zařízení mělo měřit „vysoké rychlosti“, správně částice o vysoké rychlosti. → Opraveno.
+- **S06E11:** Podle textu Lex sám odbyl svědectví strážných, ve skutečnosti ho rozptýlí Lionelovo alibi. Nadpis „Past na Chloe“ neodpovídal scéně. → Obojí přeformulováno.
+- **S06E12:** Chyběla Lanina narážka na duševní nemoci v rodině Chloe a údaj, že Chloe uprchla před několika měsíci. → Doplněno s kódy S04E10 a S05E14.
+- **S06E12:** Ve výčtu epizod s alternativní realitou chyběl Slumber (S03E04), dvě interpretace neměly značku a místo zákroku bylo označeno jako ošetřovna. → Doplněn S03E04 a značky [I], opraven název místnosti.
+- **S06E13:** Tvrzení, že Clark svou lásku k Laně po S06E12 „nahlas neříká“; ve skutečnosti ji přiznal Chloe. → Opraveno na: svěřil se s tím jen Chloe.
+- **S06E13:** Chyběl Jimmyho příchod na večeři s protilátkou a zlomená Lois před vyléčením. → Doplněno do kroku 11.
+- **S06E13:** Domyšlené srovnání, že zbraň Lanu vyděsila „stejně jako útok sám“; kostrbatě popsané Kalovo zhroucení. → Přepsáno podle zdroje: Laně připadá Lexovo gesto přehnané a vyděsí ji.
+- **S06E13:** Chybělo, že Lois odhaluje Clarkovo tajemství už potřetí; interpretace nebyla označená. → Doplněno s odkazy na S04E08 a S04E19 a značkou [I].
+- **S06E14:** Bradyho smrt podána jako fakt; zdroj ho opouští těžce zraněného a živého. → Opraveno na „po útoku na Bradyho“, jeho osud označen [N].
+- **S06E14:** Dr. Langston údajně staré křídlo „doporučil“; interpretace závěrečného dialogu bez značky; anglicismus v logline. → Langston s umístěním souhlasí, doplněno [I], „stalker“ v logline nahrazen.
+- **S06E15:** Chyběla domluva, že Lex zůstane mimo Bethanyho záznamy, a Lexův vztek s požadavkem vidět Tobiase; chyběl i Lanin argument, že Daniel může konat dobro. → Doplněno do kroků 7 a 10.
+- **S06E15:** Chloe se na svatbu neptala cestou, ale na místě; věta „nebere telefon“ měla nejasný podmět. → Přeformulováno.
+- **S06E15:** Mazání paměti v 33.1 a to, že pronásledovatelé Chloe považují za mrtvou, podány jako doložená fakta; likvidace lidí přičtena přímo lékaři. → Uvedeno, že si oběti únos nepamatují; domněnka označena [I]; pachatel ostatních vražd ponechán otevřený.
+- **S06E16:** Clark údajně „poprvé“ překonal strach z odmítnutí, což odporuje S05E12; Lana se ho údajně musela vzdát „v téže hodině“. → Opraveno s odkazem na vymazanou časovou linii v S05E12; druhý údaj změněn na „ještě týž den“.
+- **S06E16:** Chyběly návaznosti (S02E01, S04E18, poslední výskyt Nell po S02E08, dřívější zbití Duncana v S06E05) a rozpor v čase scény ve sklepě. → Doplněno, časový rozpor (odpoledne proti 11:03) označen [R].
+- **S06E17:** Green Arrow v ději zařízení na Corto Maltese údajně zničil; recap říká jen, že bylo narušeno. Hangár označen za opuštěný bez opory ve zdroji. → Opraveno na „napadl“ a „vojenský hangár“.
+- **S06E17:** Chyběl rozpor zdrojů o Titanově smrti (neúmyslná podle wiki, nutné zabití podle Wikipedie). → Doplněno se značkou [R]; opravena i čárka a kostrbatá věta.
+- **S06E18:** Moiřino ovládání Chloe při výtržnosti podáno jako doložený fakt; zdroj to výslovně neříká. → Označeno [I] a rozšířeno i na přepadení Lexe.
+- **S06E18:** Kalky a nejasné věty („objedná poprvé v praxi“, „Moiru chytí“, „zhroutí se Lanin příběh“); chybělo, že Chloe v léčebně podle Clarka nebyla celé měsíce. → Přeformulováno a doplněno; přidána i nevysvětlená schopnost uprchlíka z Belle Reve.
+- **S06E19:** Chyběl rozpor zdrojů v tom, co Lex tvrdí o Wesově smrti (zranění na wiki, experimentální lék LuthorCorpu na Wikipedii). → Doplněna položka [R] s oběma verzemi.
+- **S06E19:** Domyšlené „odmítnout nedokáže“ u Clarkovy reakce na Lionelovu prosbu. → Nahrazeno doloženým váháním.
+- **S06E19:** Chyběl Marthin argument, že lidé nedokážou změnit, kým jsou, i její vyhýbavá odpověď na otázku po Lionelovi. → Doplněno do kroku 16 a do vedlejších linií.
+- **S06E19:** Nepřesná návaznost: text tvrdil, že se Clark v S06E22 dozví o Lanině špehování. Zdroj dokládá jen Lionelovu výhrůžku. → Formulace opravena.
+- **S06E19:** Muži měli z poklopu „vyběhnout“ těsně před explozí. Podle zdroje vylezou na povrch ve chvíli výbuchu. → Opraveno ve Vyvrcholení.
+- **S06E19:** Nedoložené tvrzení, že se mezi Clarkem a Lexem „důvěra nevrátí“, a nepřesný popis nátlaku na Lionela (kapačku Lana zauzlí, až když mlčí). → Obě místa přeformulována podle zdroje.
+- **S06E20:** Vymyšlený závěr, že Jimmy „pro Chloe zůstává oficiálním hrdinou“. Chloe přitom zachytil Clark. → Odstraněno, zůstalo doložené objetí.
+- **S06E20:** „Průstřel“ ramene, zdroj uvádí jen střelnou ránu. → Opraveno na střelnou ránu.
+- **S06E20:** Chyběla Clarkova úvaha, že Lex by Lanu do takové situace nedostal, a proto za tím musí být Lionel. → Doplněno do kroku 16.
+- **S06E20:** Chyběla Lanina prosba, aby Chloe nic neřekla Clarkovi, a Lionelovo vysvětlení, že útok měl krýt Burkeho (obojí Wikipedie). → Doplněno s uvedením zdroje.
+- **S06E20:** Kostrbatá formulace „předhodí proti Burkovi“, vágní „pravdu mu řekne“ a výčet alternativních realit podaný jako úplný. → Přeformulováno, výčet označen slovem „například“ a doplněn o S03E04.
+- **S06E21:** Útočník v uličce označen za neviditelného už při vraždě. Zdroj popisuje náhlý příchod a zneviditelnění až při útěku. → Opraveno. Burke navíc odvedení Lois jen nařídí.
+- **S06E21:** Vynechán detail, že se Lois a Wes ve skladu opili jako děti. → Doplněno do kroku 12.
+- **S06E21:** Původ Wesových schopností připsán jen Wikipedii, chyběly kódy epizod u Barta Allena a zmínka o Alicii Baker. → Doplněny oba zdroje, kódy S04E05 a S06E11 a Alicia Baker (S03E14).
+- **S06E21:** Nedoložené tvrzení, že Chloe ztrácí Clarkovu důvěru a plní slib Laně. → Nahrazeno tím, že ani pod nátlakem nic neprozradí.
+- **S06E21:** Paralela se S10E21 nevysvětlovala, čí kontrola je míněna, a chybělo, že Clark Lionelovi nevěří. → Doplněna Darkseidova kontrola i Clarkovo podezření.
+- **S06E22:** Text tvrdil, že uprchlíky z Phantom Zone zneškodnil sám Clark. Aldara (S06E08) a Dr. Hudsona (S06E12) zastavil Martian Manhunter. → Přeformulováno do trpného rodu.
+- **S06E22:** Fantom měl Clarkem „prolétnout“. Zdroj popisuje čelní náraz. → Opraveno ve Vyvrcholení.
+- **S06E22:** Chyběla smrt lékaře Jamisona. → Doplněno do kroku 14.
+- **S06E22:** Chybělo Clarkovo objetí po Lanině přiznání a Lionelova prosba, aby Clark zůstal. Lhůta života hostitelů byla nejasná („do dne“). → Doplněno a upřesněno na 24 hodin.
+
+### Nedořešeno
+- S06E01: zda byla Lana přibodnuta nožem (přehled děje), nebo kovovou tyčí (poznámka u S06E02), nelze bez zhlédnutí dílu rozhodnout; ponecháno jako [R].
+- S06E01: Nam-Ekova smrt je jen ve Wikipedii, wiki píše pouze o bodnutí; ponecháno jako [R].
+- S06E01/S06E06: datum Dark Thursday (28. září, nebo květen) je v samotné wiki rozporné; ponecháno jako [R].
+- S06E01/S06E06: jak se probodnutá Raya dostala na Zemi a uzdravila, zdroje nevysvětlují; ponecháno jako [I].
+- Všechny díly byly ověřeny jen proti textům wiki a Wikipedie, ne proti samotným epizodám.
+- S06E07: kdo zabil Dr. Black a kdo financoval výzkum RL65. Wiki a Wikipedie se liší, ponecháno jako [R].
+- S06E08: Bronsonův důvod k únosu Lany a jméno uprchlíka (Aldar, nebo Alder). Zdroje se liší, ponecháno jako [R].
+- S06E11: Wikipedie píše, že Clark slíbí k týmu přistoupit, wiki že nabídku odloží. Ponecháno jako [R].
+- S06E07, S06E08 a S06E09: produkční kódy se mezi wiki a Wikipedií liší, ponecháno jako [R].
+- S06E09: žádný ze zdrojů nevysvětluje, jak se McNally dostal z rukou policie do Level 33.1. Označeno [I].
+- Kontrola vychází jen z textových zdrojů na disku, samotné epizody nebyly zhlédnuty.
+- S06E14: zdroje neuvádějí, zda Brady útok přežil ([N]).
+- S06E14 a S06E16: pozvánka uvádí 18 hodin a sídlo Luthorových, obřad se koná kolem 17. hodiny v kostele; rozpor je přímo v seriálu ([R]).
+- S06E17: materiál Titanova hrotu není doložen ([N]); produkční kód se mezi zdroji liší ([R]).
+- S06E18: zdroje neukazují, jak se Moira dostala ze zařízení 33.1; typ zbraně, z níž Chloe střílí na Lexe, je sporný ([R]).
+- S06E20: zdroje neuvádějí, kdo střelce najal ani kdo ho nechal ve vazbě zabít. V souboru je to popsáno jako otevřená otázka.
+- S06E20 a S06E21: zdroje mají prohozené produkční kódy (2T7720 a 2T7721). Zůstává označeno [R].
+- S06E21: Wikipedie končí místností plnou klonů, wiki stovkami připravených subjektů. Bez zhlédnutí epizody nelze rozhodnout, zůstává [R].
+- S06E21 a S06E22: Wesova opakovaná čísla popisuje jako souřadnice až S06E22, zdroj k S06E21 je nezmiňuje. V souboru označeno [I].
+- S06E22: zdroje se liší v tom, zda Lois a Chloe skutečně zemřely a zda přehrada v závěru vybuchla. Zůstává [R].
+
+## Sezóna 7
+Zkontrolováno 20 epizod, opraveno 54 chyb.
+
+### Opravené chyby
+- **S07E01:** Souboj v přehradě byl zkreslený: chybělo, že Lex na Bizarra míří zbraní a že první zaútočí Clark. Krok měl matoucí název „Trest“. → Krok přepsán podle zdroje a přejmenován na „Souboj v přehradě“.
+- **S07E01:** Logická výhrada tvrdila jako fakt, že Lana hned po povodni někoho poslala pro Lionela. → Přeformulováno: postava v kabátě je nejspíš Marilyn, kterou Lana platí (S07E05). Ponecháno jako [I].
+- **S07E02:** Nepravdivé tvrzení, že Kara v Granville poprvé chrání lidi. Už v S07E01 zachránila Lexe. → Věta nahrazena doloženým kontrastem s jejím pohrdáním lidmi krátce předtím.
+- **S07E02:** Chloe označena za redaktorku. Lois chtěla podle textu článek „prodat“, ve zdroji míří ke svému šéfredaktorovi z Inquisitoru. → Opraveno na reportérku a na cestu za šéfredaktorem.
+- **S07E02:** Tvrzení, že Kaře uteklo vyndání krystalu Carterem, nemělo oporu ve zdroji. Chyběla zmínka o „Doomsday scénáři“. → Výhrada přeformulována, doplněna návaznost na S08E22.
+- **S07E03:** Návaznosti byly v pořadí S07E10 před S07E09. Ve Vyvrcholení byla vatová věta o Clarkově opatrnosti. → Pořadí opraveno, věta odstraněna. Upřesněno, že medailon je Dax-Urův maják.
+- **S07E04:** Ve scéně snídaně chyběla Lana jako svědkyně střetu i Kařino varování Clarkovi. → Doplněno.
+- **S07E04:** Ve Vyvrcholení chybělo, že Chloe odstrčí meteorit a Clark se díky tomu zotaví. → Doplněno.
+- **S07E04:** „Vynáší firemní tajemství“ měnilo význam, zdroj říká, že je Lana odkrývá. U Knoxova osudu chyběla role Johna Jonese. → Obojí opraveno.
+- **S07E05:** Vymyšlená „vzájemná přitažlivost“ Lois a Granta. V této epizodě Lois pozvání na večeři odmítne. → Opraveno podle děje.
+- **S07E05:** U S08E07 stálo, že Clark odmítá masku i kostým. Ve zdroji jen odmítne Oliverův návrh nosit plášť. → Opraveno, doplněna návaznost na S09E12 a odstraněna zdvojená zmínka o S09E21.
+- **S07E05:** Návaznost na S07E08 byla vágní (Grant „Lexe zná víc, než přiznal“). U S07E07 chybělo, že Clark Lionelovi zprvu nevěří. → Uvedeno, že Grant je Lexův bratr Julian, a doplněna Clarkova počáteční nedůvěra.
+- **S07E05:** Tvrzení, že Queen Tower stojí od S06E18 prázdná. Zdroj říká jen, že byt je opuštěný a naposledy se objevil v S06E18. → Přeformulováno.
+- **S07E06:** Tvrzení, že si Clark v S03E19 vybavil matčin hlas. Zdroj uvádí jméno a uložení do lodi. → Opraveno.
+- **S07E06:** „Postřelil“ naznačovalo, že Carter přežil, zdroj jeho osud neuvádí. V poslední scéně chyběla Lanina otázka na původ snímku a Lařina DNA v krystalu. → Změněno na „vystřelí“ a scéna doplněna.
+- **S07E06:** Návaznosti byly v pořadí S07E08 před S07E07. S07E14 a S07E17 uváděly víc, než zdroje dokládají. Překlep „BrainInteractive“. → Pořadí a formulace opraveny, překlep opraven na „Brain InterActive Construct“, doplněn odkaz na Jor-Elovu návštěvu v S03E06.
+- **S07E07:** Ve výtahu si přitažlivost údajně přiznali oba, podle zdroje ji pojmenuje jen Lois. → Opraveno na Lois.
+- **S07E07:** Věta „Varuje ji… a políbí ji“ byla nejednoznačná, podmětem mohla být Lana. → Doplněno, že varuje a líbá Lex a že mu Lana nevěří.
+- **S07E08:** Zatmění i zánik replikantů byly spojeny s roztříštěním krystalu. → Rozlišeno: zatmění končí vytažením krystalu z konzole, replikanti mizí až jeho zničením.
+- **S07E09:** Adrian měl v ruce „rozbušku“ a umírající ji „odpálil“. Chyběla cedule „mimo provoz“ na výtahu. → Opraveno na odpalovač, který spustí odpočítávání. Scéna u výtahu doplněna.
+- **S07E09:** Grant se od Lexe už „odpoutal“, podle zdroje se chce teprve vymanit. → Přeformulováno.
+- **S07E09:** Rozluštění kódu bylo připsáno Chloe, zdroj neříká, kdo ho rozluštil. Chybělo varování falešného Clarka. → Zápis rozebírají Chloe a „Clark“ společně, varování před technologií ochotnou zabíjet doplněno.
+- **S07E09:** Záchraně z výtahu údajně přihlížela „celá redakce“. → Opraveno na mnoho přihlížejících.
+- **S07E09:** U Bizarrova návratu chybělo vysvětlení, které nabízí wiki. → Doplněna domněnka wiki, že mu sílu vrátilo zatmění z S07E08.
+- **S07E10:** Chyběla Lionelova reakce na Grantovu smrt. → Doplněno, že ho oplakává a oslovuje Juliane.
+- **S07E10:** Falešné [R] u doby Dax-Urova příchodu, zdroje si neodporují. → Přepsáno: údaj o sto letech pochází jen od Brainiaca v podobě Lionela, označeno [I].
+- **S07E10:** Brainiacova rada proti Bizarrovi byla vydávána za nelogičnost, přitom ho Clark díky ní dovede k Dax-Urovi. → Vysvětlení opraveno.
+- **S07E10:** Interpretace byly podané jako fakt (Lanino sebeuvědomění, role olověné krabičky, hodnocení vystřižené scény). → Přeformulováno a doplněny značky [I].
+- **S07E11:** Dinah údajně zásuvku „vypáčila“ a noviny měly „titulek“ o Oliverovi. Zdroj mluví o odemčení paklíčem a o zmínce. → Obojí opraveno.
+- **S07E11:** V rozhovoru Lois s Clarkem chybělo, že doufala v Granta, Olivera stále miluje a Clark jí radí to zkusit. → Doplněno.
+- **S07E11:** Ve vyvrcholení chybělo, že Black Canary ztratí vědomí. Věta o Clarkově slibu Laně byla kostrbatá. → Doplněno a přeformulováno.
+- **S07E11:** Tvrzení, že Lex „podle wiki“ nezná totožnost Green Arrowa, nemá ve zdroji oporu. → Nahrazeno poznámkou [N], že to popisy neuvádějí.
+- **S07E12:** Nepodložené tvrzení, že se Lex cenu své záchrany nedozví. → Omezeno na to, že se pravdu nedozví od Lionela.
+- **S07E12:** Alexander z S10E01 působil jako návrat téže postavy. → Upřesněno, že jde o Lexova klona, ne o postavu z jeho mysli.
+- **S07E12:** Neoprávněné [R] u Lexovy smrti, šlo jen o rozdíl ve formulaci. Chybělo, že je Kara zpátky ve Smallville. → Značka odstraněna a text přepsán, Kařin návrat doplněn.
+- **S07E13:** Lexův muž Peta údajně omráčil, podle zdroje ho jen srazil a pak bil; Pete přitom zůstal při vědomí. → Opraveno na „nesrazí stranou“.
+- **S07E13:** Vymyšlený motiv, že Pete nechce znát podrobnosti o Chloeině schopnosti. → Podle zdroje: řekne jí, že mu nemusí prozradit, o jakou jde.
+- **S07E13:** Ve vyvrcholení nedoložené tvrzení, že Pete při mučení neprozradí ani Clarka; u Lexe nedoložené „téhož dne“; chyběla figurka vojáka (Alexander). → Zúženo na úkryt náramku, časový údaj odstraněn, doplněna figurka s odkazem na S07E12.
+- **S07E14:** Chybělo vysvětlení, proč Lana nezná klíč k Pevnosti (přepsaný den v S05E12), a vystřižená scéna s Jimmym. → Doplněno do Mytologie a Problémů.
+- **S07E15:** Neplatné členění YAML: položka „ústav, kde leží Lana“ se rozpadala na dvě. → Položka dána do uvozovek.
+- **S07E15:** Lexovi prý dojde, kdo má druhý klíč; zdroj uvádí jen, že je blízko jeho nalezení. → Přeformulováno.
+- **S07E15:** Vyvrcholení obsahovalo nedoložené „v jediném dni“ a výslovné porušení slibu Brainiakem; závěr nebyl označen jako interpretace. → Přepsáno podle zdroje a označeno [I].
+- **S07E15:** „Zatlačí oči“ naznačovalo, že Lana zemřela; nesrozumitelná věta o stávce scenáristů; chybělo Brainiacovo varování; Lex o znaku v okně údajně mluvil. → Opraveno na „zavře víčka“, věta o stávce přepsána, varování doplněno, u okna opraveno na „chová se, jako by“.
+- **S07E16:** Obrácený slib: Clark měl Alexandrovi slíbit shledání. → Slib si vyžádal Clark od Alexandra (S07E12).
+- **S07E16:** Lionelovo zoufalé chování zasazeno do předchozího večera. → Opraveno na „z toho večera“.
+- **S07E16:** Chybělo odhalení, že koupě továrny Ross Creamed Corn byla zástěrkou; pohled u hrobu nebyl označen jako interpretace. → Doplněno s odkazem na S01E01, přidáno [I].
+- **S07E17:** Agentka měla pozorovat Jimmyho i Chloe; Chloeina zaneprázdněnost byla podána jako výmluva. → Žena sleduje jen Jimmyho, a to po Chloeině odchodu; Chloe své zaneprázdnění vysvětluje.
+- **S07E17:** Domyšlený Jimmyho motiv („aby ji uchránil“) a vynechané předání dat agentce. → Doplněno předání dat a jeho tvrzení, že Chloe předběhl.
+- **S07E18:** „Oba na sebe křičí“ – ve zdroji křičí jen Clark. → Opraveno.
+- **S07E18:** Kara měla mít příkaz Clarka zabít, což vyznívalo jako rozkaz DDS; chyběl požadavek na kufřík s kódy. → Kara říká, že ji sem poslali, aby ho zabila; kufřík doplněn.
+- **S07E18:** Chybělo, co se stalo s postřelenou Karou. → Doplněna kryptonitová pouta a odvedení k ošetření.
+- **S07E19:** Neplatné členění YAML: téma „zabít, nebo nezabít“ se rozpadalo na dvě. → Téma dáno do uvozovek.
+- **S07E19:** Dvojznačné „Clark Lexovi zcela nevěří“, nejasné „než Lex stihne zabíjet“; chyběla Clarkova vina a odeslání Milashe domů. → Formulace zpřesněny, obě chybějící věci doplněny.
+- **S07E20:** Chybělo Brainiacovo tvrzení, že Karu přemohl, když je Clark neviděl; vynechán protipříklad z S07E13 k Clarkovu „nikdy jsem ti neublížil“; dvě interpretace bez značky. → Doplněno, přidány značky [I].
+
+### Nedořešeno
+- S07E02: osud Kařiny lodi zůstává [R]. Podle wiki loď zmizí, podle Wikipedie vybuchne a Kara výbuch pohltí.
+- S07E02: kdo zabil strážce parku a kdo zařídil falešné přiznání zaměstnance, zdroje neříkají [N].
+- S07E04: co John Jones udělal s Knoxem, zůstává nevysvětlené [N].
+- S07E05: další osud Bena Meyerse a zda Marilyn přežila Lionelovo bití, zdroje neuvádějí [N].
+- S07E06: kdy a jak Clark získal modrý krystal a zda Carter výstřel přežil, zdroje neuvádějí [N].
+- Kontrola proběhla jen proti textům wiki a Wikipedie na disku, ne proti samotným epizodám.
+- S07E07: kdy přesně Lex Lanu políbí, zůstává jako [R]. Wiki polibek klade před Clarkův příchod, Wikipedia do boje.
+- S07E08: zdroje nevysvětlují, jak se Kara dostala do Detroitu ani proč ztratila paměť a schopnosti.
+- S07E09: Wikipedia označuje Adriana Crosse zároveň za Lexova pokusného pacienta i nepovedený klon, rozpor zůstává jako [R].
+- S07E10: přiřazení jmen Grace (manželka) a Max (syn) je odvozeno jen ze seznamu postav na wiki, děj je nejmenuje.
+- S07E11: zda Dinah nabídku přijme (Wikipedia), nebo jen zvažuje (wiki), a kdo ji o pravdě přesvědčí, zůstává jako [R].
+- S07E11: zdroje neříkají, zda se Lex dozví totožnost Green Arrowa, označeno [N].
+- Kontrola proběhla jen proti textovým zdrojům (wiki a Wikipedia), ne proti samotným epizodám.
+- S07E16: zdroj nejasně popisuje, proč Lex viní Ginu, spatřenou v suterénu Daily Planet; formulace v souboru je opatrný výklad.
+- S07E14: přesné znění vzkazu Lionelovi zůstává sporné, označeno [R].
+- S07E18 a S07E20: přesný okamžik záměny Kary za Brainiaca a příčinu jejího zhroucení zdroje nevysvětlují.
+- S07E17 a S07E18: rozpor 1986 a 1989 u zničení Kryptonu zůstává označen [R].
+- Kontrola proběhla jen podle wiki a Wikipedie na disku, samotné epizody nebyly zhlédnuty.
+
+## Sezóna 8
+Zkontrolováno 22 epizod, opraveno 60 chyb.
+
+### Opravené chyby
+- **S08E01:** Zjevení Martian Manhuntera bylo zjednodušené: chyběla Clarkova vidina ve žlutém světle a její přechod ve skutečnost. → Kroky 9 a 10 upraveny podle zdroje: vidina, zjevení před trojicí, Clarkova smrt, let do Slunce.
+- **S08E01:** Tvrzení, že Oliver Clarka zachrání i zabije během jednoho dne příběhu, nemá oporu ve zdroji. → Časový údaj odstraněn, věta přepsána na doložený obsah (vysvobodí ho z tábora, pod vlivem séra ho smrtelně zraní).
+- **S08E01:** Chybělo, že Oliver ví o Montaně a Clarka bez schopností považuje za přítěž. → Doplněno do kroku 6.
+- **S08E02:** Sledovatelnost označených vězňů z Black Creeku byla podána jako fakt z tohoto dílu. → Opraveno: v tomto díle je řeč jen o označení, implantované sledovací čipy ukáže až S08E21.
+- **S08E03:** Obrácený smysl: Lois měla přemítat, zda se neměli rozejít. → Opraveno na úvahu, jestli spolu neměli zůstat.
+- **S08E03:** Šipka měla být namočená v jedovaté bobuli. → Opraveno: šipka cestou prorazí jedovatou bobuli a Marcose zároveň zraní i otráví.
+- **S08E03:** Smyšlené tvrzení, že Clark dává vysvětlení o původu protijedu i Tess. → Ponecháno jen vysvětlení Davisovi. Rozpor kolem Tess je přeformulován a zůstává označen [I].
+- **S08E03:** Tvrzení, že zdroje nijak nevysvětlují, jak mohl Marcos otravu přežít, ačkoli mu Oliver poradil pijavice. → Doplněno o radu s pijavicemi. Nejisté zůstává jen to, zda ho zachránily právě ony.
+- **S08E03:** Příčiny proměny Tess byly bez značky interpretace. Chyběl únos na Fidži podle Wikipedie a značka auta NO MERCY. → Doplněna značka [I] a oba údaje.
+- **S08E04:** Výklad Clarkovy volby ve vyvrcholení neměl značku interpretace. → Doplněno [I].
+- **S08E05:** Závěr o staženém čidle (Lois výmluvou potvrzuje, že nelhala) byl nelogicky formulovaný a bez původu. → Přeformulováno a připsáno Michaelu Rosenbaumovi z podcastu Talk Ville, jak uvádí wiki.
+- **S08E05:** Nepřesný popis vniknutí do sklepa a gramaticky vadná věta o motivu únosce. → Doplněn supersluch a superdech, věta o motivu opravena.
+- **S08E06:** Mary byla označena jako první oběť, ačkoli podobné vraždy se děly už předtím. → Krok přejmenován na Útok na Mary, upravena i neobratná věta o odvlečení.
+- **S08E06:** Jimmy měl jít do uličky za výkřikem. → Opraveno: zdá se mu, že na něj Davis volá.
+- **S08E06:** Odkaz na S08E08 tvrdil, že Davis hledá svůj původ u Faory. → Opraveno: Davis pátrá po rodičích a Faora si ho najde sama a prohlásí se za jeho matku.
+- **S08E06:** Chyběl rozpor zdrojů o Randyho vině: podle Wikipedie o odpovědnosti za vraždy lhal, podle wiki sám zabíjel a přihlásil se i k cizím vraždám. → Doplněn bod [R] do sekce Problémy a nelogičnosti.
+- **S08E06:** V ději chyběl původ mobilu s videem z místa činu a v seznamu lokací Metro Coffee Stop. → Obojí doplněno.
+- **S08E07:** „Tess ho propustí“ znělo, jako by Clarka vyhodila z práce. → Tess ho jen zprostí úkolu napsat článek.
+- **S08E07:** Nejasné pořadí a místo scény s limuzínou; chyběla návaznost na S06E10 (Clark v převleku Green Arrowa). → Tess si Sebastiana zavolá k limuzíně a teprve potom posílá lupiče na Jimmyho; doplněn odkaz na S06E10.
+- **S08E07:** „Flash disk z Black Creeku“ mylně určoval původ disku; v YAML byl Talon místo bytu nad ním; Lois se mezi muže postavila údajně „nechtěně“, což zdroj neříká. → Disk pochází z Luthor Mansion (S08E01) a obsahuje složky pacientů; lokace opravena; slovo „nechtěně“ vypuštěno.
+- **S08E08:** Návaznosti a problémy odkazovaly na neplodnost Zoda a Faory, kterou soubor nikde nevysvětlil; „koule ve Smallville“ byla nepřesná. → Doplněn údaj z Wikipedie, v S09E19 čeká klon Faory dítě; koule je popsána jako majetek Tess.
+- **S08E08:** Zkreslený průběh souboje (zdí a na sanitku) a neoznačená domněnka, že Clark nemůže bojovat naplno. → Pořadí opraveno, domněnka označena [I].
+- **S08E09:** Interpretace podané jako fakt (Brainiacův zájem o Davise, Chloeina sebehodnota) a nedoložené „poprvé“ u rozhovoru Jimmyho s Clarkem. → Doplněno [I], „poprvé“ odstraněno.
+- **S08E10:** Vymyšlená „bohatá výzdoba“, označení „masakr“ a tvrzení, že oběti ve stodole nejsou potvrzené ani vyloučené. → Výzdoba i masakr odstraněny; doplněno, že podle Clarkova výčtu v S08E12 ve stodole nikdo nezemřel.
+- **S08E10:** Přibarvená Oliverova replika; zavádějící tvrzení, že se Michael Rosenbaum nevrátil; nesrozumitelná sloučená návaznost S10E04 a S10E15. → Replika upravena podle zdroje; uvedeno jen, že Lexe zde hraje jiný herec; návaznosti rozděleny a upřesněny.
+- **S08E11:** Chybělo Clarkovo zaváhání, zda Chloeina smrt není jediné řešení, takže Lanina odpověď neměla kontext. → Doplněno v ději i ve vývoji postav.
+- **S08E11:** Chybělo, že Legie odnáší kouli do 31. století; možnost změny jména nebyla připsána Garthovi. → Obojí doplněno a upřesněno.
+- **S08E12:** Věta „Green Arrowa sejme on“ vyznívala tak, že střílet má Talbert; podle zdroje má Green Arrowa dostat Dan. → Jednoznačně uvedeno, že úkol připadl Danovi.
+- **S08E12:** Emil Hamilton byl vydáván za lékaře v konkrétní scéně, recap ho jmenuje jen v obsazení; chyběla Lana v úvodní nemocniční scéně. → Hamilton z kroku odstraněn a ve vedlejších liniích označen [N]; Lana doplněna.
+- **S08E12:** Chyběl osud Talberta a Simmonse a očištění Clarka; nejasné, kdo podává montpáku; S09E04 neobsahuje výslovné „společné vedení“; Lana „jako rádkyně“ neodpovídala zdroji; kostrbatá čeština v loglinu a jinde. → Doplněno podle Wikipedie, scéna s montpákou a návaznost upřesněny, Lana přichází pod záminkou poděkování, formulace přepsány.
+- **S08E13:** Lexův nanovysílač popsán jako stále aktivní a jen obrazový; Tess signál v S08E12 zablokovala a Lex přes něj i slyšel. → Převedeno do minulého času a doplněn sluch.
+- **S08E13:** Edge City uvedeno jako místo výcviku; zdroj říká jen, že tam Lana Cartera vyhledala. Chyběla časová osa jejího návratu. → Opraveno a doplněn návrat do Metropolis před svatbou a cesta na Kubu.
+- **S08E13:** Chyběly návaznosti na S08E01 (Regan) a S08E04 (Groll) a Chloino varování před projektem Ares; nečeské „superjemný sluch“. → Doplněno, sjednoceno na „supersluch“.
+- **S08E14:** Tvrzení, že Lex Tess špehoval „léta“, není ve zdrojích; věta byla navíc gramaticky chybná a Lexovo úřední prohlášení za mrtvého nemělo správný kód epizody. → Přeformulováno, doplněn kód S08E12.
+- **S08E14:** Věta o kryptonitu v čipu vyznívala, že o sílu přišla Lana. → Upřesněno, že účinek ztratil kryptonit.
+- **S08E14:** Domyšlený detail, že se Schott převlékl za poslíčka; nejasné „Stačí zakřičet“ v popisu výbuchu. → Opraveno podle zdroje.
+- **S08E14:** Nepřesný odkaz na S10E01 a S10E22 jako důkaz, že Lex výbuch přežil. → S10E01: klony vytvořené před smrtí, S10E22: Lexův návrat.
+- **S08E15:** Chyběla scéna Lois s Lindou ve výtahu; vzkaz od Chloe byl umístěn do auta místo na útěk před Doomsdayem. → Scéna doplněna, pořadí opraveno.
+- **S08E15:** Davis prý kryptonský původ teprve „poznal“; ve zdroji si vzpomněl na Brainiacova slova a na léky si vypěstoval odolnost. → Opraveno.
+- **S08E15:** Belle Reve označeno jako rozpor [R], ačkoli jde jen o údaj navíc; u S10E05 chybělo, že Clark mluví s Lois ovládanou Isis. → Upřesněno; doplněno, že jde podle wiki o čtvrté odhalení tajemství.
+- **S08E16:** Jimmy údajně odmítl psychologa; zdroj uvádí jen návrh Chloe. → Domyšlené odmítnutí odstraněno.
+- **S08E16:** Chyběla Clarkova obhajoba Tess po pokusu o Laninu smrt a Tessina slova, že jí může věřit; sekce Prostředí byla holý výčet. → Doplněno a přepsáno.
+- **S08E17:** Kostrbaté nebo zavádějící věty (Clark „hlídá Lois telefon“, „vymrštěna v bezpečí“) a nejasný motiv v divadelní scéně. → Přeformulováno podle zdroje.
+- **S08E18:** Miller's Field označeno za Davisův hromadný hrob, ačkoli jsou tam pohřbeny jeho oběti. → Opraveno na pohřebiště Davisových obětí.
+- **S08E18:** Chybělo, že Davisovi jeho určení sdělil už Brainiac v S08E11 a že rozhovor Clarka s Tess probíhá v nemocnici. → Doplněno.
+- **S08E18:** Rozpor [R] o Orbu byl popsán chybně: zničení Pevnosti neodporuje ztrátě schopností. → Skutečný rozpor: podle Wikipedie vzal Clarkovi schopnosti Orb, podle wiki k S08E01 Jor-El.
+- **S08E19:** Výchozí situace tvrdila, že Lois v S08E15 čekala marně na Red-Blue Blura. → Opraveno: čekala na Clarka u kávy a dostala omluvnou zprávu. Upraven i odkaz v návaznostech.
+- **S08E19:** Vyvrcholení připisovalo poslední ránu Brunovi Jimmymu a Lois společně. → Jimmy Bruna povalí a odzbrojí, omráčí ho Lois.
+- **S08E19:** Jimmyho krádež falešných bankovek byla podána jako fakt, zdroj ji výslovně neuvádí. → Označeno [I] v ději i ve vedlejších liniích.
+- **S08E19:** „Doomsday není v záběru celý vidět“ – podle poznámek wiki není vidět vůbec. → Opraveno na zásah mimo obraz. Doplněna červená a modrá barva pytlů s ostatky.
+- **S08E19:** Nepřesné odkazy na S09E01 (Lois „lpí“ na setkání) a S10E13 (jen fotografie Mannheima). → S09E01: spěchá na schůzku domluvenou v S08E22. S10E13: Lois ho zmíní a objeví se jeho fotografie.
+- **S08E20:** „V S05E08 platilo“, že krystalem může manipulovat jen Clark – zdroj uvádí jen Brainiacův výrok. → Přeformulováno na Brainiacův náznak.
+- **S08E20:** Chyběla souvislost s geotermálním zařízením a díra s Clarkovou falešnou stopou na Aljašku. Tvrzení o „poprvé vysoké osobní ceně“ nemělo značku. → Doplněno se značkami [I] a [N]. Clark kartotéku rozbije, ne jen udeří.
+- **S08E21:** Ve scéně ve stodole „Chloe“ údajně trvala na zabití. Podle zdroje tvrdí, že se mýlila, když dřív bránila poslání Doomsdaye do Phantom Zone. → Opraveno. Doplněno, že Clark přitom prozradil použití černého kryptonitu na sobě samém, čímž Tess získala důkaz jeho tajemství.
+- **S08E21:** Útěk v lese měla inscenovat Tess. Chybělo dřívější působení Evy Greer (S08E04 až S08E06), druhé omráčení Tess a symbol Orbu na bundách týmu. → Opraveno na Evu před zraky týmu, ostatní doplněno.
+- **S08E21:** Tvrzení, že seriál získání prstenu nevysvětluje, pomíjelo závěr S08E14, kde ho Oliver už drží. Chyběl rozpor zdrojů o smrti Livewire. Účinek kryptonitu na Parasita nebyl označen jako interpretace. → Doplněno a označeno [R] a [I].
+- **S08E22:** Soubor tvrdil, že Clark po odpálení náloží zůstal pod zemí. Zdroj to neuvádí a Clark sám neví, jak vyvázl. → Nahrazeno tím, že epizoda Clarkův osud v tu chvíli neukáže.
+- **S08E22:** Oliverova otázka, co udělá Doomsday bez svědomí, byla podána jako jeho tvrzení. → Přepsáno na otázku.
+- **S08E22:** Watchtower jako krycí jméno byl doložen jen v S08E17, použil se už v S06E11. → Doplněn kód S06E11.
+- **S08E22:** Chyběl Jimmyho otec na pohřbu, matka zachráněné holčičky, Sam Witwer v závěrečném záběru jako Zod a neprávem podezíraná Lois u Orbu. „Během jediného dne“ nebylo doložené. → Doplněno. Časový údaj změněn na „během jediné scény“.
+
+### Nedořešeno
+- S08E01: ani jeden zdroj nevysvětluje, jak se Clark dostal z Arktidy do Verchojansku (v souboru označeno [I]).
+- S08E01: zdroje si odporují v délce časového skoku, v Clarkově pozici v redakci, v odchodu z farmy a v tom, zda hrdinové vědí, že Lex žije (v souboru označeno [R]).
+- S08E03: není doloženo, jak přesně byla Adrianna otrávena a zda zemřela (v souboru označeno [N]).
+- S08E04: totožnost X seriál výslovně nepotvrzuje, existuje jen pozdější vyjádření scenáristy Ala Septiena.
+- S08E06: zdroje výslovně neuvádějí, zda v Ace of Clubs útočil Davis, nebo Randy (v souboru označeno [N]).
+- Ověřováno jen proti textům wiki a Wikipedie na disku, ne proti samotným epizodám.
+- S08E07: osud Sebastiana se ve zdrojích liší (wiki a S08E14 smrt, Wikipedia katatonie), ponecháno jako [R].
+- S08E08: zdroje se liší v tom, zda Davis po probodnutí zemřel, ponecháno jako [R].
+- S08E08: odesílatele krystalu určuje jen pozdější vyjádření scenáristy, samotný seriál ne.
+- S08E10: důvod Clarkova odmítnutí Olivera a skutečný motiv Loisina odjezdu se liší mezi wiki a Wikipedií, ponecháno jako [R].
+- S08E12: podoba obchodu mezi Tess a Oliverem (fúze, nebo prodej LuthorCorp) zůstává [R]; scéna s Emilem Hamiltonem zůstává [N].
+- S08E13: zdroj neuvádí, kde přesně v Metropolis se Tess střetla s Reganem (scéna s nabídkou práce).
+- S08E13: není jisté, zda Tess o Georgeově smrti lhala; wiki to uvádí jen jako možnost.
+- S08E16: Wikipedia a wiki se liší v tom, zda Jimmy Davise trubkou zasáhl před zásahem taserem; ponecháno jako [R].
+- Kontrola proběhla jen proti wiki a Wikipedii, ne proti samotným epizodám.
+- S08E22: zdroje neuvádějí, kdo odnesl Orb ani jak Clark vyvázl z výbuchu. Obojí je v souboru popsané jako nevysvětlené.
+- S08E20: není jasné, zda Clark na Aljašku skutečně odešel, označeno [N].
+- S08E20: že Oliverovo jednání v Ace of Clubs je koupě geotermálního zařízení, vyplývá jen nepřímo z poznámek wiki k S08E22, označeno [I].
+- S08E21: zdroje si odporují v tom, kdy hlas z Orbu promluvil, kdo zabil Livewire a kdo z týmu měl schopnosti od meteoritů. Rozpory jsou označené [R], bez zhlédnutí epizody je nelze rozhodnout.
+- S08E21: ve které scéně Clark „Chloe“ řekl o dřívějším použití černého kryptonitu, zdroj neuvádí. V souboru je to zařazeno do rozhovoru ve stodole (krok 6) bez značky.
+
+## Sezóna 9
+Zkontrolováno 21 epizod, opraveno 72 chyb.
+
+### Opravené chyby
+- **S09E01:** Tessino probuzení a výslech Zodem stály před scénou Lois ve vraku vlaku a před Emilem ve Watchtower, tedy v opačném pořadí než ve zdroji. → Krok přesunut za scénu s Emilem, kroky přečíslovány, podnadpis upraven.
+- **S09E01:** Chybělo, že Lois podle Corbena už není zaměstnankyní Daily Planet, což je předpoklad pro S09E02. → Doplněno do kroku 19.
+- **S09E01:** Ve vizi bylo „Oliver kopající hrob“; zdroj mluví jen o kopání v hlíně. Chyběly ruce od krve a to, že se muž až nakonec ukáže jako Clark. → Popis vize opraven podle zdroje.
+- **S09E01:** Popis souboje byl nejasný („bojují mečem proti trubce“, „ten ji prorazí stěnou“) a nebylo z něj zřejmé, že zabijačka řetěz přetne omylem. → Pasáž přepsána.
+- **S09E01:** Chyběl rozpor v datu Jimmyho smrti: 25. září 2009 a tři týdny zde, heslo 051409 v S09E19. → Doplněno k bodu [R] v Problémech.
+- **S09E01:** Kostrbaté věty o Clarkově vině, o Jonathanově smrti a o „trojúhelníku“; hodnotící tvrzení bez značky [I]; logline měl dvě věty. → Přeformulováno, značky [I] doplněny, logline zkrácen na jednu větu.
+- **S09E02:** Prostředí tvrdilo „denní redakce proti nočním ulicím“, ačkoli klíčová scéna v redakci se odehrává pozdě večer. → Nahrazeno popisem doloženým zdrojem.
+- **S09E02:** Nepodložený bod o tom, že Lois potřebuje na zjištění majitele klíčů celý den. → Odstraněn; místo něj doložená chyba s rodem Shelbyho (S08E19, ověřeno ve zdroji).
+- **S09E02:** U odkazu na S09E17 chybělo, že nové srdce je z rudého kryptonitu a že čip má Corben v krku. Stuart byl označen jako „technik“ a Corbenova budova jako „dům“. → Upřesněno; logline zkrácen na jednu větu.
+- **S09E03:** Oliver měl mluvit „s klidem“, což je vymyšlený tón. Chybělo, že Clarkovi dává za pravdu, přiznává útěk před sebou samým a děkuje mu. → Krok 18 opraven.
+- **S09E03:** „Lahvička krve z protilátky“ obracela smysl: jde o krev, z níž protilátka vznikla. → Opraveno; doplněno, že Zod Coatse popraví mečem.
+- **S09E03:** Logline tvrdil, že útočník chtěl vylákat Clarka. Podle zdroje chtěl potvrdit přítomnost Jor-Ela. → Logline přepsán podle zdroje.
+- **S09E03:** Chyběl kryptonský původ viru (Wikipedie) a to, že si Clark, Lois a Oliver sami uvědomí, že nákazu spouští spánek. → Doplněno; k interpretaci vyvrcholení přidána značka [I].
+- **S09E04:** Tess Olivera údajně „vydírá“; „tlaková nálož pod pódiem“ místo tlakové desky; výstřel do stropu místo do vzduchu. → Opraveno podle zdroje.
+- **S09E04:** Nesmyslné nebo kostrbaté věty: „visutého nad propastí“, „kolenem Toymana trestá“, „stráže má zaplacené domluvou“, „Oliverův klid na jevišti“. → Přepsáno do přirozené češtiny.
+- **S09E04:** Chybělo, že Toymana vystopovala Chloe, že míří na Stryker's Island a že samotka je součástí Tessina plánu. → Doplněno do kroku 19.
+- **S09E04:** Problémy tvrdily, že Murphyho zranění nikdo neřeší, i když je v nemocnici po operaci. Lois se podle textu na konci „zasmála“, což zdroj neuvádí. → Obě tvrzení opravena; logline zkrácen na jednu větu.
+- **S09E05:** Falešnost agenta FBI byla podána jako fakt, zdroj ji výslovně neříká. Chybělo, že účty byly při první kontrole v pořádku a vyprázdnily se až po jeho odchodu. → Doplněna značka [I] a opraven sled událostí.
+- **S09E05:** Nejasná věta „vystřelí a zásobník se vyprázdní“; chybělo hledání Olivera v bytě a v letadle, hadovité tetování a pocta filmu The Game. → Doplněno a přeformulováno; logline zkrácen na jednu větu.
+- **S09E06:** Obrácené role: „z hostitelky a zajatce“. Ve skutečnosti byla v S09E01 zajatkyní Tess a Zod věznitelem. → Opraveno.
+- **S09E06:** Odkaz na S09E07 tvrdil, že Tess a Zod spolupracují, i když jí Zod nevěří. Zdroj mluví o novém spojenectví se slibem rovného partnerství. → Opraveno, doplněna zmínka o smrti Zodova agenta.
+- **S09E06:** Tvrzení o „prvním“ polibku bez vysvětlení; nejasná věta o citech „v opačném pořadí“. → Doplněny dřívější polibky S06E10 a S06E13, věta přepsána; logline zkrácen na jednu větu.
+- **S09E07:** Logline tvrdil, že Jor-El žádá, aby Clark Zoda „nezabil“; zdroj uvádí jen prosbu o záchranu. → Přeformulováno na prosbu, aby Zoda zachránil.
+- **S09E07:** Tess připsána představa, že jsou Kryptoňané lepší než lidé. → Opraveno: Jor-El odmítá, že by se Kryptoňané od lidí zásadně lišili.
+- **S09E07:** Závěr podával jako jistý fakt, že Zod u hrobu pozná Kal-Ela, a Clarkovi s Chloe připisoval předpoklad o vině Kandořanů. → První označeno [I] s oporou ve Wikipedii, druhé nahrazeno tím, že Clark vraha teprve hledá.
+- **S09E08:** Chybná návaznost: Clark se Lois údajně odhalí v S09E21. → S09E21: Lois ho pozná sama podle polibku. Přidáno S10E05, kde se jí Clark skutečně přizná.
+- **S09E08:** Nepřesný popis brýlí v S10E04, chyběla informace, že jde o budoucnost. → Opraveno: budoucí Lois mu podá náhradní brýle a připomene, že převlek byl jeho nápad.
+- **S09E08:** Zmínka o Sacksově návratu neměla kód epizody. → Doplněno S09E18.
+- **S09E09:** Nedoložené údaje o místě a čase („venku“, „v noci“) a neoznačená interpretace Chloe. → Změněno na „za dveřmi“ a „později“; hodnocení Chloe označeno [I] a opřeno o Emilovo varování.
+- **S09E10:** Bratrstvo popsáno jen jako vykonavatelé spravedlnosti, chybělo, že cvičí zabijáky; název „Bratrstvo sionské“ byl zavádějící překlad. → Opraveno na Bratrstvo Sion, které cvičí zabijáky beroucí spravedlnost do vlastních rukou.
+- **S09E10:** Clark přívěsek „hodí“ (zdroj: položí) a chyběla Zodova závěrečná replika po Clarkově výhrůžce. → Opraveno a doplněno.
+- **S09E10:** Jazykové chyby a nejasné věty („ona k němu pomůže“, „zasáhne přesně tím místem“, „Oliver se zbláznil“, Lois „drží krok s nebezpečím“). → Věty přepsány podle zdroje.
+- **S09E10:** Tvrzení, že si Lois večerní šaty oblékla tentýž večer, kdy byla postřelena. → Opraveno na „krátce po průstřelu“ s poznámkou, že ji recap označuje za plně zotavenou.
+- **S09E11:** Icicle údajně zkouší Waller zmrazit; zdroj uvádí jen výhrůžku udušením ledovým dotekem. Chyběl i jeho motiv. → Opraveno a doplněno, že úkol přijal kvůli pomstě za otce.
+- **S09E11:** Uvedeny jen dvě oběti z řad veteránů, vynechán Kent Nelson. → Opraveno na tři: Pemberton, Dodds a Nelson.
+- **S09E11:** Vymyšlené detaily: „sterilní“ ústředí Checkmate, Loisin „první“ velký článek, „tvůrci“ jako zdroj číslování. → Odstraněno nebo nahrazeno doloženými údaji (S09E12 má na wiki pořadové číslo 187).
+- **S09E11:** Nejasné nebo negramatické věty (Courtney v nemocnici, Shayera, „mocné sevření“, „vrhací předmět“ místo šurikenu). → Přepsáno podle zdroje; doplněno, jak Chloe zjistila Courtneyino jméno.
+- **S09E11:** S09E21: uvedeni blíže neurčení „další členové JSA“. → Opraveno na Hawkmana a Stargirl, kteří se zapojí přes videohovor.
+- **S09E12:** Zatanna se jen „pokusí“ o polibek, což odporuje pozdějšímu Clarkovu přiznání, že ho políbila. → Opraveno: k polibku pod kouzlem dojde a Clark se z vlivu vymaní.
+- **S09E12:** Stephen údajně předvádí Chloe schopnosti; Chloe se údajně „zamilovala do iluze“; bylo nejasné, kdo má štěstí v Zatannině vzkazu; interpretace bez značky. → Opraveno podle recapu a doplněno [I].
+- **S09E13:** Soubor tvrdil, že Alia Jor-Ela zastřelila. Zdroje uvádějí jen, že ho zabila. → Změněno na „zabila“ v ději i v problémech.
+- **S09E13:** Zelený kryptonit měl sugesci zlomit bolestí, což zdroj neuvádí. Chyběla Chloina odpověď na nabídku spolupráce, místo „střešní parkoviště“ stálo „střecha garáží“. → Příčina a místo opraveny, Chloina reakce doplněna.
+- **S09E13:** Zodova výtka o „právu být Kryptoňanem“ byla posunutá. Výraz „kandorské právo“ neodpovídal zdroji (kryptonský zvyk). Lois a Clark stáli „za plotem“, ačkoli Lois hledí přes zeď zvenku. → Všechny tři formulace opraveny.
+- **S09E13:** Chyběla oprava v novinách, Chloiny omluvné zprávy a nevysvětlený návrat Lois do redakce. → Doplněno do děje a do problémů.
+- **S09E14:** Nebylo jasné, že Zod skutečně zemře a Clark ho vzkřísí. Chyběla předstíraná dohoda na střeše (Wikipedie). → Vyvrcholení upřesněno, dohoda doplněna do kroku 15.
+- **S09E14:** Zod prý Molly „okouzlil“, zdroj říká přesvědčil. Odkaz na S09E21 tvrdil, že Clark počítá s Chloinými zbraněmi, což zdroj neuvádí. → Obojí přepsáno podle zdroje.
+- **S09E15:** Rozpor o hlasu falešného Blura byl vedený jako interpretace, ačkoli si recap a poznámky na wiki odporují. → Označeno [R] a rozpor popsán.
+- **S09E16:** Clark v kroku 9 „letí“ na místo, zdroj uvádí superrychlost. Dodávka byla ve zdroji nákladní vůz a tah dámou na šachovnici byl popsán nepřesně. → Opraveno.
+- **S09E16:** Chyběla scéna, kdy Oliver po Clarkově odchodu vyráží na pomoc a Tess mu radí, jak vyřadit napájení. Odkaz na S09E19 byl nesrozumitelný a věta o Tessině omluvě kostrbatá. → Scéna doplněna, obě formulace přepsány.
+- **S09E17:** Logline tvrdil, že Zod odchází „s klíčem k armádě“, což se pletlo s osmibokým klíčem, který si odnáší Corben. → Logline přepsán: Zod dá schopnosti vojákům vlastní krví.
+- **S09E17:** Doktor Vale byl uveden jako lékař Loisina otce s chybnou vazbou „do základny“. Chyběla výměna Zoda a Tess o vyslání Corbena. Chloe prý obětovala důvěru Lois, což zdroj nedokládá. → Opraveno a doplněno.
+- **S09E17:** Předchozí nákazy červeným kryptonitem byly odbyté slovy „a další“. → Doplněny kódy S02E04, S02E14, S02E23 až S03E02, S04E11 a S06E13, ověřené v CSV. Přidán i alternativní konec a nesoulad v tom, kdo má schopnosti.
+- **S09E18:** Odkaz na S09E21 obsahoval vymyšlený detail, že Clark Lois znovu slibuje dohled. Slib přitom zazní v S09E18 a tam chyběl. → Z návaznosti odstraněno, doplněno do posledního telefonátu.
+- **S09E18:** Clark byl po odhalení Zoda „zlomený“, zdroj uvádí rozčilení nad lží a manipulací s Lois. Chyběl Sacksův útěk v limuzíně. → Opraveno a doplněno.
+- **S09E18:** Chybělo, že poloha Lordova zařízení je v recapu nejasná a že jde o jediné vystoupení Franklina Sterna. → Doplněno do problémů [I] a vedlejších linií.
+- **S09E19:** Chybná vazba „vydával Lois za Blura“ (četlo se to tak, že za Blura vydával Lois). → Přepsáno: v telefonátech s Lois se vydával za Blura.
+- **S09E19:** Tvrzení, že kryptonský obřad vede Faora a že Zod své schopnosti „zatajil“ právě přítomným Kandořanům, zdroj nedokládá. → Faora stojí uprostřed obřadu, Clark jí sdělí, že Zod má schopnosti.
+- **S09E19:** Tessina úvaha o ochraně Chloe a odstupu od Olivera byla podaná nepřesně, „chlazení serverů“ zdroj neuvádí a poškození systému bylo domyšlené. → Opraveno podle recapu: Watchtower chrání Chloe před lidmi, jde o dusíkové chlazení Watchtower a Chloe svou pevnost obětuje.
+- **S09E19:** Důkazy o zkáze Kryptonu byly jen neurčité „záznamy“. → Doplněno, že jde o Jor-Elovy zprávy; rozpor s deníkem Dr. Swanna zůstává označený [R].
+- **S09E19:** Rozpor Wikipedie a wiki o pokusu popravit Kandořany a Clarkově zásahu neměl značku. → Doplněno [R].
+- **S09E19:** Vlastní výklady bez značky (Chloino pokušení nechat Tess mrtvou, Zodova lítost) a domyšlené „nutí vyjít z úkrytu“. → Doplněno [I], Zodova reakce zmírněna, místo úkrytu jen návštěva Olivera v nemocnici.
+- **S09E19:** Problém tvrdil, že Oliver jde na Zoda s jedinou šipkou, což zdroj neříká. → Přeformulováno: jde bez zálohy a nechá Zodovi možnost šipku vytáhnout [I].
+- **S09E19:** Chyběl vnitřní rozpor wiki, zda Zod Faoru a dítě obětoval vypočítavě, a druhá Tessina smrt rukou Chloe. → Doplněno s [R] a odkazem na S09E09.
+- **S09E20:** Maxwell Lord měl být k Red Queen „odvezen“. → Podle S09E18 je vtažen do limuzíny, kde se s Red Queen setká.
+- **S09E20:** Nepřesné detaily: „kovová zábrana“ místo kovových dveří a „místo schůzky“ místo souřadnic. → Opraveno podle recapu.
+- **S09E20:** Neoznačené výklady o důvodech rozchodu Clarka a Lois. → U Lois doplněno [I], u Clarka věcná formulace bez domyšlené příčiny.
+- **S09E20:** Prázdný bod v Problémech, podle nějž si zdroje neodporují, a chybějící vazba na S09E10. → Bod nahrazen nesrovnalostí o Perryho cestě do Afriky, doplněn kód S09E10 u Book of Rao.
+- **S09E21:** Chyběly kódy epizod u Jonathanovy smrti a u solární věže a zmínka, že věž zničil Clark. → Doplněno S05E12 a S09E13.
+- **S09E21:** Chyběly části děje: Zod Lois označí za svou hrdinku, zuří, že Jor-El svěřil tajemství knihy Clarkovi, a slibuje knihu zničit. → Doplněno do kroků 5, 9 a 18.
+- **S09E21:** Vztah Chloe a Olivera označen za „nedořečený“ a vyznání mělo přijít při přerušení spojení. → Opraveno: jsou spolu od S09E12, lásku si vyznají, když jde Oliverovi o život. Doplněno, že útočníky jsou podle poznámek wiki Suicide Squad.
+- **S09E21:** Chyběla Tessina záchrana v S10E01, dřívější polibek z S06E10, chyba v novinách z roku 2013 (Teagueovi) a Doctor Fate v seznamu postav. → Doplněno.
+- **S09E21:** Jazykové chyby: „cituje parafrázi z Miltona“, „s křikem vtáhne za jeho lidem“, „nemůže zhojit se sama“, „popravištěm“, „obyčejní lidé“. → Přepsáno do přirozené češtiny.
+
+### Nedořešeno
+- S09E01: Obsah Aliiny odpovědi v souboji ve zdrojové wiki chybí; doložen je jen Wikipedií a pozdějším rozhovorem Clarka s Chloe. V textu je to uvedeno.
+- S09E02: Není jisté, zda Clark v Corbenovi poznal nového kolegu z redakce; ponecháno jako [I].
+- S09E03/S09E06: Zod tvrdí, že vzorky krve byly zničeny, ačkoli mu Coats lahvičku předal; zdroje rozpor nevysvětlují.
+- S09E04: Konec telepatie (zpětná vazba podle wiki, Jor-El podle Wikipedie) zůstává jako [R].
+- S09E05: Zdroje neříkají, zda se Oliverovi peníze vrátily ani kdo řídil nákladní auto.
+- S09E06: Zdroje neukazují, jak Tess Zodova vojáka přemohla.
+- S09E07: Zdroje se rozcházejí, zda Zod Jor-Ela propustil už smrtelně zraněného (Wikipedie), nebo ho zabila až Alia (S09E13). V souboru je označeno [R].
+- S09E09: Název přístroje na čtení paměti se ve zdrojích liší (Project Intercept, Project Starhawk, Summerholt). Označeno [R].
+- S09E10: Vordiganovo předání policii uvádí jen Wikipedie. Označeno [R].
+- S09E11: Režii 2. části připisuje Wikipedie Tomu Wellingovi, data/epizody.csv uvádí jen Glena Wintera. CSV jsem neměnil, rozpor je popsán v souboru.
+- S09E12: Průběh Chloina pádu a křestní jméno Stephen/Steven Swift se ve zdrojích liší. Označeno [R].
+- S09E13: Zdroje neřeší, zda Zod pod sugescí věřil, že Jor-Ela zabila Tess (v souboru [I]).
+- S09E13: Není jasné, jak se účinek drahokamového kryptonitu zrušil u Lois (v souboru [R]).
+- S09E13 a S09E14: Zdroje nevysvětlují, jak se Lois po výpovědi vrátila do Daily Planet.
+- S09E16: Zda si Oliver a Tess odhalí identitu navzájem, plyne z poznámek na wiki. Samotný recap výslovně uvádí jen to, že Tess pozná Olivera.
+- S09E18: Umístění Lordova zařízení (sklep klubu, nebo jeho dům) nelze z recapu rozhodnout.
+- S09E19: Zásah Checkmate proti Kandořanům a Clarkovu záchranu popisuje jen Wikipedie, zůstává [R].
+- S09E19: Účel Oliverovy cesty do Luthor Mansion se ve zdrojích liší (mír se Zodem, nebo prohledání Tessiných věcí), zůstává [R].
+- S09E19: Pole scenar odpovídá epizody.csv, ale neuvádí autory námětu (Story by: Justin Hartley & Walter Wong).
+- S09E19: Kroky děje jsou seskupené podle linií, takže scény Clarka a Checkmate nejsou v přesném pořadí střihu.
+- S09E20: Zdroje neuvádějí, jak a kdy Tess získala Book of Rao, zůstává [N].
+- S09E20: Není jisté, zda Martha mluví o apokalypse, nebo o planetě Apokolips, zůstává [R].
+- S09E21: Změna Keni na Egypt v S10E02 není ve zdrojích vysvětlena, zůstává [N].
+- S09E21: Zda ve snu padá letadlo, nebo vrtulník, si wiki odporuje, zůstává [R].
+
+## Sezóna 10
+Zkontrolováno 22 epizod, opraveno 63 chyb.
+
+### Opravené chyby
+- **S10E01:** Text tvrdil, že Lois v poli hoří a že Clarkova euforie padla během jediné noci. → Lois je přivázaná uprostřed hořícího pole. Děj se odehrává během jediného dne.
+- **S10E01:** Lois údajně mrzelo, že se tajemství dozvídá poslední. Zdroj popisuje úlek. → Opraveno na „zaskočí ji“.
+- **S10E01:** Návaznost na S10E08 byla nepřesná (Clark se prý setká s Jor-Elem) a věta o Granny Goodness byla dvojznačná v tom, kdo koho do Cadmu dopravil. → Doplněno, že jde o obrazy Jor-Ela a Lary po naléhání Lois. Granny je výslovně žena z nemocnice, která Tess zachránila.
+- **S10E02:** Scéna Olivera s Tess byla převrácená: Oliver prý vychází z toho, že po Chloe nezbyly záznamy. → Tess sama nadhodí, že se Chloe vymazala, a Oliver tomu nevěří. Opraven i původ e-mailu.
+- **S10E02:** Chybělo, že Tess Clarka pobízí, ať si pro Lois zajede. Jméno Deadshot bylo bez opory připsáno Checkmatu. → Pobídka doplněna. O Deadshotovi uvedeno jen to, že jeho pravé jméno se nepodařilo zjistit.
+- **S10E02:** Vlastní postřeh o Cat a výbuchu auta byl bez značky. → Doplněno [I].
+- **S10E03:** Logline označoval Godfreyho za populárního kazatele. → Opraveno na rozhlasového moderátora.
+- **S10E03:** Godfrey měl agentku „propustit“, což znělo jako výpověď. → Agentka mu doporučí odpočinek a odejde.
+- **S10E03:** Chyběl Karin slib, že zůstane, dokud temnota nezmizí. U fotografií pro generála Lanea chyběla role Lucy. → Obojí doplněno.
+- **S10E04:** Clark měl do truhly ukládat nový kostým. → Ukládá prázdnou knihu do truhly, kde kostým už leží.
+- **S10E04:** Příchod Grega Arkina byl ve špatném pořadí a Suzanne měla Clarka sotva poznat. → Pořadí opraveno. Suzanne žasne nad Clarkovou proměnou a Lois má jen za jeho doprovod.
+- **S10E04:** Vymyšlený detail na srazu: Clark se tance vůbec nedočká, hudba skončí a rozsvítí se. → Clark s Lois začne tančit a sraz vzápětí skončí. Doplněna její reakce.
+- **S10E04:** Vymyšlený popis „světlejšího“ Daily Planet v roce 2017. → Nahrazeno doloženými údaji: společná kancelář v osmém patře a stůl, který už sedm let patří někomu jinému.
+- **S10E04:** Výčet druhů kryptonitu byl připsán přímo Lois a převlek s brýlemi byl uveden jako úplná novinka. → Kryptonit je uveden jen jako zmínka v dialogu. Doplněny starší výskyty brýlí v S09E08 a S09E21.
+- **S10E04:** Kalk „pár stop nad zemí“, „redaktorka“ místo reportérky a chybějící známé rozpory. → Jazyk opraven. Doplněn rozpor roku narození Jonathana (S03E06) a mrtví žáci ve spisech poradkyně.
+- **S10E05:** Věta naznačovala, že snímky zničila Cat. Chybělo, odkud se Cat vrátila. → Přístroj výslovně poškodí Clark svou rychlostí. Doplněn návrat z Aljašky, kam ji poslala Lois.
+- **S10E05:** Lois byla označena za Catinu „nepřítelkyni“ a hodnocení Cat bylo bez značky. → Opraveno na „kolegyni“, doplněno [I].
+- **S10E06:** Lois měla být Clarkovou starostí dopálená. → Podle zdroje ji starost dojme, jen se ohradí.
+- **S10E06:** Chybělo, že si laku na nehty všimne Ruth a Lois ji srazí ranou pěstí. → Doplněno.
+- **S10E06:** Nejasné hojení Clarkovy popáleniny a nelogická výtka ke zničenému léku. → Hojení je vázáno na vzdálenost vesničanů. Výtka přepsána: spálením léku Tess chlapce vystaví dalšímu zrychlenému stárnutí.
+- **S10E06:** „Poprvé se pomilují“ bez výhrady ke zrušené budoucnosti. Souvislost zákona s Godfreym byla podána jako fakt. → Doplněn odkaz na S09E09 a značka [I].
+- **S10E07:** Vymyšlené tvrzení, že Tess „poprvé“ prokáže cenu znalostí z Checkmate, a „pečení krocana“, které zdroj nedokládá. → Přeformulováno podle recapu (sváteční večeře, znalosti z Checkmate a rozluštěná zpráva).
+- **S10E07:** Neurčitá „vlastenecká recitace“ při odpálení rakety a gramatická chyba „vede k past“. → Uvedena část státní hymny, věta opravena.
+- **S10E07:** Z rozhovoru ve stodole chyběla Samova výhrada k ostatním lidem se schopnostmi a Clarkovo varování před zneužitím zákona. → Doplněno.
+- **S10E08:** Harriet nazvána vůdkyní dívek, zdroj ji uvádí jen jako jednu z nich. → Opraveno na „jedna z nich, Harriet“.
+- **S10E08:** Špatné pořadí scén: Lois se Swannovým deníkem až po Grannyině vyprávění a uvěznění Tess. → Scéna přesunuta před Grannyino vyprávění, kroky přečíslovány.
+- **S10E08:** Nejasné, že štítek pod nálepkou našel Clark. Haley „ležela v křesle“ místo na invalidním vozíku. Chyběl Grannyin příchod ke spoutanému Clarkovi. → Opraveno a doplněno.
+- **S10E08:** Nedoložené tvrzení, že Clark „poprvé“ vidí rodiče jako lidi. → Nahrazeno formulací vycházející z recapu. Doplněno datum narozenin Tess a poslední výskyt psa Shelbyho.
+- **S10E09:** Věta, že matka Lois „otce doma držela“, převracela smysl. → Opraveno: byla mu při nasazeních oporou a čekala na něj.
+- **S10E09:** Chybně popsáno, co Tess ví o zařízeních a jak se přišlo na Aljašku. Chyběla vysílačková zpráva o Oliverově zmizení. → Přepsáno podle recapu a doplněno.
+- **S10E09:** Chybělo, že past na Meru spustí Slade. Znak Omega byl umístěn na lebku místo na čelo. Chyběl odkaz na Trotter v S10E11. Překlep „v nemocniční skladišti“. → Opraveno.
+- **S10E10:** Vyhrožování Clarka Luthora bylo jednoznačně vztaženo na Tess, zdroj je nejednoznačný. → Formulováno neutrálně (pod pohrůžkou smrti žádá skříňku).
+- **S10E10:** Nejasné vysvětlení původu jména Clark, chybějící značka [I] u výkladu Earth-2 a vynechaná poznámka wiki o Davisi Bloomovi. → Opraveno, označeno a doplněno s odkazem na S08E18.
+- **S10E11:** Chyběl důvod, proč Lois jde do LuthorCorp Tower, a Cat byla nepřesně tlumočena. → Doplněno: Slade chce k útoku využít Oliverovy spisy v jeho kanceláři.
+- **S10E11:** Nepřesná parafráze Sladeovy repliky podaná jako citát. Tvrzení o Phantom Zone bez soudu nemělo oporu. → Vložen krátký původní citát, doplněn odkaz na Zodovu výtku v S10E19. Přidán rozpor kolem odkrytých tváří na plakátech.
+- **S10E12:** Nejednoznačná věta „Chloe se omluví“ otáčela, kdo se komu omlouvá. → Opraveno: Dinah se omluví Chloe.
+- **S10E12:** Nejasný podmět u posttraumatického stresu, chyběl souhlas Chloe s rolí hlavní družičky a Dinahin argument s Doomsdayem. → Opraveno a doplněno (S08E22).
+- **S10E12:** Domyšlený účel Carterovy knihy a „místnosti bez oken“. Tvrzení, že Chloe zůstává natrvalo, zdroj neuvádí. → Zmírněno podle zdroje, Chloe slibuje zdržet se jen nějakou dobu.
+- **S10E13:** Tessin záměr poslat do Phantom Zone právě Lionela byl podán jako doložený fakt, zdroj ho výslovně neuvádí. → Formulace zmírněna na „zjevně tam chce poslat Lionela“.
+- **S10E13:** Chyběla Marthina zmínka, že Chloe navázala na Amandu Waller (Checkmate/Suicide Squad). → Doplněno do vedlejších linií, závěr označen jako výklad wiki.
+- **S10E14:** Tvrzení, že Desaad „volně odejde“ z místa střetu, neodpovídá zdroji: odejde Oliver a zbitého Desaada nechá na místě. → Opraveno; doplněno, že jeho další osud zdroje neuvádějí a že je na svobodě znovu v S10E21.
+- **S10E14:** Oliverův hřích (hněv) a Chloino smilstvo byly uvedeny jako fakt; zdroj výslovně jmenuje jen závist a pýchu. → Formulace upřesněny a označeny [I]; doplněn zřejmý význam iluze Olivera (lenost).
+- **S10E14:** Nesrozumitelné věty: Oliver „na to nezapomene za ni“ a Bert „po zásahu z tunelu“. → Přeformulováno do přirozené češtiny podle zdroje.
+- **S10E15:** Vymyšlený detail: Emilovi pouštějí záznam „bezpečnostních kamer“. → Změněno na „záznam z předešlé noci“.
+- **S10E15:** Vymyšlený detail: Lois a Oliver sedí svázaní „zády k sobě“. → Opraveno: lepicí páskou připoutaní k židlím a k sobě navzájem.
+- **S10E15:** Chyběl údaj Wikipedie, že hra blackjacku byla zfalšovaná; video navíc běželo „na plátně“ místo na obrazovce. → Doplněno s uvedením zdroje a opraveno.
+- **S10E16:** Obrácená příčina: Lionel podle textu našel stopu peněz až v Cadmu, ve zdroji ho tam tato stopa přivedla. → Přepsáno podle zdroje.
+- **S10E16:** Conner se s Clarkem údajně „vsadí“, ve zdroji jen tvrdí, že ho Clark nechytí. Dále nečeské „Oliver a Chloe se jen zmiňují“. → Obojí opraveno.
+- **S10E17:** Jonathan z Earth-2 se prý „vrací k manželství“; epizoda končí zazvoněním u Marthina bytu a výsledek neukáže. → Opraveno na otevřený konec.
+- **S10E17:** Tess prý přizná, že ji nabídka lákala. Ve zdroji to říká jen ve smrtelném ohrožení a pokušení si všimne Emil. → Formulace zpřesněna; doplněno, že jde o poslední výskyt Emila na obrazovce.
+- **S10E18:** Nepřesné tvrzení, že jméno Blue Beetle v epizodě nepadne; wiki uvádí jen, že tak není nazván Jaime. Chyběla informace o skrytém pilotu. → Upřesněno a doplněno.
+- **S10E19:** Aréna popsaná zkratkovitě: chyběl souboj dvou gladiátorů, útok vítěze na Clarka a prasklý štít. → Scéna doplněna ve správném pořadí podle zdroje.
+- **S10E19:** Soubor slučoval Crystal of El ze Země s krystalem z oltáře v Zóně a psal, že byl zničen Crystal of El. → Oba krystaly rozlišeny, rozdrcen je ten z oltáře v Zóně.
+- **S10E19:** Chybné značky [R] u časového posunu (nejde o rozpor zdrojů) a u motivu hledání luku (zdroje se nevylučují). Odkaz na „střih“, který zdroje nedokládají. → Časový posun značen [I] a opřen o zdroje, u motivu luku značka odstraněna.
+- **S10E19:** Údaj „necelé čtyři týdny do svatby“ byl dopočet bez označení. Chybělo, že Zoda vyhnali Kandořané a že se dobře daří i Oliverovi, nejen Chloe. → Dopočet označen [I], obě informace doplněny.
+- **S10E20:** Toymana měl podle souboru do vězení dostat Clark (S09E04). Podle zdroje ho vypátrala Chloe. → Opraveno na Chloe a doplněno vězení Stryker's Island.
+- **S10E20:** Nedoložené označení společníků Toymana jako „odsouzených a nájemných zločinců“. Úvaha o významu zničení luku bez značky. → Přepsáno na „Toymanova skupina zločinců“, úvaha přeformulována a označena [I].
+- **S10E20:** Rozpor o prvním setkání Lois s Jor-Elem přisouzen jen Wikipedii, ačkoli si odporuje i sama wiki (článek o S10E08). V závěru chyběla Clarkova věta, že Jor-El je minulost. → Rozpor popsán přesně, věta doplněna.
+- **S10E21:** Dvojznačná vazba „Slunce zastíní Apokolips“ a neobratná formulace „sídlo společenství“ o kapli. → Obě místa přepsána jednoznačnou češtinou.
+- **S10E22:** Lexovo probuzení stálo hned po smlouvě s Darkseidem, ve zdroji přichází až po scéně Clarka a Lois. → Přesunuto na konec 4. kroku.
+- **S10E22:** Nedoložené tvrzení, že Lionel ze Země-2 neměl jak získat zpět syna ve svém světě. → Nahrazeno doloženým vztahem: Lex je syn jeho dvojníka z této Země.
+- **S10E22:** Chyběla Lexova odpověď, proč žije (otcova „change of heart“). → Doplněna do 6. kroku.
+- **S10E22:** Falešný rozpor [R] u obleku. Chybějící [I] u výkladů o Tess a o síle Darkseida. Jaderný úder popsán jako jistě odvrácený. Dva nesouvisející postřehy (svatba, Conner) v jedné odrážce. → [R] odstraněno a doplněny kódy S09E21 a S10E01, značky [I] přidány, tvrzení o úderu zmírněno, odrážka rozdělena a doplněna Lionelova zmínka o Connerovi.
+
+### Nedořešeno
+- S10E05: zdroje se rozcházejí, zda se měl Clark stát schránkou pro Osirise (Wikipedia), nebo obětí obřadu (wiki). V souboru ponecháno s [R].
+- S10E01: účel Nabuovy přilby (poloha Olivera, nebo vlastní budoucnost Chloe) zůstává s [R].
+- S10E06: příjmení Cavanagh/Cavanaugh a cíl Clarkova útěku (Metropolis podle Wikipedie, wiki místo neuvádí) zůstávají s [R].
+- S10E05: komiksový původ jména Adrianna Tomaz není v dostupných zdrojích doložen, zůstává [N].
+- S10E06: odkaz na S09E09 u první společné noci vychází z poznámky wiki k S10E06, která kód dílu neuvádí. Výslovné potvrzení jsem v části článku S09E09, kterou jsem prohledal, nenašel.
+- Ověřeno jen proti textovým zdrojům na disku, ne proti samotným epizodám.
+- S10E07: příjmení teleportéra LaSalle (wiki) a LeSalle (Wikipedia) zůstává jako [R].
+- S10E08: věk Tess v sirotčinci si mezi wiki a Wikipedií odporuje, zůstává [R].
+- S10E09: Sladeova hodnost (generálporučík, plukovník, generál) je ve zdrojích nejednotná, zůstává [R].
+- S10E10: ze zdroje nelze určit, zda Clark Luthor vyhrožuje smrtí Tess, nebo Lois. Rozhodlo by jen zhlédnutí epizody.
+- S10E11: wiki si odporuje, zda Blur zachránil Cat dvakrát, nebo třikrát, zůstává [R].
+- S10E12: přesný obsah varování Fateovy přilby se mezi wiki a Wikipedií liší, zůstává [R].
+- S10E13: zdroje neříkají, zda Clark s Jor-Elem o Lionelovi skutečně mluvil (v souboru označeno [I]).
+- S10E14: podle shrnutí na wiki unesli Chloe a Olivera Desaadovi pohůnci, podle podrobného děje agenti FBI (ponecháno jako [R]).
+- S10E15: zdroje se liší v tom, jak Fortune zinscenoval krádež obrněného vozu (ponecháno jako [R]); nevysvětlují ani Clarkův prsten.
+- S10E16: Wikipedie a wiki uvádějí jiný důvod Connerova útěku (ponecháno jako [R]).
+- S10E17: není jasné, kdo zavolal realitní makléřku, a zda se zelený kryptonit objevuje naposledy zde, nebo až v S10E20 ([I]/[R]).
+- Ověřováno jen proti textovým zdrojům na disku, ne proti samotným epizodám.
+- S10E19 a S10E21: výrobní kódy 3X6020 a 3X6021 mají wiki a Wikipedie prohozené, v souborech zůstává [R].
+- S10E19: tři týdny na Zemi proti několika hodinám v Zóně a dvouhodinovému odpočtu nejde ze zdrojů plně vysvětlit.
+- S10E20: poloha Orionova luku v Irsku stojí jen na výkladu souřadnic na wiki, zůstává [N].
+- S10E20: zdroje nevysvětlují, odkud Toyman zná Clarkovu totožnost a jeho dočasnou bezmoc.
+- S10E22: poškození nápisu LUTHORCORP připisuje děj na wiki výbuchu, poznámky téže stránky blesku, zůstává [R].
+- S10E22: jak Lex přežil S08E14, zdroje neobjasňují.
+- Ověřováno jen proti textům wiki a Wikipedie, ne proti samotným epizodám.
